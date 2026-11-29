@@ -2,10 +2,12 @@
 
 미국 시가총액 상위 15개 기업의 **바이낸스 선물(TradFi Perps)** 실시간 시세를 한 화면에서 보는 정적 대시보드입니다.
 
-- **실시간 스트리밍**: Binance Futures WebSocket (`wss://fstream.binance.com/stream`)
+- **실시간 스트리밍**: Binance Futures WebSocket (`wss://fstream.binance.com/market/stream`)
+  ※ 2026-04-23 이후 선물 WebSocket이 `/public` · `/market` · `/private` 로 분리되었습니다. 일반 시세(`@ticker`)는 `/market` 경로에서만 전달되며, 예전 `/stream` 경로는 연결은 되지만 데이터가 오지 않습니다.
 - **초기 로드**: Binance Futures REST 24시간 티커 (`/fapi/v1/ticker/24hr`)
 - **표시 항목**: 현재가(USDT), 24시간 등락률, 24시간 고가·저가 범위, 24시간 거래대금
 - **기능**: 정렬(시총 순위 / 상승률 / 하락률 / 거래대금), 수동 새로고침, 연결 상태 표시와 자동 재연결, 가격 변동 하이라이트
+- **안정성**: 스트림이 15초 이상 조용하면 REST 폴링으로 자동 대체하고, 30초 이상이면 재연결합니다.
 - **종목 클릭** 시 해당 종목의 바이낸스 선물 페이지로 이동합니다.
 
 ## 대상 종목 (2026-11-28 시총 순위 기준)
