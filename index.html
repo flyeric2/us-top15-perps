@@ -113,7 +113,7 @@
   .board{background:linear-gradient(180deg,rgba(18,23,32,.75),rgba(12,15,21,.75));border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
   .head,.row{
     display:grid;
-    grid-template-columns:44px minmax(0,1fr) 118px 96px 148px 116px;
+    grid-template-columns:44px minmax(0,1fr) 118px 96px 128px 148px 116px;
     align-items:center;gap:10px;
     padding:0 18px;
   }
@@ -173,6 +173,35 @@
   .vol{text-align:right;font:600 12.5px/1 var(--mono);color:#b7c2d3;font-variant-numeric:tabular-nums}
   .vol small{display:block;font-size:10px;color:var(--muted-2);font-weight:500;margin-top:4px}
 
+  /* ── 24h 미니 추이(sparkline) ─────────── */
+  .spark-wrap{position:relative;height:32px;min-width:0}
+  .spark{display:block;width:100%;height:100%;overflow:visible;color:var(--muted-2);transition:color .3s}
+  .spark.up{color:var(--up)}
+  .spark.down{color:var(--down)}
+  .spark.flat{color:var(--muted)}
+  .spark .line{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+  .spark .area{stroke:none}
+  .spark .base{fill:none;stroke:currentColor;stroke-opacity:.26;stroke-width:1;stroke-dasharray:3 3}
+  .spark .edge{fill:currentColor;stroke:var(--panel);stroke-width:1.4}
+  .spark .xg{stroke:currentColor;stroke-opacity:.35;stroke-width:1;stroke-dasharray:2 2;opacity:0}
+  .spark .hov{fill:currentColor;stroke:var(--panel);stroke-width:1.4;opacity:0}
+  .spark.hovering .xg,.spark.hovering .hov{opacity:1}
+  .spark.empty .line,.spark.empty .area,.spark.empty .base,.spark.empty .edge{display:none}
+  .spark-ph{position:absolute;inset:8px 0;border-radius:5px;overflow:hidden;background:#141a24}
+  .spark-ph::after{content:"";position:absolute;inset:0;transform:translateX(-100%);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.055),transparent);animation:sh 1.5s infinite}
+  .spark-wrap.ready .spark-ph{display:none}
+  @keyframes sh{100%{transform:translateX(100%)}}
+  .spark-tip{
+    position:absolute;top:-1px;right:0;z-index:3;pointer-events:none;
+    display:inline-flex;align-items:center;gap:4px;padding:1px 5px;border-radius:6px;
+    background:rgba(6,9,13,.92);border:1px solid var(--line);
+    font:600 9.5px/1.35 var(--mono);color:var(--text);font-variant-numeric:tabular-nums;
+    white-space:nowrap;opacity:0;transition:opacity .12s;
+  }
+  .spark-tip.on{opacity:1}
+  .spark-tip i{font-style:normal;color:var(--muted-2);font-weight:500}
+
   .flash-up{animation:fu .75s ease-out}
   .flash-down{animation:fd .75s ease-out}
   @keyframes fu{0%{background:rgba(22,199,132,.16)}100%{background:transparent}}
@@ -204,7 +233,8 @@
       grid-template-columns:26px minmax(0,1fr) auto;
       grid-template-areas:
         "rank name price"
-        "rank range chg";
+        "spark spark spark"
+        "range range chg";
       gap:2px 10px;height:auto;padding:13px 14px;margin-bottom:8px;
       background:linear-gradient(180deg,rgba(21,26,36,.92),rgba(13,17,24,.92));
       border:1px solid var(--line-soft);border-radius:14px;
@@ -219,8 +249,10 @@
     .price{grid-area:price;font-size:14.5px;align-self:center}
     .chg{grid-area:chg;align-self:end;padding-bottom:2px}
     .pill{min-width:0;padding:3px 7px;font-size:11.5px}
-    .range{grid-area:range;align-self:center;margin-top:7px}
+    .range{grid-area:range;align-self:center;margin-top:9px}
     .range .rl{font-size:9.5px;margin-top:4px}
+    .spark-wrap{grid-area:spark;height:38px;margin:9px 0 3px}
+    .spark-tip{font-size:10px;padding:1px 6px;top:-2px}
     .vol{display:none}
     .stats{gap:8px}
     .stat{padding:11px 12px}
@@ -284,6 +316,7 @@
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
+      <div role="columnheader">24h 추이</div>
       <div role="columnheader">24h 범위</div>
       <div class="num" role="columnheader">거래대금</div>
     </div>
@@ -293,6 +326,7 @@
   <footer>
     <div class="note">
       가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 시총 순위는 2026-11-28 기준.
+      미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
       본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
     </div>
     <div>
@@ -325,6 +359,11 @@
   ];
 
   var REST = "https://fapi.binance.com/fapi/v1/ticker/24hr";
+  var KLINES = "https://fapi.binance.com/fapi/v1/klines";
+  var K_INT = "30m";          // 30분봉 × 48개 = 최근 24시간
+  var K_LIMIT = 48;
+  var K_STEP = 30 * 60 * 1000;
+  var HIST_REFRESH = 6 * 60 * 1000;   // 미니 그래프 갱신 주기(6분)
   // 2026-04-23 이후 선물 WS는 경로별(/public · /market · /private)로 분리됨.
   // @ticker 같은 일반 시세는 /market 티어에서만 전달된다.
   var WS_BASE = "wss://fstream.binance.com/market/stream?streams=";
@@ -338,6 +377,7 @@
   var refreshBtn = document.getElementById("refresh");
 
   var state = {};        // sym -> {price,pct,qv,high,low}
+  var hist = {};         // sym -> {closes:[], times:[], ready, at}
   var nodes = {};        // sym -> element refs
   var sortMode = "rank";
   var ws = null;
@@ -383,6 +423,161 @@
     }
   }
 
+  /* ── 24h 미니 주가 그래프 (sparkline) ─────────────────── */
+  function kstClock(ms) {
+    try {
+      return new Intl.DateTimeFormat("ko-KR", {
+        timeZone: "Asia/Seoul", hour12: false, hour: "2-digit", minute: "2-digit"
+      }).format(new Date(ms));
+    } catch (e) {
+      var d = new Date(ms + 9 * 3600 * 1000);
+      return String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
+    }
+  }
+
+  function sparkClass(sym) {
+    var n = nodes[sym];
+    if (!n || !n.svg) return;
+    var s = state[sym], h = hist[sym];
+    var cls = "spark";
+    if (!h || !h.ready) cls += " empty";
+    if (s && s.pct > 0) cls += " up";
+    else if (s && s.pct < 0) cls += " down";
+    else if (s) cls += " flat";
+    if (n.hovering) cls += " hovering";
+    n.svg.setAttribute("class", cls);
+  }
+
+  function drawSpark(sym) {
+    var n = nodes[sym], h = hist[sym];
+    if (!n || !n.svg) return;
+    var box = n.wrap.getBoundingClientRect();
+    var W = Math.max(40, Math.round(box.width));
+    var H = Math.max(12, Math.round(box.height));
+    if (!h || !h.ready || h.closes.length < 2) { sparkClass(sym); return; }
+
+    var closes = h.closes, times = h.times;
+    var padX = 1.5, padY = 3.5;
+    var lo = Infinity, hi = -Infinity, i;
+    for (i = 0; i < closes.length; i++) {
+      if (closes[i] < lo) lo = closes[i];
+      if (closes[i] > hi) hi = closes[i];
+    }
+    var span = hi - lo;
+    var innerW = W - padX * 2, innerH = H - padY * 2;
+    var xs = new Array(closes.length), ys = new Array(closes.length);
+    for (i = 0; i < closes.length; i++) {
+      xs[i] = padX + innerW * (i / (closes.length - 1));
+      ys[i] = span > 0 ? padY + innerH * (1 - (closes[i] - lo) / span) : padY + innerH / 2;
+    }
+    var d = "M" + xs[0].toFixed(1) + " " + ys[0].toFixed(1);
+    for (i = 1; i < xs.length; i++) d += "L" + xs[i].toFixed(1) + " " + ys[i].toFixed(1);
+    var lastX = xs[xs.length - 1].toFixed(1), baseY = (span > 0 ? padY + innerH * (1 - (closes[0] - lo) / span) : padY + innerH / 2);
+
+    n.svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    n.svg.setAttribute("width", W);
+    n.svg.setAttribute("height", H);
+    n.line.setAttribute("d", d);
+    n.area.setAttribute("d", d + "L" + lastX + " " + H + "L" + xs[0].toFixed(1) + " " + H + "Z");
+    n.base.setAttribute("x1", padX);
+    n.base.setAttribute("x2", W - padX);
+    n.base.setAttribute("y1", baseY.toFixed(1));
+    n.base.setAttribute("y2", baseY.toFixed(1));
+    n.dot.setAttribute("cx", lastX);
+    n.dot.setAttribute("cy", ys[ys.length - 1].toFixed(1));
+
+    n.geo = { xs: xs, ys: ys, H: H, closes: closes.slice(), times: times.slice() };
+    n.wrap.classList.add("ready");
+    sparkClass(sym);
+  }
+
+  var dirty = {}, sparkTimer = null;
+  function scheduleSpark(sym) {
+    dirty[sym] = true;
+    if (sparkTimer) return;
+    sparkTimer = setTimeout(function () {
+      sparkTimer = null;
+      Object.keys(dirty).forEach(function (k) {
+        if (dirty[k]) { dirty[k] = false; drawSpark(k); }
+      });
+    }, 320);
+  }
+
+  // 실시간 체결가를 그래프 마지막 점에 반영(진행 중 봉이면 고점만 갱신, 새 봉이면 점 추가).
+  function pushLive(sym, price) {
+    var h = hist[sym];
+    if (!h || !h.ready || !isFinite(price)) return;
+    var i = h.times.length - 1;
+    if (Date.now() - h.times[i] >= K_STEP) {
+      h.times.push(h.times[i] + K_STEP);
+      h.closes.push(price);
+      while (h.closes.length > K_LIMIT) { h.closes.shift(); h.times.shift(); }
+    } else {
+      h.closes[i] = price;
+    }
+    if (Date.now() - h.at > HIST_REFRESH * 2) loadHistory(sym).catch(function () {});
+    scheduleSpark(sym);
+  }
+
+  function loadHistory(sym) {
+    var url = KLINES + "?symbol=" + sym + "&interval=" + K_INT + "&limit=" + K_LIMIT;
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (rows) {
+      if (!Array.isArray(rows) || rows.length < 2) throw new Error("empty");
+      var closes = [], times = [];
+      rows.forEach(function (k) {
+        var c = parseFloat(k[4]);
+        if (isFinite(c)) { closes.push(c); times.push(k[0]); }
+      });
+      if (closes.length < 2) throw new Error("short");
+      hist[sym] = { closes: closes, times: times, ready: true, at: Date.now() };
+      drawSpark(sym);
+      return true;
+    });
+  }
+
+  function loadAllHistory() {
+    return Promise.all(ASSETS.map(function (a) {
+      return loadHistory(a.sym).catch(function () { return false; });
+    }));
+  }
+
+  function bindSpark(sym, wrap) {
+    wrap.addEventListener("mousemove", function (ev) { hoverSpark(sym, ev); });
+    wrap.addEventListener("mouseleave", function () { endHover(sym); });
+  }
+
+  function hoverSpark(sym, ev) {
+    var n = nodes[sym], g = n && n.geo;
+    if (!g || !n.svg) return;
+    var box = n.svg.getBoundingClientRect();
+    if (!box.width) return;
+    var x = ev.clientX - box.left, best = 0, bestD = Infinity;
+    for (var i = 0; i < g.xs.length; i++) {
+      var dx = Math.abs(g.xs[i] - x);
+      if (dx < bestD) { bestD = dx; best = i; }
+    }
+    n.xg.setAttribute("x1", g.xs[best].toFixed(1));
+    n.xg.setAttribute("x2", g.xs[best].toFixed(1));
+    n.xg.setAttribute("y1", 1);
+    n.xg.setAttribute("y2", g.H - 1);
+    n.hov.setAttribute("cx", g.xs[best].toFixed(1));
+    n.hov.setAttribute("cy", g.ys[best].toFixed(1));
+    n.tip.innerHTML = "<i>" + kstClock(g.times[best]) + "</i><b>" + fPrice(g.closes[best]) + "</b>";
+    n.tip.classList.add("on");
+    if (!n.hovering) { n.hovering = true; sparkClass(sym); }
+  }
+
+  function endHover(sym) {
+    var n = nodes[sym];
+    if (!n) return;
+    n.hovering = false;
+    sparkClass(sym);
+    n.tip.classList.remove("on");
+  }
+
   /* ── build rows once ────────────────────────────────── */
   function buildRows() {
     var frag = document.createDocumentFragment();
@@ -403,16 +598,38 @@
         "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
+        '<div class="spark-wrap" data-f="sparkwrap" aria-hidden="true">' +
+          '<div class="spark-ph"></div>' +
+          '<svg class="spark empty" data-f="spark" preserveAspectRatio="none" focusable="false">' +
+            '<defs><linearGradient id="sg-' + a.sym + '" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0" stop-color="currentColor" stop-opacity=".34"/>' +
+              '<stop offset=".7" stop-color="currentColor" stop-opacity=".08"/>' +
+              '<stop offset="1" stop-color="currentColor" stop-opacity="0"/>' +
+            '</linearGradient></defs>' +
+            '<path class="area" data-f="sparkarea" fill="url(#sg-' + a.sym + ')"/>' +
+            '<line class="base" data-f="sparkbase"/>' +
+            '<path class="line" data-f="sparkline"/>' +
+            '<line class="xg" data-f="sparkxg"/>' +
+            '<circle class="hov" r="2" data-f="sparkhov"/>' +
+            '<circle class="edge" r="2.6" data-f="sparkdot"/>' +
+          '</svg>' +
+          '<div class="spark-tip" data-f="sparktip"><i>–</i><b>–</b></div>' +
+        '</div>' +
         '<div class="range" data-f="range"><div class="track"><div class="fill" style="width:0%"></div></div>' +
           '<div class="rl"><span data-f="lo">—</span><span data-f="hi">—</span></div></div>' +
         '<div class="vol"><span data-f="vol">—</span><small>USDT</small></div>';
 
       var q = function (sel) { return row.querySelector('[data-f="' + sel + '"]'); };
+      var wrap = q("sparkwrap"), svg = q("spark");
       nodes[a.sym] = {
         row: row, price: q("price"), chg: q("chg"),
         range: q("range"), fill: row.querySelector('[data-f="range"] .fill'),
-        lo: q("lo"), hi: q("hi"), vol: q("vol")
+        lo: q("lo"), hi: q("hi"), vol: q("vol"),
+        wrap: wrap, svg: svg,
+        area: q("sparkarea"), line: q("sparkline"), base: q("sparkbase"),
+        dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip")
       };
+      bindSpark(a.sym, wrap);
 
       frag.appendChild(row);
     });
@@ -443,6 +660,8 @@
 
     n.vol.textContent = fVol(s.qv);
     n.vol.title = "24시간 거래대금 " + Math.round(s.qv).toLocaleString("en-US") + " USDT";
+
+    sparkClass(sym);
 
     if (flashDir) {
       var r = n.row;
@@ -509,6 +728,7 @@
     };
 
     paint(sym, dir);
+    pushLive(sym, price);
     paintStats();
     touchUpdated();
   }
@@ -673,17 +893,37 @@
   }, 10000);
 
   document.addEventListener("visibilitychange", function () {
-    if (document.visibilityState === "visible" && !wsHealthy()) {
-      attempt = 0;
-      if (!ws || ws.readyState > 1) connect();
-      loadPoll().catch(function () {});
+    if (document.visibilityState === "visible") {
+      var stale = false, now = Date.now();
+      ASSETS.forEach(function (a) {
+        var h = hist[a.sym];
+        if (!h || !h.ready || (now - h.at) > HIST_REFRESH * 2) stale = true;
+      });
+      if (stale) loadAllHistory();
+      if (!wsHealthy()) {
+        attempt = 0;
+        if (!ws || ws.readyState > 1) connect();
+        loadPoll().catch(function () {});
+      }
     }
+  });
+
+  var resizeTimer = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+      ASSETS.forEach(function (a) {
+        drawSpark(a.sym);
+        if (nodes[a.sym] && nodes[a.sym].hovering) endHover(a.sym);
+      });
+    }, 160);
   });
 
   window.addEventListener("online", function () { attempt = 0; connect(); });
 
   refreshBtn.addEventListener("click", function () {
     loadSnapshot(true).catch(function () {});
+    loadAllHistory();
     if (!ws || ws.readyState > 1) { attempt = 0; connect(); }
   });
 
@@ -701,6 +941,8 @@
   buildRows();
   updEl.textContent = kstNow();
   loadSnapshot().catch(function () {});
+  loadAllHistory();
+  setInterval(function () { loadAllHistory(); }, HIST_REFRESH);
   connect();
 })();
 </script>
