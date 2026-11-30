@@ -192,6 +192,12 @@
   .spark-ph::after{content:"";position:absolute;inset:0;transform:translateX(-100%);
     background:linear-gradient(90deg,transparent,rgba(255,255,255,.055),transparent);animation:sh 1.5s infinite}
   .spark-wrap.ready .spark-ph{display:none}
+  .spark-wrap.nodata .spark-ph{background:rgba(255,255,255,.02);border:1px dashed #232c39}
+  .spark-wrap.nodata .spark-ph::before{border-top:0}
+  .spark-wrap.nodata .spark-ph::after{display:none}
+  .spark-wait{position:absolute;inset:8px 0;display:none;align-items:center;justify-content:center;
+    font:500 9.5px/1 var(--mono);color:var(--muted-2);letter-spacing:.1px;pointer-events:none}
+  .spark-wrap.nodata .spark-wait{display:flex}
   @keyframes sh{100%{transform:translateX(100%)}}
   .spark-tip{
     position:absolute;top:-1px;right:0;z-index:3;pointer-events:none;
@@ -359,15 +365,119 @@
     { rank: 15, sym: "VUSDT",     name: "비자",             tick: "V",      c: "#5b6ee1" }
   ];
 
-  var REST = "https://fapi.binance.com/fapi/v1/ticker/24hr";
-  var KLINES = "https://fapi.binance.com/fapi/v1/klines";
+  /* ── REST 호스트 / 요청 유틸 ──────────────────────────
+     한국 모바일 LTE·iOS Safari에서 특정 바이낸스 도메인이 막히거나 느려질 때를 대비해
+     여러 선물 API 호스트를 순차 폴백으로 쓴다(경로는 동일: /fapi/v1/...).            */
+  var API_HOSTS = [
+    "https://fapi.binance.com",
+    "https://www.binance.com",
+    "https://fapi1.binance.com",
+    "https://fapi2.binance.com",
+    "https://fapi4.binance.com"
+  ];
+  var API_TICKER = "/fapi/v1/ticker/24hr";
+  var API_KLINES = "/fapi/v1/klines";
+  var FETCH_TIMEOUT = 8000;           // 요청당 타임아웃(무한 대기 방지)
+  var HIST_BATCH = 4;                 // klines 동시 요청 수(모바일 연결 한도·429 회피)
+  var HIST_GAP = 220;                 // 배치 사이 간격(ms)
+  var HIST_RETRY_WAIT = 1400;         // 실패 종목 재시도 전 대기(ms)
+  var HIST_RETRY_ROUND = 30000;       // 이력 전면 실패 시 자동 재시도 간격(ms)
+  var API_CACHE_KEY = "utp.apiBase";
+  var API_CACHE_TTL = 6 * 3600 * 1000;
+
   var K_INT = "30m";          // 30분봉 × 48개 = 최근 24시간
   var K_LIMIT = 48;
   var K_STEP = 30 * 60 * 1000;
   var HIST_REFRESH = 6 * 60 * 1000;   // 미니 그래프 갱신 주기(6분)
   // 2026-04-23 이후 선물 WS는 경로별(/public · /market · /private)로 분리됨.
-  // @ticker 같은 일반 시세는 /market 티어에서만 전달된다.
-  var WS_BASE = "wss://fstream.binance.com/market/stream?streams=";
+  // @ticker 같은 일반 시세는 /market 티어에서만 전달된다. 실패 시 기존 /stream 경로로도 시도.
+  var WS_HOSTS = [
+    "wss://fstream.binance.com/market/stream?streams=",
+    "wss://fstream.binance.com/stream?streams="
+  ];
+
+  var apiBase = null;         // 현재 사용 중인 REST 호스트
+  var apiBaseAt = 0;
+  var apiSavedBase = null;    // localStorage에 저장한 호스트(중복 쓰기 방지)
+  var hostDead = {};          // host -> 재사용 가능 시각(ms). HTTP 오류는 길게, 타임아웃은 짧게 제외
+
+  function hostAlive(h) { return !hostDead[h] || Date.now() > hostDead[h]; }
+
+  function nextAliveHost(cur) {
+    for (var i = 0; i < API_HOSTS.length; i++) {
+      var h = API_HOSTS[i];
+      if (h !== cur && hostAlive(h)) return h;
+    }
+    return null;
+  }
+
+  function readCachedBase() {
+    try {
+      var raw = window.localStorage.getItem(API_CACHE_KEY);
+      if (!raw) return null;
+      var o = JSON.parse(raw);
+      if (!o || !o.b || !(Date.now() - o.t < API_CACHE_TTL)) return null;
+      return API_HOSTS.indexOf(o.b) >= 0 ? o.b : null;
+    } catch (e) { return null; }
+  }
+
+  function writeCachedBase(b) {
+    if (b === apiSavedBase) return;
+    try { window.localStorage.setItem(API_CACHE_KEY, JSON.stringify({ b: b, t: Date.now() })); } catch (e) {}
+    apiSavedBase = b;
+  }
+
+  // 타임아웃(AbortController) + JSON 파싱이 붙은 fetch. 구형 WebKit은 타임아웃 레이스로 대체.
+  function fetchJSON(url, ms) {
+    var to = ms || FETCH_TIMEOUT;
+    var ctrl = null, timer = null;
+    var opts = { cache: "no-store", mode: "cors", credentials: "omit" };
+    if (typeof AbortController === "function") {
+      try {
+        ctrl = new AbortController();
+        opts.signal = ctrl.signal;
+        timer = setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, to);
+      } catch (e) { ctrl = null; }
+    }
+    var req = fetch(url, opts).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
+    if (!ctrl) {
+      req = Promise.race([req, new Promise(function (_, reject) {
+        timer = setTimeout(function () { reject(new Error("timeout")); }, to);
+      })]);
+    }
+    return req.then(function (data) {
+      if (timer) clearTimeout(timer);
+      return data;
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      throw err;
+    });
+  }
+
+  // 현재 호스트로 요청 → 실패하면 다른 호스트로 최대 2회 폴백.
+  function apiRequest(path, ms, depth) {
+    depth = depth || 0;
+    var base = apiBase;
+    if (!base || !hostAlive(base)) base = nextAliveHost(apiBase) || apiBase || API_HOSTS[0];
+    return fetchJSON(base + path, ms).then(function (data) {
+      apiBase = base;
+      apiBaseAt = Date.now();
+      writeCachedBase(base);
+      return data;
+    }, function (err) {
+      // HTTP 오류(451·403·429 등)는 이 호스트의 문제 → 2분 제외,
+      // 타임아웃·네트워크 오류는 일시적일 수 있으니 30초만 제외한다.
+      var em = String(err && err.message ? err.message : "");
+      hostDead[base] = Date.now() + (em.indexOf("HTTP ") === 0 ? 120000 : 30000);
+      var next = nextAliveHost(base);
+      if (depth >= 2 || !next) throw err;
+      apiBase = next;
+      return apiRequest(path, ms, depth + 1);
+    });
+  }
 
   var rowsEl = document.getElementById("rows");
   var connEl = document.getElementById("conn");
@@ -378,10 +488,15 @@
   var refreshBtn = document.getElementById("refresh");
 
   var state = {};        // sym -> {price,pct,qv,high,low}
-  var hist = {};         // sym -> {closes:[], times:[], ready, at}
+  var hist = {};         // sym -> {closes:[], times:[], ready, at, live}
+  var liveBuf = {};      // sym -> 라이브 체결가 누적(klines 실패 시 그래프 대체용)
+  var LIVE_STEP = 8000;  // 라이브 폴백 그래프의 점 간격(ms)
+  var LIVE_MAX = 90;     // 라이브 폴백 그래프 최대 점 수
   var nodes = {};        // sym -> element refs
+  var resizeObs = null;
   var sortMode = "rank";
   var ws = null;
+  var wsTryIdx = 0;
   var attempt = 0;
   var reconnectTimer = null;
   var lastMsgAt = 0;
@@ -447,21 +562,64 @@
     else if (s) cls += " flat";
     if (n.hovering) cls += " hovering";
     n.svg.setAttribute("class", cls);
+    paintSparkColors(sym);
   }
 
-  function drawSpark(sym) {
+  // iOS WebKit은 linearGradient stop의 currentColor를 투명·무색으로 처리하는 경우가 있어
+  // 방향별 hex 색을 <stop> 속성에 직접 넣고, 선·점도 inline style로 지정해 렌더링을 보장한다.
+  function paintSparkColors(sym) {
+    var n = nodes[sym];
+    if (!n) return;
+    var s = state[sym];
+    var col = s && s.pct > 0 ? "#16c784" : (s && s.pct < 0 ? "#ea3943" : "#8792a4");
+    if (n.color === col) return;
+    n.color = col;
+    if (n.stops) for (var i = 0; i < n.stops.length; i++) n.stops[i].setAttribute("stop-color", col);
+    if (n.line) n.line.style.stroke = col;
+    if (n.base) n.base.style.stroke = col;
+    if (n.dot) n.dot.style.fill = col;
+    if (n.hov) n.hov.style.fill = col;
+    if (n.xg) n.xg.style.stroke = col;
+  }
+
+  // 그래프 영역 상태(그려짐 / 데이터 대기)를 반영한다.
+  function setSparkState(sym) {
+    var n = nodes[sym], h = hist[sym];
+    if (!n || !n.wrap) return;
+    var ready = !!(h && h.ready && h.closes && h.closes.length >= 2);
+    n.wrap.classList.toggle("ready", ready);
+    n.wrap.classList.toggle("nodata", !ready && !!n.failed);
+    if (n.svg) {
+      for (var i = 0; i < ASSETS.length; i++) {
+        if (ASSETS[i].sym !== sym) continue;
+        n.svg.setAttribute("aria-label", ready
+          ? ASSETS[i].name + " 최근 " + (h.live ? "실시간 체결가" : "24시간") + " 가격 추이 그래프"
+          : ASSETS[i].name + " 가격 추이 그래프 데이터 대기 중");
+        break;
+      }
+    }
+  }
+
+  function drawSpark(sym, tries) {
     var n = nodes[sym], h = hist[sym];
     if (!n || !n.svg) return;
     var box = n.wrap.getBoundingClientRect();
-    if (box.width < 20 || box.height < 8) {
-      // 레이아웃이 아직 잡히지 않은 경우(모바일 첫 페인트 등) 한 번 더 시도한다.
-      if (!n.retry) { n.retry = true; setTimeout(function () { drawSpark(sym); }, 120); }
+    var bw = Math.round(box.width || n.wrap.clientWidth || 0);
+    var bh = Math.round(box.height || n.wrap.clientHeight || 0);
+    if (bw < 20 || bh < 8) {
+      // 모바일 첫 페인트: 레이아웃이 아직 확정되지 않았다 → rAF로 몇 프레임 더 시도
+      tries = tries || 0;
+      if (tries < 12 && !n.rafPending) {
+        n.rafPending = true;
+        var again = function () { n.rafPending = false; drawSpark(sym, tries + 1); };
+        if (window.requestAnimationFrame) window.requestAnimationFrame(again);
+        else setTimeout(again, 120);
+      }
       return;
     }
-    n.retry = false;
-    var W = Math.max(40, Math.round(box.width));
-    var H = Math.max(12, Math.round(box.height));
-    if (!h || !h.ready || h.closes.length < 2) { sparkClass(sym); return; }
+    var W = Math.max(40, bw);
+    var H = Math.max(12, bh);
+    if (!h || !h.ready || !h.closes || h.closes.length < 2) { sparkClass(sym); setSparkState(sym); return; }
 
     var closes = h.closes, times = h.times;
     var padX = 5, padY = 4;
@@ -494,7 +652,10 @@
     n.dot.setAttribute("cy", ys[ys.length - 1].toFixed(1));
 
     n.geo = { xs: xs, ys: ys, H: H, closes: closes.slice(), times: times.slice() };
-    n.wrap.classList.add("ready");
+    n.lastW = W;
+    n.lastH = H;
+    setSparkState(sym);
+    paintSparkColors(sym);
     sparkClass(sym);
   }
 
@@ -510,28 +671,49 @@
     }, 320);
   }
 
-  // 실시간 체결가를 그래프 마지막 점에 반영(진행 중 봉이면 고점만 갱신, 새 봉이면 점 추가).
-  function pushLive(sym, price) {
-    var h = hist[sym];
-    if (!h || !h.ready || !isFinite(price)) return;
-    var i = h.times.length - 1;
-    if (Date.now() - h.times[i] >= K_STEP) {
-      h.times.push(h.times[i] + K_STEP);
-      h.closes.push(price);
-      while (h.closes.length > K_LIMIT) { h.closes.shift(); h.times.shift(); }
+  // 라이브 체결가를 누적한다(8초마다 점 추가, 그 사이엔 마지막 값 갱신).
+  function recordLive(sym, price) {
+    var b = liveBuf[sym] || (liveBuf[sym] = { closes: [], times: [], last: 0 });
+    var now = Date.now();
+    if (!b.closes.length) {
+      b.closes.push(price); b.times.push(now);
+    } else if (now - b.last >= LIVE_STEP) {
+      b.closes.push(price); b.times.push(now);
+      while (b.closes.length > LIVE_MAX) { b.closes.shift(); b.times.shift(); }
     } else {
-      h.closes[i] = price;
+      b.closes[b.closes.length - 1] = price;
     }
-    if (Date.now() - h.at > HIST_REFRESH * 2) loadHistory(sym).catch(function () {});
+    b.last = now;
+    return b;
+  }
+
+  // 실시간 체결가를 그래프 마지막 점에 반영. REST 이력이 없으면 라이브 값으로 그래프를 만든다.
+  function pushLive(sym, price) {
+    if (!isFinite(price)) return;
+    var h = hist[sym];
+    if (h && h.ready && !h.live) {
+      var i = h.times.length - 1;
+      if (Date.now() - h.times[i] >= K_STEP) {
+        h.times.push(h.times[i] + K_STEP);
+        h.closes.push(price);
+        while (h.closes.length > K_LIMIT) { h.closes.shift(); h.times.shift(); }
+      } else {
+        h.closes[i] = price;
+      }
+      if (Date.now() - h.at > HIST_REFRESH * 2) loadHistory(sym).catch(function () {});
+    } else {
+      // klines를 아직/끝내 못 받은 경우: 실시간 체결가만으로 그래프를 그린다.
+      var b = recordLive(sym, price);
+      if (b.closes.length >= 2) {
+        hist[sym] = { closes: b.closes.slice(), times: b.times.slice(), ready: true, live: true, at: Date.now() };
+      }
+    }
     scheduleSpark(sym);
   }
 
   function loadHistory(sym) {
-    var url = KLINES + "?symbol=" + sym + "&interval=" + K_INT + "&limit=" + K_LIMIT;
-    return fetch(url, { cache: "no-store" }).then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    }).then(function (rows) {
+    var path = API_KLINES + "?symbol=" + sym + "&interval=" + K_INT + "&limit=" + K_LIMIT;
+    return apiRequest(path, FETCH_TIMEOUT).then(function (rows) {
       if (!Array.isArray(rows) || rows.length < 2) throw new Error("empty");
       var closes = [], times = [];
       rows.forEach(function (k) {
@@ -539,16 +721,72 @@
         if (isFinite(c)) { closes.push(c); times.push(k[0]); }
       });
       if (closes.length < 2) throw new Error("short");
-      hist[sym] = { closes: closes, times: times, ready: true, at: Date.now() };
+      hist[sym] = { closes: closes, times: times, ready: true, live: false, at: Date.now() };
+      var n = nodes[sym];
+      if (n) { n.failed = false; setSparkState(sym); }
       drawSpark(sym);
       return true;
     });
   }
 
-  function loadAllHistory() {
-    return Promise.all(ASSETS.map(function (a) {
-      return loadHistory(a.sym).catch(function () { return false; });
-    }));
+  // 15개 klines를 4개씩 배치로 순차 요청한다(한꺼번에 15개 → 모바일 연결 포화·429).
+  var histBusy = null, histFailTimer = null;
+  function loadAllHistory(force) {
+    if (histBusy) return histBusy;
+    var queue = [];
+    ASSETS.forEach(function (a) {
+      var h = hist[a.sym];
+      if (force || !h || !h.ready || h.live) queue.push(a.sym);
+    });
+    if (!queue.length) return Promise.resolve(0);
+
+    var ok = 0, failed = [];
+
+    function step() {
+      var batch = queue.splice(0, HIST_BATCH);
+      if (!batch.length) return Promise.resolve(ok);
+      return Promise.all(batch.map(function (sym) {
+        return loadHistory(sym).then(function () { ok++; }, function () { failed.push(sym); });
+      })).then(function () {
+        if (!queue.length) return ok;
+        return new Promise(function (r) { setTimeout(r, HIST_GAP); }).then(step);
+      });
+    }
+
+    histBusy = step().then(function (n) {
+      if (!failed.length) {
+        histBusy = null;
+        return n;
+      }
+      // 실패 종목은 1.4초 후 1회 재시도
+      var again = failed.slice();
+      failed.length = 0;
+      return new Promise(function (r) { setTimeout(r, HIST_RETRY_WAIT); }).then(function () {
+        return Promise.all(again.map(function (sym) {
+          return loadHistory(sym).then(function () { ok++; }, function () { failed.push(sym); });
+        }));
+      }).then(function () {
+        histBusy = null;
+        ASSETS.forEach(setSparkState);
+        if (failed.length) {
+          // 이력도 라이브 폴백도 없는 종목: 무한 점선 대신 '차트 대기'로 표시하고 30초 뒤 조용히 재시도
+          failed.forEach(function (sym) {
+            var nn = nodes[sym], hh = hist[sym];
+            if (nn && !(hh && hh.ready)) { nn.failed = true; setSparkState(sym); }
+          });
+          if (!histFailTimer) {
+            histFailTimer = setTimeout(function () {
+              histFailTimer = null;
+              // 백그라운드 탭에서는 재시도하지 않는다(배터리·요금 절약)
+              if (document.visibilityState !== "hidden") loadAllHistory(false);
+            }, HIST_RETRY_ROUND);
+          }
+        }
+        return ok;
+      });
+    }, function (e) { histBusy = null; throw e; });
+
+    return histBusy;
   }
 
   function bindSpark(sym, wrap) {
@@ -605,14 +843,15 @@
         "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
-        '<div class="spark-wrap" data-f="sparkwrap">' +
+        '<div class="spark-wrap" data-f="sparkwrap" data-sym="' + a.sym + '">' +
           '<div class="spark-ph"></div>' +
+          '<span class="spark-wait" data-f="sparkwait">차트 대기</span>' +
           '<svg class="spark empty" data-f="spark" role="img" preserveAspectRatio="none" focusable="false"' +
             ' aria-label="' + a.name + ' 최근 24시간 가격 추이 그래프">' +
             '<defs><linearGradient id="sg-' + a.sym + '" x1="0" y1="0" x2="0" y2="1">' +
-              '<stop offset="0" stop-color="currentColor" stop-opacity=".34"/>' +
-              '<stop offset=".7" stop-color="currentColor" stop-opacity=".08"/>' +
-              '<stop offset="1" stop-color="currentColor" stop-opacity="0"/>' +
+              '<stop offset="0" stop-color="#8792a4" stop-opacity=".34"/>' +
+              '<stop offset=".7" stop-color="#8792a4" stop-opacity=".08"/>' +
+              '<stop offset="1" stop-color="#8792a4" stop-opacity="0"/>' +
             '</linearGradient></defs>' +
             '<path class="area" data-f="sparkarea" fill="url(#sg-' + a.sym + ')"/>' +
             '<line class="base" data-f="sparkbase"/>' +
@@ -635,9 +874,24 @@
         lo: q("lo"), hi: q("hi"), vol: q("vol"),
         wrap: wrap, svg: svg,
         area: q("sparkarea"), line: q("sparkline"), base: q("sparkbase"),
-        dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip")
+        dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip"),
+        wait: q("sparkwait"), stops: svg.querySelectorAll("stop")
       };
       bindSpark(a.sym, wrap);
+
+      if (window.ResizeObserver) {
+        if (!resizeObs) resizeObs = new ResizeObserver(function (entries) {
+          for (var i = 0; i < entries.length; i++) {
+            var el = entries[i].target, s = el.getAttribute("data-sym");
+            if (!s) continue;
+            var nn = nodes[s];
+            if (!nn) continue;
+            var w = Math.round(el.getBoundingClientRect().width);
+            if (w !== nn.lastW) drawSpark(s);
+          }
+        });
+        resizeObs.observe(wrap);
+      }
 
       frag.appendChild(row);
     });
@@ -789,22 +1043,31 @@
     setConn("connecting");
 
     var streams = ASSETS.map(function (a) { return a.sym.toLowerCase() + "@ticker"; }).join("/");
+    var base = WS_HOSTS[wsTryIdx % WS_HOSTS.length];
+    var sock;
     try {
-      ws = new WebSocket(WS_BASE + streams);
+      sock = new WebSocket(base + streams);
     } catch (e) {
       setConn("down");
       scheduleReconnect();
       return;
     }
+    ws = sock;
 
-    ws.onopen = function () {
+    // iOS에서 소켓이 열리지 않은 채 멈춰 있는 경우를 대비한 개시 타임아웃
+    var openTimer = setTimeout(function () {
+      if (sock.readyState === 0) { try { sock.close(); } catch (e) {} }
+    }, 9000);
+
+    sock.onopen = function () {
+      clearTimeout(openTimer);
       attempt = 0;
       lastMsgAt = Date.now();
       setConn("live");
       banner.classList.remove("show");
     };
 
-    ws.onmessage = function (ev) {
+    sock.onmessage = function (ev) {
       lastMsgAt = Date.now();
       var msg;
       try { msg = JSON.parse(ev.data); } catch (e) { return; }
@@ -812,14 +1075,17 @@
       if (d && d.e === "24hrTicker") applyTicker(d, false);
     };
 
-    ws.onerror = function () {
+    sock.onerror = function () {
+      clearTimeout(openTimer);
       // onclose follows; nothing to do here
     };
 
-    ws.onclose = function () {
-      ws = null;
+    sock.onclose = function () {
+      clearTimeout(openTimer);
+      if (ws === sock) ws = null;
+      wsTryIdx++;                       // 다음에는 다른 스트림 경로(/market ↔ /stream)로 시도
       setConn("down");
-      if (!everLoaded) loadSnapshot();
+      if (!everLoaded) loadSnapshot().catch(function () {});
       scheduleReconnect();
     };
   }
@@ -843,16 +1109,21 @@
 
   // 전체 스냅샷: 한 번의 호출로 15종목을 모두 받아온다(초기 로드·수동 새로고침).
   function loadSnapshot(manual) {
-    var p = fetch(REST + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    }).then(function (all) {
+    var p = apiRequest(API_TICKER + "?t=" + Date.now(), FETCH_TIMEOUT).then(function (all) {
       if (!Array.isArray(all) || !all.length) throw new Error("empty");
       var idx = {};
       all.forEach(function (t) { idx[t.symbol] = t; });
-      var rows = [];
-      ASSETS.forEach(function (a) { if (idx[a.sym]) rows.push(idx[a.sym]); });
-      return applyRestRows(rows);
+      var rows = [], missing = [];
+      ASSETS.forEach(function (a) { if (idx[a.sym]) rows.push(idx[a.sym]); else missing.push(a.sym); });
+      var hit = applyRestRows(rows);
+      if (missing.length) symbolTickers(missing).catch(function () {});
+      return hit;
+    }).catch(function (err) {
+      // 전체 스냅샷 자체가 막힌 환경(일부 통신사·해외 로밍 등) → 종목별 소량 요청으로 폴백
+      return symbolTickers(ASSETS.map(function (a) { return a.sym; })).then(function (n) {
+        if (!n) throw err;
+        return n;
+      });
     }).catch(function (err) {
       bannerTxt.textContent = "시세를 불러오지 못했습니다 (" + (err && err.message ? err.message : "network") + "). 자동으로 다시 시도합니다.";
       banner.classList.add("show");
@@ -867,17 +1138,36 @@
     return p;
   }
 
-  // 소켓이 데이터를 보내지 않을 때의 대체 폴링(심볼별 소량 요청).
+  // 종목별 24hr 조회(4개씩 배치). 전체 스냅샷·폴링 대체용.
+  function symbolTickers(syms) {
+    var list = syms.slice(), done = 0;
+    function step() {
+      var batch = list.splice(0, HIST_BATCH);
+      if (!batch.length) {
+        if (done && !everLoaded) { everLoaded = true; applyOrder(); }
+        if (done) { banner.classList.remove("show"); updEl.textContent = kstNow(); }
+        return Promise.resolve(done);
+      }
+      return Promise.all(batch.map(function (sym) {
+        return apiRequest(API_TICKER + "?symbol=" + sym + "&t=" + Date.now(), FETCH_TIMEOUT).then(function (t) {
+          if (t && t.symbol) {
+            applyTicker({ s: t.symbol, c: t.lastPrice, P: t.priceChangePercent, q: t.quoteVolume, h: t.highPrice, l: t.lowPrice }, !everLoaded);
+            done++;
+          }
+        }, function () {});
+      })).then(function () {
+        return new Promise(function (r) { setTimeout(r, HIST_GAP); }).then(step);
+      });
+    }
+    return step();
+  }
+
+  // 소켓이 데이터를 보내지 않을 때의 대체 폴링(심볼별 소량 요청, 배치 처리).
   function loadPoll() {
     if (polling) return Promise.resolve();
     polling = true;
-    return Promise.all(ASSETS.map(function (a) {
-      return fetch(REST + "?symbol=" + a.sym + "&t=" + Date.now(), { cache: "no-store" })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .catch(function () { return null; });
-    })).then(function (rows) {
+    return symbolTickers(ASSETS.map(function (a) { return a.sym; })).then(function () {
       polling = false;
-      applyRestRows(rows.filter(Boolean));
     }, function () { polling = false; });
   }
 
@@ -909,6 +1199,7 @@
         if (!h || !h.ready || (now - h.at) > HIST_REFRESH * 2) stale = true;
       });
       if (stale) loadAllHistory();
+      hostDead = {};                    // 통신사가 바뀌었을 수 있으니 죽은 호스트 판정 초기화
       if (!wsHealthy()) {
         attempt = 0;
         if (!ws || ws.readyState > 1) connect();
@@ -931,11 +1222,17 @@
     ASSETS.forEach(function (a) { drawSpark(a.sym); });
   });
 
-  window.addEventListener("online", function () { attempt = 0; connect(); });
+  window.addEventListener("online", function () {
+    attempt = 0;
+    hostDead = {};
+    connect();
+    loadSnapshot().catch(function () {});
+  });
 
   refreshBtn.addEventListener("click", function () {
+    hostDead = {};
     loadSnapshot(true).catch(function () {});
-    loadAllHistory();
+    loadAllHistory(true);
     if (!ws || ws.readyState > 1) { attempt = 0; connect(); }
   });
 
@@ -952,9 +1249,14 @@
   /* ── boot ───────────────────────────────────────────── */
   buildRows();
   updEl.textContent = kstNow();
+  // 이전에 성공한 REST 호스트가 있으면 그 호스트로 바로 시작(첫 데이터 지연 최소화)
+  apiBase = readCachedBase() || null;
+  apiBaseAt = apiBase ? Date.now() : 0;
   loadSnapshot().catch(function () {});
   loadAllHistory();
-  setInterval(function () { loadAllHistory(); }, HIST_REFRESH);
+  setInterval(function () { loadAllHistory(true); }, HIST_REFRESH);
+  // 초기에 그래프가 그려질 수 있도록 한 프레임 뒤 한 번 더 시도(구형 사파리 첫 페인트 대비)
+  setTimeout(function () { ASSETS.forEach(function (a) { drawSpark(a.sym); }); }, 400);
   connect();
 })();
 </script>
