@@ -457,7 +457,7 @@
     if (!h || !h.ready || h.closes.length < 2) { sparkClass(sym); return; }
 
     var closes = h.closes, times = h.times;
-    var padX = 1.5, padY = 3.5;
+    var padX = 5, padY = 4;
     var lo = Infinity, hi = -Infinity, i;
     for (i = 0; i < closes.length; i++) {
       if (closes[i] < lo) lo = closes[i];
@@ -749,6 +749,7 @@
     var frag = document.createDocumentFragment();
     list.forEach(function (a) { frag.appendChild(nodes[a.sym].row); });
     rowsEl.appendChild(frag);
+    ASSETS.forEach(function (a) { if (nodes[a.sym].hovering) endHover(a.sym); });
   }
 
   /* ── connection state ───────────────────────────────── */
