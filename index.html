@@ -452,6 +452,12 @@
     var n = nodes[sym], h = hist[sym];
     if (!n || !n.svg) return;
     var box = n.wrap.getBoundingClientRect();
+    if (box.width < 20 || box.height < 8) {
+      // 레이아웃이 아직 잡히지 않은 경우(모바일 첫 페인트 등) 한 번 더 시도한다.
+      if (!n.retry) { n.retry = true; setTimeout(function () { drawSpark(sym); }, 120); }
+      return;
+    }
+    n.retry = false;
     var W = Math.max(40, Math.round(box.width));
     var H = Math.max(12, Math.round(box.height));
     if (!h || !h.ready || h.closes.length < 2) { sparkClass(sym); return; }
@@ -919,6 +925,9 @@
         if (nodes[a.sym] && nodes[a.sym].hovering) endHover(a.sym);
       });
     }, 160);
+  });
+  window.addEventListener("load", function () {
+    ASSETS.forEach(function (a) { drawSpark(a.sym); });
   });
 
   window.addEventListener("online", function () { attempt = 0; connect(); });
