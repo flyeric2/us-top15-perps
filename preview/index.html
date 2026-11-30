@@ -382,6 +382,7 @@
     var b = decodeURIComponent(m[1]);
     if (!b) return;
     API_HOSTS = [b].concat(API_HOSTS.filter(function (h) { return h !== b; }));
+    if (/[?&]only=1/.test(location.search)) API_HOSTS = [b];
   })();
   var API_TICKER = "/fapi/v1/ticker/24hr";
   var API_KLINES = "/fapi/v1/klines";
