@@ -188,6 +188,7 @@
   .spark.hovering .xg,.spark.hovering .hov{opacity:1}
   .spark.empty .line,.spark.empty .area,.spark.empty .base,.spark.empty .edge{display:none}
   .spark-ph{position:absolute;inset:8px 0;border-radius:5px;overflow:hidden;background:#141a24}
+  .spark-ph::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed #2b3442}
   .spark-ph::after{content:"";position:absolute;inset:0;transform:translateX(-100%);
     background:linear-gradient(90deg,transparent,rgba(255,255,255,.055),transparent);animation:sh 1.5s infinite}
   .spark-wrap.ready .spark-ph{display:none}
