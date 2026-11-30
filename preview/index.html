@@ -375,7 +375,7 @@
     "https://fapi2.binance.com",
     "https://fapi4.binance.com"
   ];
-  /* TEST-ONLY: ?api=<host> 로 주 호스트를 바꿔 폴백 경로를 검증한다 */
+  /* TEST-ONLY: ?api=<host> 로 주 호스트를 바꾸고 ?only=1 로 그 호스트만 사용해 폴백을 검증한다 */
   (function () {
     var m = /[?&]api=([^&]+)/.exec(location.search);
     if (!m) return;
@@ -663,8 +663,7 @@
     n.geo = { xs: xs, ys: ys, H: H, closes: closes.slice(), times: times.slice() };
     n.lastW = W;
     n.lastH = H;
-    n.wrap.classList.add("ready");
-    n.wrap.classList.remove("nodata");
+    setSparkState(sym);
     paintSparkColors(sym);
     sparkClass(sym);
   }
@@ -785,7 +784,11 @@
             if (nn && !(hh && hh.ready)) { nn.failed = true; setSparkState(sym); }
           });
           if (!histFailTimer) {
-            histFailTimer = setTimeout(function () { histFailTimer = null; loadAllHistory(false); }, HIST_RETRY_ROUND);
+            histFailTimer = setTimeout(function () {
+              histFailTimer = null;
+              // 백그라운드 탭에서는 재시도하지 않는다(배터리·요금 절약)
+              if (document.visibilityState !== "hidden") loadAllHistory(false);
+            }, HIST_RETRY_ROUND);
           }
         }
         return ok;
