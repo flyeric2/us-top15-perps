@@ -598,9 +598,10 @@
         "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
-        '<div class="spark-wrap" data-f="sparkwrap" aria-hidden="true">' +
+        '<div class="spark-wrap" data-f="sparkwrap">' +
           '<div class="spark-ph"></div>' +
-          '<svg class="spark empty" data-f="spark" preserveAspectRatio="none" focusable="false">' +
+          '<svg class="spark empty" data-f="spark" role="img" preserveAspectRatio="none" focusable="false"' +
+            ' aria-label="' + a.name + ' 최근 24시간 가격 추이 그래프">' +
             '<defs><linearGradient id="sg-' + a.sym + '" x1="0" y1="0" x2="0" y2="1">' +
               '<stop offset="0" stop-color="currentColor" stop-opacity=".34"/>' +
               '<stop offset=".7" stop-color="currentColor" stop-opacity=".08"/>' +
