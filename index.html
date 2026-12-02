@@ -113,7 +113,7 @@
   .board{background:linear-gradient(180deg,rgba(18,23,32,.75),rgba(12,15,21,.75));border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
   .head,.row{
     display:grid;
-    grid-template-columns:44px minmax(0,1fr) 118px 96px 128px 148px 116px;
+    grid-template-columns:minmax(0,1fr) 118px 96px 128px 158px 124px;
     align-items:center;gap:10px;
     padding:0 18px;
   }
@@ -137,18 +137,7 @@
   .row::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:2px;border-radius:2px;background:transparent;transition:.2s}
   .row:hover::before{background:var(--accent)}
 
-  .rank{font:600 12.5px/1 var(--mono);color:var(--muted-2);text-align:left}
-  .rank.top{color:var(--accent)}
-
-  .name{display:flex;align-items:center;gap:11px;min-width:0}
-  .badge{
-    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
-    display:grid;place-items:center;
-    font-size:12.5px;font-weight:800;letter-spacing:-.2px;
-    color:var(--c,#c9d3e2);
-    background:color-mix(in srgb,var(--c,#8899aa) 13%,transparent);
-    border:1px solid color-mix(in srgb,var(--c,#8899aa) 24%,transparent);
-  }
+  .name{display:flex;align-items:center;min-width:0}
   .nm{min-width:0;display:flex;flex-direction:column;gap:1px}
   .nm b{font-size:14px;font-weight:650;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .15s}
   .nm i{font:500 11px/1.2 var(--mono);font-style:normal;color:var(--muted-2);letter-spacing:.2px}
@@ -237,21 +226,19 @@
     .head{display:none}
     .board{border-radius:14px;background:transparent;border:0;overflow:visible}
     .row{
-      grid-template-columns:26px minmax(0,1fr) auto;
+      grid-template-columns:minmax(0,1fr) auto;
       grid-template-areas:
-        "rank name price"
-        "spark spark spark"
-        "range range chg";
+        "name price"
+        "spark spark"
+        "range chg";
       gap:2px 10px;height:auto;padding:13px 14px;margin-bottom:8px;
       background:linear-gradient(180deg,rgba(21,26,36,.92),rgba(13,17,24,.92));
       border:1px solid var(--line-soft);border-radius:14px;
     }
     .row::before{display:none}
     .row:hover{background:linear-gradient(180deg,rgba(24,30,41,.95),rgba(14,18,26,.95))}
-    .rank{grid-area:rank;align-self:center;font-size:11px}
-    .name{grid-area:name;gap:9px}
-    .badge{width:30px;height:30px;border-radius:9px;font-size:13.5px}
-    .nm b{font-size:13.5px}
+    .name{grid-area:name;align-self:center}
+    .nm b{font-size:14.5px}
     .nm i{font-size:10.5px}
     .price{grid-area:price;font-size:14.5px;align-self:center}
     .chg{grid-area:chg;align-self:end;padding-bottom:2px}
@@ -309,7 +296,7 @@
 
   <div class="toolbar">
     <div class="sorts" role="group" aria-label="정렬 기준">
-      <button type="button" data-sort="rank" aria-pressed="true">시총 순위</button>
+      <button type="button" data-sort="rank" aria-pressed="true">시총순</button>
       <button type="button" data-sort="gain" aria-pressed="false">상승률순</button>
       <button type="button" data-sort="lose" aria-pressed="false">하락률순</button>
       <button type="button" data-sort="vol" aria-pressed="false">거래대금순</button>
@@ -319,7 +306,6 @@
 
   <div class="board" role="table" aria-label="미국 시총 상위 15개 기업 선물 시세">
     <div class="head" role="row">
-      <div role="columnheader">순위</div>
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
@@ -332,7 +318,7 @@
 
   <footer>
     <div class="note">
-      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 시총 순위는 2026-11-28 기준.
+      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 종목 구성은 2026-11-28 시총 상위 15개 기준.
       미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
       통신 환경상 이력을 받지 못한 종목은 실시간 체결가로 그래프를 대신 그리며, 데이터가 없으면 '차트 대기'로 표시됩니다.
       본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
@@ -837,9 +823,7 @@
       row.setAttribute("data-sym", a.sym);
       row.setAttribute("aria-label", a.name + " " + a.tick + " 선물 시세 — 바이낸스에서 열기");
       row.innerHTML =
-        '<div class="rank' + (a.rank <= 3 ? " top" : "") + '">' + a.rank + "</div>" +
         '<div class="name">' +
-          '<span class="badge" style="--c:' + a.c + '">' + a.tick.replace(".", "").slice(0, 2) + "</span>" +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
