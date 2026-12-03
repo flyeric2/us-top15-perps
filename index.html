@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>미국 시총 TOP 15 · 바이낸스 선물 실시간 시세</title>
-<meta name="description" content="미국 시총 상위 15개 기업의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
+<title>미국 시총 TOP 20 · 바이낸스 선물 실시간 시세</title>
+<meta name="description" content="미국 시총 상위 20개 기업의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e13'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23f0b90b' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -274,7 +274,7 @@
         <svg viewBox="0 0 32 32" fill="none"><path d="M5 22l6.5-7.5 4.5 4.5L26 8" stroke="#f0b90b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8h6v6" stroke="#f0b90b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div>
-        <h1>미국 시총 TOP 15 <span>바이낸스 선물</span></h1>
+        <h1>미국 시총 TOP 20 <span>바이낸스 선물</span></h1>
         <p>TradFi Perps · 24시간 실시간 시세</p>
       </div>
     </div>
@@ -308,7 +308,7 @@
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
 
-  <div class="board" role="table" aria-label="미국 시총 상위 15개 기업 선물 시세">
+  <div class="board" role="table" aria-label="미국 시총 상위 20개 기업 선물 시세">
     <div class="head" role="row">
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">시가총액</div>
@@ -323,7 +323,7 @@
 
   <footer>
     <div class="note">
-      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 종목 구성과 시가총액은 2026-12-03 미국 기업 시총 상위 15개 기준입니다.
+      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 종목 구성과 시가총액은 2026-12-03 미국 기업 시총 상위 20개 기준입니다(바이낸스 선물 미상장 종목은 차순위로 대체).
       미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
       통신 환경상 이력을 받지 못한 종목은 실시간 체결가로 그래프를 대신 그리며, 데이터가 없으면 '차트 대기'로 표시됩니다.
       본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
@@ -340,21 +340,26 @@
 
   /* ── 대상 종목 (2026-12-03 시총 순위) ───────────────── */
   var ASSETS = [
-    { rank: 1,  sym: "AAPLUSDT",  name: "애플",             tick: "AAPL",   c: "#a7b1c2", cap: 5.003 },
-    { rank: 2,  sym: "NVDAUSDT",  name: "엔비디아",         tick: "NVDA",   c: "#76b900", cap: 3.602 },
-    { rank: 3,  sym: "GOOGLUSDT", name: "알파벳",           tick: "GOOGL",  c: "#4285f4", cap: 3.526 },
-    { rank: 4,  sym: "MSFTUSDT",  name: "마이크로소프트",   tick: "MSFT",   c: "#4aa3ff", cap: 3.482 },
-    { rank: 5,  sym: "AMZNUSDT",  name: "아마존",           tick: "AMZN",   c: "#ff9900", cap: 2.787 },
-    { rank: 6,  sym: "SPCXUSDT",  name: "스페이스X",        tick: "SPCX",   c: "#8b93ff", cap: 1.882 },
-    { rank: 7,  sym: "TSLAUSDT",  name: "테슬라",           tick: "TSLA",   c: "#e82127", cap: 1.678 },
-    { rank: 8,  sym: "AVGOUSDT",  name: "브로드컴",         tick: "AVGO",   c: "#cc092f", cap: 1.630 },
-    { rank: 9,  sym: "METAUSDT",  name: "메타",             tick: "META",   c: "#0866ff", cap: 1.607 },
-    { rank: 10, sym: "ANTUSDT",   name: "앤트로픽",         tick: "ANT",    c: "#d97757", cap: 1.576 },
-    { rank: 11, sym: "LLYUSDT",   name: "일라이 릴리",      tick: "LLY",    c: "#d94a3d", cap: 1.245 },
-    { rank: 12, sym: "BRKBUSDT",  name: "버크셔 해서웨이",  tick: "BRK.B",  c: "#9b8cff", cap: 1.211 },
-    { rank: 13, sym: "WMTUSDT",   name: "월마트",           tick: "WMT",    c: "#0071dc", cap: 0.9936 },
-    { rank: 14, sym: "JPMUSDT",   name: "JP모건 체이스",    tick: "JPM",    c: "#6b7bd6", cap: 0.8498 },
-    { rank: 15, sym: "VUSDT",     name: "비자",             tick: "V",      c: "#5b6ee1", cap: 0.7964 }
+    { rank: 1,  sym: "AAPLUSDT",  name: "애플",             tick: "AAPL",   c: "#a7b1c2", cap: 5.017 },
+    { rank: 2,  sym: "NVDAUSDT",  name: "엔비디아",         tick: "NVDA",   c: "#76b900", cap: 3.653 },
+    { rank: 3,  sym: "GOOGLUSDT", name: "알파벳",           tick: "GOOGL",  c: "#4285f4", cap: 3.545 },
+    { rank: 4,  sym: "MSFTUSDT",  name: "마이크로소프트",   tick: "MSFT",   c: "#4aa3ff", cap: 3.469 },
+    { rank: 5,  sym: "AMZNUSDT",  name: "아마존",           tick: "AMZN",   c: "#ff9900", cap: 2.810 },
+    { rank: 6,  sym: "SPCXUSDT",  name: "스페이스X",        tick: "SPCX",   c: "#8b93ff", cap: 1.910 },
+    { rank: 7,  sym: "TSLAUSDT",  name: "테슬라",           tick: "TSLA",   c: "#e82127", cap: 1.685 },
+    { rank: 8,  sym: "AVGOUSDT",  name: "브로드컴",         tick: "AVGO",   c: "#cc092f", cap: 1.642 },
+    { rank: 9,  sym: "METAUSDT",  name: "메타",             tick: "META",   c: "#0866ff", cap: 1.626 },
+    { rank: 10, sym: "ANTUSDT",   name: "앤트로픽",         tick: "ANT",    c: "#d97757", cap: 1.626 },
+    { rank: 11, sym: "LLYUSDT",   name: "일라이 릴리",      tick: "LLY",    c: "#d94a3d", cap: 1.227 },
+    { rank: 12, sym: "BRKBUSDT",  name: "버크셔 해서웨이",  tick: "BRK.B",  c: "#9b8cff", cap: 1.208 },
+    { rank: 13, sym: "WMTUSDT",   name: "월마트",           tick: "WMT",    c: "#0071dc", cap: 0.9961 },
+    { rank: 14, sym: "MUUSDT",    name: "마이크론",         tick: "MU",     c: "#22a7c9", cap: 0.8725 },
+    { rank: 15, sym: "JPMUSDT",   name: "JP모건 체이스",    tick: "JPM",    c: "#6b7bd6", cap: 0.8532 },
+    { rank: 16, sym: "AMDUSDT",   name: "AMD",              tick: "AMD",    c: "#00a94f", cap: 0.8106 },
+    { rank: 17, sym: "VUSDT",     name: "비자",             tick: "V",      c: "#5b6ee1", cap: 0.8019 },
+    { rank: 18, sym: "XOMUSDT",   name: "엑슨모빌",         tick: "XOM",    c: "#3d5fa8", cap: 0.6598 },
+    { rank: 19, sym: "JNJUSDT",   name: "존슨앤드존슨",      tick: "JNJ",    c: "#c2455f", cap: 0.6334 },
+    { rank: 20, sym: "ABBVUSDT",  name: "애브비",           tick: "ABBV",   c: "#7a5cc4", cap: 0.5023 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
@@ -733,7 +738,7 @@
     });
   }
 
-  // 15개 klines를 4개씩 배치로 순차 요청한다(한꺼번에 15개 → 모바일 연결 포화·429).
+  // 20개 klines를 4개씩 배치로 순차 요청한다(한꺼번에 20개 → 모바일 연결 포화·429).
   var histBusy = null, histFailTimer = null;
   function loadAllHistory(force) {
     if (histBusy) return histBusy;

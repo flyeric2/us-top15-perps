@@ -1,6 +1,6 @@
-# 미국 시총 TOP 15 · 바이낸스 선물 실시간 시세
+# 미국 시총 TOP 20 · 바이낸스 선물 실시간 시세
 
-미국 시가총액 상위 15개 기업의 **바이낸스 선물(TradFi Perps)** 실시간 시세를 한 화면에서 보는 정적 대시보드입니다.
+미국 시가총액 상위 20개 기업의 **바이낸스 선물(TradFi Perps)** 실시간 시세를 한 화면에서 보는 정적 대시보드입니다.
 
 - **실시간 스트리밍**: Binance Futures WebSocket (`wss://fstream.binance.com/market/stream`)
   ※ 2026-04-23 이후 선물 WebSocket이 `/public` · `/market` · `/private` 로 분리되었습니다. 일반 시세(`@ticker`)는 `/market` 경로에서만 전달되며, 예전 `/stream` 경로는 연결은 되지만 데이터가 오지 않습니다.
@@ -15,24 +15,30 @@
 ## 대상 종목 (2026-12-03 시총 순위 기준)
 
 시가총액은 2026-12-03 CompaniesMarketCap · LargestCapCompanies · StockAnalysis 교차 확인값(미국 기업 기준, TSMC·삼성전자 등 해외 기업 제외).
+미국 시총 20위 안에 들지만 바이낸스 선물에 상장되지 않은 **마스터카드(MA)**는 제외하고, 차순위 상장 종목인 **애브비(ABBV, 미국 21위)**로 20개를 채웠습니다.
 
 | 순위 | 종목 | 심볼 | 시가총액 |
 |---:|---|---|---:|
-| 1 | 애플 (Apple) | `AAPLUSDT` | $5.00T |
-| 2 | 엔비디아 (NVIDIA) | `NVDAUSDT` | $3.60T |
-| 3 | 알파벳 (Alphabet) | `GOOGLUSDT` | $3.53T |
-| 4 | 마이크로소프트 (Microsoft) | `MSFTUSDT` | $3.48T |
-| 5 | 아마존 (Amazon) | `AMZNUSDT` | $2.79T |
-| 6 | 스페이스X (SpaceX) | `SPCXUSDT` | $1.88T |
-| 7 | 테슬라 (Tesla) | `TSLAUSDT` | $1.68T |
-| 8 | 브로드컴 (Broadcom) | `AVGOUSDT` | $1.63T |
-| 9 | 메타 (Meta) | `METAUSDT` | $1.61T |
-| 10 | 앤트로픽 (Anthropic) | `ANTUSDT` | $1.58T |
-| 11 | 일라이 릴리 (Eli Lilly) | `LLYUSDT` | $1.25T |
+| 1 | 애플 (Apple) | `AAPLUSDT` | $5.02T |
+| 2 | 엔비디아 (NVIDIA) | `NVDAUSDT` | $3.65T |
+| 3 | 알파벳 (Alphabet) | `GOOGLUSDT` | $3.55T |
+| 4 | 마이크로소프트 (Microsoft) | `MSFTUSDT` | $3.47T |
+| 5 | 아마존 (Amazon) | `AMZNUSDT` | $2.81T |
+| 6 | 스페이스X (SpaceX) | `SPCXUSDT` | $1.91T |
+| 7 | 테슬라 (Tesla) | `TSLAUSDT` | $1.69T |
+| 8 | 브로드컴 (Broadcom) | `AVGOUSDT` | $1.64T |
+| 9 | 메타 (Meta) | `METAUSDT` | $1.63T |
+| 10 | 앤트로픽 (Anthropic) | `ANTUSDT` | $1.63T |
+| 11 | 일라이 릴리 (Eli Lilly) | `LLYUSDT` | $1.23T |
 | 12 | 버크셔 해서웨이 (Berkshire Hathaway) | `BRKBUSDT` | $1.21T |
-| 13 | 월마트 (Walmart) | `WMTUSDT` | $994B |
-| 14 | JP모건 체이스 (JPMorgan Chase) | `JPMUSDT` | $850B |
-| 15 | 비자 (Visa) | `VUSDT` | $796B |
+| 13 | 월마트 (Walmart) | `WMTUSDT` | $996B |
+| 14 | 마이크론 (Micron) | `MUUSDT` | $872B |
+| 15 | JP모건 체이스 (JPMorgan Chase) | `JPMUSDT` | $853B |
+| 16 | AMD | `AMDUSDT` | $811B |
+| 17 | 비자 (Visa) | `VUSDT` | $802B |
+| 18 | 엑슨모빌 (ExxonMobil) | `XOMUSDT` | $660B |
+| 19 | 존슨앤드존슨 (Johnson & Johnson) | `JNJUSDT` | $633B |
+| 20 | 애브비 (AbbVie) | `ABBVUSDT` | $502B |
 
 ## 구조
 
