@@ -8,29 +8,31 @@
 - **미니 주가 그래프**: 종목마다 최근 24시간 종가 추이를 SVG 스파크라인으로 표시 (`/fapi/v1/klines` 30분봉 × 48개). 24시간 등락률 부호에 따라 초록/빨강으로 그려지고, 하단 그라데이션과 시작가 점선 기준선, 마지막 점 강조가 들어갑니다. 데스크톱에서는 별도 열, 모바일 카드에서는 가로 전체 폭으로 표시되며, 마우스를 올리면 그 시점의 시각·가격이 뜹니다.
 - **미니 그래프 갱신**: WebSocket 체결가가 그래프 마지막 점에 바로 반영되고, klines는 6분마다(수동 새로고침 시에도) 다시 받아옵니다.
 - **표시 항목**: 회사명·티커(순위 열과 이니셜 아이콘 없이 이름만), 현재가(USDT), 24시간 등락률, 24시간 추이, 24시간 고가·저가 범위, 24시간 거래대금
-- **기능**: 정렬(시총손 / 상승률 / 하락률 / 거래대금), 수동 새로고침, 연결 상태 표시와 자동 재연결, 가격 변동 하이라이트
+- **기능**: 정렬(시총순 / 상승률 / 하락률 / 거래대금), 수동 새로고침, 연결 상태 표시와 자동 재연결, 가격 변동 하이라이트
 - **안정성**: 스트림이 15초 이상 조용하면 REST 폴링으로 자동 대체하고, 30초 이상이면 재연결합니다.
 - **종목 클릭** 시 해당 종목의 바이낸스 선물 페이지로 이동합니다.
 
-## 대상 종목 (2026-11-28 시총 순위 기준)
+## 대상 종목 (2026-12-03 시총 순위 기준)
 
-| 순위 | 종목 | 심볼 |
-|---:|---|---|
-| 1 | 애플 (Apple) | `AAPLUSDT` |
-| 2 | 마이크로소프트 (Microsoft) | `MSFTUSDT` |
-| 3 | 엔비디아 (NVIDIA) | `NVDAUSDT` |
-| 4 | 알파벳 (Alphabet) | `GOOGLUSDT` |
-| 5 | 아마존 (Amazon) | `AMZNUSDT` |
-| 6 | 스페이스X (SpaceX) | `SPCXUSDT` |
-| 7 | 메타 (Meta) | `METAUSDT` |
-| 8 | 테슬라 (Tesla) | `TSLAUSDT` |
-| 9 | 브로드컴 (Broadcom) | `AVGOUSDT` |
-| 10 | 일라이 릴리 (Eli Lilly) | `LLYUSDT` |
-| 11 | 버크셔 해서웨이 (Berkshire Hathaway) | `BRKBUSDT` |
-| 12 | 앤트로픽 (Anthropic) | `ANTUSDT` |
-| 13 | 월마트 (Walmart) | `WMTUSDT` |
-| 14 | JP모건 체이스 (JPMorgan Chase) | `JPMUSDT` |
-| 15 | 비자 (Visa) | `VUSDT` |
+시가총액은 2026-12-03 CompaniesMarketCap · LargestCapCompanies · StockAnalysis 교차 확인값(미국 기업 기준, TSMC·삼성전자 등 해외 기업 제외).
+
+| 순위 | 종목 | 심볼 | 시가총액 |
+|---:|---|---|---:|
+| 1 | 애플 (Apple) | `AAPLUSDT` | $5.00T |
+| 2 | 엔비디아 (NVIDIA) | `NVDAUSDT` | $3.60T |
+| 3 | 알파벳 (Alphabet) | `GOOGLUSDT` | $3.53T |
+| 4 | 마이크로소프트 (Microsoft) | `MSFTUSDT` | $3.48T |
+| 5 | 아마존 (Amazon) | `AMZNUSDT` | $2.79T |
+| 6 | 스페이스X (SpaceX) | `SPCXUSDT` | $1.88T |
+| 7 | 테슬라 (Tesla) | `TSLAUSDT` | $1.68T |
+| 8 | 브로드컴 (Broadcom) | `AVGOUSDT` | $1.63T |
+| 9 | 메타 (Meta) | `METAUSDT` | $1.61T |
+| 10 | 앤트로픽 (Anthropic) | `ANTUSDT` | $1.58T |
+| 11 | 일라이 릴리 (Eli Lilly) | `LLYUSDT` | $1.25T |
+| 12 | 버크셔 해서웨이 (Berkshire Hathaway) | `BRKBUSDT` | $1.21T |
+| 13 | 월마트 (Walmart) | `WMTUSDT` | $994B |
+| 14 | JP모건 체이스 (JPMorgan Chase) | `JPMUSDT` | $850B |
+| 15 | 비자 (Visa) | `VUSDT` | $796B |
 
 ## 구조
 
