@@ -1,8 +1,14 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><title>mobile preview</title>
-<style>body{margin:0;background:#2b2f36;font-family:sans-serif;display:flex;gap:16px;padding:12px;align-items:flex-start}
-figure{margin:0;text-align:center;color:#ddd;font-size:12px}
-iframe{border:0;background:#0b0e13;display:block}</style></head><body>
-<figure><iframe src="index.html" width="390" height="1500"></iframe><figcaption>390px</figcaption></figure>
-<figure><iframe src="index.html" width="820" height="1500"></iframe><figcaption>820px</figcaption></figure>
-<figure><iframe src="index.html" width="900" height="1500"></iframe><figcaption>900px</figcaption></figure>
+<style>
+ html,body{margin:0;background:#2b2f36}
+ .wrap{display:flex;flex-shrink:0;align-items:flex-start;gap:0}
+ .col{width:390px;height:993px;overflow:hidden;flex:0 0 390px;outline:1px solid #444}
+ .col>div{width:390px}
+ iframe{display:block;border:0;background:#0b0e13}
+</style></head><body>
+<div class="wrap">
+  <div class="col"><div><iframe src="index.html" width="390" height="2600" scrolling="no"></iframe></div></div>
+  <div class="col"><div style="transform:translateY(-780px)"><iframe src="index.html" width="390" height="2600" scrolling="no"></iframe></div></div>
+  <div class="col"><div style="transform:translateY(-1560px)"><iframe src="index.html" width="390" height="2600" scrolling="no"></iframe></div></div>
+</div>
 </body></html>
