@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>글로벌 금융 관제센터 | LIVE</title>
+  <style>
+    :root {
+      --bg: #05080f;
+      --panel: #0c121e;
+      --panel-border: #1b263b;
+      --text: #e8eef7;
+      --muted: #7f8ea8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .app {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      height: 100vh;
+      padding: 10px 12px;
+      gap: 8px;
+    }
+
+    /* 상단 관제 바 */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      flex-shrink: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #4ade80;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .market-status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #111a2c;
+      border: 1px solid #1f2d47;
+      color: #cbd5e1;
+      white-space: nowrap;
+    }
+
+    .status-pill .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+    .dot-open { background: var(--green); box-shadow: 0 0 6px var(--green); }
+    .dot-ext  { background: var(--amber); box-shadow: 0 0 6px var(--amber); }
+    .dot-closed { background: #64748b; }
+
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+    }
+
+    .clocks {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clock-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      line-height: 1.15;
+    }
+
+    .clock-label {
+      font-size: 10px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .clock-time {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .btn {
+      background: #142033;
+      color: #e2e8f0;
+      border: 1px solid #263859;
+      border-radius: 7px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      background: #1d2d47;
+      border-color: var(--accent);
+    }
+
+    /* 상단 티커 테이프 */
+    .ticker-wrap {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 8px;
+      overflow: hidden;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    /* 메인 4x3 관제 그리드 */
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-rows: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      min-height: 0;
+    }
+
+    .card {
+      position: relative;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 185px;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 10px 4px;
+      background: rgba(17, 26, 44, 0.85);
+      border-bottom: 1px solid rgba(27, 38, 59, 0.8);
+      font-size: 12px;
+      font-weight: 700;
+      color: #e2e8f0;
+      flex-shrink: 0;
+    }
+
+    .card-tag {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .card-body {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+    }
+
+    .tradingview-widget-container,
+    .tradingview-widget-container__widget {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* 태블릿 / 모바일 반응형 */
+    @media (max-width: 1280px) {
+      .app { height: auto; }
+      .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: auto;
+      }
+      .card { height: 220px; }
+    }
+
+    @media (max-width: 900px) {
+      .topbar { flex-wrap: wrap; }
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .card { height: 210px; }
+    }
+
+    @media (max-width: 560px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .clocks { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span>📡 GLOBAL MARKET COMMAND</span>
+        <span class="live-badge"><span class="live-dot"></span>LIVE</span>
+      </div>
+
+      <div class="market-status" id="marketStatus">
+        <span class="status-pill"><span class="dot dot-closed"></span>KRX 확인중</span>
+        <span class="status-pill"><span class="dot dot-closed"></span>NASDAQ 확인중</span>
+        <span class="status-pill"><span class="dot dot-open"></span>CRYPTO 24H</span>
+      </div>
+
+      <div class="right-controls">
+        <div class="clocks">
+          <div class="clock-item">
+            <span class="clock-label">서울 KST</span>
+            <span class="clock-time" id="clockKst">--:--:--</span>
+          </div>
+          <div class="clock-item">
+            <span class="clock-label">뉴욕 EST</span>
+            <span class="clock-time" id="clockEst">--:--:--</span>
+          </div>
+        </div>
+        <button class="btn" id="btnFullscreen" title="전체화면 전환">⛶ 전체화면</button>
+      </div>
+    </header>
+
+    <div class="ticker-wrap">
+      <div class="tradingview-widget-container">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+        {
+          "symbols": [
+            { "proName": "PEPPERSTONE:NAS100", "title": "나스닥100 선물" },
+            { "proName": "NASDAQ:IXIC", "title": "나스닥 지수" },
+            { "proName": "KRX:KOSPI", "title": "코스피" },
+            { "proName": "FX_IDC:USDKRW", "title": "달러/원" },
+            { "proName": "FX_IDC:JPYKRW", "title": "엔/원" },
+            { "proName": "OANDA:XAUUSD", "title": "국제 금" },
+            { "proName": "TVC:USOIL", "title": "WTI 유가" },
+            { "proName": "BINANCE:BTCUSDT", "title": "비트코인" },
+            { "proName": "NASDAQ:TSLA", "title": "테슬라" },
+            { "proName": "NASDAQ:NVDA", "title": "엔비디아" }
+          ],
+          "showSymbolLogo": true,
+          "isTransparent": true,
+          "displayMode": "adaptive",
+          "colorTheme": "dark",
+          "locale": "kr"
+        }
+        </script>
+      </div>
+    </div>
+
+    <main class="grid" id="grid"></main>
+  </div>
+
+  <script>
+    const PANELS = [
+      { title: "🇺🇸 나스닥 종합지수", tag: "INDEX", symbol: "NASDAQ:IXIC" },
+      { title: "⚡ 나스닥 100 선물", tag: "FUTURES 24H", symbol: "PEPPERSTONE:NAS100" },
+      { title: "🇰🇷 코스피 지수", tag: "KRX", symbol: "KRX:KOSPI" },
+      { title: "💵 달러 / 원 환율", tag: "USD/KRW", symbol: "FX_IDC:USDKRW" },
+      { title: "💴 엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
+      { title: "🪙 국제 금 (XAU/USD)", tag: "GOLD", symbol: "OANDA:XAUUSD" },
+      { title: "🛢️ WTI 국제 유가", tag: "OIL", symbol: "TVC:USOIL" },
+      { title: "₿ 비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
+      { title: "🇺🇸 S&P 500", tag: "INDEX", symbol: "OANDA:SPX500USD" },
+      { title: "🏦 미 국채 10년 금리", tag: "US 10Y", symbol: "TVC:US10Y" },
+      { title: "🚗 테슬라 (TSLA)", tag: "STOCK", symbol: "NASDAQ:TSLA" },
+      { title: "💎 이더리움 (ETH)", tag: "CRYPTO 24H", symbol: "BINANCE:ETHUSDT" }
+    ];
+
+    const grid = document.getElementById("grid");
+
+    PANELS.forEach((p) => {
+      const card = document.createElement("section");
+      card.className = "card";
+
+      const head = document.createElement("div");
+      head.className = "card-head";
+      head.innerHTML = `<span>${p.title}</span><span class="card-tag">${p.tag}</span>`;
+
+      const body = document.createElement("div");
+      body.className = "card-body";
+
+      const wrap = document.createElement("div");
+      wrap.className = "tradingview-widget-container";
+
+      const widgetDiv = document.createElement("div");
+      widgetDiv.className = "tradingview-widget-container__widget";
+      wrap.appendChild(widgetDiv);
+
+      const script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js";
+      script.async = true;
+      script.text = JSON.stringify({
+        symbol: p.symbol,
+        width: "100%",
+        height: "100%",
+        locale: "kr",
+        dateRange: "1D",
+        colorTheme: "dark",
+        isTransparent: true,
+        autosize: true,
+        largeChartUrl: ""
+      });
+
+      wrap.appendChild(script);
+      body.appendChild(wrap);
+      card.appendChild(head);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+
+    function updateClocksAndStatus() {
+      const now = new Date();
+      const fmt = (tz) =>
+        new Intl.DateTimeFormat("ko-KR", {
+          timeZone: tz,
+          hour12: false,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit"
+        }).format(now);
+
+      document.getElementById("clockKst").textContent = fmt("Asia/Seoul");
+      document.getElementById("clockEst").textContent = fmt("America/New_York");
+
+      const kstParts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Seoul",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false
+      }).formatToParts(now);
+      const kDay = kstParts.find(x => x.type === "weekday").value;
+      const kMin = Number(kstParts.find(x => x.type === "hour").value) * 60 + Number(kstParts.find(x => x.type === "minute").value);
+
+      let krxState = { cls: "dot-closed", text: "KRX 휴장" };
+      if (kDay !== "Sat" && kDay !== "Sun") {
+        if (kMin >= 540 && kMin < 930) krxState = { cls: "dot-open", text: "KRX 정규장" };
+        else if (kMin >= 510 && kMin < 540) krxState = { cls: "dot-ext", text: "KRX 장전" };
+        else if (kMin >= 930 && kMin < 1080) krxState = { cls: "dot-ext", text: "KRX 시간외" };
+      }
+
+      const estParts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false
+      }).formatToParts(now);
+      const eDay = estParts.find(x => x.type === "weekday").value;
+      const eMin = Number(estParts.find(x => x.type === "hour").value) * 60 + Number(estParts.find(x => x.type === "minute").value);
+
+      let usState = { cls: "dot-closed", text: "US 휴장" };
+      if (eDay !== "Sat" && eDay !== "Sun") {
+        if (eMin >= 570 && eMin < 960) usState = { cls: "dot-open", text: "US 정규장" };
+        else if (eMin >= 240 && eMin < 570) usState = { cls: "dot-ext", text: "US 프리마켓" };
+        else if (eMin >= 960 && eMin < 1200) usState = { cls: "dot-ext", text: "US 애프터" };
+      }
+
+      document.getElementById("marketStatus").innerHTML = `
+        <span class="status-pill"><span class="dot ${krxState.cls}"></span>${krxState.text}</span>
+        <span class="status-pill"><span class="dot ${usState.cls}"></span>${usState.text}</span>
+        <span class="status-pill"><span class="dot dot-open"></span>CRYPTO 24H</span>
+      `;
+    }
+
+    updateClocksAndStatus();
+    setInterval(updateClocksAndStatus, 1000);
+
+    document.getElementById("btnFullscreen").addEventListener("click", () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        document.exitFullscreen().catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
