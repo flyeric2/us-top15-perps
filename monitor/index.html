@@ -833,13 +833,12 @@
     const PERP_CACHE_KEY = "utp.monitor.perpBase";
     const PERP_POLL_MS = 5000;    // 가격·등락 5초 주기
     const PERP_KLINE_MS = 60000;  // 캔들(스파크라인) 1분 주기
-    const PERP_FUNDING_MS = 60000;
     const PERP_K_INTERVAL = "5m";
     const PERP_K_LIMIT = 288;     // 5분봉 × 288 = 24시간
 
     let perpBase = null;
     const perpDeadHosts = {};     // host -> 재사용 가능 시각(ms)
-    const perpState = {};         // sym -> {price, chg, pct, open, high, low, points, funding, nextFunding, at, live}
+    const perpState = {};         // sym -> {price, chg, pct, open, high, low, qv, points, at}
 
     function perpHostAlive(h) {
       return !perpDeadHosts[h] || Date.now() > perpDeadHosts[h];
@@ -894,6 +893,14 @@
       throw lastErr || new Error("no host available");
     }
 
+    function fmtVol(n) {
+      if (!isFinite(n)) return "—";
+      if (n >= 1e9) return "$" + (n / 1e9).toFixed(2) + "B";
+      if (n >= 1e6) return "$" + (n / 1e6).toFixed(1) + "M";
+      if (n >= 1e3) return "$" + (n / 1e3).toFixed(1) + "K";
+      return "$" + Math.round(n);
+    }
+
     function perpKstClock(ms) {
       return new Intl.DateTimeFormat("ko-KR", {
         timeZone: "Asia/Seoul", hour12: false, hour: "2-digit", minute: "2-digit"
@@ -931,10 +938,8 @@
       if (isFinite(st.high) && isFinite(st.low)) {
         badges += `<span class="badge">24H 고 ${fmtNum(st.high, 2)} / 저 ${fmtNum(st.low, 2)}</span>`;
       }
-      if (isFinite(st.funding)) {
-        const fp = (st.funding * 100).toFixed(4);
-        const cls = st.funding >= 0 ? "amber" : "";
-        badges += `<span class="badge ${cls}">펀딩 ${st.funding >= 0 ? "+" : ""}${fp}%</span>`;
+      if (isFinite(st.qv)) {
+        badges += `<span class="badge">24H 거래대금 ${fmtVol(st.qv)}</span>`;
       }
       badgeWrap.innerHTML = badges;
 
@@ -957,6 +962,7 @@
           st.high = Number(j.highPrice);
           st.low = Number(j.lowPrice);
           st.at = Number(j.closeTime) || Date.now();
+          st.qv = Number(j.quoteVolume);
           renderPerpPanel(sym);
         } catch (e) {
           /* 실패 시 기존 값 유지 */
@@ -977,28 +983,12 @@
       }));
     }
 
-    async function refreshPerpFunding() {
-      await Promise.all(PERP_SYMBOLS.map(async (sym) => {
-        try {
-          const j = await perpGet(`/fapi/v1/premiumIndex?symbol=${sym}`);
-          const st = perpState[sym] || (perpState[sym] = {});
-          const f = Number(j.lastFundingRate);
-          if (isFinite(f)) st.funding = f;
-          const nf = Number(j.nextFundingTime);
-          if (isFinite(nf) && nf > 0) st.nextFunding = nf;
-          renderPerpPanel(sym);
-        } catch (e) {}
-      }));
-    }
-
     const PERP_SYMBOLS = PANELS.filter((p) => p.kind === "perp").map((p) => p.sym);
 
     refreshPerpKlines();
     refreshPerpTickers();
-    refreshPerpFunding();
     setInterval(refreshPerpTickers, PERP_POLL_MS);
     setInterval(refreshPerpKlines, PERP_KLINE_MS);
-    setInterval(refreshPerpFunding, PERP_FUNDING_MS);
 
     /* ── 하단 브리핑 바 ───────────────────────────────────────── */
     const DEFAULT_BRIEFINGS = [
