@@ -572,7 +572,7 @@
       { kind: "tv",     title: "엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
       { kind: "custom", key: "VIX",   title: "VIX 공포지수", tag: "CBOE · ^VIX", unit: "pt", sub: "CBOE Volatility Index", dp: 2 },
       { kind: "custom", key: "US10Y", title: "미 국채 10년 금리", tag: "US 10Y · ^TNX", unit: "%", sub: "US 10Y Treasury Yield", dp: 3, bp: true },
-      { kind: "custom", key: "US02Y", title: "미 국채 2년 금리", tag: "US 2Y · TREASURY", unit: "%", sub: "US 2Y Treasury Yield", dp: 3, bp: true },
+      { kind: "custom", key: "US02Y", title: "미 국채 2년 금리", tag: "US 2Y YIELD", unit: "%", sub: "US 2Y Treasury Yield", dp: 3, bp: true },
       { kind: "tv",     title: "국제 금 (XAU/USD)", tag: "GOLD", symbol: "OANDA:XAUUSD" },
       { kind: "tv",     title: "WTI 국제 유가", tag: "OIL", symbol: "TVC:USOIL" },
       { kind: "tv",     title: "엔비디아 (NVDA)", tag: "STOCK", symbol: "NASDAQ:NVDA" },
@@ -582,6 +582,7 @@
     ];
 
     const grid = document.getElementById("grid");
+    const tvQueue = [];
 
     PANELS.forEach((p) => {
       const card = document.createElement("section");
@@ -608,22 +609,21 @@
         widgetDiv.className = "tradingview-widget-container__widget";
         wrap.appendChild(widgetDiv);
 
-        const script = document.createElement("script");
-        script.type = "text/javascript";
-        script.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js";
-        script.async = true;
-        script.text = JSON.stringify({
-          symbol: p.symbol,
-          width: "100%",
-          height: "100%",
-          locale: "kr",
-          dateRange: "1D",
-          colorTheme: "dark",
-          isTransparent: true,
-          autosize: true,
-          largeChartUrl: ""
+        /* 위젯 10개를 한꺼번에 요청하면 일부가 빈 카드로 남으므로 순차 주입한다 */
+        tvQueue.push({
+          wrap: wrap,
+          cfg: {
+            symbol: p.symbol,
+            width: "100%",
+            height: "100%",
+            locale: "kr",
+            dateRange: "1D",
+            colorTheme: "dark",
+            isTransparent: true,
+            autosize: true,
+            largeChartUrl: ""
+          }
         });
-        wrap.appendChild(script);
         body.appendChild(wrap);
       } else {
         body.innerHTML = `
@@ -648,8 +648,21 @@
       grid.appendChild(card);
     });
 
+    function pumpTradingViewQueue() {
+      const job = tvQueue.shift();
+      if (!job) return;
+      const script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js";
+      script.async = true;
+      script.text = JSON.stringify(job.cfg);
+      job.wrap.appendChild(script);
+      setTimeout(pumpTradingViewQueue, 140);
+    }
+    pumpTradingViewQueue();
+
     /* ── 스파크라인 ───────────────────────────────────────────── */
-    function renderSparkline(container, points, isUp, prevClose, thresholds) {
+    function renderSparkline(container, points, isUp, prevClose, thresholds, strokeColor) {
       if (!container) return;
       if (!points || points.length < 2) {
         container.innerHTML = "";
@@ -672,7 +685,7 @@
 
       const linePath = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c[0]},${c[1]}`).join(" ");
       const areaPath = `${linePath} L${w},${h} L0,${h} Z`;
-      const stroke = isUp ? "#22c55e" : "#ef4444";
+      const stroke = strokeColor || (isUp ? "#22c55e" : "#ef4444");
       const gradId = "g-" + Math.random().toString(36).slice(2, 9);
 
       let guideLines = "";
@@ -774,7 +787,7 @@
             const inv = spread < 0;
             badges += `<span class="badge ${inv ? "red" : "ok"}">10Y-2Y ${spread > 0 ? "+" : ""}${spread.toFixed(3)}%p${inv ? " 역전" : ""}</span>`;
           }
-          badges += `<span class="badge">${item.source === "treasury.gov" ? "재무부 일별" : "2YY=F"}</span>`;
+          badges += `<span class="badge">${item.sourceLabel || (item.source === "treasury.gov" ? "재무부 일별" : "2YY=F")}</span>`;
         } else if (p.key === "US10Y") {
           badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}%</span>`;
         } else {
@@ -785,7 +798,9 @@
         const thresholds = p.key === "VIX"
           ? [{ value: 20, color: "#f59e0b" }, { value: 30, color: "#ef4444" }]
           : [];
-        renderSparkline(el.querySelector(".custom-chart"), item.points, isUp || isFlat, item.prevClose, thresholds);
+        /* VIX는 오르면 공포 확대이므로 상승을 빨강/주황으로, 구간 색으로 그린다 */
+        const vixColor = p.key === "VIX" ? vixZone(Number(item.price)).color : null;
+        renderSparkline(el.querySelector(".custom-chart"), item.points, isUp || isFlat, item.prevClose, thresholds, vixColor);
       });
     }
 
