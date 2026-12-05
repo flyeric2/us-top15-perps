@@ -15,6 +15,7 @@
       --green: #22c55e;
       --amber: #f59e0b;
       --red: #ef4444;
+      --gap: 7px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,31 +31,32 @@
     .app {
       display: flex;
       flex-direction: column;
-      min-height: 100vh;
       height: 100vh;
-      padding: 10px 12px;
-      gap: 8px;
+      min-height: 100vh;
+      padding: 8px 10px;
+      gap: 6px;
+      overflow: hidden;
     }
 
-    /* 상단 관제 바 */
+    /* ── 상단 관제 바 ────────────────────────────────────────── */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       background: var(--panel);
       border: 1px solid var(--panel-border);
-      border-radius: 10px;
-      padding: 8px 14px;
+      border-radius: 9px;
+      padding: 5px 12px;
       flex-shrink: 0;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-weight: 700;
-      font-size: 15px;
+      font-size: 14px;
       letter-spacing: 0.4px;
       white-space: nowrap;
     }
@@ -66,15 +68,15 @@
       background: rgba(34, 197, 94, 0.14);
       border: 1px solid rgba(34, 197, 94, 0.35);
       color: #4ade80;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
-      padding: 3px 8px;
+      padding: 2px 7px;
       border-radius: 999px;
     }
 
     .live-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--green);
       box-shadow: 0 0 8px var(--green);
@@ -89,7 +91,7 @@
     .market-status {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       flex-wrap: wrap;
       justify-content: center;
     }
@@ -98,8 +100,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 12px;
-      padding: 4px 10px;
+      font-size: 11px;
+      padding: 3px 9px;
       border-radius: 6px;
       background: #111a2c;
       border: 1px solid #1f2d47;
@@ -119,7 +121,7 @@
     .right-controls {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       white-space: nowrap;
     }
 
@@ -134,17 +136,17 @@
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      line-height: 1.15;
+      line-height: 1.1;
     }
 
     .clock-label {
-      font-size: 10px;
+      font-size: 9px;
       color: var(--muted);
       font-weight: 600;
     }
 
     .clock-time {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--text);
     }
@@ -154,8 +156,8 @@
       color: #e2e8f0;
       border: 1px solid #263859;
       border-radius: 7px;
-      padding: 6px 11px;
-      font-size: 12px;
+      padding: 5px 10px;
+      font-size: 11px;
       font-weight: 600;
       cursor: pointer;
       transition: background 0.15s, border-color 0.15s;
@@ -166,23 +168,23 @@
       border-color: var(--accent);
     }
 
-    /* 상단 티커 테이프 */
+    /* ── 상단 티커 테이프 ─────────────────────────────────────── */
     .ticker-wrap {
       background: var(--panel);
       border: 1px solid var(--panel-border);
       border-radius: 8px;
       overflow: hidden;
-      height: 46px;
+      height: 38px;
       flex-shrink: 0;
     }
 
-    /* 메인 4x3 관제 그리드 */
+    /* ── 메인 4x4 관제 그리드 (16칸) ──────────────────────────── */
     .grid {
       flex: 1;
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      grid-template-rows: repeat(3, minmax(0, 1fr));
-      gap: 8px;
+      grid-template-rows: repeat(4, minmax(0, 1fr));
+      gap: var(--gap);
       min-height: 0;
     }
 
@@ -190,33 +192,41 @@
       position: relative;
       background: var(--panel);
       border: 1px solid var(--panel-border);
-      border-radius: 10px;
+      border-radius: 9px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      min-height: 185px;
+      min-height: 0;
     }
 
     .card-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 6px 10px 4px;
-      background: rgba(17, 26, 44, 0.85);
-      border-bottom: 1px solid rgba(27, 38, 59, 0.8);
-      font-size: 12px;
+      gap: 6px;
+      padding: 3px 8px;
+      background: rgba(17, 26, 44, 0.9);
+      border-bottom: 1px solid rgba(27, 38, 59, 0.85);
+      font-size: 11.5px;
       font-weight: 700;
       color: #e2e8f0;
       flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .card-head > span:first-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .card-tag {
-      font-size: 10px;
+      font-size: 9px;
       font-weight: 600;
       color: var(--accent);
       background: rgba(56, 189, 248, 0.12);
-      padding: 1px 6px;
+      padding: 1px 5px;
       border-radius: 4px;
+      flex-shrink: 0;
     }
 
     .card-body {
@@ -231,63 +241,99 @@
       height: 100%;
     }
 
-    /* 커스텀 지수 카드 (나스닥 종합·코스피·미10년물) */
+    /* ── 커스텀 지수 카드 ─────────────────────────────────────── */
     .custom-body {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       height: 100%;
-      padding: 12px 14px 10px;
-    }
-
-    .custom-top {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+      padding: 7px 10px 6px;
+      gap: 3px;
     }
 
     .custom-sub {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11px;
+      gap: 6px;
+      font-size: 10px;
       color: var(--muted);
       font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
     }
+
+    .custom-sub > span:first-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .custom-time { flex-shrink: 0; }
 
     .custom-price-row {
       display: flex;
       align-items: baseline;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
       font-variant-numeric: tabular-nums;
     }
 
     .custom-price {
-      font-size: 24px;
+      font-size: clamp(16px, 1.35vw, 28px);
       font-weight: 800;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.5px;
       color: #f8fafc;
+      line-height: 1.05;
     }
 
     .custom-unit {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--muted);
       font-weight: 600;
     }
 
     .custom-chg {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
+      font-variant-numeric: tabular-nums;
     }
 
     .up { color: #22c55e; }
     .down { color: #ef4444; }
+    .flat { color: #94a3b8; }
+    .warn-amber { color: #f59e0b; }
+    .warn-red { color: #ef4444; }
+
+    .custom-badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      min-height: 15px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      border: 1px solid #263859;
+      background: #111a2c;
+      color: #cbd5e1;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .badge.ok   { border-color: rgba(34,197,94,0.4);  background: rgba(34,197,94,0.12);  color: #4ade80; }
+    .badge.amber{ border-color: rgba(245,158,11,0.45); background: rgba(245,158,11,0.12); color: #fbbf24; }
+    .badge.red  { border-color: rgba(239,68,68,0.45); background: rgba(239,68,68,0.12);  color: #f87171; }
 
     .custom-chart {
       flex: 1;
-      min-height: 70px;
-      margin-top: 6px;
+      min-height: 26px;
+      margin-top: 1px;
       position: relative;
     }
 
@@ -297,29 +343,147 @@
       display: block;
     }
 
-    /* 태블릿 / 모바일 반응형 */
+    /* ── 하단 마켓 브리핑 바 ─────────────────────────────────── */
+    .briefbar {
+      flex-shrink: 0;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(90deg, #070d17 0%, #0a1020 45%, #0a1020 100%);
+      border: 1px solid #1a2437;
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 0 10px;
+      overflow: hidden;
+    }
+
+    .brief-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #7dd3fc;
+      text-transform: uppercase;
+      padding-right: 9px;
+      border-right: 1px solid #1f2d47;
+      white-space: nowrap;
+    }
+
+    .brief-viewport {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
+    }
+
+    .brief-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation-name: briefScroll;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-duration: 60s;
+    }
+
+    .brief-viewport:hover .brief-track { animation-play-state: paused; }
+
+    @keyframes briefScroll {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    .brief-seq {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      padding-right: 26px;
+      flex-shrink: 0;
+    }
+
+    .brief-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #d7e2f0;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-item .bdot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 6px rgba(56, 189, 248, 0.8);
+      flex-shrink: 0;
+    }
+
+    .brief-item em {
+      font-style: normal;
+      color: #fca5a5;
+      font-weight: 800;
+    }
+
+    .brief-meta {
+      flex-shrink: 0;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      padding-left: 9px;
+      border-left: 1px solid #1f2d47;
+    }
+
+    /* ── 태블릿 / 노트북 ─────────────────────────────────────── */
     @media (max-width: 1280px) {
-      .app { height: auto; }
+      .app { height: auto; min-height: 100vh; overflow: visible; }
       .grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        grid-template-rows: auto;
+        grid-template-rows: none;
+        grid-auto-rows: 214px;
       }
-      .card { height: 220px; }
+      .briefbar { position: sticky; bottom: 0; z-index: 5; }
     }
 
     @media (max-width: 900px) {
-      .topbar { flex-wrap: wrap; }
+      .topbar { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
       .grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 200px;
       }
-      .card { height: 210px; }
+      .custom-price { font-size: 22px; }
+      .brief-meta { display: none; }
     }
 
     @media (max-width: 560px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
+      .app { padding: 6px; }
+      .grid { grid-template-columns: 1fr; grid-auto-rows: 190px; }
       .clocks { display: none; }
+      .brand { font-size: 12.5px; }
+      .card-head { font-size: 11px; }
+      .brief-label { font-size: 9px; padding-right: 6px; }
+    }
+
+    /* 아주 낮은 화면(노트북 1080p 이하)에서 16칸이 스크롤 없이 들어가도록 */
+    @media (max-height: 820px) and (min-width: 1281px) {
+      .card-head { font-size: 10.5px; padding: 2px 7px; }
+      .custom-body { padding: 5px 9px 5px; }
+      .custom-price { font-size: clamp(14px, 1.18vw, 22px); }
+      .custom-chg { font-size: 11px; }
+      .badge { font-size: 9px; }
+      .briefbar { height: 34px; }
     }
   </style>
 </head>
@@ -360,14 +524,18 @@
           "symbols": [
             { "proName": "FOREXCOM:NSXUSD", "title": "나스닥100" },
             { "proName": "PEPPERSTONE:NAS100", "title": "나스닥 선물" },
+            { "proName": "OANDA:SPX500USD", "title": "S&P 500" },
             { "proName": "FX_IDC:USDKRW", "title": "달러/원" },
             { "proName": "FX_IDC:JPYKRW", "title": "엔/원" },
             { "proName": "OANDA:XAUUSD", "title": "국제 금" },
             { "proName": "TVC:USOIL", "title": "WTI 유가" },
+            { "proName": "TVC:UKOIL", "title": "브렌트유" },
             { "proName": "BINANCE:BTCUSDT", "title": "비트코인" },
-            { "proName": "OANDA:SPX500USD", "title": "S&P 500" },
+            { "proName": "BINANCE:ETHUSDT", "title": "이더리움" },
+            { "proName": "NASDAQ:NVDA", "title": "엔비디아" },
             { "proName": "NASDAQ:TSLA", "title": "테슬라" },
-            { "proName": "NASDAQ:NVDA", "title": "엔비디아" }
+            { "proName": "NYSE:ORCL", "title": "오라클" },
+            { "proName": "NASDAQ:ARM", "title": "ARM" }
           ],
           "showSymbolLogo": true,
           "isTransparent": true,
@@ -380,21 +548,36 @@
     </div>
 
     <main class="grid" id="grid"></main>
+
+    <footer class="briefbar" id="briefBar" aria-label="마켓 브리핑">
+      <span class="brief-label">📰 마켓 브리핑</span>
+      <div class="brief-viewport" id="briefViewport">
+        <div class="brief-track" id="briefTrack">
+          <div class="brief-seq"><span class="brief-item"><i class="bdot"></i>브리핑 데이터를 불러오는 중…</span></div>
+        </div>
+      </div>
+      <span class="brief-meta" id="briefMeta">indices.json</span>
+    </footer>
   </div>
 
   <script>
+    /* ── 16개 패널 정의 (좌→우, 위→아래) ───────────────────── */
     const PANELS = [
-      { kind: "custom", key: "IXIC",  title: "나스닥 종합지수", tag: "NASDAQ · ^IXIC", unit: "pt" },
+      { kind: "custom", key: "IXIC",  title: "나스닥 종합지수", tag: "NASDAQ · ^IXIC", unit: "pt", sub: "NASDAQ Composite", dp: 2 },
       { kind: "tv",     title: "나스닥 100 선물", tag: "FUTURES 24H", symbol: "PEPPERSTONE:NAS100" },
-      { kind: "custom", key: "KOSPI", title: "코스피 지수", tag: "KRX · ^KS11", unit: "pt" },
+      { kind: "tv",     title: "S&P 500", tag: "INDEX", symbol: "OANDA:SPX500USD" },
+      { kind: "custom", key: "DJI",   title: "다우존스 산업평균", tag: "DJIA · ^DJI", unit: "pt", sub: "Dow Jones Industrial", dp: 2 },
+      { kind: "custom", key: "KOSPI", title: "코스피 지수", tag: "KRX · ^KS11", unit: "pt", sub: "KRX 정규장 지수", dp: 2 },
       { kind: "tv",     title: "달러 / 원 환율", tag: "USD/KRW", symbol: "FX_IDC:USDKRW" },
       { kind: "tv",     title: "엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
+      { kind: "custom", key: "VIX",   title: "VIX 공포지수", tag: "CBOE · ^VIX", unit: "pt", sub: "CBOE Volatility Index", dp: 2 },
+      { kind: "custom", key: "US10Y", title: "미 국채 10년 금리", tag: "US 10Y · ^TNX", unit: "%", sub: "US 10Y Treasury Yield", dp: 3, bp: true },
+      { kind: "custom", key: "US02Y", title: "미 국채 2년 금리", tag: "US 2Y · TREASURY", unit: "%", sub: "US 2Y Treasury Yield", dp: 3, bp: true },
       { kind: "tv",     title: "국제 금 (XAU/USD)", tag: "GOLD", symbol: "OANDA:XAUUSD" },
       { kind: "tv",     title: "WTI 국제 유가", tag: "OIL", symbol: "TVC:USOIL" },
-      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
-      { kind: "tv",     title: "S&P 500", tag: "INDEX", symbol: "OANDA:SPX500USD" },
-      { kind: "custom", key: "US10Y", title: "미 국채 10년 금리", tag: "US 10Y · ^TNX", unit: "%" },
+      { kind: "tv",     title: "엔비디아 (NVDA)", tag: "STOCK", symbol: "NASDAQ:NVDA" },
       { kind: "tv",     title: "테슬라 (TSLA)", tag: "STOCK", symbol: "NASDAQ:TSLA" },
+      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
       { kind: "tv",     title: "이더리움 (ETH)", tag: "CRYPTO 24H", symbol: "BINANCE:ETHUSDT" }
     ];
 
@@ -403,10 +586,17 @@
     PANELS.forEach((p) => {
       const card = document.createElement("section");
       card.className = "card";
+      card.dataset.kind = p.kind;
+      if (p.key) card.dataset.key = p.key;
 
       const head = document.createElement("div");
       head.className = "card-head";
-      head.innerHTML = `<span>${p.title}</span><span class="card-tag">${p.tag}</span>`;
+      const headTitle = document.createElement("span");
+      headTitle.textContent = p.title;
+      const headTag = document.createElement("span");
+      headTag.className = "card-tag";
+      headTag.textContent = p.tag;
+      head.append(headTitle, headTag);
 
       const body = document.createElement("div");
       body.className = "card-body";
@@ -438,17 +628,16 @@
       } else {
         body.innerHTML = `
           <div class="custom-body" id="custom-${p.key}">
-            <div class="custom-top">
-              <div class="custom-sub">
-                <span>${p.key === "KOSPI" ? "KRX 정규장 지수" : p.key === "IXIC" ? "NASDAQ Composite" : "US 10Y Treasury Yield"}</span>
-                <span class="custom-time">--:--</span>
-              </div>
-              <div class="custom-price-row">
-                <span class="custom-price">--</span>
-                <span class="custom-unit">${p.unit}</span>
-                <span class="custom-chg">--</span>
-              </div>
+            <div class="custom-sub">
+              <span>${p.sub}</span>
+              <span class="custom-time">--:--</span>
             </div>
+            <div class="custom-price-row">
+              <span class="custom-price">--</span>
+              <span class="custom-unit">${p.unit}</span>
+              <span class="custom-chg">--</span>
+            </div>
+            <div class="custom-badges"></div>
             <div class="custom-chart"></div>
           </div>
         `;
@@ -459,32 +648,42 @@
       grid.appendChild(card);
     });
 
-    function renderSparkline(container, points, isUp, prevClose) {
-      if (!points || points.length < 2) return;
+    /* ── 스파크라인 ───────────────────────────────────────────── */
+    function renderSparkline(container, points, isUp, prevClose, thresholds) {
+      if (!container) return;
+      if (!points || points.length < 2) {
+        container.innerHTML = "";
+        return;
+      }
       const vals = points.map((pt) => pt[1]);
-      const min = Math.min(...vals, prevClose || vals[0]);
-      const max = Math.max(...vals, prevClose || vals[0]);
+      const extra = (thresholds || []).map((t) => t.value);
+      const min = Math.min(...vals, prevClose || vals[0], ...extra);
+      const max = Math.max(...vals, prevClose || vals[0], ...extra);
       const span = max - min || 1;
       const w = 320;
       const h = 100;
       const pad = 6;
+      const yOf = (v) => (h - pad - ((v - min) / span) * (h - pad * 2));
 
       const coords = vals.map((v, i) => {
         const x = (i / (vals.length - 1)) * w;
-        const y = h - pad - ((v - min) / span) * (h - pad * 2);
-        return [x.toFixed(1), y.toFixed(1)];
+        return [x.toFixed(1), yOf(v).toFixed(1)];
       });
 
       const linePath = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c[0]},${c[1]}`).join(" ");
       const areaPath = `${linePath} L${w},${h} L0,${h} Z`;
       const stroke = isUp ? "#22c55e" : "#ef4444";
-      const gradId = "g-" + Math.random().toString(36).slice(2, 8);
+      const gradId = "g-" + Math.random().toString(36).slice(2, 9);
 
-      let prevLine = "";
+      let guideLines = "";
       if (prevClose) {
-        const py = (h - pad - ((prevClose - min) / span) * (h - pad * 2)).toFixed(1);
-        prevLine = `<line x1="0" y1="${py}" x2="${w}" y2="${py}" stroke="#334155" stroke-width="1" stroke-dasharray="3,3" />`;
+        const py = yOf(prevClose).toFixed(1);
+        guideLines += `<line x1="0" y1="${py}" x2="${w}" y2="${py}" stroke="#334155" stroke-width="1" stroke-dasharray="3,3" />`;
       }
+      (thresholds || []).forEach((t) => {
+        const py = yOf(t.value).toFixed(1);
+        guideLines += `<line x1="0" y1="${py}" x2="${w}" y2="${py}" stroke="${t.color}" stroke-width="1" stroke-dasharray="4,4" opacity="0.55" />`;
+      });
 
       container.innerHTML = `
         <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
@@ -494,54 +693,182 @@
               <stop offset="100%" stop-color="${stroke}" stop-opacity="0.0" />
             </linearGradient>
           </defs>
-          ${prevLine}
+          ${guideLines}
           <path d="${areaPath}" fill="url(#${gradId})" />
           <path d="${linePath}" fill="none" stroke="${stroke}" stroke-width="2" stroke-linejoin="round" />
         </svg>
       `;
     }
 
-    async function loadCustomIndices() {
+    /* ── 커스텀 카드 렌더 ─────────────────────────────────────── */
+    function fmtNum(v, dp) {
+      return Number(v).toLocaleString("en-US", {
+        minimumFractionDigits: dp,
+        maximumFractionDigits: dp
+      });
+    }
+
+    function timeLabel(item) {
+      if (item.dateStr) {
+        const [y, m, d] = item.dateStr.split("-");
+        return `${Number(m)}/${Number(d)} 종가`;
+      }
+      if (item.marketTime) {
+        const dt = new Date(item.marketTime * 1000);
+        return new Intl.DateTimeFormat("ko-KR", {
+          timeZone: "Asia/Seoul",
+          month: "numeric",
+          day: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false
+        }).format(dt) + " 기준";
+      }
+      return "--:--";
+    }
+
+    function vixZone(v) {
+      if (v >= 30) return { cls: "warn-red", color: "#ef4444", text: "공포 (30 이상)" };
+      if (v >= 20) return { cls: "warn-amber", color: "#f59e0b", text: "경계 (20 이상)" };
+      return { cls: "up", color: "#22c55e", text: "안정 (20 미만)" };
+    }
+
+    function renderCustomPanels(data) {
+      PANELS.filter((p) => p.kind === "custom").forEach((p) => {
+        const item = data[p.key];
+        const el = document.getElementById(`custom-${p.key}`);
+        if (!item || !el) return;
+
+        const dp = p.dp || 2;
+        const change = Number(item.change) || 0;
+        const isUp = change > 0;
+        const isFlat = change === 0;
+        const sign = change > 0 ? "+" : change < 0 ? "-" : "";
+        const abs = Math.abs(change);
+
+        const priceEl = el.querySelector(".custom-price");
+        priceEl.textContent = fmtNum(item.price, dp);
+
+        const chgEl = el.querySelector(".custom-chg");
+        if (p.bp) {
+          chgEl.textContent = `${sign}${(abs * 100).toFixed(0)}bp (${sign}${Math.abs(Number(item.changePct) || 0).toFixed(2)}%)`;
+        } else {
+          chgEl.textContent = `${sign}${fmtNum(abs, dp)} (${sign}${Math.abs(Number(item.changePct) || 0).toFixed(2)}%)`;
+        }
+        chgEl.className = "custom-chg " + (isFlat ? "flat" : isUp ? "up" : "down");
+
+        const timeEl = el.querySelector(".custom-time");
+        timeEl.textContent = timeLabel(item);
+
+        /* 배지 */
+        const badgeWrap = el.querySelector(".custom-badges");
+        let badges = "";
+        if (p.key === "VIX") {
+          const zone = vixZone(Number(item.price));
+          priceEl.className = "custom-price " + zone.cls;
+          badges += `<span class="badge ${zone.cls === "up" ? "ok" : zone.cls === "warn-red" ? "red" : "amber"}">${zone.text}</span>`;
+          badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}</span>`;
+        } else if (p.key === "US02Y") {
+          const spread = Number(item.spread);
+          if (!Number.isNaN(spread)) {
+            const inv = spread < 0;
+            badges += `<span class="badge ${inv ? "red" : "ok"}">10Y-2Y ${spread > 0 ? "+" : ""}${spread.toFixed(3)}%p${inv ? " 역전" : ""}</span>`;
+          }
+          badges += `<span class="badge">${item.source === "treasury.gov" ? "재무부 일별" : "2YY=F"}</span>`;
+        } else if (p.key === "US10Y") {
+          badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}%</span>`;
+        } else {
+          badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}</span>`;
+        }
+        badgeWrap.innerHTML = badges;
+
+        const thresholds = p.key === "VIX"
+          ? [{ value: 20, color: "#f59e0b" }, { value: 30, color: "#ef4444" }]
+          : [];
+        renderSparkline(el.querySelector(".custom-chart"), item.points, isUp || isFlat, item.prevClose, thresholds);
+      });
+    }
+
+    /* ── 하단 브리핑 바 ───────────────────────────────────────── */
+    const DEFAULT_BRIEFINGS = [
+      "오픈AI 4분기 매출 목표 미달 보도로 AI주 급락 · VIX +17% 급등(21.67)",
+      "NVDA 내부통제 취약점 10-Q 제출 연기(-7.8%) · ORCL(-9.4%)·ARM(-10%)·CRWV(-12%) 약세",
+      "미 11월 비농업 고용 -6,000명(예상 +8.6만) 쇼크 · 실업률 4.0% · 다음 주 FOMC 금리 결정",
+      "미 국채 10년물 5.01%(-7bp) · 2년물 4.79% · 필수소비재 KR(+4%↑)·DOCU(+14%)·S(+20%) 강세",
+      "비트코인 5만 달러 붕괴(-8.5%, ~$47.6K) · WTI $83.15(-1.4%) · 브렌트유 $91.63 · 금 $3,783(+0.3%)",
+      "트럼프 232조 태양광 전지·모듈 15% 관세 발효"
+    ];
+
+    const briefTrack = document.getElementById("briefTrack");
+    const briefMeta = document.getElementById("briefMeta");
+    let lastBriefKey = "";
+    let lastBriefCount = 0;
+
+    function escapeHtml(text) {
+      return String(text).replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function buildBriefTrack(items, stamp) {
+      const key = items.join("|");
+      if (key === lastBriefKey) {
+        if (stamp) briefMeta.textContent = `업데이트 ${stamp}`;
+        return;
+      }
+      lastBriefKey = key;
+      lastBriefCount = items.length;
+
+      const seq = items.map((t) =>
+        `<span class="brief-item"><i class="bdot"></i>${escapeHtml(t)}</span>`
+      ).join("");
+      briefTrack.innerHTML = `<div class="brief-seq">${seq}</div><div class="brief-seq" aria-hidden="true">${seq}</div>`;
+
+      /* 한 바퀴 시간을 문구 길이에 맞춰 정해 일정한 속도로 흐르게 한다 */
+      requestAnimationFrame(() => {
+        const seqEl = briefTrack.querySelector(".brief-seq");
+        const width = seqEl ? seqEl.getBoundingClientRect().width : 0;
+        const duration = Math.max(22, Math.round((width || 1600) / 58));
+        briefTrack.style.animationDuration = `${duration}s`;
+      });
+
+      if (stamp) briefMeta.textContent = `업데이트 ${stamp} · ${items.length}건`;
+    }
+
+    /* ── 데이터 로딩 (30초 주기) ──────────────────────────────── */
+    let lastUpdatedLabel = "";
+
+    async function refreshData() {
       try {
         const res = await fetch(`./indices.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) return;
         const data = await res.json();
-        ["IXIC", "KOSPI", "US10Y"].forEach((key) => {
-          const item = data[key];
-          const el = document.getElementById(`custom-${key}`);
-          if (!item || !el) return;
 
-          const isUp = item.change >= 0;
-          const sign = isUp ? "+" : "";
-          el.querySelector(".custom-price").textContent = Number(item.price).toLocaleString("en-US", {
-            minimumFractionDigits: 2,
-            maximumFractionDigits: 2
-          });
+        if (data.updatedAt) {
+          const dt = new Date(data.updatedAt);
+          lastUpdatedLabel = new Intl.DateTimeFormat("ko-KR", {
+            timeZone: "Asia/Seoul",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).format(dt);
+        }
 
-          const chgEl = el.querySelector(".custom-chg");
-          chgEl.textContent = `${sign}${item.change.toFixed(2)} (${sign}${item.changePct.toFixed(2)}%)`;
-          chgEl.className = `custom-chg ${isUp ? "up" : "down"}`;
-
-          if (item.marketTime) {
-            const dt = new Date(item.marketTime * 1000);
-            el.querySelector(".custom-time").textContent = new Intl.DateTimeFormat("ko-KR", {
-              timeZone: "Asia/Seoul",
-              month: "numeric",
-              day: "numeric",
-              hour: "2-digit",
-              minute: "2-digit",
-              hour12: false
-            }).format(dt) + " 기준";
-          }
-
-          renderSparkline(el.querySelector(".custom-chart"), item.points, isUp, item.prevClose);
-        });
-      } catch (e) {}
+        renderCustomPanels(data);
+        const items = Array.isArray(data.briefings) && data.briefings.length
+          ? data.briefings
+          : DEFAULT_BRIEFINGS;
+        buildBriefTrack(items, lastUpdatedLabel);
+      } catch (e) {
+        /* 네트워크 오류 시 기존 화면 유지 */
+      }
     }
 
-    loadCustomIndices();
-    setInterval(loadCustomIndices, 30000);
+    refreshData();
+    buildBriefTrack(DEFAULT_BRIEFINGS, "");
+    setInterval(refreshData, 30000);
 
+    /* ── 시계 / 장 상태 ───────────────────────────────────────── */
     function updateClocksAndStatus() {
       const now = new Date();
       const fmt = (tz) =>
@@ -563,8 +890,8 @@
         minute: "2-digit",
         hour12: false
       }).formatToParts(now);
-      const kDay = kstParts.find(x => x.type === "weekday").value;
-      const kMin = Number(kstParts.find(x => x.type === "hour").value) * 60 + Number(kstParts.find(x => x.type === "minute").value);
+      const kDay = kstParts.find((x) => x.type === "weekday").value;
+      const kMin = Number(kstParts.find((x) => x.type === "hour").value) * 60 + Number(kstParts.find((x) => x.type === "minute").value);
 
       let krxState = { cls: "dot-closed", text: "KRX 휴장" };
       if (kDay !== "Sat" && kDay !== "Sun") {
@@ -580,8 +907,8 @@
         minute: "2-digit",
         hour12: false
       }).formatToParts(now);
-      const eDay = estParts.find(x => x.type === "weekday").value;
-      const eMin = Number(estParts.find(x => x.type === "hour").value) * 60 + Number(estParts.find(x => x.type === "minute").value);
+      const eDay = estParts.find((x) => x.type === "weekday").value;
+      const eMin = Number(estParts.find((x) => x.type === "hour").value) * 60 + Number(estParts.find((x) => x.type === "minute").value);
 
       let usState = { cls: "dot-closed", text: "US 휴장" };
       if (eDay !== "Sat" && eDay !== "Sun") {
