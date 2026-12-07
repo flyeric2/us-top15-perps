@@ -1105,7 +1105,6 @@
       try {
         const res = await fetch("https://scanner.tradingview.com/global/scan", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             symbols: { tickers: Object.keys(TV_TICKER_MAP) },
             columns: ["close", "change", "change_abs", "high", "low"]
