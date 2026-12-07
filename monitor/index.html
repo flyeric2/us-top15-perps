@@ -577,6 +577,8 @@
       { kind: "tv",     title: "WTI 국제 유가", tag: "OIL", symbol: "TVC:USOIL" },
       { kind: "perp",   title: "엔비디아 (NVDA)", tag: "BINANCE PERP 24H", sym: "NVDAUSDT", sub: "NVDAUSDT Perp · Binance Futures" },
       { kind: "perp",   title: "테슬라 (TSLA)", tag: "BINANCE PERP 24H", sym: "TSLAUSDT", sub: "TSLAUSDT Perp · Binance Futures" },
+      { kind: "custom", key: "SAMSUNG", title: "삼성전자", tag: "KRX · 005930", unit: "원", sub: "Samsung Electronics", dp: 0 },
+      { kind: "custom", key: "SKHYNIX", title: "SK하이닉스", tag: "KRX · 000660", unit: "원", sub: "SK hynix", dp: 0 },
       { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
       { kind: "tv",     title: "이더리움 (ETH)", tag: "CRYPTO 24H", symbol: "BINANCE:ETHUSDT" }
     ];
@@ -777,7 +779,7 @@
         const el = document.getElementById(`custom-${p.key}`);
         if (!item || !el) return;
 
-        const dp = p.dp || 2;
+        const dp = p.dp !== undefined ? p.dp : 2;
         const change = Number(item.change) || 0;
         const isUp = change > 0;
         const isFlat = change === 0;
@@ -820,6 +822,8 @@
           }
         } else if (p.key === "US10Y") {
           badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}%</span>`;
+        } else if ((p.key === "SAMSUNG" || p.key === "SKHYNIX") && isFinite(item.high) && isFinite(item.low)) {
+          badges += `<span class="badge">당일 고 ${fmtNum(item.high, dp)} / 저 ${fmtNum(item.low, dp)}</span>`;
         } else {
           badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}</span>`;
         }
@@ -1059,7 +1063,9 @@
       "KRX:KOSPI": "KOSPI",
       "CBOE:VIX": "VIX",
       "TVC:US10Y": "US10Y",
-      "TVC:US02Y": "US02Y"
+      "TVC:US02Y": "US02Y",
+      "KRX:005930": "SAMSUNG",
+      "KRX:000660": "SKHYNIX"
     };
     const CNBC_SYM_MAP = {
       ".IXIC": "IXIC",
@@ -1070,7 +1076,7 @@
       "US2Y": "US02Y"
     };
 
-    function applyLiveQuote(key, price, change, changePct) {
+    function applyLiveQuote(key, price, change, changePct, high, low) {
       if (!isFinite(price)) return;
       const prev = liveState[key] || (liveState[key] = {});
       prev.price = price;
@@ -1079,6 +1085,8 @@
         prev.prevClose = price - change;
       }
       if (isFinite(changePct)) prev.changePct = changePct;
+      if (isFinite(high)) prev.high = high;
+      if (isFinite(low)) prev.low = low;
       prev.isLive = true;
       prev.liveAt = Date.now();
       const ts = Math.floor(prev.liveAt / 1000);
@@ -1100,7 +1108,7 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             symbols: { tickers: Object.keys(TV_TICKER_MAP) },
-            columns: ["close", "change", "change_abs"]
+            columns: ["close", "change", "change_abs", "high", "low"]
           })
         });
         if (res.ok) {
@@ -1110,7 +1118,7 @@
             const key = TV_TICKER_MAP[row.s];
             const d = row.d;
             if (!key || !Array.isArray(d)) return;
-            applyLiveQuote(key, Number(d[0]), Number(d[2]), Number(d[1]));
+            applyLiveQuote(key, Number(d[0]), Number(d[2]), Number(d[1]), Number(d[3]), Number(d[4]));
           });
           ok = rows.length > 0;
         }
