@@ -738,6 +738,15 @@
     }
 
     function timeLabel(item) {
+      if (item.liveAt) {
+        return new Intl.DateTimeFormat("ko-KR", {
+          timeZone: "Asia/Seoul",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false
+        }).format(new Date(item.liveAt)) + " KST";
+      }
       if (item.dateStr) {
         const [y, m, d] = item.dateStr.split("-");
         return `${Number(m)}/${Number(d)} 종가`;
@@ -792,6 +801,9 @@
         /* 배지 */
         const badgeWrap = el.querySelector(".custom-badges");
         let badges = "";
+        if (item.isLive) {
+          badges += `<span class="badge ok">● 실시간 · 5초</span>`;
+        }
         if (p.key === "VIX") {
           const zone = vixZone(Number(item.price));
           priceEl.className = "custom-price " + zone.cls;
@@ -803,7 +815,9 @@
             const inv = spread < 0;
             badges += `<span class="badge ${inv ? "red" : "ok"}">10Y-2Y ${spread > 0 ? "+" : ""}${spread.toFixed(3)}%p${inv ? " 역전" : ""}</span>`;
           }
-          badges += `<span class="badge">${item.sourceLabel || (item.source === "treasury.gov" ? "재무부 일별" : "2YY=F")}</span>`;
+          if (!item.isLive) {
+            badges += `<span class="badge">${item.sourceLabel || (item.source === "treasury.gov" ? "재무부 일별" : "2YY=F")}</span>`;
+          }
         } else if (p.key === "US10Y") {
           badges += `<span class="badge">전일 ${fmtNum(item.prevClose, dp)}%</span>`;
         } else {
@@ -1036,8 +1050,96 @@
       if (stamp) briefMeta.textContent = `업데이트 ${stamp} · ${items.length}건`;
     }
 
-    /* ── 데이터 로딩 (30초 주기) ──────────────────────────────── */
+    /* ── 데이터 로딩 (indices.json + 실시간 5초 스캐너) ───────── */
     let lastUpdatedLabel = "";
+    const liveState = {};
+    const TV_TICKER_MAP = {
+      "NASDAQ:IXIC": "IXIC",
+      "DJ:DJI": "DJI",
+      "KRX:KOSPI": "KOSPI",
+      "CBOE:VIX": "VIX",
+      "TVC:US10Y": "US10Y",
+      "TVC:US02Y": "US02Y"
+    };
+    const CNBC_SYM_MAP = {
+      ".IXIC": "IXIC",
+      ".DJI": "DJI",
+      ".KS11": "KOSPI",
+      ".VIX": "VIX",
+      "US10Y": "US10Y",
+      "US2Y": "US02Y"
+    };
+
+    function applyLiveQuote(key, price, change, changePct) {
+      if (!isFinite(price)) return;
+      const prev = liveState[key] || (liveState[key] = {});
+      prev.price = price;
+      if (isFinite(change)) {
+        prev.change = change;
+        prev.prevClose = price - change;
+      }
+      if (isFinite(changePct)) prev.changePct = changePct;
+      prev.isLive = true;
+      prev.liveAt = Date.now();
+      const ts = Math.floor(prev.liveAt / 1000);
+      const pts = Array.isArray(prev.points) ? prev.points.slice() : [];
+      if (pts.length && Math.abs(ts - pts[pts.length - 1][0]) < 60) {
+        pts[pts.length - 1] = [ts, price];
+      } else {
+        pts.push([ts, price]);
+      }
+      if (pts.length > 160) pts.shift();
+      prev.points = pts;
+    }
+
+    async function refreshLiveIndices() {
+      let ok = false;
+      try {
+        const res = await fetch("https://scanner.tradingview.com/global/scan", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            symbols: { tickers: Object.keys(TV_TICKER_MAP) },
+            columns: ["close", "change", "change_abs"]
+          })
+        });
+        if (res.ok) {
+          const json = await res.json();
+          const rows = Array.isArray(json.data) ? json.data : [];
+          rows.forEach((row) => {
+            const key = TV_TICKER_MAP[row.s];
+            const d = row.d;
+            if (!key || !Array.isArray(d)) return;
+            applyLiveQuote(key, Number(d[0]), Number(d[2]), Number(d[1]));
+          });
+          ok = rows.length > 0;
+        }
+      } catch (e) {}
+
+      if (!ok) {
+        try {
+          const syms = encodeURIComponent(Object.keys(CNBC_SYM_MAP).join("|"));
+          const res = await fetch(`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=${syms}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1`);
+          if (res.ok) {
+            const json = await res.json();
+            const rows = (json.FormattedQuoteResult && json.FormattedQuoteResult.FormattedQuote) || [];
+            (Array.isArray(rows) ? rows : [rows]).forEach((row) => {
+              const key = CNBC_SYM_MAP[row.symbol];
+              if (!key) return;
+              const p = parseFloat(String(row.last || "").replace(/[,%+]/g, ""));
+              const c = parseFloat(String(row.change || "0").replace(/[,%+]/g, ""));
+              const pct = parseFloat(String(row.change_pct || "0").replace(/[,%+]/g, ""));
+              if (isFinite(p)) applyLiveQuote(key, p, isFinite(c) ? c : 0, isFinite(pct) ? pct : 0);
+            });
+          }
+        } catch (e) {}
+      }
+
+      if (liveState.US10Y && liveState.US02Y && isFinite(liveState.US10Y.price) && isFinite(liveState.US02Y.price)) {
+        liveState.US02Y.spread = liveState.US10Y.price - liveState.US02Y.price;
+      }
+      renderCustomPanels(liveState);
+    }
 
     async function refreshData() {
       try {
@@ -1055,7 +1157,16 @@
           }).format(dt);
         }
 
-        renderCustomPanels(data);
+        PANELS.filter((p) => p.kind === "custom").forEach((p) => {
+          const base = data[p.key];
+          if (!base) return;
+          if (!liveState[p.key] || !liveState[p.key].isLive) {
+            liveState[p.key] = { ...base };
+          } else if (Array.isArray(base.points) && base.points.length && (!liveState[p.key].points || liveState[p.key].points.length < base.points.length)) {
+            liveState[p.key].points = base.points.slice();
+          }
+        });
+        renderCustomPanels(liveState);
         const items = Array.isArray(data.briefings) && data.briefings.length
           ? data.briefings
           : DEFAULT_BRIEFINGS;
@@ -1065,9 +1176,10 @@
       }
     }
 
-    refreshData();
+    refreshData().then(() => refreshLiveIndices());
     buildBriefTrack(DEFAULT_BRIEFINGS, "");
-    setInterval(refreshData, 30000);
+    setInterval(refreshLiveIndices, 5000);
+    setInterval(refreshData, 60000);
 
     /* ── 시계 / 장 상태 ───────────────────────────────────────── */
     function updateClocksAndStatus() {
