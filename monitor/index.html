@@ -565,8 +565,6 @@
     const PANELS = [
       { kind: "custom", key: "IXIC",  title: "나스닥 종합지수", tag: "NASDAQ · ^IXIC", unit: "pt", sub: "NASDAQ Composite", dp: 2 },
       { kind: "tv",     title: "나스닥 100 선물", tag: "FUTURES 24H", symbol: "PEPPERSTONE:NAS100" },
-      { kind: "tv",     title: "S&P 500", tag: "INDEX", symbol: "OANDA:SPX500USD" },
-      { kind: "custom", key: "DJI",   title: "다우존스 산업평균", tag: "DJIA · ^DJI", unit: "pt", sub: "Dow Jones Industrial", dp: 2 },
       { kind: "custom", key: "KOSPI", title: "코스피 지수", tag: "KRX · ^KS11", unit: "pt", sub: "KRX 정규장 지수", dp: 2 },
       { kind: "tv",     title: "달러 / 원 환율", tag: "USD/KRW", symbol: "FX_IDC:USDKRW" },
       { kind: "tv",     title: "엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
@@ -1059,7 +1057,6 @@
     const liveState = {};
     const TV_TICKER_MAP = {
       "NASDAQ:IXIC": "IXIC",
-      "DJ:DJI": "DJI",
       "KRX:KOSPI": "KOSPI",
       "CBOE:VIX": "VIX",
       "TVC:US10Y": "US10Y",
