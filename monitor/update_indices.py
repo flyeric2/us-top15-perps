@@ -231,10 +231,15 @@ def cnbc_quote_to_item(key: str, row: dict, bars) -> dict:
     market_time = 0
     raw_time = row.get("last_time")
     if raw_time:
-        try:
-            market_time = int(dt.datetime.strptime(raw_time, "%Y-%m-%dT%H:%M:%S.%f%z").timestamp())
-        except ValueError:
-            market_time = int(dt.datetime.strptime(raw_time, "%Y-%m-%dT%H:%M:%S%z").timestamp())
+        for fmt in ("%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d"):
+            try:
+                parsed = dt.datetime.strptime(raw_time, fmt)
+                if fmt == "%Y-%m-%d":
+                    parsed = parsed.replace(tzinfo=dt.timezone.utc)
+                market_time = int(parsed.timestamp())
+                break
+            except ValueError:
+                continue
     return pack(
         key,
         row.get("symbol") or key,
