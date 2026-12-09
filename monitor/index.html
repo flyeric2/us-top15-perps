@@ -567,6 +567,7 @@
       { kind: "custom", key: "KOSPI", title: "코스피 지수", tag: "KRX · ^KS11", unit: "pt", sub: "KRX 정규장 지수", dp: 2 },
       { kind: "tv",     title: "달러 / 원 환율", tag: "USD/KRW", symbol: "FX_IDC:USDKRW" },
       { kind: "tv",     title: "엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
+      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
       { kind: "custom", key: "VIX",   title: "VIX 공포지수", tag: "CBOE · ^VIX", unit: "pt", sub: "CBOE Volatility Index", dp: 2 },
       { kind: "custom", key: "US10Y", title: "미 국채 10년 금리", tag: "US 10Y · ^TNX", unit: "%", sub: "US 10Y Treasury Yield", dp: 3, bp: true },
       { kind: "tv",     title: "국제 금 (XAU/USD)", tag: "GOLD", symbol: "OANDA:XAUUSD" },
@@ -574,8 +575,7 @@
       { kind: "perp",   title: "엔비디아 (NVDA)", tag: "BINANCE PERP 24H", sym: "NVDAUSDT", sub: "NVDAUSDT Perp · Binance Futures" },
       { kind: "perp",   title: "테슬라 (TSLA)", tag: "BINANCE PERP 24H", sym: "TSLAUSDT", sub: "TSLAUSDT Perp · Binance Futures" },
       { kind: "custom", key: "SAMSUNG", title: "삼성전자", tag: "KRX · 005930", unit: "원", sub: "Samsung Electronics", dp: 0 },
-      { kind: "custom", key: "SKHYNIX", title: "SK하이닉스", tag: "KRX · 000660", unit: "원", sub: "SK hynix", dp: 0 },
-      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" }
+      { kind: "custom", key: "SKHYNIX", title: "SK하이닉스", tag: "KRX · 000660", unit: "원", sub: "SK hynix", dp: 0 }
     ];
 
     const grid = document.getElementById("grid");
