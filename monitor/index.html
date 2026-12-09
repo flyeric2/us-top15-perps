@@ -531,7 +531,6 @@
             { "proName": "TVC:USOIL", "title": "WTI 유가" },
             { "proName": "TVC:UKOIL", "title": "브렌트유" },
             { "proName": "BINANCE:BTCUSDT", "title": "비트코인" },
-            { "proName": "BINANCE:ETHUSDT", "title": "이더리움" },
             { "proName": "NASDAQ:NVDA", "title": "엔비디아(현물)" },
             { "proName": "NASDAQ:TSLA", "title": "테슬라(현물)" },
             { "proName": "NYSE:ORCL", "title": "오라클" },
@@ -561,7 +560,7 @@
   </div>
 
   <script>
-    /* ── 16개 패널 정의 (좌→우, 위→아래) ───────────────────── */
+    /* ── 15개 패널 정의 (좌→우, 위→아래) ───────────────────── */
     const PANELS = [
       { kind: "custom", key: "IXIC",  title: "나스닥 종합지수", tag: "NASDAQ · ^IXIC", unit: "pt", sub: "NASDAQ Composite", dp: 2 },
       { kind: "tv",     title: "나스닥 100 선물", tag: "FUTURES 24H", symbol: "PEPPERSTONE:NAS100" },
@@ -577,8 +576,7 @@
       { kind: "perp",   title: "테슬라 (TSLA)", tag: "BINANCE PERP 24H", sym: "TSLAUSDT", sub: "TSLAUSDT Perp · Binance Futures" },
       { kind: "custom", key: "SAMSUNG", title: "삼성전자", tag: "KRX · 005930", unit: "원", sub: "Samsung Electronics", dp: 0 },
       { kind: "custom", key: "SKHYNIX", title: "SK하이닉스", tag: "KRX · 000660", unit: "원", sub: "SK hynix", dp: 0 },
-      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
-      { kind: "tv",     title: "이더리움 (ETH)", tag: "CRYPTO 24H", symbol: "BINANCE:ETHUSDT" }
+      { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" }
     ];
 
     const grid = document.getElementById("grid");
