@@ -11,6 +11,7 @@
   - IXIC  : 나스닥 종합지수       Yahoo ^IXIC          → CNBC .IXIC
   - DJI   : 다우존스 산업평균     Yahoo ^DJI           → CNBC .DJI
   - KOSPI : 코스피 지수           Yahoo ^KS11          → CNBC .KS11
+  - N225  : 일본 닛케이 225 지수   Yahoo ^N225          → CNBC .N225
   - VIX   : CBOE 변동성지수       Yahoo ^VIX           → CNBC .VIX
   - US10Y : 미 국채 10년물 금리   Yahoo ^TNX           → CNBC US10Y
   - US02Y : 미 국채 2년물 금리    CNBC US2Y (인트라데이 실시간 2년 수익률)
@@ -18,6 +19,10 @@
                                   → Yahoo 2YY=F → 기존 값
             (2YY=F는 CME 2년물 선물 기반이라 실제 2년 수익률과 베이시스가
              벌어질 수 있어, 실제 2년 수익률을 제공하는 CNBC/재무부를 먼저 쓴다.)
+  - SAMSUNG : 삼성전자 (005930)   네이버 금융 실시간 + 1분봉 → Yahoo 005930.KS → 기존 값
+  - SKHYNIX : SK하이닉스 (000660) 네이버 금융 실시간 + 1분봉 → Yahoo 000660.KS → 기존 값
+            (국내 종목은 Yahoo가 종종 429를 내고 CNBC에 개별 종목이 없어
+             네이버 금융 폴링 API를 1순위로 쓴다. 카드의 일중 차트도 여기서 만든다.)
 
   스파크라인은 5분봉(Yahoo) 또는 1분봉(CNBC) 종가를 points로 담는다.
   US10Y-2Y 스프레드는 두 값을 받은 시점의 차이로 계산해 US02Y에 함께 저장한다.
@@ -35,6 +40,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -42,6 +48,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_PATH = os.path.join(HERE, "indices.json")
+KST = dt.timezone(dt.timedelta(hours=9))
 
 UA = {
     "User-Agent": (
@@ -57,19 +64,29 @@ YAHOO_SYMBOLS = {
     "IXIC": "^IXIC",
     "DJI": "^DJI",
     "KOSPI": "^KS11",
+    "N225": "^N225",
     "VIX": "^VIX",
     "US10Y": "^TNX",
+    "SAMSUNG": "005930.KS",
+    "SKHYNIX": "000660.KS",
 }
 CNBC_SYMBOLS = {
     "IXIC": ".IXIC",
     "DJI": ".DJI",
     "KOSPI": ".KS11",
+    "N225": ".N225",
     "VIX": ".VIX",
     "US10Y": "US10Y",
     "US02Y": "US2Y",
 }
 
-KEY_ORDER = ["IXIC", "DJI", "KOSPI", "VIX", "US10Y", "US02Y"]
+# 국내 종목: 네이버 금융 종목코드 (카드 key → 코드)
+NAVER_CODES = {
+    "SAMSUNG": "005930",
+    "SKHYNIX": "000660",
+}
+
+KEY_ORDER = ["IXIC", "DJI", "KOSPI", "N225", "VIX", "US10Y", "US02Y", "SAMSUNG", "SKHYNIX"]
 
 # briefings가 아직 없는 indices.json을 처음 만들 때만 쓰이는 기본 문구
 DEFAULT_BRIEFINGS = [
@@ -85,14 +102,14 @@ DEFAULT_BRIEFINGS = [
 # --------------------------------------------------------------------------- #
 # 공통 helpers
 # --------------------------------------------------------------------------- #
-def fetch_text(url: str, timeout: int = 20, retries: int = 2, backoff: float = 5.0) -> str:
+def fetch_text(url: str, timeout: int = 20, retries: int = 2, backoff: float = 5.0, encoding: str = "utf-8") -> str:
     """텍스트 GET. 429/5xx는 backoff를 늘려가며 재시도한다."""
     last_err: Exception | None = None
     for attempt in range(1, retries + 1):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=timeout) as res:
-                return res.read().decode("utf-8", "replace")
+                return res.read().decode(encoding, "replace")
         except Exception as err:  # noqa: BLE001
             last_err = err
             if attempt < retries:
@@ -344,6 +361,78 @@ def build_us02y_from_treasury(curve: list[dict], tail: int = 30) -> dict:
 
 
 # --------------------------------------------------------------------------- #
+# 네이버 금융 (국내 종목: 실시간 시세 + 일중 1분붕 차트)
+# --------------------------------------------------------------------------- #
+def naver_quote(code: str) -> dict:
+    url = f"https://polling.finance.naver.com/api/realtime/domestic/stock/{urllib.parse.quote(code)}"
+    data = fetch_json(url, timeout=15, retries=2)
+    rows = data.get("datas") or []
+    if not rows:
+        raise RuntimeError(f"네이버 {code} 시세 없음")
+    return rows[0]
+
+
+def naver_minute_points(code: str, count: int = 2000) -> list[list]:
+    """1분붕 종가. 마지막 거래일 구간만 남겨 스파크라인을 만든다(KST)."""
+    url = (
+        f"https://fchart.stock.naver.com/sise.nhn?symbol={urllib.parse.quote(code)}"
+        f"&timeframe=minute&count={count}&requestType=0"
+    )
+    raw = fetch_text(url, timeout=20, retries=2, encoding="euc-kr")
+    rows: list[tuple[str, int, float]] = []
+    for match in re.finditer(r'data="([^"]+)"', raw):
+        parts = match.group(1).split("|")
+        if len(parts) < 5:
+            continue
+        stamp, close = parts[0].strip(), parts[4].strip()
+        if len(stamp) < 12 or close in ("", "null"):
+            continue
+        try:
+            stamp_dt = dt.datetime.strptime(stamp[:12], "%Y%m%d%H%M").replace(tzinfo=KST)
+            rows.append((stamp[:8], int(stamp_dt.timestamp()), float(close)))
+        except ValueError:
+            continue
+    if not rows:
+        return []
+    last_day = rows[-1][0]
+    points: list[list] = []
+    for day, ts, close in rows:
+        if day != last_day:
+            continue
+        if points and points[-1][0] == ts:
+            points[-1][1] = round(close, 4)
+        else:
+            points.append([ts, round(close, 4)])
+    return points
+
+
+def naver_series(key: str, code: str) -> dict:
+    row = naver_quote(code)
+    price = to_float(row.get("closePrice"))
+    if price is None:
+        raise RuntimeError(f"네이버 {code} 현재가 없음")
+    change = to_float(row.get("compareToPreviousClosePrice")) or 0.0
+    prev_close = price - change if change else price
+    points = naver_minute_points(code)
+    market_time = points[-1][0] if points else int(dt.datetime.now(KST).timestamp())
+
+    extra: dict = {"source": "naver", "sourceLabel": "네이버 금융"}
+    for field, raw_key in (("high", "highPrice"), ("low", "lowPrice"), ("open", "openPrice")):
+        value = to_float(row.get(raw_key))
+        if value is not None:
+            extra[field] = value
+    volume = to_float(row.get("accumulatedTradingVolume"))
+    if volume is not None:
+        extra["volume"] = int(volume)
+
+    item = pack(key, f"{code} · KRX", price, prev_close, market_time, points, **extra)
+    ratio = to_float(row.get("fluctuationsRatio"))
+    if ratio is not None:
+        item["changePct"] = round(ratio, 2)
+    return item
+
+
+# --------------------------------------------------------------------------- #
 # main
 # --------------------------------------------------------------------------- #
 def load_existing() -> dict:
@@ -376,7 +465,7 @@ def main() -> int:
 
     # 1) 지수·금리: Yahoo → CNBC → 기존 값
     ok_count = 0
-    for key in ["IXIC", "DJI", "KOSPI", "VIX", "US10Y"]:
+    for key in ["IXIC", "DJI", "KOSPI", "N225", "VIX", "US10Y"]:
         item = None
         try:
             item = yahoo_series(YAHOO_SYMBOLS[key], key)
@@ -421,6 +510,28 @@ def main() -> int:
         data["US02Y"] = us02y
     elif "US02Y" in existing:
         data["US02Y"] = existing["US02Y"]
+
+    # 2-1) 국내 종목(삼성전자·SK하이닉스): 네이버 금융 → Yahoo → 기존 값
+    #      카드의 일중 차트도 네이버 1분붕으로 깔아준다. 이게 없으면 그래프가 빈다.
+    for key, code in NAVER_CODES.items():
+        item = None
+        try:
+            item = naver_series(key, code)
+            print(f"[ok] {key:<7} 네이버  {item['price']:>12,.0f}  {item['change']:+.0f} ({item['changePct']:+.2f}%)  pts {len(item['points'])}")
+        except Exception as err:  # noqa: BLE001
+            print(f"[warn] {key} 네이버 실패 → Yahoo 시도: {err}", file=sys.stderr)
+        if item is None:
+            try:
+                item = yahoo_series(YAHOO_SYMBOLS[key], key)
+                print(f"[ok] {key:<7} Yahoo   {item['price']:>12,.0f}  {item['change']:+.0f} ({item['changePct']:+.2f}%)  pts {len(item['points'])}")
+            except Exception as err:  # noqa: BLE001
+                print(f"[warn] {key} Yahoo도 실패 → 기존 값 유지: {err}", file=sys.stderr)
+        if item is not None:
+            data[key] = item
+            ok_count += 1
+        elif key in existing:
+            data[key] = existing[key]
+        time.sleep(0.4)
 
     # 3) 10Y-2Y 스프레드 (같은 시점의 10Y/2Y로 계산)
     if "US02Y" in data and "US10Y" in data:

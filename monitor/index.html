@@ -560,11 +560,12 @@
   </div>
 
   <script>
-    /* ── 14개 패널 정의 (좌→우, 위→아래) ───────────────────── */
+    /* ── 15개 패널 정의 (좌→우, 위→아래) ───────────────────── */
     const PANELS = [
       { kind: "custom", key: "IXIC",  title: "나스닥 종합지수", tag: "NASDAQ · ^IXIC", unit: "pt", sub: "NASDAQ Composite", dp: 2 },
       { kind: "tv",     title: "나스닥 100 선물", tag: "FUTURES 24H", symbol: "PEPPERSTONE:NAS100" },
       { kind: "custom", key: "KOSPI", title: "코스피 지수", tag: "KRX · ^KS11", unit: "pt", sub: "KRX 정규장 지수", dp: 2 },
+      { kind: "custom", key: "N225",  title: "닛케이 225 지수", tag: "TSE · ^N225", unit: "pt", sub: "Nikkei 225 · 일본", dp: 2 },
       { kind: "tv",     title: "달러 / 원 환율", tag: "USD/KRW", symbol: "FX_IDC:USDKRW" },
       { kind: "tv",     title: "엔 / 원 환율 (1엔)", tag: "JPY/KRW", symbol: "FX_IDC:JPYKRW" },
       { kind: "tv",     title: "비트코인 (BTC)", tag: "CRYPTO 24H", symbol: "BINANCE:BTCUSDT" },
@@ -1055,6 +1056,7 @@
     const TV_TICKER_MAP = {
       "NASDAQ:IXIC": "IXIC",
       "KRX:KOSPI": "KOSPI",
+      "TVC:NI225": "N225",
       "CBOE:VIX": "VIX",
       "TVC:US10Y": "US10Y",
       "TVC:US02Y": "US02Y",
@@ -1065,6 +1067,7 @@
       ".IXIC": "IXIC",
       ".DJI": "DJI",
       ".KS11": "KOSPI",
+      ".N225": "N225",
       ".VIX": "VIX",
       "US10Y": "US10Y",
       "US2Y": "US02Y"
@@ -1085,7 +1088,10 @@
       prev.liveAt = Date.now();
       const ts = Math.floor(prev.liveAt / 1000);
       const pts = Array.isArray(prev.points) ? prev.points.slice() : [];
-      if (pts.length && Math.abs(ts - pts[pts.length - 1][0]) < 60) {
+      /* 일중 시드 없이 실시간 값만 쌓이는 카드(예: 국내 종목)는 5초마다 점을 찍어
+         차트가 곧바로 그려지게 하고, 시드가 있으면 60초 단위로 이어 붙인다. */
+      const coalesceSec = pts.length < 3 ? 5 : 60;
+      if (pts.length && Math.abs(ts - pts[pts.length - 1][0]) < coalesceSec) {
         pts[pts.length - 1] = [ts, price];
       } else {
         pts.push([ts, price]);
