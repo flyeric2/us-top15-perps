@@ -8,14 +8,14 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=JetBrains+Mono:wght@600;700&display=swap" />
   <style>
     :root {
-      --bg: #0b0e14;
-      --surface: #131822;
-      --surface-2: #1c2331;
-      --text: #f3f6fb;
-      --muted: #93a1b7;
-      --line: rgba(255, 255, 255, 0.09);
+      --bg: #000000;
+      --surface: #070709;
+      --surface-2: #121216;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --line: rgba(255, 255, 255, 0.1);
       --accent: #06d663;
-      --stage-bg: radial-gradient(ellipse at 50% 45%, #192234 0%, #0b0e14 75%);
+      --stage-bg: #000000;
     }
     body.light {
       --bg: #f3f6fa;
@@ -250,9 +250,9 @@
       </div>
       <div class="controls">
         <select class="select-theme" id="themeSelect" aria-label="색감 테마">
-          <option value="aurora">🎨 네온 오로라 (다크)</option>
-          <option value="vivid">🌈 비비드 팝 (다크)</option>
-          <option value="sunset">🌅 선셋·코랄 (다크)</option>
+          <option value="vivid">🌈 블랙 · 컬러풀 (기본)</option>
+          <option value="aurora">🌌 네온 오로라</option>
+          <option value="sunset">🌅 선셋·코랄</option>
           <option value="daylight">☀️ 데이라이트 (라이트)</option>
         </select>
         <button class="btn active" id="floatBtn" type="button">✨ 플로팅 ON</button>
@@ -324,7 +324,7 @@
     };
 
     const THEME_KEYS = Object.keys(THEMES);
-    let currentTheme = "aurora";
+    let currentTheme = "vivid";
     let keywords = [];
     let allowRotate = false;
     let floatingOn = true;
@@ -386,9 +386,9 @@
         }
 
         // Floating parameters unique per word
-        const fx = ((idx % 2 === 0 ? 1 : -1) * (4 + (idx % 6))).toFixed(1) + "px";
-        const fy = (((idx % 3 === 0) ? -1 : 1) * (4 + ((idx * 2) % 7))).toFixed(1) + "px";
-        const dur = (5.5 + (idx % 6) * 0.9).toFixed(1) + "s";
+        const fx = ((idx % 2 === 0 ? 1 : -1) * (6 + (idx % 8))).toFixed(1) + "px";
+        const fy = (((idx % 3 === 0) ? -1 : 1) * (6 + ((idx * 2) % 9))).toFixed(1) + "px";
+        const dur = (5.0 + (idx % 6) * 0.85).toFixed(1) + "s";
         const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
         el.style.setProperty("--fx", fx);
         el.style.setProperty("--fy", fy);
