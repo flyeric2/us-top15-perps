@@ -352,8 +352,7 @@
       if (!W || !H || !keywords.length) return;
 
       const isMobile = W < 640;
-      const scales = [1.0, 0.86, 0.74, 0.62];
-      let bestAttempt = null;
+      const scales = [1.0, 0.88, 0.78, 0.68, 0.58];
 
       for (let sIdx = 0; sIdx < scales.length; sIdx++) {
         const scale = scales[sIdx];
@@ -361,15 +360,16 @@
         const cx = W / 2;
         const cy = H / 2;
         const placed = [];
-        const unplaced = [];
+        let unplacedCount = 0;
         const palette = THEMES[currentTheme].colors;
 
-        const maxFont = (isMobile ? 25 : Math.min(72, Math.max(40, Math.round(W * 0.04)))) * scale;
-        const minFont = (isMobile ? 11.5 : Math.min(20, Math.max(13, Math.round(W * 0.011)))) * scale;
+        const maxFont = (isMobile ? 25 : Math.min(68, Math.max(38, Math.round(W * 0.038)))) * scale;
+        const minFont = (isMobile ? 11.5 : Math.min(19, Math.max(13, Math.round(W * 0.011)))) * scale;
+        const aspect = Math.min(1.85, Math.max(0.85, (W / Math.max(1, H)) * 0.85));
 
         keywords.forEach((item, idx) => {
           const ratio = 1 - idx / Math.max(1, keywords.length - 1);
-          const fontSize = Math.max(10, Math.round(minFont + Math.pow(ratio, 1.35) * (maxFont - minFont)));
+          const fontSize = Math.max(10, Math.round(minFont + Math.pow(ratio, 1.45) * (maxFont - minFont)));
           const el = document.createElement("a");
           el.className = "word-item" + (floatingOn ? " floating" : "");
           el.href = item.url;
@@ -381,8 +381,8 @@
 
           const color = palette[(idx * 3 + item.rank) % palette.length];
           el.style.color = color;
-          if (!THEMES[currentTheme].light && idx < 8) {
-            el.style.textShadow = `0 0 18px ${color}44`;
+          if (!THEMES[currentTheme].light && idx < 10) {
+            el.style.textShadow = `0 0 16px ${color}44`;
           }
           if (idx < 4) {
             el.style.fontFamily = "'Black Han Sans', 'Pretendard', sans-serif";
@@ -391,9 +391,9 @@
             el.style.fontFamily = "'Jua', 'Pretendard', sans-serif";
           }
 
-          const fx = ((idx % 2 === 0 ? 1 : -1) * (6 + (idx % 8))).toFixed(1) + "px";
-          const fy = (((idx % 3 === 0) ? -1 : 1) * (6 + ((idx * 2) % 9))).toFixed(1) + "px";
-          const dur = (5.0 + (idx % 6) * 0.85).toFixed(1) + "s";
+          const fx = ((idx % 2 === 0 ? 1 : -1) * (5 + (idx % 7))).toFixed(1) + "px";
+          const fy = (((idx % 3 === 0) ? -1 : 1) * (5 + ((idx * 2) % 8))).toFixed(1) + "px";
+          const dur = (5.2 + (idx % 6) * 0.85).toFixed(1) + "s";
           const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
           el.style.setProperty("--fx", fx);
           el.style.setProperty("--fy", fy);
@@ -405,23 +405,23 @@
 
           const rect = el.getBoundingClientRect();
           const rotate = allowRotate && idx > 3 && idx % 6 === 0;
-          const padX = isMobile ? 5 : 12;
+          const padX = isMobile ? 6 : 12;
           const padY = isMobile ? 4 : 9;
           const bw = (rotate ? rect.height : rect.width) + padX;
           const bh = (rotate ? rect.width : rect.height) + padY;
 
           let placedBox = null;
-          let angle = (idx * 2.39996) % (Math.PI * 2);
-          const aspect = W / Math.max(1, H);
-          const maxSteps = 1500;
+          const startAngle = (idx * 2.39996) % (Math.PI * 2);
+          const maxSteps = 3200;
+          const stepRad = isMobile ? 0.35 : 0.45;
 
           for (let step = 0; step < maxSteps; step++) {
-            const r = (isMobile ? 1.8 : 2.6) * Math.sqrt(step);
-            const x = cx + r * Math.cos(angle) * Math.min(1.9, aspect * 0.94) - bw / 2;
-            const y = cy + r * Math.sin(angle) * 0.88 - bh / 2;
-            angle += 0.28;
+            const r = step === 0 ? 0 : step * stepRad;
+            const angle = startAngle + step * 0.22;
+            const x = cx + r * Math.cos(angle) * aspect - bw / 2;
+            const y = cy + r * Math.sin(angle) * 0.82 - bh / 2;
 
-            if (x < 8 || y < 8 || x + bw > W - 8 || y + bh > H - 8) continue;
+            if (x < 10 || y < 10 || x + bw > W - 10 || y + bh > H - 10) continue;
             const box = { left: x, top: y, right: x + bw, bottom: y + bh };
             if (!placed.some(p => intersects(box, p))) {
               placedBox = box;
@@ -441,20 +441,19 @@
             }
             el.style.visibility = "visible";
           } else {
-            unplaced.push({ el, rect, bw, bh, rotate });
+            unplacedCount++;
           }
         });
 
-        // Guarantee all 30 are placed even on small screens
-        if (unplaced.length === 0 || sIdx === scales.length - 1) {
-          unplaced.forEach((u, uIdx) => {
-            const x = Math.max(8, Math.min(W - u.bw - 8, (uIdx * 73) % Math.max(20, W - u.bw - 16)));
-            const y = Math.max(8, Math.min(H - u.bh - 8, 14 + ((uIdx * 41) % Math.max(20, H - u.bh - 28))));
-            u.el.style.left = x + "px";
-            u.el.style.top = y + "px";
-            u.el.style.visibility = "visible";
+        if (unplacedCount === 0 || sIdx === scales.length - 1) {
+          // Make any remaining fallback visible cleanly near outer ring
+          stage.querySelectorAll(".word-item").forEach((el, i) => {
+            if (el.style.visibility === "hidden") {
+              el.style.left = Math.max(12, Math.min(W - el.offsetWidth - 12, cx - el.offsetWidth / 2)) + "px";
+              el.style.top = Math.max(12, Math.min(H - el.offsetHeight - 12, 16 + (i * 22) % Math.max(40, H - 40))) + "px";
+              el.style.visibility = "visible";
+            }
           });
-          bestAttempt = true;
           break;
         }
       }
