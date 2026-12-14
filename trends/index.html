@@ -5,43 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>실시간 인기 검색어 30 워드클라우드</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=JetBrains+Mono:wght@600;700&display=swap" />
   <style>
     :root {
-      --bg: #f4f6f8;
+      --bg: #0b0e14;
+      --surface: #131822;
+      --surface-2: #1c2331;
+      --text: #f3f6fb;
+      --muted: #93a1b7;
+      --line: rgba(255, 255, 255, 0.09);
+      --accent: #06d663;
+      --stage-bg: radial-gradient(ellipse at 50% 45%, #192234 0%, #0b0e14 75%);
+    }
+    body.light {
+      --bg: #f3f6fa;
       --surface: #ffffff;
-      --surface-2: #eef2f6;
+      --surface-2: #e9eef5;
       --text: #111827;
       --muted: #5a6577;
-      --line: rgba(15, 23, 42, 0.08);
-      --green: #03c75a;
-      --green-dark: #02a94b;
-      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d1014;
-        --surface: #161a20;
-        --surface-2: #20262e;
-        --text: #f3f5f8;
-        --muted: #9aa3b2;
-        --line: rgba(255, 255, 255, 0.08);
-        --green: #06d663;
-        --green-dark: #03c75a;
-        --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
-      }
+      --line: rgba(15, 23, 42, 0.09);
+      --accent: #03c75a;
+      --stage-bg: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #eaf0f7 80%);
     }
     * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
+      padding: 0;
       background: var(--bg);
       color: var(--text);
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     .wrap {
-      max-width: 1120px;
+      max-width: 1920px;
       margin: 0 auto;
-      padding: 18px 16px 48px;
+      padding: 16px 24px 44px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -56,24 +53,25 @@
     .title-group {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
     }
     .badge {
-      background: var(--green);
+      background: linear-gradient(135deg, #06d663, #0ea5e9);
       color: #fff;
       font-weight: 900;
-      font-size: 16px;
-      padding: 6px 11px;
+      font-size: 15px;
+      padding: 6px 12px;
       border-radius: 9px;
+      letter-spacing: 0.02em;
     }
-    h1 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+    h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
     .controls {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
     }
-    .btn {
+    .btn, .select-theme {
       border: 1px solid var(--line);
       background: var(--surface);
       color: var(--text);
@@ -84,19 +82,22 @@
       cursor: pointer;
       font-family: inherit;
     }
+    .btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
     .btn.primary {
-      background: var(--green);
+      background: linear-gradient(135deg, #03c75a, #0ea5e9);
       color: #fff;
-      border-color: var(--green);
+      border: none;
     }
     .note {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 12px;
-      padding: 11px 14px;
+      padding: 10px 16px;
       font-size: 13.5px;
       color: var(--muted);
-      line-height: 1.5;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -104,46 +105,100 @@
       gap: 8px;
     }
     .cloud-card {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 20px;
-      box-shadow: var(--shadow);
-      padding: 14px;
       overflow: hidden;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28);
     }
     .cloud-stage {
       position: relative;
       width: 100%;
-      height: 500px;
+      height: 70vh;
+      min-height: 500px;
       overflow: hidden;
+      background: var(--stage-bg);
+    }
+    .fs-overlay-bar {
+      display: none;
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      z-index: 100;
+      gap: 8px;
+      background: rgba(15, 20, 30, 0.65);
+      backdrop-filter: blur(10px);
+      padding: 8px 12px;
       border-radius: 14px;
-      background: radial-gradient(circle at center, var(--surface-2) 0%, var(--surface) 75%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    @media (max-width: 640px) {
-      .cloud-stage { height: 460px; }
+    .fs-overlay-title {
+      display: none;
+      position: absolute;
+      top: 18px;
+      left: 24px;
+      z-index: 100;
+      font-size: 16px;
+      font-weight: 800;
+      color: rgba(255, 255, 255, 0.85);
+      background: rgba(15, 20, 30, 0.55);
+      backdrop-filter: blur(8px);
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
+    :fullscreen .cloud-card, :-webkit-full-screen .cloud-card {
+      width: 100vw;
+      height: 100vh;
+      border-radius: 0;
+      border: none;
+    }
+    :fullscreen .cloud-stage, :-webkit-full-screen .cloud-stage {
+      width: 100vw;
+      height: 100vh;
+      min-height: 100vh;
+    }
+    :fullscreen .fs-overlay-bar, :-webkit-full-screen .fs-overlay-bar,
+    :fullscreen .fs-overlay-title, :-webkit-full-screen .fs-overlay-title {
+      display: flex;
+      align-items: center;
+    }
+
+    @keyframes floatSlow {
+      0%   { transform: translate3d(0px, 0px, 0) scale(1); }
+      25%  { transform: translate3d(var(--fx, 6px), calc(var(--fy, -7px)), 0) scale(1.02); }
+      50%  { transform: translate3d(calc(var(--fx, 6px) * -0.6), calc(var(--fy, -7px) * 1.1), 0) scale(0.99); }
+      75%  { transform: translate3d(calc(var(--fx, 6px) * -1), calc(var(--fy, -7px) * -0.5), 0) scale(1.015); }
+      100% { transform: translate3d(0px, 0px, 0) scale(1); }
+    }
+
     .word-item {
       position: absolute;
       text-decoration: none;
       font-weight: 800;
-      line-height: 1.1;
+      line-height: 1.12;
       white-space: nowrap;
       cursor: pointer;
-      transition: transform 0.16s ease, opacity 0.16s ease;
       user-select: none;
-      transform-origin: center center;
+      will-change: transform;
+      transition: filter 0.18s ease, opacity 0.18s ease;
+    }
+    .word-item.floating {
+      animation: floatSlow var(--dur, 7s) ease-in-out var(--delay, 0s) infinite;
     }
     .word-item:hover {
-      transform: scale(1.12) !important;
-      z-index: 50;
+      animation-play-state: paused;
+      filter: brightness(1.25) drop-shadow(0 0 14px currentColor);
+      z-index: 60;
       text-decoration: underline;
     }
+
     .rank-section {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 16px;
-      box-shadow: var(--shadow);
+      padding: 16px 20px;
     }
     .rank-head {
       font-size: 16.5px;
@@ -155,7 +210,7 @@
     }
     .rank-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 8px;
     }
     .rank-row {
@@ -168,6 +223,7 @@
       text-decoration: none;
       color: var(--text);
     }
+    .rank-row:hover { outline: 1px solid var(--accent); }
     .rank-num {
       font-family: 'JetBrains Mono', monospace;
       font-size: 13px;
@@ -180,23 +236,9 @@
       place-items: center;
       flex-shrink: 0;
     }
-    .rank-num.top3 {
-      background: var(--green);
-      color: #fff;
-    }
-    .rank-kw {
-      font-size: 14.5px;
-      font-weight: 700;
-      flex: 1;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .rank-src {
-      font-size: 11.5px;
-      color: var(--muted);
-      flex-shrink: 0;
-    }
+    .rank-num.top3 { background: var(--accent); color: #fff; }
+    .rank-kw { font-size: 14.5px; font-weight: 700; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rank-src { font-size: 11.5px; color: var(--muted); flex-shrink: 0; }
   </style>
 </head>
 <body>
@@ -207,38 +249,85 @@
         <h1>실시간 인기 검색어 워드클라우드</h1>
       </div>
       <div class="controls">
-        <button class="btn" id="rotateBtn" type="button">회전 켜기/끄기</button>
-        <button class="btn primary" id="shuffleBtn" type="button">🔀 배치 다시 섞기</button>
+        <select class="select-theme" id="themeSelect" aria-label="색감 테마">
+          <option value="aurora">🎨 네온 오로라 (다크)</option>
+          <option value="vivid">🌈 비비드 팝 (다크)</option>
+          <option value="sunset">🌅 선셋·코랄 (다크)</option>
+          <option value="daylight">☀️ 데이라이트 (라이트)</option>
+        </select>
+        <button class="btn active" id="floatBtn" type="button">✨ 플로팅 ON</button>
+        <button class="btn" id="rotateBtn" type="button">↻ 회전</button>
+        <button class="btn" id="shuffleBtn" type="button">🔀 배치 섞기</button>
+        <button class="btn primary" id="fsBtn" type="button">⛶ 43인치 전체화면</button>
       </div>
     </div>
 
     <div class="note">
-      <span id="noteText">키워드를 누르면 네이버 통합검색 결과로 바로 이동합니다.</span>
+      <span id="noteText">키워드를 누르면 네이버 통합검색 결과로 바로 이동합니다. (전체화면 단축키: F)</span>
       <span id="updatedAt" style="font-weight:700;"></span>
     </div>
 
-    <div class="cloud-card">
+    <div class="cloud-card" id="cloudCard">
+      <div class="fs-overlay-title" id="fsTitle">실시간 인기 검색어 TOP 30</div>
+      <div class="fs-overlay-bar">
+        <button class="btn" id="fsThemeBtn" type="button">🎨 색감 변경</button>
+        <button class="btn" id="fsFloatBtn" type="button">✨ 플로팅</button>
+        <button class="btn" id="fsShuffleBtn" type="button">🔀 섞기</button>
+        <button class="btn primary" id="fsExitBtn" type="button">✕ 전체화면 닫기</button>
+      </div>
       <div class="cloud-stage" id="cloudStage"></div>
     </div>
 
     <div class="rank-section">
       <div class="rank-head">
         <span>📋 실시간 인기 검색어 1~30위</span>
-        <span style="font-size:13px;color:var(--muted);font-weight:600;">클릭 시 네이버 검색</span>
+        <span style="font-size:13px;color:var(--muted);font-weight:600;">클릭 시 네이버 통합검색</span>
       </div>
       <div class="rank-grid" id="rankGrid"></div>
     </div>
   </div>
 
   <script>
-    const PALETTE = [
-      "#03c75a", "#1668e3", "#e12343", "#7c3aed",
-      "#ea580c", "#0891b2", "#db2777", "#059669",
-      "#2563eb", "#d97706"
-    ];
+    const THEMES = {
+      aurora: {
+        light: false,
+        colors: [
+          "#22d3ee", "#34d399", "#a78bfa", "#f472b6", "#38bdf8",
+          "#4ade80", "#fbbf24", "#fb7185", "#818cf8", "#2dd4bf",
+          "#c084fc", "#facc15", "#60a5fa", "#a3e635", "#f97316"
+        ]
+      },
+      vivid: {
+        light: false,
+        colors: [
+          "#ff3b6b", "#00e5ff", "#ffe600", "#00ff87", "#ff8a00",
+          "#b388ff", "#ff5252", "#40c4ff", "#eeff41", "#69f0ae",
+          "#ff80ab", "#7c4dff", "#18ffff", "#ffd740", "#64ffda"
+        ]
+      },
+      sunset: {
+        light: false,
+        colors: [
+          "#ff6b6b", "#ffa06b", "#ffd166", "#f472b6", "#fb7185",
+          "#fdba74", "#fde047", "#e879f9", "#f97316", "#f43f5e",
+          "#fbbf24", "#c084fc", "#ff8fab", "#fca5a5", "#fed7aa"
+        ]
+      },
+      daylight: {
+        light: true,
+        colors: [
+          "#03c75a", "#1668e3", "#e12343", "#7c3aed", "#ea580c",
+          "#0891b2", "#db2777", "#059669", "#2563eb", "#d97706",
+          "#4f46e5", "#dc2626", "#0d9488", "#9333ea", "#0284c7"
+        ]
+      }
+    };
 
+    const THEME_KEYS = Object.keys(THEMES);
+    let currentTheme = "aurora";
     let keywords = [];
     let allowRotate = false;
+    let floatingOn = true;
 
     function esc(s) {
       return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
@@ -248,54 +337,86 @@
       return !(a.right < b.left || a.left > b.right || a.bottom < b.top || a.top > b.bottom);
     }
 
+    function applyTheme(key) {
+      currentTheme = key;
+      const t = THEMES[key] || THEMES.aurora;
+      document.body.classList.toggle("light", !!t.light);
+      document.getElementById("themeSelect").value = key;
+      layoutCloud();
+    }
+
     function layoutCloud() {
       const stage = document.getElementById("cloudStage");
       stage.innerHTML = "";
       const W = stage.clientWidth;
       const H = stage.clientHeight;
+      if (!W || !H || !keywords.length) return;
+
       const cx = W / 2;
       const cy = H / 2;
       const placed = [];
+      const palette = THEMES[currentTheme].colors;
 
-      const isMobile = W < 560;
-      const maxFont = isMobile ? 28 : 40;
-      const minFont = isMobile ? 13 : 15;
+      const isMobile = W < 640;
+      const maxFont = isMobile ? 28 : Math.min(76, Math.max(44, Math.round(W * 0.042)));
+      const minFont = isMobile ? 13 : Math.min(22, Math.max(15, Math.round(W * 0.012)));
 
       keywords.forEach((item, idx) => {
         const ratio = 1 - idx / Math.max(1, keywords.length - 1);
         const fontSize = Math.round(minFont + Math.pow(ratio, 1.35) * (maxFont - minFont));
         const el = document.createElement("a");
-        el.className = "word-item";
+        el.className = "word-item" + (floatingOn ? " floating" : "");
         el.href = item.url;
         el.target = "_blank";
         el.rel = "noopener";
         el.textContent = item.keyword;
         el.title = `${item.rank}위 · ${item.source} (클릭 시 네이버 검색)`;
         el.style.fontSize = fontSize + "px";
-        el.style.color = PALETTE[idx % PALETTE.length];
-        if (idx < 3) {
+
+        const color = palette[(idx * 3 + item.rank) % palette.length];
+        el.style.color = color;
+        if (!THEMES[currentTheme].light && idx < 8) {
+          el.style.textShadow = `0 0 18px ${color}44`;
+        }
+        if (idx < 4) {
           el.style.fontFamily = "'Black Han Sans', 'Pretendard', sans-serif";
           el.style.fontWeight = "400";
+        } else if (idx % 4 === 0) {
+          el.style.fontFamily = "'Jua', 'Pretendard', sans-serif";
         }
+
+        // Floating parameters unique per word
+        const fx = ((idx % 2 === 0 ? 1 : -1) * (4 + (idx % 6))).toFixed(1) + "px";
+        const fy = (((idx % 3 === 0) ? -1 : 1) * (4 + ((idx * 2) % 7))).toFixed(1) + "px";
+        const dur = (5.5 + (idx % 6) * 0.9).toFixed(1) + "s";
+        const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
+        el.style.setProperty("--fx", fx);
+        el.style.setProperty("--fy", fy);
+        el.style.setProperty("--dur", dur);
+        el.style.setProperty("--delay", delay);
+
         el.style.visibility = "hidden";
         stage.appendChild(el);
 
         const rect = el.getBoundingClientRect();
-        const rotate = allowRotate && idx > 2 && idx % 5 === 0;
-        const bw = (rotate ? rect.height : rect.width) + 10;
-        const bh = (rotate ? rect.width : rect.height) + 8;
+        const rotate = allowRotate && idx > 3 && idx % 6 === 0;
+        const padX = isMobile ? 8 : 16;
+        const padY = isMobile ? 6 : 12;
+        const bw = (rotate ? rect.height : rect.width) + padX;
+        const bh = (rotate ? rect.width : rect.height) + padY;
 
         let placedBox = null;
         let angle = (idx * 2.39996) % (Math.PI * 2);
-        const maxSteps = 550;
+        const aspect = W / Math.max(1, H);
+        const maxSteps = 750;
 
         for (let step = 0; step < maxSteps; step++) {
-          const r = 2.4 * Math.sqrt(step) * (isMobile ? 0.85 : 1.15);
-          const x = cx + r * Math.cos(angle) * 1.25 - bw / 2;
+          const r = (isMobile ? 2.4 : 3.4) * Math.sqrt(step);
+          const x = cx + r * Math.cos(angle) * Math.min(1.85, aspect * 0.92) - bw / 2;
           const y = cy + r * Math.sin(angle) * 0.85 - bh / 2;
-          angle += 0.36;
+          angle += 0.34;
 
-          if (x < 6 || y < 6 || x + bw > W - 6 || y + bh > H - 6) continue;
+          if (x < 12 || y < 12 || x + bw > W - 12 || y + bh > H - 12) continue;
           const box = { left: x, top: y, right: x + bw, bottom: y + bh };
           if (!placed.some(p => intersects(box, p))) {
             placedBox = box;
@@ -310,8 +431,8 @@
             el.style.top = (placedBox.top + bh / 2 - rect.height / 2) + "px";
             el.style.transform = "rotate(-90deg)";
           } else {
-            el.style.left = (placedBox.left + 5) + "px";
-            el.style.top = (placedBox.top + 4) + "px";
+            el.style.left = (placedBox.left + padX / 2) + "px";
+            el.style.top = (placedBox.top + padY / 2) + "px";
           }
           el.style.visibility = "visible";
         } else {
@@ -321,8 +442,7 @@
     }
 
     function renderRanks() {
-      const grid = document.getElementById("rankGrid");
-      grid.innerHTML = keywords.map(k => `
+      document.getElementById("rankGrid").innerHTML = keywords.map(k => `
         <a class="rank-row" href="${esc(k.url)}" target="_blank" rel="noopener">
           <span class="rank-num ${k.rank <= 3 ? "top3" : ""}">${k.rank}</span>
           <span class="rank-kw">${esc(k.keyword)}</span>
@@ -331,18 +451,52 @@
       `).join("");
     }
 
-    document.getElementById("shuffleBtn").onclick = () => {
-      // Keep rank sizing, slightly vary spiral starting order for top/mid mix
+    function shuffleWords() {
       const top3 = keywords.slice(0, 3);
       const rest = keywords.slice(3).sort(() => Math.random() - 0.5);
       keywords = top3.concat(rest);
       layoutCloud();
-    };
+    }
 
+    function toggleFloat() {
+      floatingOn = !floatingOn;
+      document.getElementById("floatBtn").textContent = floatingOn ? "✨ 플로팅 ON" : "✨ 플로팅 OFF";
+      document.getElementById("floatBtn").classList.toggle("active", floatingOn);
+      document.querySelectorAll(".word-item").forEach(el => el.classList.toggle("floating", floatingOn));
+    }
+
+    function toggleFullscreen() {
+      const card = document.getElementById("cloudCard");
+      if (!document.fullscreenElement) {
+        (card.requestFullscreen || card.webkitRequestFullscreen).call(card);
+      } else {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      }
+    }
+
+    document.getElementById("themeSelect").onchange = e => applyTheme(e.target.value);
+    document.getElementById("fsThemeBtn").onclick = () => {
+      const next = THEME_KEYS[(THEME_KEYS.indexOf(currentTheme) + 1) % THEME_KEYS.length];
+      applyTheme(next);
+    };
+    document.getElementById("floatBtn").onclick = toggleFloat;
+    document.getElementById("fsFloatBtn").onclick = toggleFloat;
+    document.getElementById("shuffleBtn").onclick = shuffleWords;
+    document.getElementById("fsShuffleBtn").onclick = shuffleWords;
     document.getElementById("rotateBtn").onclick = () => {
       allowRotate = !allowRotate;
+      document.getElementById("rotateBtn").classList.toggle("active", allowRotate);
       layoutCloud();
     };
+    document.getElementById("fsBtn").onclick = toggleFullscreen;
+    document.getElementById("fsExitBtn").onclick = toggleFullscreen;
+
+    document.addEventListener("fullscreenchange", () => setTimeout(layoutCloud, 120));
+    document.addEventListener("keydown", e => {
+      if ((e.key === "f" || e.key === "F") && !e.ctrlKey && !e.metaKey) {
+        toggleFullscreen();
+      }
+    });
 
     let resizeTimer;
     window.addEventListener("resize", () => {
@@ -355,7 +509,8 @@
       .then(d => {
         keywords = d.keywords || [];
         document.getElementById("updatedAt").textContent = d.updated_at ? `기준: ${d.updated_at}` : "";
-        if (d.note) document.getElementById("noteText").textContent = d.note + " (단어 클릭 시 네이버 검색)";
+        document.getElementById("fsTitle").textContent = `실시간 인기 검색어 TOP 30 (${d.updated_at || ""})`;
+        if (d.note) document.getElementById("noteText").textContent = d.note + " (단어 클릭 시 네이버 검색 · 전체화면 단축키 F)";
         renderRanks();
         layoutCloud();
       });
