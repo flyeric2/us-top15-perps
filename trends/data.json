@@ -1,0 +1,187 @@
+{
+  "updated_at": "2026-12-15 04:30 KST",
+  "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드·네이버증권 인기검색)를 종합해 30개를 구성했습니다.",
+  "count": 30,
+  "keywords": [
+    {
+      "rank": 1,
+      "keyword": "법무부 K-ETA 개인정보 유출",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B2%95%EB%AC%B4%EB%B6%80%20K-ETA%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
+    },
+    {
+      "rank": 2,
+      "keyword": "우리들의 발라드2",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%EB%B0%9C%EB%9D%BC%EB%93%9C2"
+    },
+    {
+      "rank": 3,
+      "keyword": "사다리차 1호선 운행 중단",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%8B%A4%EB%A6%AC%EC%B0%A8%201%ED%98%B8%EC%84%A0%20%EC%9A%B4%ED%96%89%20%EC%A4%91%EB%8B%A8"
+    },
+    {
+      "rank": 4,
+      "keyword": "이재명 G20 정상회의",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20G20%20%EC%A0%95%EC%83%81%ED%9A%8C%EC%9D%98"
+    },
+    {
+      "rank": 5,
+      "keyword": "효연의 눈물, 계약결혼 이별",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%9A%A8%EC%97%B0%EC%9D%98%20%EB%88%88%EB%AC%BC%2C%20%EA%B3%84%EC%95%BD%EA%B2%B0%ED%98%BC%20%EC%9D%B4%EB%B3%84"
+    },
+    {
+      "rank": 6,
+      "keyword": "가지안테프 대 베식타시",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%A7%80%EC%95%88%ED%85%8C%ED%94%84%20%EB%8C%80%20%EB%B2%A0%EC%8B%9D%ED%83%80%EC%8B%9C"
+    },
+    {
+      "rank": 7,
+      "keyword": "페루 뎅기열 비상사태",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%8E%98%EB%A3%A8%20%EB%8E%85%EA%B8%B0%EC%97%B4%20%EB%B9%84%EC%83%81%EC%82%AC%ED%83%9C"
+    },
+    {
+      "rank": 8,
+      "keyword": "허채민",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EC%B1%84%EB%AF%BC"
+    },
+    {
+      "rank": 9,
+      "keyword": "간쑤성 지진",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%84%EC%91%A4%EC%84%B1%20%EC%A7%80%EC%A7%84"
+    },
+    {
+      "rank": 10,
+      "keyword": "배성재 김다영 득남",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%84%B1%EC%9E%AC%20%EA%B9%80%EB%8B%A4%EC%98%81%20%EB%93%9D%EB%82%A8"
+    },
+    {
+      "rank": 11,
+      "keyword": "1호선 운행 재개",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=1%ED%98%B8%EC%84%A0%20%EC%9A%B4%ED%96%89%20%EC%9E%AC%EA%B0%9C"
+    },
+    {
+      "rank": 12,
+      "keyword": "김종현 이현주 열애 인정",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A2%85%ED%98%84%20%EC%9D%B4%ED%98%84%EC%A3%BC%20%EC%97%B4%EC%95%A0%20%EC%9D%B8%EC%A0%95"
+    },
+    {
+      "rank": 13,
+      "keyword": "배성재, 아빠 됐다",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%84%B1%EC%9E%AC%2C%20%EC%95%84%EB%B9%A0%20%EB%90%90%EB%8B%A4"
+    },
+    {
+      "rank": 14,
+      "keyword": "마레이 LG 3연승 질주",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%A7%88%EB%A0%88%EC%9D%B4%20LG%203%EC%97%B0%EC%8A%B9%20%EC%A7%88%EC%A3%BC"
+    },
+    {
+      "rank": 15,
+      "keyword": "한준호, 임명 전날 모교 방문",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%2C%20%EC%9E%84%EB%AA%85%20%EC%A0%84%EB%82%A0%20%EB%AA%A8%EA%B5%90%20%EB%B0%A9%EB%AC%B8"
+    },
+    {
+      "rank": 16,
+      "keyword": "법무부 여행허가 정보 유출",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B2%95%EB%AC%B4%EB%B6%80%20%EC%97%AC%ED%96%89%ED%97%88%EA%B0%80%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
+    },
+    {
+      "rank": 17,
+      "keyword": "강원 산지 폭설 및 비",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%20%EC%82%B0%EC%A7%80%20%ED%8F%AD%EC%84%A4%20%EB%B0%8F%20%EB%B9%84"
+    },
+    {
+      "rank": 18,
+      "keyword": "김미소 치어리더 우아하고 발랄",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%B8%EC%86%8C%20%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94%20%EC%9A%B0%EC%95%84%ED%95%98%EA%B3%A0%20%EB%B0%9C%EB%9E%84"
+    },
+    {
+      "rank": 19,
+      "keyword": "1호선 셔틀버스",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=1%ED%98%B8%EC%84%A0%20%EC%85%94%ED%8B%80%EB%B2%84%EC%8A%A4"
+    },
+    {
+      "rank": 20,
+      "keyword": "여주시",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%A3%BC%EC%8B%9C"
+    },
+    {
+      "rank": 21,
+      "keyword": "12·3 내란",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=12%C2%B73%20%EB%82%B4%EB%9E%80"
+    },
+    {
+      "rank": 22,
+      "keyword": "kbs",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=kbs"
+    },
+    {
+      "rank": 23,
+      "keyword": "알렉시스 디아즈",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
+    },
+    {
+      "rank": 24,
+      "keyword": "조현아",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%98%84%EC%95%84"
+    },
+    {
+      "rank": 25,
+      "keyword": "경상북도교육청",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+    },
+    {
+      "rank": 26,
+      "keyword": "군대",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B5%B0%EB%8C%80"
+    },
+    {
+      "rank": 27,
+      "keyword": "뉴스",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%89%B4%EC%8A%A4"
+    },
+    {
+      "rank": 28,
+      "keyword": "한준호 임명에 홍익표",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%9E%84%EB%AA%85%EC%97%90%20%ED%99%8D%EC%9D%B5%ED%91%9C"
+    },
+    {
+      "rank": 29,
+      "keyword": "이상민 내란 가담",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EB%82%B4%EB%9E%80%20%EA%B0%80%EB%8B%B4"
+    },
+    {
+      "rank": 30,
+      "keyword": "이 대통령 “구조적",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%E2%80%9C%EA%B5%AC%EC%A1%B0%EC%A0%81"
+    }
+  ]
+}
