@@ -347,98 +347,117 @@
 
     function layoutCloud() {
       const stage = document.getElementById("cloudStage");
-      stage.innerHTML = "";
       const W = stage.clientWidth;
       const H = stage.clientHeight;
       if (!W || !H || !keywords.length) return;
 
-      const cx = W / 2;
-      const cy = H / 2;
-      const placed = [];
-      const palette = THEMES[currentTheme].colors;
-
       const isMobile = W < 640;
-      const maxFont = isMobile ? 28 : Math.min(76, Math.max(44, Math.round(W * 0.042)));
-      const minFont = isMobile ? 13 : Math.min(22, Math.max(15, Math.round(W * 0.012)));
+      const scales = [1.0, 0.86, 0.74, 0.62];
+      let bestAttempt = null;
 
-      keywords.forEach((item, idx) => {
-        const ratio = 1 - idx / Math.max(1, keywords.length - 1);
-        const fontSize = Math.round(minFont + Math.pow(ratio, 1.35) * (maxFont - minFont));
-        const el = document.createElement("a");
-        el.className = "word-item" + (floatingOn ? " floating" : "");
-        el.href = item.url;
-        el.target = "_blank";
-        el.rel = "noopener";
-        el.textContent = item.keyword;
-        el.title = `${item.rank}위 · ${item.source} (클릭 시 네이버 검색)`;
-        el.style.fontSize = fontSize + "px";
+      for (let sIdx = 0; sIdx < scales.length; sIdx++) {
+        const scale = scales[sIdx];
+        stage.innerHTML = "";
+        const cx = W / 2;
+        const cy = H / 2;
+        const placed = [];
+        const unplaced = [];
+        const palette = THEMES[currentTheme].colors;
 
-        const color = palette[(idx * 3 + item.rank) % palette.length];
-        el.style.color = color;
-        if (!THEMES[currentTheme].light && idx < 8) {
-          el.style.textShadow = `0 0 18px ${color}44`;
-        }
-        if (idx < 4) {
-          el.style.fontFamily = "'Black Han Sans', 'Pretendard', sans-serif";
-          el.style.fontWeight = "400";
-        } else if (idx % 4 === 0) {
-          el.style.fontFamily = "'Jua', 'Pretendard', sans-serif";
-        }
+        const maxFont = (isMobile ? 25 : Math.min(72, Math.max(40, Math.round(W * 0.04)))) * scale;
+        const minFont = (isMobile ? 11.5 : Math.min(20, Math.max(13, Math.round(W * 0.011)))) * scale;
 
-        // Floating parameters unique per word
-        const fx = ((idx % 2 === 0 ? 1 : -1) * (6 + (idx % 8))).toFixed(1) + "px";
-        const fy = (((idx % 3 === 0) ? -1 : 1) * (6 + ((idx * 2) % 9))).toFixed(1) + "px";
-        const dur = (5.0 + (idx % 6) * 0.85).toFixed(1) + "s";
-        const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
-        el.style.setProperty("--fx", fx);
-        el.style.setProperty("--fy", fy);
-        el.style.setProperty("--dur", dur);
-        el.style.setProperty("--delay", delay);
+        keywords.forEach((item, idx) => {
+          const ratio = 1 - idx / Math.max(1, keywords.length - 1);
+          const fontSize = Math.max(10, Math.round(minFont + Math.pow(ratio, 1.35) * (maxFont - minFont)));
+          const el = document.createElement("a");
+          el.className = "word-item" + (floatingOn ? " floating" : "");
+          el.href = item.url;
+          el.target = "_blank";
+          el.rel = "noopener";
+          el.textContent = item.keyword;
+          el.title = `${item.rank}위 · ${item.source} (클릭 시 네이버 검색)`;
+          el.style.fontSize = fontSize + "px";
 
-        el.style.visibility = "hidden";
-        stage.appendChild(el);
-
-        const rect = el.getBoundingClientRect();
-        const rotate = allowRotate && idx > 3 && idx % 6 === 0;
-        const padX = isMobile ? 8 : 16;
-        const padY = isMobile ? 6 : 12;
-        const bw = (rotate ? rect.height : rect.width) + padX;
-        const bh = (rotate ? rect.width : rect.height) + padY;
-
-        let placedBox = null;
-        let angle = (idx * 2.39996) % (Math.PI * 2);
-        const aspect = W / Math.max(1, H);
-        const maxSteps = 750;
-
-        for (let step = 0; step < maxSteps; step++) {
-          const r = (isMobile ? 2.4 : 3.4) * Math.sqrt(step);
-          const x = cx + r * Math.cos(angle) * Math.min(1.85, aspect * 0.92) - bw / 2;
-          const y = cy + r * Math.sin(angle) * 0.85 - bh / 2;
-          angle += 0.34;
-
-          if (x < 12 || y < 12 || x + bw > W - 12 || y + bh > H - 12) continue;
-          const box = { left: x, top: y, right: x + bw, bottom: y + bh };
-          if (!placed.some(p => intersects(box, p))) {
-            placedBox = box;
-            break;
+          const color = palette[(idx * 3 + item.rank) % palette.length];
+          el.style.color = color;
+          if (!THEMES[currentTheme].light && idx < 8) {
+            el.style.textShadow = `0 0 18px ${color}44`;
           }
-        }
+          if (idx < 4) {
+            el.style.fontFamily = "'Black Han Sans', 'Pretendard', sans-serif";
+            el.style.fontWeight = "400";
+          } else if (idx % 4 === 0) {
+            el.style.fontFamily = "'Jua', 'Pretendard', sans-serif";
+          }
 
-        if (placedBox) {
-          placed.push(placedBox);
-          if (rotate) {
-            el.style.left = (placedBox.left + bw / 2 - rect.width / 2) + "px";
-            el.style.top = (placedBox.top + bh / 2 - rect.height / 2) + "px";
-            el.style.transform = "rotate(-90deg)";
+          const fx = ((idx % 2 === 0 ? 1 : -1) * (6 + (idx % 8))).toFixed(1) + "px";
+          const fy = (((idx % 3 === 0) ? -1 : 1) * (6 + ((idx * 2) % 9))).toFixed(1) + "px";
+          const dur = (5.0 + (idx % 6) * 0.85).toFixed(1) + "s";
+          const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
+          el.style.setProperty("--fx", fx);
+          el.style.setProperty("--fy", fy);
+          el.style.setProperty("--dur", dur);
+          el.style.setProperty("--delay", delay);
+
+          el.style.visibility = "hidden";
+          stage.appendChild(el);
+
+          const rect = el.getBoundingClientRect();
+          const rotate = allowRotate && idx > 3 && idx % 6 === 0;
+          const padX = isMobile ? 5 : 12;
+          const padY = isMobile ? 4 : 9;
+          const bw = (rotate ? rect.height : rect.width) + padX;
+          const bh = (rotate ? rect.width : rect.height) + padY;
+
+          let placedBox = null;
+          let angle = (idx * 2.39996) % (Math.PI * 2);
+          const aspect = W / Math.max(1, H);
+          const maxSteps = 1500;
+
+          for (let step = 0; step < maxSteps; step++) {
+            const r = (isMobile ? 1.8 : 2.6) * Math.sqrt(step);
+            const x = cx + r * Math.cos(angle) * Math.min(1.9, aspect * 0.94) - bw / 2;
+            const y = cy + r * Math.sin(angle) * 0.88 - bh / 2;
+            angle += 0.28;
+
+            if (x < 8 || y < 8 || x + bw > W - 8 || y + bh > H - 8) continue;
+            const box = { left: x, top: y, right: x + bw, bottom: y + bh };
+            if (!placed.some(p => intersects(box, p))) {
+              placedBox = box;
+              break;
+            }
+          }
+
+          if (placedBox) {
+            placed.push(placedBox);
+            if (rotate) {
+              el.style.left = (placedBox.left + bw / 2 - rect.width / 2) + "px";
+              el.style.top = (placedBox.top + bh / 2 - rect.height / 2) + "px";
+              el.style.transform = "rotate(-90deg)";
+            } else {
+              el.style.left = (placedBox.left + padX / 2) + "px";
+              el.style.top = (placedBox.top + padY / 2) + "px";
+            }
+            el.style.visibility = "visible";
           } else {
-            el.style.left = (placedBox.left + padX / 2) + "px";
-            el.style.top = (placedBox.top + padY / 2) + "px";
+            unplaced.push({ el, rect, bw, bh, rotate });
           }
-          el.style.visibility = "visible";
-        } else {
-          el.remove();
+        });
+
+        // Guarantee all 30 are placed even on small screens
+        if (unplaced.length === 0 || sIdx === scales.length - 1) {
+          unplaced.forEach((u, uIdx) => {
+            const x = Math.max(8, Math.min(W - u.bw - 8, (uIdx * 73) % Math.max(20, W - u.bw - 16)));
+            const y = Math.max(8, Math.min(H - u.bh - 8, 14 + ((uIdx * 41) % Math.max(20, H - u.bh - 28))));
+            u.el.style.left = x + "px";
+            u.el.style.top = y + "px";
+            u.el.style.visibility = "visible";
+          });
+          bestAttempt = true;
+          break;
         }
-      });
+      }
     }
 
     function renderRanks() {
