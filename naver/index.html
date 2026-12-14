@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 네이버 허브 — 맞춤 대시보드</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&display=swap" />
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-2: #f1f4f7;
+      --text: #111827;
+      --muted: #5a6577;
+      --line: rgba(15, 23, 42, 0.08);
+      --green: #03c75a;
+      --green-dark: #02a94b;
+      --green-soft: rgba(3, 199, 90, 0.12);
+      --up: #e12343;
+      --down: #1668e3;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1215;
+        --surface: #181c20;
+        --surface-2: #22272d;
+        --text: #f3f5f7;
+        --muted: #9aa4b2;
+        --line: rgba(255, 255, 255, 0.08);
+        --green: #06d663;
+        --green-dark: #03c75a;
+        --green-soft: rgba(6, 214, 99, 0.14);
+        --up: #ff5c72;
+        --down: #5ca2ff;
+        --shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 18px 16px 40px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .n-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--green);
+      color: #fff;
+      font-weight: 900;
+      font-size: 20px;
+      display: grid;
+      place-items: center;
+    }
+    .brand-title { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+    .updated { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--surface);
+      border: 2px solid var(--green);
+      border-radius: 14px;
+      padding: 4px 6px 4px 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 16px;
+      padding: 9px 6px 9px 0;
+      outline: none;
+      font-family: inherit;
+    }
+    .search-btn {
+      background: var(--green);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 16px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .market-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .stock-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .m-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .m-name { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+    .m-price { font-family: "JetBrains Mono", monospace; font-size: 17px; font-weight: 800; margin-bottom: 2px; }
+    .m-chg { font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 700; }
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+    .flat { color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .sec-title { font-size: 16.5px; font-weight: 800; }
+    .srv-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+    }
+    @media (min-width: 640px) { .srv-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+    .srv-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 4px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      text-decoration: none;
+      color: var(--text);
+    }
+    .srv-ico { font-size: 22px; }
+    .srv-lbl { font-size: 13px; font-weight: 700; }
+    .tabs {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 10px;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex-shrink: 0;
+      border: 1px solid var(--line);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .tab.active {
+      background: var(--green-soft);
+      color: var(--green-dark);
+      border-color: transparent;
+    }
+    @media (prefers-color-scheme: dark) { .tab.active { color: var(--green); } }
+    .news-item {
+      display: block;
+      padding: 12px 2px;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      color: var(--text);
+    }
+    .news-item:last-child { border-bottom: none; }
+    .news-title { font-size: 15.5px; font-weight: 600; line-height: 1.45; margin-bottom: 4px; }
+    .news-src { font-size: 12.5px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="brand">
+      <div class="n-badge">N</div>
+      <div class="brand-title">내 네이버 허브</div>
+    </div>
+    <span class="updated" id="updatedAt"></span>
+  </div>
+
+  <form class="search-box" id="searchForm">
+    <input class="search-input" id="searchInput" type="search" placeholder="네이버에서 바로 검색하기" autocomplete="off">
+    <button class="search-btn" type="submit">검색</button>
+  </form>
+
+  <div class="market-grid" id="marketGrid"></div>
+  <div class="stock-grid" id="stockGrid"></div>
+
+  <div class="card">
+    <div class="sec-head"><div class="sec-title">내 맞춤 바로가기</div></div>
+    <div class="srv-grid">
+      <a class="srv-item" href="https://blog.naver.com" target="_blank" rel="noopener"><span class="srv-ico">📝</span><span class="srv-lbl">내 블로그</span></a>
+      <a class="srv-item" href="https://mail.naver.com" target="_blank" rel="noopener"><span class="srv-ico">✉️</span><span class="srv-lbl">메일</span></a>
+      <a class="srv-item" href="https://land.naver.com/search/result/%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%88%98%EC%A7%80%EA%B5%AC%20%EC%84%B1%EB%B3%B5%EB%8F%99" target="_blank" rel="noopener"><span class="srv-ico">🏡</span><span class="srv-lbl">수지 부동산</span></a>
+      <a class="srv-item" href="https://land.naver.com/search/result/%EA%B4%91%EA%B5%90" target="_blank" rel="noopener"><span class="srv-ico">🏢</span><span class="srv-lbl">광교·판교</span></a>
+      <a class="srv-item" href="https://finance.naver.com" target="_blank" rel="noopener"><span class="srv-ico">📈</span><span class="srv-lbl">증권</span></a>
+      <a class="srv-item" href="https://pay.naver.com" target="_blank" rel="noopener"><span class="srv-ico">💳</span><span class="srv-lbl">페이</span></a>
+      <a class="srv-item" href="https://map.naver.com" target="_blank" rel="noopener"><span class="srv-ico">🗺️</span><span class="srv-lbl">지도</span></a>
+      <a class="srv-item" href="https://shopping.naver.com" target="_blank" rel="noopener"><span class="srv-ico">🛒</span><span class="srv-lbl">쇼핑</span></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="sec-head"><div class="sec-title">관심 키워드 뉴스</div></div>
+    <div class="tabs" id="newsTabs"></div>
+    <div id="newsList"></div>
+  </div>
+</div>
+
+<script>
+  let payload = { markets: [], stocks: [], topics: [], news: {} };
+  let activeId = "tesla";
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+  }
+
+  function render() {
+    document.getElementById("marketGrid").innerHTML = (payload.markets || []).map(m => `
+      <div class="m-card">
+        <div class="m-name">${esc(m.name)}</div>
+        <div class="m-price">${esc(m.price)}</div>
+        <div class="m-chg ${esc(m.dir)}">${esc(m.pct)}</div>
+      </div>
+    `).join("");
+
+    document.getElementById("stockGrid").innerHTML = (payload.stocks || []).map(s => `
+      <a class="m-card" href="${esc(s.url)}" target="_blank" rel="noopener">
+        <div class="m-name">⭐ ${esc(s.name)}</div>
+        <div class="m-price">${esc(s.price)}</div>
+        <div class="m-chg ${esc(s.dir)}">${esc(s.pct)}</div>
+      </a>
+    `).join("");
+
+    const tabsEl = document.getElementById("newsTabs");
+    tabsEl.innerHTML = "";
+    (payload.topics || []).forEach(t => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "tab" + (t.id === activeId ? " active" : "");
+      b.textContent = t.label;
+      b.onclick = () => { activeId = t.id; render(); };
+      tabsEl.appendChild(b);
+    });
+
+    const list = (payload.news && payload.news[activeId]) || [];
+    document.getElementById("newsList").innerHTML = list.map(n => `
+      <a class="news-item" href="${esc(n.link)}" target="_blank" rel="noopener">
+        <div class="news-title">${esc(n.title)}</div>
+        <div class="news-src">${esc(n.source || "뉴스")}</div>
+      </a>
+    `).join("");
+  }
+
+  document.getElementById("searchForm").onsubmit = e => {
+    e.preventDefault();
+    const q = document.getElementById("searchInput").value.trim();
+    if (q) window.open(`https://search.naver.com/search.naver?query=${encodeURIComponent(q)}`, "_blank", "noopener");
+  };
+
+  fetch("data.json?t=" + Date.now())
+    .then(r => r.json())
+    .then(d => {
+      payload = d;
+      document.getElementById("updatedAt").textContent = d.updated_at ? `기준: ${d.updated_at}` : "";
+      if (d.topics && d.topics.length) activeId = d.topics[0].id;
+      render();
+    });
+</script>
+</body>
+</html>

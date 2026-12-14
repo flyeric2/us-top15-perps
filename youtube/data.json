@@ -1,0 +1,1142 @@
+{
+  "updated_at": "2026-12-15 04:18 KST",
+  "topics": [
+    {
+      "id": "tesla",
+      "label": "🚗 테슬라·FSD",
+      "query": "테슬라 FSD 로보택시"
+    },
+    {
+      "id": "us-stock",
+      "label": "📈 미국증시·배당",
+      "query": "미국주식 배당 ETF 시황"
+    },
+    {
+      "id": "realestate",
+      "label": "🏢 부동산·수지·판교",
+      "query": "용인 수지 판교 광교 부동산"
+    },
+    {
+      "id": "ai",
+      "label": "🤖 AI·테크",
+      "query": "AI 에이전트 오픈소스 최신"
+    },
+    {
+      "id": "english",
+      "label": "🎧 영어듣기",
+      "query": "초등 영어 듣기 회화"
+    }
+  ],
+  "feeds": {
+    "tesla": {
+      "date": [
+        {
+          "id": "UOXAK8vwoEM",
+          "title": "테슬라, 운전대 없는 완전 자율주행 로보택시 공개...\"2026년 양산\" / YTN",
+          "channel": " YTN",
+          "published": "2년 전",
+          "duration": "2:24",
+          "views": "32만",
+          "url": "https://www.youtube.com/watch?v=UOXAK8vwoEM"
+        },
+        {
+          "id": "oDNt0agi9EQ",
+          "title": "개인택시 기사님이 테슬라 FSD를 타본 뒤 하신 이야기ㅣ'로보택시 면허 문제', 어떻게 생각하세요?",
+          "channel": "테찬 Tslachan 및 택시티비",
+          "published": "3개월 전",
+          "duration": "37:52",
+          "views": "2만",
+          "url": "https://www.youtube.com/watch?v=oDNt0agi9EQ"
+        },
+        {
+          "id": "cE47s3MlCr4",
+          "title": "미국 도로 점령 중인 AI 테슬라 로보택시 타봤습니다.. 충격적이네요",
+          "channel": "영알남YAN",
+          "published": "11일 전",
+          "duration": "34:12",
+          "views": "37만",
+          "url": "https://www.youtube.com/watch?v=cE47s3MlCr4"
+        },
+        {
+          "id": "ViZrW9hsQx8",
+          "title": "진짜 충격적이네요.. 테슬라 사이버캡 1시간 내내 타본 후기! 이제 인간 택시로 못 돌아감;;",
+          "channel": "주연 ZUYONI",
+          "published": "2주 전",
+          "duration": "16:28",
+          "views": "257만",
+          "url": "https://www.youtube.com/watch?v=ViZrW9hsQx8"
+        },
+        {
+          "id": "rD8DEVRPeXs",
+          "title": "테슬라 로보택시 직접 탔습니다! 사이버캡 곧 등장! 웨이모보다 훨씬 나은 이유?",
+          "channel": "김한용의 MOCAR",
+          "published": "3개월 전",
+          "duration": "18:27",
+          "views": "35만",
+          "url": "https://www.youtube.com/watch?v=rD8DEVRPeXs"
+        },
+        {
+          "id": "M8FxR1Zf5RU",
+          "title": "테슬라 \"'무감독 자율주행' 적용\"…택시처럼 손님 받을 수도 / 연합뉴스 (Yonhapnews)",
+          "channel": "연합뉴스 Yonhapnews",
+          "published": "1개월 전",
+          "duration": "1:49",
+          "views": "32만",
+          "url": "https://www.youtube.com/watch?v=M8FxR1Zf5RU"
+        },
+        {
+          "id": "3JnFD5T3KUs",
+          "title": "#34 FSD VLOG | 내 차로 로보택시 가능해? Grok: “네, 떼돈 벌어요” | 도시주행 FSD 영상",
+          "channel": "화리 on FSD",
+          "published": "10개월 전",
+          "duration": "13:35",
+          "views": "6.6천",
+          "url": "https://www.youtube.com/watch?v=3JnFD5T3KUs"
+        },
+        {
+          "id": "R4RTmD8efOA",
+          "title": "택시보다 훨씬 좋은 테슬라 사이버캡 직접 탑승해보았습니다 / 오목교 전자상가",
+          "channel": "오목교 전자상가",
+          "published": "3주 전",
+          "duration": "19:44",
+          "views": "88만",
+          "url": "https://www.youtube.com/watch?v=R4RTmD8efOA"
+        },
+        {
+          "id": "7YomtNdbHfM",
+          "title": "핸들 페달 없는 테슬라 로보택시 사람들 반응...한국 택시 된다면? 역사상 가장 많이 팔릴 차!",
+          "channel": "김한용의 MOCAR",
+          "published": "5개월 전",
+          "duration": "13:03",
+          "views": "26만",
+          "url": "https://www.youtube.com/watch?v=7YomtNdbHfM"
+        },
+        {
+          "id": "yXG0rnVYBUE",
+          "title": "테슬라 로보택시 폭발! FSD 전세계 확장",
+          "channel": "나두독립",
+          "published": "1일 전",
+          "duration": "14:36",
+          "views": "105",
+          "url": "https://www.youtube.com/watch?v=yXG0rnVYBUE"
+        },
+        {
+          "id": "P9SJNGfjKWI",
+          "title": "테슬라 FSD 기약 없는데 레벨4 로보택시 200대 한국 도입 ?",
+          "channel": "차쌈 ChaSSam",
+          "published": "3개월 전",
+          "duration": "5:27",
+          "views": "2.2만",
+          "url": "https://www.youtube.com/watch?v=P9SJNGfjKWI"
+        },
+        {
+          "id": "FNiAsmBsZc8",
+          "title": "테슬라 vs 웨이모 로보택시 비교 시승기! 같은 도로, 같은 목적지… 이런 차이가!",
+          "channel": "차플레이 Chaplay",
+          "published": "3개월 전",
+          "duration": "28:58",
+          "views": "8.8만",
+          "url": "https://www.youtube.com/watch?v=FNiAsmBsZc8"
+        }
+      ],
+      "relevance": [
+        {
+          "id": "oDNt0agi9EQ",
+          "title": "개인택시 기사님이 테슬라 FSD를 타본 뒤 하신 이야기ㅣ'로보택시 면허 문제', 어떻게 생각하세요?",
+          "channel": "테찬 Tslachan 및 택시티비",
+          "published": "3개월 전",
+          "duration": "37:52",
+          "views": "2만",
+          "url": "https://www.youtube.com/watch?v=oDNt0agi9EQ"
+        },
+        {
+          "id": "UOXAK8vwoEM",
+          "title": "테슬라, 운전대 없는 완전 자율주행 로보택시 공개...\"2026년 양산\" / YTN",
+          "channel": " YTN",
+          "published": "2년 전",
+          "duration": "2:24",
+          "views": "32만",
+          "url": "https://www.youtube.com/watch?v=UOXAK8vwoEM"
+        },
+        {
+          "id": "ViZrW9hsQx8",
+          "title": "진짜 충격적이네요.. 테슬라 사이버캡 1시간 내내 타본 후기! 이제 인간 택시로 못 돌아감;;",
+          "channel": "주연 ZUYONI",
+          "published": "2주 전",
+          "duration": "16:28",
+          "views": "257만",
+          "url": "https://www.youtube.com/watch?v=ViZrW9hsQx8"
+        },
+        {
+          "id": "cE47s3MlCr4",
+          "title": "미국 도로 점령 중인 AI 테슬라 로보택시 타봤습니다.. 충격적이네요",
+          "channel": "영알남YAN",
+          "published": "11일 전",
+          "duration": "34:12",
+          "views": "37만",
+          "url": "https://www.youtube.com/watch?v=cE47s3MlCr4"
+        },
+        {
+          "id": "2Yd0fF-2Tyc",
+          "title": "테슬라, 퇴짜 2주 만에 '재신청'..로보택시 달리는데 현대차는 \"2년 뒤에나\" / SBS 실시간 라이브",
+          "channel": "SBS 뉴스",
+          "published": "스트리밍 시간: 6일 전",
+          "duration": "16:00",
+          "views": "6.4만",
+          "url": "https://www.youtube.com/watch?v=2Yd0fF-2Tyc"
+        },
+        {
+          "id": "yXG0rnVYBUE",
+          "title": "테슬라 로보택시 폭발! FSD 전세계 확장",
+          "channel": "나두독립",
+          "published": "1일 전",
+          "duration": "14:36",
+          "views": "105",
+          "url": "https://www.youtube.com/watch?v=yXG0rnVYBUE"
+        },
+        {
+          "id": "iEzpg4hYqV8",
+          "title": "테슬라 사이버 카카오택시 국내 출시!? 최초로 살펴봤습니다",
+          "channel": "윤키라이드",
+          "published": "1개월 전",
+          "duration": "8:48",
+          "views": "15만",
+          "url": "https://www.youtube.com/watch?v=iEzpg4hYqV8"
+        },
+        {
+          "id": "-o3H_VtBo3I",
+          "title": "와 진짜 이건 충격인데요? 서울 최초 자율주행 택시 타본 후기 ㄷㄷ",
+          "channel": "에스오디 SOD",
+          "published": "2개월 전",
+          "duration": "10:10",
+          "views": "51만",
+          "url": "https://www.youtube.com/watch?v=-o3H_VtBo3I"
+        },
+        {
+          "id": "7YomtNdbHfM",
+          "title": "핸들 페달 없는 테슬라 로보택시 사람들 반응...한국 택시 된다면? 역사상 가장 많이 팔릴 차!",
+          "channel": "김한용의 MOCAR",
+          "published": "5개월 전",
+          "duration": "13:03",
+          "views": "26만",
+          "url": "https://www.youtube.com/watch?v=7YomtNdbHfM"
+        },
+        {
+          "id": "M8FxR1Zf5RU",
+          "title": "테슬라 \"'무감독 자율주행' 적용\"…택시처럼 손님 받을 수도 / 연합뉴스 (Yonhapnews)",
+          "channel": "연합뉴스 Yonhapnews",
+          "published": "1개월 전",
+          "duration": "1:49",
+          "views": "32만",
+          "url": "https://www.youtube.com/watch?v=M8FxR1Zf5RU"
+        },
+        {
+          "id": "FNiAsmBsZc8",
+          "title": "테슬라 vs 웨이모 로보택시 비교 시승기! 같은 도로, 같은 목적지… 이런 차이가!",
+          "channel": "차플레이 Chaplay",
+          "published": "3개월 전",
+          "duration": "28:58",
+          "views": "8.8만",
+          "url": "https://www.youtube.com/watch?v=FNiAsmBsZc8"
+        },
+        {
+          "id": "N55P3KpEioo",
+          "title": "테슬라 로보택시 '100만 대' 구체적 시나리오 나왔다",
+          "channel": "제이디드월드",
+          "published": "1일 전",
+          "duration": "11:16",
+          "views": "1.9만",
+          "url": "https://www.youtube.com/watch?v=N55P3KpEioo"
+        }
+      ]
+    },
+    "us-stock": {
+      "date": [
+        {
+          "id": "g3zwVVuemeI",
+          "title": "25년 최신 미국배당 ETF TOP5! #미국etf #top5",
+          "channel": "머니테이크",
+          "published": "1년 전",
+          "duration": "2:54",
+          "views": "3.4만",
+          "url": "https://www.youtube.com/watch?v=g3zwVVuemeI"
+        },
+        {
+          "id": "HHGVqfMq5c4",
+          "title": "월배당 ETF 뭐사지?｜JEPQ·QQQI·GPIQ 2억 투자, 결과가 완전 달라졌다",
+          "channel": "슬기로운 파이어족",
+          "published": "5개월 전",
+          "duration": "5:07",
+          "views": "3.5만",
+          "url": "https://www.youtube.com/watch?v=HHGVqfMq5c4"
+        },
+        {
+          "id": "LjtOoxzjsJo",
+          "title": "성장 안정 다 잡은 꿀조합 미국 배당 ETF 3가지 / [ETF 저TF EP.17]",
+          "channel": "와이스트릿 - 지식과 자산의 복리효과",
+          "published": "7개월 전",
+          "duration": "35:00",
+          "views": "2.8만",
+          "url": "https://www.youtube.com/watch?v=LjtOoxzjsJo"
+        },
+        {
+          "id": "U0p1LMMssiw",
+          "title": "급락을 기회로 만들고 싶다면?! 평생 모아야 할 미국 배당주 ETF 3종목",
+          "channel": "ETF읽어주는남자 : 이읽남",
+          "published": "4개월 전",
+          "duration": "11:17",
+          "views": "5.1만",
+          "url": "https://www.youtube.com/watch?v=U0p1LMMssiw"
+        },
+        {
+          "id": "FEVYAmZlqQo",
+          "title": "요즘 미국에서 가장 인기인 배당ETF 비교 (JEPI vs SCHD) | 글로벌 ETF",
+          "channel": "한경 코리아마켓",
+          "published": "3년 전",
+          "duration": "10:12",
+          "views": "38만",
+          "url": "https://www.youtube.com/watch?v=FEVYAmZlqQo"
+        },
+        {
+          "id": "U2AaClD83so",
+          "title": "\"제발 아무거나 사지마세요\" 매달 300씩 나오는 미국 월배당 ETF 추천",
+          "channel": "데일리대일 ",
+          "published": "9개월 전",
+          "duration": "13:01",
+          "views": "3.5만",
+          "url": "https://www.youtube.com/watch?v=U2AaClD83so"
+        },
+        {
+          "id": "PaN27YpsfIU",
+          "title": "2026년 꼭 담아야 할 최고의 배당ETF 조합 ㅣ지식인 클래스 EP.29 (박곰희 작가)",
+          "channel": "지식인사이드",
+          "published": "2개월 전",
+          "duration": "31:32",
+          "views": "543만",
+          "url": "https://www.youtube.com/watch?v=PaN27YpsfIU"
+        },
+        {
+          "id": "lw8ZNM7-SMc",
+          "title": "“원금 안녹고 월 200씩 나온다고?” 싼데 배당도 많이 나온 미국 월배당 ETF 비교",
+          "channel": "데일리대일 ",
+          "published": "2개월 전",
+          "duration": "18:54",
+          "views": "2.1만",
+          "url": "https://www.youtube.com/watch?v=lw8ZNM7-SMc"
+        },
+        {
+          "id": "ficIL5nrO84",
+          "title": "🗓️ 미국배당주, 채권, 리츠에 월배당 입히기ㅣETF",
+          "channel": "박곰희TV",
+          "published": "2년 전",
+          "duration": "36:44",
+          "views": "10만",
+          "url": "https://www.youtube.com/watch?v=ficIL5nrO84"
+        },
+        {
+          "id": "VxkV8gnFR7o",
+          "title": "국내상장 미국월배당ETF 분배금 수익률비교｜ 배당ETF 커버드콜로 은퇴준비하기",
+          "channel": "배당의만장",
+          "published": "2개월 전",
+          "duration": "12:30",
+          "views": "6.8만",
+          "url": "https://www.youtube.com/watch?v=VxkV8gnFR7o"
+        },
+        {
+          "id": "wWIuaTFEtSk",
+          "title": "ISA 계좌에 한국, 미국 1등 월배당 ETF 딱 1억 투자하면 받는 실제 배당금",
+          "channel": "우아한짠테크 TV",
+          "published": "5개월 전",
+          "duration": "10:01",
+          "views": "3.3만",
+          "url": "https://www.youtube.com/watch?v=wWIuaTFEtSk"
+        },
+        {
+          "id": "_QatkdhrXBg",
+          "title": "골드만삭스가 낚아챈 비트코인 월배당 ETF … 이더리움 출금 4배 빨라진다? | Daily WRAP UP 시즌2 디지털 자산 시황 (12/14) | 업비트",
+          "channel": "업비트 - Upbit Official",
+          "published": "6시간 전",
+          "duration": "40:05",
+          "views": "5.1천",
+          "url": "https://www.youtube.com/watch?v=_QatkdhrXBg"
+        }
+      ],
+      "relevance": [
+        {
+          "id": "g3zwVVuemeI",
+          "title": "25년 최신 미국배당 ETF TOP5! #미국etf #top5",
+          "channel": "머니테이크",
+          "published": "1년 전",
+          "duration": "2:54",
+          "views": "3.4만",
+          "url": "https://www.youtube.com/watch?v=g3zwVVuemeI"
+        },
+        {
+          "id": "HHGVqfMq5c4",
+          "title": "월배당 ETF 뭐사지?｜JEPQ·QQQI·GPIQ 2억 투자, 결과가 완전 달라졌다",
+          "channel": "슬기로운 파이어족",
+          "published": "5개월 전",
+          "duration": "5:07",
+          "views": "3.5만",
+          "url": "https://www.youtube.com/watch?v=HHGVqfMq5c4"
+        },
+        {
+          "id": "LjtOoxzjsJo",
+          "title": "성장 안정 다 잡은 꿀조합 미국 배당 ETF 3가지 / [ETF 저TF EP.17]",
+          "channel": "와이스트릿 - 지식과 자산의 복리효과",
+          "published": "7개월 전",
+          "duration": "35:00",
+          "views": "2.8만",
+          "url": "https://www.youtube.com/watch?v=LjtOoxzjsJo"
+        },
+        {
+          "id": "U2AaClD83so",
+          "title": "\"제발 아무거나 사지마세요\" 매달 300씩 나오는 미국 월배당 ETF 추천",
+          "channel": "데일리대일 ",
+          "published": "9개월 전",
+          "duration": "13:01",
+          "views": "3.5만",
+          "url": "https://www.youtube.com/watch?v=U2AaClD83so"
+        },
+        {
+          "id": "PaN27YpsfIU",
+          "title": "2026년 꼭 담아야 할 최고의 배당ETF 조합 ㅣ지식인 클래스 EP.29 (박곰희 작가)",
+          "channel": "지식인사이드",
+          "published": "2개월 전",
+          "duration": "31:32",
+          "views": "543만",
+          "url": "https://www.youtube.com/watch?v=PaN27YpsfIU"
+        },
+        {
+          "id": "FvhjwzGoqLM",
+          "title": "월배당 ETF, 이 순서대로 담으세요｜중개형 ISA가 비과세 월배당 통장이 된다?!",
+          "channel": "ETF읽어주는남자 : 이읽남",
+          "published": "2주 전",
+          "duration": "11:11",
+          "views": "7.5만",
+          "url": "https://www.youtube.com/watch?v=FvhjwzGoqLM"
+        },
+        {
+          "id": "U0p1LMMssiw",
+          "title": "급락을 기회로 만들고 싶다면?! 평생 모아야 할 미국 배당주 ETF 3종목",
+          "channel": "ETF읽어주는남자 : 이읽남",
+          "published": "4개월 전",
+          "duration": "11:17",
+          "views": "5.1만",
+          "url": "https://www.youtube.com/watch?v=U0p1LMMssiw"
+        },
+        {
+          "id": "FEVYAmZlqQo",
+          "title": "요즘 미국에서 가장 인기인 배당ETF 비교 (JEPI vs SCHD) | 글로벌 ETF",
+          "channel": "한경 코리아마켓",
+          "published": "3년 전",
+          "duration": "10:12",
+          "views": "38만",
+          "url": "https://www.youtube.com/watch?v=FEVYAmZlqQo"
+        },
+        {
+          "id": "J4VJd9Y4ito",
+          "title": "퇴직하고 돈 걱정 끝. 적금 말고 든든한 배당 ETF 모으는 이유 (신성호 연구위원 2부)",
+          "channel": "머니인사이드",
+          "published": "1년 전",
+          "duration": "13:50",
+          "views": "23만",
+          "url": "https://www.youtube.com/watch?v=J4VJd9Y4ito"
+        },
+        {
+          "id": "JXWA-9W4_hs",
+          "title": "커버드콜 미국월배당ETF 수익률 차이가 이렇게 많이납니다! 1억으로 월배당 얼마나 받을까?",
+          "channel": "배당의만장",
+          "published": "1일 전",
+          "duration": "15:24",
+          "views": "2만",
+          "url": "https://www.youtube.com/watch?v=JXWA-9W4_hs"
+        },
+        {
+          "id": "Gk3-ZC9W3vw",
+          "title": "👀 ISA에서 미국배당주 사면 손해인가요? | 그럼에도 ISA를 해야 하는 이유 | 외국납부세액공제",
+          "channel": "박곰희TV",
+          "published": "8개월 전",
+          "duration": "23:23",
+          "views": "24만",
+          "url": "https://www.youtube.com/watch?v=Gk3-ZC9W3vw"
+        },
+        {
+          "id": "TRWrnmmKu1E",
+          "title": "아직도 배당 투자를 고민하시나요? 월 500만 원 만드는 ETF 전략",
+          "channel": "경제해적단",
+          "published": "1개월 전",
+          "duration": "15:10",
+          "views": "14만",
+          "url": "https://www.youtube.com/watch?v=TRWrnmmKu1E"
+        }
+      ]
+    },
+    "realestate": {
+      "date": [
+        {
+          "id": "RjzXPPbw8Pk",
+          "title": "경기도가 살기 좋은 이유, 신분당선 단지 소개 | 광교, 수지, 분당, 정자, 동천, 판교 [촬영일 25.11.30]",
+          "channel": "돈보라",
+          "published": "10개월 전",
+          "duration": "20:02",
+          "views": "3.3만",
+          "url": "https://www.youtube.com/watch?v=RjzXPPbw8Pk"
+        },
+        {
+          "id": "Ai2V1Ipg-Rs",
+          "title": "광교는 최대한 빨리 탈출해야 하는 이유(광교부동산전망)ㅣ타이거 수지 6부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "9개월 전",
+          "duration": "13:38",
+          "views": "3만",
+          "url": "https://www.youtube.com/watch?v=Ai2V1Ipg-Rs"
+        },
+        {
+          "id": "FEn3RR4ozs0",
+          "title": "🏢 우리 동네 민심 보고서 3편 - 용인 수지구 [🏘️ 김구라 경제연구소 EP.115 - 부동산편]",
+          "channel": "그리구라 GreeGura",
+          "published": "3개월 전",
+          "duration": "20:54",
+          "views": "43만",
+          "url": "https://www.youtube.com/watch?v=FEn3RR4ozs0"
+        },
+        {
+          "id": "8JkWpxMUVN0",
+          "title": "광교의 미래가 파멸인 이유(광교부동산전망)ㅣ타이거 1부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "8개월 전",
+          "duration": "14:59",
+          "views": "1.8만",
+          "url": "https://www.youtube.com/watch?v=8JkWpxMUVN0"
+        },
+        {
+          "id": "fAORu1wbxZc",
+          "title": "헐값으로 폭락한 용인시 수지구 아파트들은? 용인 부동산 매매 전망 상현동 죽전동 성복동 풍덕천동",
+          "channel": "만사왕",
+          "published": "4주 전",
+          "duration": "1:35",
+          "views": "8.8천",
+          "url": "https://www.youtube.com/watch?v=fAORu1wbxZc"
+        },
+        {
+          "id": "qpXS4znH_Y8",
+          "title": "실버타운 탐방기(10) 용인 수지 광교산 아이파크 - 수지구청역에 가까운 아파트 같은 분양형 실버타운! 생활비, 입주비용 등 노후고민 중년층, 부모님 노후 준비하는 효자 필수시청!",
+          "channel": "공빠TV - 공부하여 빠르게 나누는 채널",
+          "published": "5년 전",
+          "duration": "7:33",
+          "views": "4만",
+          "url": "https://www.youtube.com/watch?v=qpXS4znH_Y8"
+        },
+        {
+          "id": "-v7cXyN_Zzo",
+          "title": "수지·광교·분당·판교의 냉정한 현실과 집값 전망ㅣ타이거 수지 풀버전 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "9개월 전",
+          "duration": "2:45:45",
+          "views": "1.7만",
+          "url": "https://www.youtube.com/watch?v=-v7cXyN_Zzo"
+        },
+        {
+          "id": "YPP5KPVpy3k",
+          "title": "판교부심 그만 부리고 빨리 탈출해야 하는 이유(판교집값전망)ㅣ타이거 수지 9부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "9개월 전",
+          "duration": "13:09",
+          "views": "1.2만",
+          "url": "https://www.youtube.com/watch?v=YPP5KPVpy3k"
+        },
+        {
+          "id": "0mIOwZ-QCl0",
+          "title": "[목돈연구소] 용인 수지, 성남 분당 집값 상승률 송파보다 더 높았다 I 부동산연구소 260121(수)",
+          "channel": "SBS 시사교양 라디오 - 시교라",
+          "published": "10개월 전",
+          "duration": "22:00",
+          "views": "3.1만",
+          "url": "https://www.youtube.com/watch?v=0mIOwZ-QCl0"
+        },
+        {
+          "id": "MK3kVo7K6qA",
+          "title": "[현대경제신문/현대eTV] 분당, 광교, 수지 등 수도권 남부 신도시 부동산 인기 비결은?",
+          "channel": "현대eTV",
+          "published": "5년 전",
+          "duration": "1:24",
+          "views": "142",
+          "url": "https://www.youtube.com/watch?v=MK3kVo7K6qA"
+        },
+        {
+          "id": "PukK-Gj3c1I",
+          "title": "수지, 광교, 동탄 중에서 어떤 아파트를 선택해야 할까? #부동산",
+          "channel": "쇼킹부동산",
+          "published": "1년 전",
+          "duration": "10:54",
+          "views": "7.8만",
+          "url": "https://www.youtube.com/watch?v=PukK-Gj3c1I"
+        },
+        {
+          "id": "G-VL0vd060E",
+          "title": "용인 수지 아파트 임장 👌 신분당선 라인 따라 가성비 아파트 찾기",
+          "channel": "부동산 마스터_박소장의 내집마련 끝내기",
+          "published": "1년 전",
+          "duration": "11:05",
+          "views": "3.3만",
+          "url": "https://www.youtube.com/watch?v=G-VL0vd060E"
+        }
+      ],
+      "relevance": [
+        {
+          "id": "RjzXPPbw8Pk",
+          "title": "경기도가 살기 좋은 이유, 신분당선 단지 소개 | 광교, 수지, 분당, 정자, 동천, 판교 [촬영일 25.11.30]",
+          "channel": "돈보라",
+          "published": "10개월 전",
+          "duration": "20:02",
+          "views": "3.3만",
+          "url": "https://www.youtube.com/watch?v=RjzXPPbw8Pk"
+        },
+        {
+          "id": "5HO2ACha1mc",
+          "title": "심곡마을 광교힐스테이트 62평 화이트 인테리어 ｜방 4개 욕실 3개 수지아파트 ㅣ광교부동산오름📞010-9633-2116",
+          "channel": "광교부동산 오름",
+          "published": "1개월 전",
+          "duration": "7:15",
+          "views": "2.4천",
+          "url": "https://www.youtube.com/watch?v=5HO2ACha1mc"
+        },
+        {
+          "id": "FEn3RR4ozs0",
+          "title": "🏢 우리 동네 민심 보고서 3편 - 용인 수지구 [🏘️ 김구라 경제연구소 EP.115 - 부동산편]",
+          "channel": "그리구라 GreeGura",
+          "published": "3개월 전",
+          "duration": "20:54",
+          "views": "43만",
+          "url": "https://www.youtube.com/watch?v=FEn3RR4ozs0"
+        },
+        {
+          "id": "Ai2V1Ipg-Rs",
+          "title": "광교는 최대한 빨리 탈출해야 하는 이유(광교부동산전망)ㅣ타이거 수지 6부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "9개월 전",
+          "duration": "13:38",
+          "views": "3만",
+          "url": "https://www.youtube.com/watch?v=Ai2V1Ipg-Rs"
+        },
+        {
+          "id": "uNs58DBYm-E",
+          "title": "수지·광교·분당·판교에서 이건 절대 사지 마세요ㅣ타이거 다시보기 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "5개월 전",
+          "duration": "2:11:31",
+          "views": "6.2천",
+          "url": "https://www.youtube.com/watch?v=uNs58DBYm-E"
+        },
+        {
+          "id": "YPP5KPVpy3k",
+          "title": "판교부심 그만 부리고 빨리 탈출해야 하는 이유(판교집값전망)ㅣ타이거 수지 9부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "9개월 전",
+          "duration": "13:09",
+          "views": "1.2만",
+          "url": "https://www.youtube.com/watch?v=YPP5KPVpy3k"
+        },
+        {
+          "id": "fAORu1wbxZc",
+          "title": "헐값으로 폭락한 용인시 수지구 아파트들은? 용인 부동산 매매 전망 상현동 죽전동 성복동 풍덕천동",
+          "channel": "만사왕",
+          "published": "4주 전",
+          "duration": "1:35",
+          "views": "8.8천",
+          "url": "https://www.youtube.com/watch?v=fAORu1wbxZc"
+        },
+        {
+          "id": "PukK-Gj3c1I",
+          "title": "수지, 광교, 동탄 중에서 어떤 아파트를 선택해야 할까? #부동산",
+          "channel": "쇼킹부동산",
+          "published": "1년 전",
+          "duration": "10:54",
+          "views": "7.8만",
+          "url": "https://www.youtube.com/watch?v=PukK-Gj3c1I"
+        },
+        {
+          "id": "8JkWpxMUVN0",
+          "title": "광교의 미래가 파멸인 이유(광교부동산전망)ㅣ타이거 1부 [후랭이TV]",
+          "channel": "후랭이TV",
+          "published": "8개월 전",
+          "duration": "14:59",
+          "views": "1.8만",
+          "url": "https://www.youtube.com/watch?v=8JkWpxMUVN0"
+        },
+        {
+          "id": "Y9CC6f3Iqs8",
+          "title": "경기도 용인시 수지구 상현동 부동산 상세 분석 정리",
+          "channel": "투행",
+          "published": "1개월 전",
+          "duration": "14:36",
+          "views": "160",
+          "url": "https://www.youtube.com/watch?v=Y9CC6f3Iqs8"
+        },
+        {
+          "id": "0mIOwZ-QCl0",
+          "title": "[목돈연구소] 용인 수지, 성남 분당 집값 상승률 송파보다 더 높았다 I 부동산연구소 260121(수)",
+          "channel": "SBS 시사교양 라디오 - 시교라",
+          "published": "10개월 전",
+          "duration": "22:00",
+          "views": "3.1만",
+          "url": "https://www.youtube.com/watch?v=0mIOwZ-QCl0"
+        },
+        {
+          "id": "G-VL0vd060E",
+          "title": "용인 수지 아파트 임장 👌 신분당선 라인 따라 가성비 아파트 찾기",
+          "channel": "부동산 마스터_박소장의 내집마련 끝내기",
+          "published": "1년 전",
+          "duration": "11:05",
+          "views": "3.3만",
+          "url": "https://www.youtube.com/watch?v=G-VL0vd060E"
+        }
+      ]
+    },
+    "ai": {
+      "date": [
+        {
+          "id": "4IcBh3cawyU",
+          "title": "[오픈소스] AI 에이전트 개발을 끝내주는 깃허브 신상 오픈소스 | AI Agent Studio가 바꿀 개발자의 미래",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "18:51",
+          "views": "5.7천",
+          "url": "https://www.youtube.com/watch?v=4IcBh3cawyU"
+        },
+        {
+          "id": "50TAQ1j8tbM",
+          "title": "[오픈소스] 클라우드를 벗어난 초고속 로컬 AI 에이전트",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "22:04",
+          "views": "397",
+          "url": "https://www.youtube.com/watch?v=50TAQ1j8tbM"
+        },
+        {
+          "id": "39V9zRNoXUg",
+          "title": "[오픈소스] 2026년 반드시 알아야 할 최신 AI 에이전트 트렌드 TOP 20 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "16:35",
+          "views": "623",
+          "url": "https://www.youtube.com/watch?v=39V9zRNoXUg"
+        },
+        {
+          "id": "3729clHFDjU",
+          "title": "매일 사용하는 5가지 오픈소스 (feat. 에이전트)",
+          "channel": "레인 | AI 바이브코딩",
+          "published": "1개월 전",
+          "duration": "12:21",
+          "views": "5.4만",
+          "url": "https://www.youtube.com/watch?v=3729clHFDjU"
+        },
+        {
+          "id": "ITfjfCHb4tE",
+          "title": "역대급 무료 로컬 AI 에이전트 등장! 깃허브 트렌딩 TOP8 손쉽게 나만의 에이전트를 만드는 방법이 생겼습니다. #AI에이전트 #오픈소스",
+          "channel": "문외인 Layperson",
+          "published": "1개월 전",
+          "duration": "8:19",
+          "views": "1.6만",
+          "url": "https://www.youtube.com/watch?v=ITfjfCHb4tE"
+        },
+        {
+          "id": "GHT9HUL_UL0",
+          "title": "[오픈소스] 내 일을 대신 끝내는 최신 AI 에이전트 툴 5가지 (Tripmojo, Tamekoshi, Docker)",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "2주 전",
+          "duration": "18:55",
+          "views": "369",
+          "url": "https://www.youtube.com/watch?v=GHT9HUL_UL0"
+        },
+        {
+          "id": "GPuulYNLmgE",
+          "title": "2026 깃허브 오픈소스 AI 에이전트 생태계 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "25:24",
+          "views": "577",
+          "url": "https://www.youtube.com/watch?v=GPuulYNLmgE"
+        },
+        {
+          "id": "D6tB0Dv3Lck",
+          "title": "[오픈소스] 요즘 대세 AI 에이전트 톱 20 트렌드 완전 정복 | 알아서 일하는 나만의 AI 에이전트 군단",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "2개월 전",
+          "duration": "24:12",
+          "views": "508",
+          "url": "https://www.youtube.com/watch?v=D6tB0Dv3Lck"
+        },
+        {
+          "id": "M-S2ctyAeaY",
+          "title": "지금 가장 핫한 오픈소스 프로그램 OpenClaw (오픈클로)",
+          "channel": "코딩애플",
+          "published": "10개월 전",
+          "duration": "5:51",
+          "views": "41만",
+          "url": "https://www.youtube.com/watch?v=M-S2ctyAeaY"
+        },
+        {
+          "id": "pyAjM0HkeR0",
+          "title": "[오픈소스] 행동하는 AI 에이전트의 시대: 20개 최신 오픈소스 프로젝트 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "21:00",
+          "views": "587",
+          "url": "https://www.youtube.com/watch?v=pyAjM0HkeR0"
+        },
+        {
+          "id": "ch4EsgfHOJc",
+          "title": "24시간 무급으로 대신 일해주는 AI 비서 등장;; 오픈클로 드디어 써봤습니다..",
+          "channel": "ITSub잇섭",
+          "published": "9개월 전",
+          "duration": "17:41",
+          "views": "146만",
+          "url": "https://www.youtube.com/watch?v=ch4EsgfHOJc"
+        },
+        {
+          "id": "jhiY0ebfnII",
+          "title": "AI 에이전트와 자동화의 미래: 2024년 오픈소스 핵심 트렌드 완벽 가이드 | 24시간 스스로 일하는 AI 자동화 공장",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "8개월 전",
+          "duration": "19:41",
+          "views": "121",
+          "url": "https://www.youtube.com/watch?v=jhiY0ebfnII"
+        }
+      ],
+      "relevance": [
+        {
+          "id": "4IcBh3cawyU",
+          "title": "[오픈소스] AI 에이전트 개발을 끝내주는 깃허브 신상 오픈소스 | AI Agent Studio가 바꿀 개발자의 미래",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "18:51",
+          "views": "5.7천",
+          "url": "https://www.youtube.com/watch?v=4IcBh3cawyU"
+        },
+        {
+          "id": "50TAQ1j8tbM",
+          "title": "[오픈소스] 클라우드를 벗어난 초고속 로컬 AI 에이전트",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "22:04",
+          "views": "397",
+          "url": "https://www.youtube.com/watch?v=50TAQ1j8tbM"
+        },
+        {
+          "id": "39V9zRNoXUg",
+          "title": "[오픈소스] 2026년 반드시 알아야 할 최신 AI 에이전트 트렌드 TOP 20 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "16:35",
+          "views": "623",
+          "url": "https://www.youtube.com/watch?v=39V9zRNoXUg"
+        },
+        {
+          "id": "3729clHFDjU",
+          "title": "매일 사용하는 5가지 오픈소스 (feat. 에이전트)",
+          "channel": "레인 | AI 바이브코딩",
+          "published": "1개월 전",
+          "duration": "12:21",
+          "views": "5.4만",
+          "url": "https://www.youtube.com/watch?v=3729clHFDjU"
+        },
+        {
+          "id": "aoqXVH5MmKs",
+          "title": "2026년 가장 핫한 오픈소스 AI 에이전트 'OpenClaw' 완벽 가이드 🦞 (설치부터 보안까지)",
+          "channel": "김영주",
+          "published": "9개월 전",
+          "duration": "6:41",
+          "views": "262",
+          "url": "https://www.youtube.com/watch?v=aoqXVH5MmKs"
+        },
+        {
+          "id": "GHT9HUL_UL0",
+          "title": "[오픈소스] 내 일을 대신 끝내는 최신 AI 에이전트 툴 5가지 (Tripmojo, Tamekoshi, Docker)",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "2주 전",
+          "duration": "18:55",
+          "views": "369",
+          "url": "https://www.youtube.com/watch?v=GHT9HUL_UL0"
+        },
+        {
+          "id": "ITfjfCHb4tE",
+          "title": "역대급 무료 로컬 AI 에이전트 등장! 깃허브 트렌딩 TOP8 손쉽게 나만의 에이전트를 만드는 방법이 생겼습니다. #AI에이전트 #오픈소스",
+          "channel": "문외인 Layperson",
+          "published": "1개월 전",
+          "duration": "8:19",
+          "views": "1.6만",
+          "url": "https://www.youtube.com/watch?v=ITfjfCHb4tE"
+        },
+        {
+          "id": "GPuulYNLmgE",
+          "title": "2026 깃허브 오픈소스 AI 에이전트 생태계 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "25:24",
+          "views": "577",
+          "url": "https://www.youtube.com/watch?v=GPuulYNLmgE"
+        },
+        {
+          "id": "piiOCHzQ63Y",
+          "title": "압도적 오픈소스 최강자? 엔비디아가 공짜로 풀어버린 AI 도구들.. ㄷㄷ",
+          "channel": "성공지식백과",
+          "published": "2주 전",
+          "duration": "11:37",
+          "views": "2.9만",
+          "url": "https://www.youtube.com/watch?v=piiOCHzQ63Y"
+        },
+        {
+          "id": "M-S2ctyAeaY",
+          "title": "지금 가장 핫한 오픈소스 프로그램 OpenClaw (오픈클로)",
+          "channel": "코딩애플",
+          "published": "10개월 전",
+          "duration": "5:51",
+          "views": "41만",
+          "url": "https://www.youtube.com/watch?v=M-S2ctyAeaY"
+        },
+        {
+          "id": "pyAjM0HkeR0",
+          "title": "[오픈소스] 행동하는 AI 에이전트의 시대: 20개 최신 오픈소스 프로젝트 총정리",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "1개월 전",
+          "duration": "21:00",
+          "views": "587",
+          "url": "https://www.youtube.com/watch?v=pyAjM0HkeR0"
+        },
+        {
+          "id": "D6tB0Dv3Lck",
+          "title": "[오픈소스] 요즘 대세 AI 에이전트 톱 20 트렌드 완전 정복 | 알아서 일하는 나만의 AI 에이전트 군단",
+          "channel": "지투지 - 지식에서 지혜로",
+          "published": "2개월 전",
+          "duration": "24:12",
+          "views": "508",
+          "url": "https://www.youtube.com/watch?v=D6tB0Dv3Lck"
+        }
+      ]
+    },
+    "english": {
+      "date": [
+        {
+          "id": "mtBDeqjoVe0",
+          "title": "100문장으로 끝내는 초등 3학년 영어 듣기 | 교과서 핵심 표현 정리 | 왕초보 영어회화 반복 재생 | 엄마표 영어회화 | 초등영어공부 | 생활영어 초급 말하기 연습",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "4년 전",
+          "duration": "22:57",
+          "views": "14만",
+          "url": "https://www.youtube.com/watch?v=mtBDeqjoVe0"
+        },
+        {
+          "id": "el234j4DoZ0",
+          "title": "학원비 안 들이고 초등 4학년 영어 끝내기 | 초4 영어 교과서 핵심 문장 반복 재생 | 엄마표 영어회화 듣기 | 아주 쉬운 영어회화 초급 말하기 연습 쉐도잉",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "4년 전",
+          "duration": "23:34",
+          "views": "11만",
+          "url": "https://www.youtube.com/watch?v=el234j4DoZ0"
+        },
+        {
+          "id": "YhuBl3yT2cA",
+          "title": "영어자막 | 영어듣기 훈련 | 영어의 기초표현  | 뱃앤프렌즈 2탄 | 흘려듣기 | 상황으로 배우는 영어",
+          "channel": "리틀팍스 - 영어동화 세상",
+          "published": "5년 전",
+          "duration": "14:14",
+          "views": "131만",
+          "url": "https://www.youtube.com/watch?v=YhuBl3yT2cA"
+        },
+        {
+          "id": "f9CV24lULHE",
+          "title": "초등 기초 생활 영어 / 영어 회화 / 영어 / 영어 공부 / 자주 쓰는 표현 / 생활 영어 1  / come with me",
+          "channel": "Come with me",
+          "published": "3년 전",
+          "duration": "7:38",
+          "views": "17만",
+          "url": "https://www.youtube.com/watch?v=f9CV24lULHE"
+        },
+        {
+          "id": "y4IPMYSyqq4",
+          "title": "[영어듣기 초중급] Small Talk 스몰 토크ㅣ영어회화 팟캐스트ㅣ영어말하기 듣기 연습ㅣ생활영어ㅣ원어민이 가르쳐 주는 영어회화",
+          "channel": "영어말하기-Speak English",
+          "published": "2년 전",
+          "duration": "46:31",
+          "views": "109만",
+          "url": "https://www.youtube.com/watch?v=y4IPMYSyqq4"
+        },
+        {
+          "id": "KdnxeQTIDpM",
+          "title": "쉽고 재미있는 어린이 영어문장 공부ㅣ영어공부ㅣ영어회화ㅣ공부",
+          "channel": "JG 스쿨",
+          "published": "2년 전",
+          "duration": "1:19:22",
+          "views": "1.6만",
+          "url": "https://www.youtube.com/watch?v=KdnxeQTIDpM"
+        },
+        {
+          "id": "dN_XTnJKMrM",
+          "title": "영어자막 | 영어듣기 훈련 | 일상표현을 배워요 | 버드앤킵 2탄 | 흘려듣기 | 상황으로 배우는 영어",
+          "channel": "리틀팍스 - 영어동화 세상",
+          "published": "5년 전",
+          "duration": "12:49",
+          "views": "20만",
+          "url": "https://www.youtube.com/watch?v=dN_XTnJKMrM"
+        },
+        {
+          "id": "HdO10e_shYg",
+          "title": "[생활영어] 미국 7살 수준 영어회화 | 초간단 생활영어 100문장 | 틀어두기만 하세요 | 기초영어회화 | 영어반복듣기 | 오디오북 | 한글발음포함",
+          "channel": "생활영어 - 일상&여행&초간단영어",
+          "published": "3년 전",
+          "duration": "1:36:12",
+          "views": "136만",
+          "url": "https://www.youtube.com/watch?v=HdO10e_shYg"
+        },
+        {
+          "id": "LoPh5lzmMpM",
+          "title": "#44 생활영어 100문장 1시간 흘려 듣기 | 영어회화 | 기초영어 | 쉬운영어 | 영어문장반복듣기",
+          "channel": "1일1영어",
+          "published": "3년 전",
+          "duration": "52:52",
+          "views": "268만",
+          "url": "https://www.youtube.com/watch?v=LoPh5lzmMpM"
+        },
+        {
+          "id": "NtY2n-knrmc",
+          "title": "1시간에 끝내는 초등 6학년 영어 듣기 | 교과서 핵심 표현 문장 | 필수 기초 영어회화 반복재생 | 생활영어 말하기 연습",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "3년 전",
+          "duration": "58:55",
+          "views": "7만",
+          "url": "https://www.youtube.com/watch?v=NtY2n-knrmc"
+        },
+        {
+          "id": "MTT_y0cmVyM",
+          "title": "초등필수 교실영어 -1 [기초편] /Classroom English / 초등영어회화 / 초등영어듣기 / 교실영어 / 기초영어회화",
+          "channel": "Language Academia [ 랭귀지 아카데미아 ]",
+          "published": "6년 전",
+          "duration": "9:36",
+          "views": "10만",
+          "url": "https://www.youtube.com/watch?v=MTT_y0cmVyM"
+        },
+        {
+          "id": "IB-mpkvVIYs",
+          "title": "초등 기초 생활 영어 / 영어 회화 / 영어 / 영어 공부 / 필수 영어 / 자주 쓰는 표현 / 생활 영어 2 /come with me",
+          "channel": "Come with me",
+          "published": "3년 전",
+          "duration": "7:51",
+          "views": "6.2만",
+          "url": "https://www.youtube.com/watch?v=IB-mpkvVIYs"
+        }
+      ],
+      "relevance": [
+        {
+          "id": "mtBDeqjoVe0",
+          "title": "100문장으로 끝내는 초등 3학년 영어 듣기 | 교과서 핵심 표현 정리 | 왕초보 영어회화 반복 재생 | 엄마표 영어회화 | 초등영어공부 | 생활영어 초급 말하기 연습",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "4년 전",
+          "duration": "22:57",
+          "views": "14만",
+          "url": "https://www.youtube.com/watch?v=mtBDeqjoVe0"
+        },
+        {
+          "id": "el234j4DoZ0",
+          "title": "학원비 안 들이고 초등 4학년 영어 끝내기 | 초4 영어 교과서 핵심 문장 반복 재생 | 엄마표 영어회화 듣기 | 아주 쉬운 영어회화 초급 말하기 연습 쉐도잉",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "4년 전",
+          "duration": "23:34",
+          "views": "11만",
+          "url": "https://www.youtube.com/watch?v=el234j4DoZ0"
+        },
+        {
+          "id": "HdO10e_shYg",
+          "title": "[생활영어] 미국 7살 수준 영어회화 | 초간단 생활영어 100문장 | 틀어두기만 하세요 | 기초영어회화 | 영어반복듣기 | 오디오북 | 한글발음포함",
+          "channel": "생활영어 - 일상&여행&초간단영어",
+          "published": "3년 전",
+          "duration": "1:36:12",
+          "views": "136만",
+          "url": "https://www.youtube.com/watch?v=HdO10e_shYg"
+        },
+        {
+          "id": "KdnxeQTIDpM",
+          "title": "쉽고 재미있는 어린이 영어문장 공부ㅣ영어공부ㅣ영어회화ㅣ공부",
+          "channel": "JG 스쿨",
+          "published": "2년 전",
+          "duration": "1:19:22",
+          "views": "1.6만",
+          "url": "https://www.youtube.com/watch?v=KdnxeQTIDpM"
+        },
+        {
+          "id": "Niu_uYmWYqw",
+          "title": "실제 영어권 유치원에서 사용되는 필수 영어회화 #영어유치원 #유치원영어 #어린이영어 #기초영어 #영어회화 #basicenglish",
+          "channel": "영어당근케이크",
+          "published": "3년 전",
+          "duration": "39:23",
+          "views": "63만",
+          "url": "https://www.youtube.com/watch?v=Niu_uYmWYqw"
+        },
+        {
+          "id": "YhuBl3yT2cA",
+          "title": "영어자막 | 영어듣기 훈련 | 영어의 기초표현  | 뱃앤프렌즈 2탄 | 흘려듣기 | 상황으로 배우는 영어",
+          "channel": "리틀팍스 - 영어동화 세상",
+          "published": "5년 전",
+          "duration": "14:14",
+          "views": "131만",
+          "url": "https://www.youtube.com/watch?v=YhuBl3yT2cA"
+        },
+        {
+          "id": "dN_XTnJKMrM",
+          "title": "영어자막 | 영어듣기 훈련 | 일상표현을 배워요 | 버드앤킵 2탄 | 흘려듣기 | 상황으로 배우는 영어",
+          "channel": "리틀팍스 - 영어동화 세상",
+          "published": "5년 전",
+          "duration": "12:49",
+          "views": "20만",
+          "url": "https://www.youtube.com/watch?v=dN_XTnJKMrM"
+        },
+        {
+          "id": "f9CV24lULHE",
+          "title": "초등 기초 생활 영어 / 영어 회화 / 영어 / 영어 공부 / 자주 쓰는 표현 / 생활 영어 1  / come with me",
+          "channel": "Come with me",
+          "published": "3년 전",
+          "duration": "7:38",
+          "views": "17만",
+          "url": "https://www.youtube.com/watch?v=f9CV24lULHE"
+        },
+        {
+          "id": "PHyGXM8yTTk",
+          "title": "영어 왕초보라면 이 영상부터 보세요.ㅣPDF 무료 다운ㅣ미드보다 실용적인 카이유 쉐도잉 100문장",
+          "channel": "주아쌤_소리튠영어",
+          "published": "7개월 전",
+          "duration": "2:01:15",
+          "views": "23만",
+          "url": "https://www.youtube.com/watch?v=PHyGXM8yTTk"
+        },
+        {
+          "id": "NtY2n-knrmc",
+          "title": "1시간에 끝내는 초등 6학년 영어 듣기 | 교과서 핵심 표현 문장 | 필수 기초 영어회화 반복재생 | 생활영어 말하기 연습",
+          "channel": "베이직 잉글리쉬 Basic English",
+          "published": "3년 전",
+          "duration": "58:55",
+          "views": "7만",
+          "url": "https://www.youtube.com/watch?v=NtY2n-knrmc"
+        },
+        {
+          "id": "y4IPMYSyqq4",
+          "title": "[영어듣기 초중급] Small Talk 스몰 토크ㅣ영어회화 팟캐스트ㅣ영어말하기 듣기 연습ㅣ생활영어ㅣ원어민이 가르쳐 주는 영어회화",
+          "channel": "영어말하기-Speak English",
+          "published": "2년 전",
+          "duration": "46:31",
+          "views": "109만",
+          "url": "https://www.youtube.com/watch?v=y4IPMYSyqq4"
+        },
+        {
+          "id": "TFnThlz9gaQ",
+          "title": "왕초보영어회화 | 밥 먹듯이 자주쓰는 | 이것만 죽어라 외우세요 | 1시간 연속재생",
+          "channel": "기초영어 Step by Step",
+          "published": "3년 전",
+          "duration": "58:34",
+          "views": "1023만",
+          "url": "https://www.youtube.com/watch?v=TFnThlz9gaQ"
+        }
+      ]
+    }
+  }
+}
