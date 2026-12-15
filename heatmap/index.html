@@ -221,7 +221,9 @@
 
       var s = state[a.sym];
       t.el.style.backgroundColor = colorFor(s ? s.chg : null);
-      t.chg.textContent = s && !isNaN(s.chg) ? (s.chg >= 0 ? "+" : "") + s.chg.toFixed(2) + "%" : "—";
+      var missing = validSyms && validSyms.indexOf(a.sym) === -1;
+      t.chg.textContent = missing ? "미상장"
+        : (s && !isNaN(s.chg) ? (s.chg >= 0 ? "+" : "") + s.chg.toFixed(2) + "%" : "—");
       t.price.textContent = s ? "$" + fmtPrice(s.price) : "";
 
       var base = Math.min(r.w, r.h);
@@ -254,10 +256,13 @@
   }
 
   // ---------- REST (초기 로딩 + 폴백) ----------
+  // 전체 티커를 한 번에 받아 상장된 종목만 골라낸다.
+  // (없는 심볼을 symbols 파라미터에 넣으면 요청 전체가 실패하므로)
+  var validSyms = null;   // null: 아직 모름, 배열: 상장 확인된 심볼
   function fetchJSON(url, timeout) {
     return new Promise(function (resolve, reject) {
       var ctrl = ("AbortController" in window) ? new AbortController() : null;
-      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("timeout")); }, timeout || 8000);
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("timeout")); }, timeout || 10000);
       fetch(url, ctrl ? { signal: ctrl.signal } : {})
         .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
         .then(resolve, function (e) { clearTimeout(timer); reject(e); });
@@ -265,18 +270,24 @@
   }
 
   function restLoad() {
-    var syms = encodeURIComponent(JSON.stringify(ASSETS.map(function (a) { return a.sym; })));
     var chain = Promise.reject(new Error("start"));
     HOSTS.forEach(function (host) {
       chain = chain.catch(function () {
-        return fetchJSON(host + "/fapi/v1/ticker/24hr?symbols=" + syms);
+        return fetchJSON(host + "/fapi/v1/ticker/24hr");
       });
     });
     return chain.then(function (data) {
-      var got = 0;
+      var idx = {};
       (Array.isArray(data) ? data : []).forEach(function (d) {
-        if (d && d.symbol) {
-          state[d.symbol] = { price: parseFloat(d.lastPrice), chg: parseFloat(d.priceChangePercent) };
+        if (d && d.symbol) idx[d.symbol] = d;
+      });
+      var got = 0;
+      validSyms = [];
+      ASSETS.forEach(function (a) {
+        var d = idx[a.sym];
+        if (d) {
+          validSyms.push(a.sym);
+          state[a.sym] = { price: parseFloat(d.lastPrice), chg: parseFloat(d.priceChangePercent) };
           got++;
         }
       });
@@ -288,7 +299,11 @@
   // ---------- WebSocket 실시간 ----------
   var ws = null, wsAlive = false, reconnectTimer = null;
   function connectWS() {
-    var streams = ASSETS.map(function (a) { return a.sym.toLowerCase() + "@ticker"; }).join("/");
+    // 상장 확인된 종목만 구독한다 (없는 심볼이 섞이면 연결 전체가 끊길 수 있음)
+    var syms = (validSyms && validSyms.length)
+      ? validSyms
+      : ASSETS.map(function (a) { return a.sym; });
+    var streams = syms.map(function (s) { return s.toLowerCase() + "@ticker"; }).join("/");
     try { ws = new WebSocket("wss://fstream.binance.com/stream?streams=" + streams); }
     catch (e) { scheduleReconnect(); return; }
     ws.onopen = function () { wsAlive = true; dotEl.className = "dot"; errEl.style.display = "none"; };
@@ -304,7 +319,10 @@
   }
   function scheduleReconnect() {
     if (reconnectTimer) return;
-    reconnectTimer = setTimeout(function () { reconnectTimer = null; connectWS(); }, 5000);
+    reconnectTimer = setTimeout(function () {
+      reconnectTimer = null;
+      restLoad().then(connectWS, connectWS);
+    }, 5000);
   }
 
   // WS가 끊긴 동안은 REST 폴링으로 유지
@@ -350,8 +368,9 @@
   window.addEventListener("resize", render);
 
   render();
-  restLoad().catch(function () {});
-  connectWS();
+  restLoad()
+    .then(function () { connectWS(); })
+    .catch(function () { connectWS(); });
 </script>
 </body>
 </html>
