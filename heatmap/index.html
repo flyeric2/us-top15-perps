@@ -140,7 +140,7 @@
 
 <div id="chartTip">
   <div class="ct-title"></div>
-  <div class="ct-sub">최근 60일 일봉 불러오는 중…</div>
+  <div class="ct-sub">일일 주가변화 불러오는 중…</div>
   <canvas width="552" height="220"></canvas>
   <div class="ct-foot"><span class="ct-lo"></span><span class="ct-hi"></span></div>
 </div>
@@ -741,7 +741,7 @@
   }, 5000);
 
 
-  // ---------- 회사명 호버: 최근 60일 일봉 그래프 ----------
+  // ---------- 회사명 호버: 일일 주가변화 그래프 ----------
   var chartTip = document.getElementById("chartTip");
   var chartCache = {};
   var hoverSym = null;
@@ -778,7 +778,7 @@
     ctx.fill();
     var chg = (vals[vals.length - 1] / vals[0] - 1) * 100;
     chartTip.querySelector(".ct-sub").textContent =
-      "최근 60일 일봉 · " + fmt(vals[vals.length - 1]) +
+      "최근 24시간 · 5분봉 · " + fmt(vals[vals.length - 1]) +
       " (" + (chg >= 0 ? "+" : "") + chg.toFixed(1) + "%)";
     chartTip.querySelector(".ct-lo").textContent = "저 " + fmt(lo);
     chartTip.querySelector(".ct-hi").textContent = "고 " + fmt(hi);
@@ -786,13 +786,13 @@
   function showChart(asset, x, y) {
     hoverSym = asset.sym;
     chartTip.querySelector(".ct-title").textContent = asset.tick + " · " + asset.name;
-    chartTip.querySelector(".ct-sub").textContent = "최근 60일 일봉 불러오는 중…";
+    chartTip.querySelector(".ct-sub").textContent = "일일 주가변화 불러오는 중…";
     chartTip.querySelector(".ct-lo").textContent = "";
     chartTip.querySelector(".ct-hi").textContent = "";
     chartTip.style.display = "block";
     moveChart(x, y);
     var cached = chartCache[asset.sym];
-    if (cached && Date.now() - cached.at < 10 * 60 * 1000) {
+    if (cached && Date.now() - cached.at < 60 * 1000) {
       drawChart(cached.points, chartFmt);
       return;
     }
@@ -837,7 +837,7 @@
     var chain = Promise.reject(new Error("start"));
     HOSTS.forEach(function (host) {
       chain = chain.catch(function () {
-        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval=1d&limit=60", 10000);
+        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval=5m&limit=288", 10000);
       });
     });
     return chain.then(function (rows) {
