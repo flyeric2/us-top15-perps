@@ -311,7 +311,9 @@
     var clean = [];
     var seen = {};
     (items || []).forEach(function (it) {
-      var title = String((it && it.title) || "").replace(/\s+/g, " ").trim();
+      var title = String((it && it.title) || "")
+        .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, " ").trim();
       if (!title || seen[title]) return;
       seen[title] = true;
       clean.push({ title: title, src: String((it && it.src) || "").trim() });
@@ -517,7 +519,7 @@
     sectors.sort(function (a, b) { return b.cap - a.cap; });
     sectors.forEach(function (g) { g.items.sort(function (a, b) { return b.cap - a.cap; }); });
 
-    layout(sectors, 0, 40, w, Math.max(10, h - 80)).forEach(function (sr) {
+    layout(sectors, 0, 0, w, Math.max(10, h - 80)).forEach(function (sr) {
       var g = sr.item;
 
       // 업종 라벨 (이름 + 시총 가중 평균 등락률)
