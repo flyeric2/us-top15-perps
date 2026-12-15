@@ -118,6 +118,16 @@
     padding: 10px 18px; border-radius: 10px; font-size: 15px;
     display: none; z-index: 20;
   }
+
+  #chartTip {
+    position: absolute; width: 304px; z-index: 30; pointer-events: none;
+    background: rgba(13,18,28,.97); border: 1px solid #2c3a52; border-radius: 12px;
+    padding: 12px 14px; display: none; box-shadow: 0 12px 32px rgba(0,0,0,.55);
+  }
+  #chartTip .ct-title { font-size: 16px; font-weight: 800; color: #f2f6fc; }
+  #chartTip .ct-sub { font-size: 12px; color: #8fa2bb; margin: 2px 0 8px; font-variant-numeric: tabular-nums; }
+  #chartTip canvas { display: block; width: 276px; height: 110px; }
+  #chartTip .ct-foot { display: flex; justify-content: space-between; font-size: 12px; color: #8fa2bb; margin-top: 6px; font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
@@ -126,6 +136,13 @@
 <div id="news">
   <div class="label">미국 증시 속보</div>
   <div class="viewport"><div class="track" id="newsTrack"></div></div>
+</div>
+
+<div id="chartTip">
+  <div class="ct-title"></div>
+  <div class="ct-sub">최근 60일 일봉 불러오는 중…</div>
+  <canvas width="552" height="220"></canvas>
+  <div class="ct-foot"><span class="ct-lo"></span><span class="ct-hi"></span></div>
 </div>
 <div id="err"></div>
 <div id="bar">
@@ -167,7 +184,7 @@
     { sym: "HDUSDT",      tick: "HD",      name: "홈디포",          cap: 0.380 },
     { sym: "AMDUSDT",     tick: "AMD",     name: "AMD",             cap: 0.350 },
     { sym: "BACUSDT",     tick: "BAC",     name: "뱅크오브아메리카", cap: 0.340 },
-    { sym: "CVXUSDT",     tick: "CVX",     name: "셰브론",          cap: 0.320 },
+    { sym: "TXNUSDT",     tick: "TXN",     name: "텍사스인스트루먼트", cap: 0.320 },
     { sym: "ABBVUSDT",    tick: "ABBV",    name: "애브비",          cap: 0.310 },
     { sym: "KOUSDT",      tick: "KO",      name: "코카콜라",        cap: 0.300 },
     { sym: "PLTRUSDT",    tick: "PLTR",    name: "팔란티어",        cap: 0.300 },
@@ -193,7 +210,7 @@
     WMTUSDT: "필수소비재", COSTUSDT: "필수소비재",
     BRKBUSDT: "금융", JPMUSDT: "금융", VUSDT: "금융",
     LLYUSDT: "헬스케어", JNJUSDT: "헬스케어",
-    XOMUSDT: "에너지·산업재", SPCXUSDT: "에너지·산업재", CVXUSDT: "에너지·산업재",
+    XOMUSDT: "에너지·산업재", SPCXUSDT: "에너지·산업재", TXNUSDT: "반도체",
     BACUSDT: "금융", ABBVUSDT: "헬스케어", KOUSDT: "필수소비재", PLTRUSDT: "기술",
     CSCOUSDT: "기술", PANWUSDT: "기술", IBMUSDT: "기술", INTCUSDT: "반도체",
     MRKUSDT: "헬스케어", UNHUSDT: "헬스케어", AMGNUSDT: "헬스케어",
@@ -558,6 +575,7 @@
         if (!t) {
           var el = document.createElement("div");
           el.className = "tile";
+          el.dataset.sym = a.sym;
           el.innerHTML = '<div class="tick"></div><div class="name"></div><div class="chg"></div><div class="price"></div>';
           mapEl.appendChild(el);
           t = tiles[a.sym] = {
@@ -721,6 +739,115 @@
       errEl.style.display = "none";
     }
   }, 5000);
+
+
+  // ---------- 회사명 호버: 최근 60일 일봉 그래프 ----------
+  var chartTip = document.getElementById("chartTip");
+  var chartCache = {};
+  var hoverSym = null;
+  function assetBySym(sym) {
+    for (var i = 0; i < ASSETS.length; i++) if (ASSETS[i].sym === sym) return ASSETS[i];
+    return null;
+  }
+  function drawChart(points, fmt) {
+    var canvas = chartTip.querySelector("canvas");
+    var ctx = canvas.getContext("2d");
+    var W = canvas.width, H = canvas.height, pad = 14;
+    ctx.clearRect(0, 0, W, H);
+    if (!points || points.length < 2) return;
+    var vals = points.map(function (p) { return p[1]; });
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (hi === lo) { hi += 1; lo -= 1; }
+    var up = vals[vals.length - 1] >= vals[0];
+    var color = up ? "#2ee6a8" : "#ff8d94";
+    ctx.strokeStyle = "rgba(143,162,187,.25)";
+    ctx.lineWidth = 1;
+    for (var g = 1; g < 4; g++) {
+      var gy = pad + (H - pad * 2) * g / 4;
+      ctx.beginPath(); ctx.moveTo(pad, gy); ctx.lineTo(W - pad, gy); ctx.stroke();
+    }
+    ctx.beginPath();
+    points.forEach(function (p, i) {
+      var x = pad + (W - pad * 2) * i / (points.length - 1);
+      var y = pad + (H - pad * 2) * (1 - (p[1] - lo) / (hi - lo));
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.strokeStyle = color; ctx.lineWidth = 3; ctx.lineJoin = "round"; ctx.stroke();
+    ctx.lineTo(W - pad, H - pad); ctx.lineTo(pad, H - pad); ctx.closePath();
+    ctx.fillStyle = up ? "rgba(46,230,168,.14)" : "rgba(255,141,148,.14)";
+    ctx.fill();
+    var chg = (vals[vals.length - 1] / vals[0] - 1) * 100;
+    chartTip.querySelector(".ct-sub").textContent =
+      "최근 60일 일봉 · " + fmt(vals[vals.length - 1]) +
+      " (" + (chg >= 0 ? "+" : "") + chg.toFixed(1) + "%)";
+    chartTip.querySelector(".ct-lo").textContent = "저 " + fmt(lo);
+    chartTip.querySelector(".ct-hi").textContent = "고 " + fmt(hi);
+  }
+  function showChart(asset, x, y) {
+    hoverSym = asset.sym;
+    chartTip.querySelector(".ct-title").textContent = asset.tick + " · " + asset.name;
+    chartTip.querySelector(".ct-sub").textContent = "최근 60일 일봉 불러오는 중…";
+    chartTip.querySelector(".ct-lo").textContent = "";
+    chartTip.querySelector(".ct-hi").textContent = "";
+    chartTip.style.display = "block";
+    moveChart(x, y);
+    var cached = chartCache[asset.sym];
+    if (cached && Date.now() - cached.at < 10 * 60 * 1000) {
+      drawChart(cached.points, chartFmt);
+      return;
+    }
+    fetchChart(asset).then(function (points) {
+      chartCache[asset.sym] = { at: Date.now(), points: points };
+      if (hoverSym === asset.sym) drawChart(points, chartFmt);
+    }).catch(function () {
+      if (hoverSym === asset.sym) {
+        chartTip.querySelector(".ct-sub").textContent = "그래프를 불러오지 못했습니다";
+      }
+    });
+  }
+  function moveChart(x, y) {
+    var w = 304, h = 196;
+    var left = x + 18, top = y + 18;
+    if (left + w > window.innerWidth - 8) left = x - w - 18;
+    if (top + h > window.innerHeight - 48) top = y - h - 18;
+    chartTip.style.left = Math.max(8, left) + "px";
+    chartTip.style.top = Math.max(48, top) + "px";
+  }
+  function hideChart() { hoverSym = null; chartTip.style.display = "none"; }
+  mapEl.addEventListener("mouseover", function (e) {
+    var tile = e.target.closest ? e.target.closest(".tile") : null;
+    if (!tile || !tile.dataset.sym) return;
+    if (hoverSym === tile.dataset.sym) return;
+    var asset = assetBySym(tile.dataset.sym);
+    if (asset) showChart(asset, e.clientX, e.clientY);
+  });
+  mapEl.addEventListener("mousemove", function (e) {
+    if (hoverSym) moveChart(e.clientX, e.clientY);
+  });
+  mapEl.addEventListener("mouseleave", hideChart);
+  mapEl.addEventListener("click", function (e) {
+    var tile = e.target.closest ? e.target.closest(".tile") : null;
+    if (!tile || !tile.dataset.sym) { hideChart(); return; }
+    var asset = assetBySym(tile.dataset.sym);
+    if (asset) showChart(asset, e.clientX, e.clientY);
+  });
+
+
+  function fetchChart(asset) {
+    var chain = Promise.reject(new Error("start"));
+    HOSTS.forEach(function (host) {
+      chain = chain.catch(function () {
+        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval=1d&limit=60", 10000);
+      });
+    });
+    return chain.then(function (rows) {
+      return (Array.isArray(rows) ? rows : []).map(function (k) {
+        return [k[0], parseFloat(k[4])];
+      }).filter(function (p) { return !isNaN(p[1]); });
+    });
+  }
+
+  function chartFmt(v) { return "$" + fmtPrice(v); }
 
   // ---------- 시계 / 전체화면 / 유휴 숨김 ----------
   setInterval(function () {
