@@ -263,6 +263,49 @@
   @media (max-width:360px){
     .stats{grid-template-columns:1fr 1fr}
   }
+
+  /* ── heatmap grid ───────────────────────── */
+  .heatmap-sec{margin-top:22px}
+  .hm-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  .hm-title{display:flex;align-items:baseline;gap:8px}
+  .hm-title h2{margin:0;font-size:15.5px;font-weight:700;color:var(--text);letter-spacing:-.2px}
+  .hm-title span{font-size:11.5px;color:var(--muted)}
+  .hm-tabs{display:inline-flex;gap:3px;padding:3px;border-radius:11px;background:rgba(15,20,29,.88);border:1px solid var(--line-soft)}
+  .hm-tabs button{
+    border:0;background:transparent;color:var(--muted);cursor:pointer;
+    padding:6px 12px;border-radius:8px;font:600 12px/1 var(--sans);transition:.15s;
+  }
+  .hm-tabs button[aria-pressed="true"]{background:var(--accent);color:#0b0e14}
+  .hm-tabs button:hover:not([aria-pressed="true"]){color:var(--text)}
+  .hm-box{
+    position:relative;border-radius:16px;overflow:hidden;
+    background:rgba(13,17,24,.92);border:1px solid var(--line-soft);
+    box-shadow:0 22px 60px rgba(0,0,0,.38);
+  }
+  .hm-panel{display:none;width:100%}
+  .hm-panel.active{display:block}
+  #hm-sp500{height:620px}
+  #hm-perps{height:520px;position:relative;padding:6px;box-sizing:border-box}
+  .hm-treemap{position:relative;width:100%;height:100%;border-radius:10px;overflow:hidden}
+  .hm-tile{
+    position:absolute;box-sizing:border-box;border:1.5px solid #0b0e14;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;text-decoration:none;color:#fff;overflow:hidden;
+    padding:4px;transition:filter .15s,background-color .25s;
+  }
+  .hm-tile:hover{filter:brightness(1.16);z-index:2;border-color:rgba(255,255,255,.55)}
+  .hm-t-tick{font:700 14px/1.15 var(--sans);letter-spacing:-.2px;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+  .hm-t-name{font:500 10.5px/1.2 var(--sans);opacity:.85;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95%}
+  .hm-t-pct{font:700 12.5px/1.2 var(--mono);margin-top:3px;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+  .hm-t-sm .hm-t-tick{font-size:11px}
+  .hm-t-sm .hm-t-name{display:none}
+  .hm-t-sm .hm-t-pct{font-size:10px;margin-top:1px}
+  @media (max-width:820px){
+    #hm-sp500{height:480px}
+    #hm-perps{height:440px}
+    .hm-t-tick{font-size:12px}
+    .hm-t-pct{font-size:11px}
+  }
 </style>
 </head>
 <body>
@@ -320,6 +363,48 @@
     </div>
     <div id="rows"></div>
   </div>
+
+  <section class="heatmap-sec" id="heatmap" aria-label="실시간 시총 히트맵 그리드">
+    <div class="hm-head">
+      <div class="hm-title">
+        <h2>실시간 히트맵 그리드</h2>
+        <span>시가총액 비례 · 등락률 컬러</span>
+      </div>
+      <div class="hm-tabs" role="group" aria-label="히트맵 보기 전환">
+        <button type="button" data-hm="sp500" aria-pressed="true">S&amp;P 500 전체</button>
+        <button type="button" data-hm="perps" aria-pressed="false">TOP 15 + 삼성·하이닉스 24H</button>
+      </div>
+    </div>
+    <div class="hm-box">
+      <div class="hm-panel active" id="hm-sp500">
+        <div class="tradingview-widget-container" style="height:100%;width:100%">
+          <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js" async>
+          {
+            "exchanges": [],
+            "dataSource": "SPX500",
+            "grouping": "sector",
+            "blockSize": "market_cap_basic",
+            "blockColor": "change",
+            "locale": "kr",
+            "symbolUrl": "",
+            "colorTheme": "dark",
+            "hasTopBar": true,
+            "isDataSetEnabled": true,
+            "isZoomEnabled": true,
+            "hasSymbolTooltip": true,
+            "isMonoSize": false,
+            "width": "100%",
+            "height": "100%"
+          }
+          </script>
+        </div>
+      </div>
+      <div class="hm-panel" id="hm-perps">
+        <div class="hm-treemap" id="hm-treemap"></div>
+      </div>
+    </div>
+  </section>
 
   <footer>
     <div class="note">
@@ -962,6 +1047,7 @@
       avgEl.style.color = avg > 0 ? "var(--up)" : (avg < 0 ? "var(--down)" : "var(--text)");
     }
     document.getElementById("s-vol").textContent = cnt ? fVol(vol) : "—";
+    renderTreemap();
   }
 
   function touchUpdated() {
@@ -1249,6 +1335,83 @@
       });
       sortMode = b.getAttribute("data-sort");
       applyOrder();
+    });
+  });
+
+  /* ── heatmap treemap (17종목 24H) ──────────────────── */
+  var tmEl = document.getElementById("hm-treemap");
+  function tileColor(pct) {
+    if (pct == null || !isFinite(pct)) return "#252d3b";
+    var a = Math.min(Math.abs(pct), 5) / 5;
+    if (pct > 0.05) {
+      var r = Math.round(28 - 10 * a), g = Math.round(78 + 100 * a), b = Math.round(54 + 34 * a);
+      return "rgb(" + r + "," + g + "," + b + ")";
+    }
+    if (pct < -0.05) {
+      var r2 = Math.round(108 + 115 * a), g2 = Math.round(36 - 8 * a), b2 = Math.round(42 - 6 * a);
+      return "rgb(" + r2 + "," + g2 + "," + b2 + ")";
+    }
+    return "#333c4d";
+  }
+  function layoutSquarify(items, x, y, w, h, out) {
+    if (!items.length || w <= 0 || h <= 0) return;
+    if (items.length === 1) {
+      out.push({ item: items[0], x: x, y: y, w: w, h: h });
+      return;
+    }
+    var total = 0;
+    for (var i = 0; i < items.length; i++) total += items[i].cap;
+    var half = total / 2, acc = 0, split = 1;
+    for (var j = 0; j < items.length - 1; j++) {
+      acc += items[j].cap;
+      if (acc >= half) { split = j + 1; break; }
+      split = j + 1;
+    }
+    var left = items.slice(0, split), right = items.slice(split);
+    var leftSum = 0;
+    for (var k = 0; k < left.length; k++) leftSum += left[k].cap;
+    var ratio = total > 0 ? leftSum / total : 0.5;
+    if (w >= h) {
+      var lw = w * ratio;
+      layoutSquarify(left, x, y, lw, h, out);
+      layoutSquarify(right, x + lw, y, w - lw, h, out);
+    } else {
+      var lh = h * ratio;
+      layoutSquarify(left, x, y, w, lh, out);
+      layoutSquarify(right, x, y + lh, w, h - lh, out);
+    }
+  }
+  function renderTreemap() {
+    if (!tmEl) return;
+    var rect = tmEl.getBoundingClientRect();
+    var W = rect.width || 800, H = rect.height || 500;
+    var rects = [];
+    layoutSquarify(ASSETS, 0, 0, W, H, rects);
+    var html = "";
+    for (var i = 0; i < rects.length; i++) {
+      var r = rects[i], a = r.item, s = state[a.sym];
+      var pct = s ? s.pct : null;
+      var small = (r.w < 90 || r.h < 68) ? " hm-t-sm" : "";
+      var tickLabel = a.tick.replace(" · KRX", "");
+      html += '<a class="hm-tile' + small + '" href="https://www.binance.com/en/futures/' + a.sym +
+        '" target="_blank" rel="noopener" style="left:' + (r.x / W * 100).toFixed(3) + '%;top:' +
+        (r.y / H * 100).toFixed(3) + '%;width:' + (r.w / W * 100).toFixed(3) + '%;height:' +
+        (r.h / H * 100).toFixed(3) + '%;background:' + tileColor(pct) + '">' +
+        '<span class="hm-t-tick">' + tickLabel + '</span>' +
+        '<span class="hm-t-name">' + a.name + '</span>' +
+        '<span class="hm-t-pct">' + (pct != null ? fPct(pct) : "—") + '</span></a>';
+    }
+    tmEl.innerHTML = html;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".hm-tabs button"), function (b) {
+    b.addEventListener("click", function () {
+      var target = b.getAttribute("data-hm");
+      Array.prototype.forEach.call(document.querySelectorAll(".hm-tabs button"), function (x) {
+        x.setAttribute("aria-pressed", String(x === b));
+      });
+      document.getElementById("hm-sp500").classList.toggle("active", target === "sp500");
+      document.getElementById("hm-perps").classList.toggle("active", target === "perps");
+      if (target === "perps") renderTreemap();
     });
   });
 
