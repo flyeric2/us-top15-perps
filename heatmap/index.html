@@ -30,6 +30,21 @@
   .tile .name { opacity: .85; line-height: 1.15; text-shadow: 0 1px 3px rgba(0,0,0,.45); white-space: nowrap; }
   .tile .chg { font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
   .tile .price { opacity: .8; line-height: 1.15; font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
+  .sector-label {
+    position: absolute;
+    display: flex; align-items: center; gap: 8px;
+    padding: 0 10px;
+    background: #131926;
+    color: #c8d2e0;
+    font-weight: 800;
+    letter-spacing: .3px;
+    white-space: nowrap;
+    overflow: hidden;
+    z-index: 5;
+    border: 1px solid #0b0e14;
+    border-radius: 6px 6px 0 0;
+  }
+  .sector-label .avg { font-variant-numeric: tabular-nums; font-weight: 700; }
   #bar {
     position: absolute; left: 0; right: 0; bottom: 0;
     display: flex; align-items: center; gap: 14px;
@@ -98,6 +113,19 @@
     { sym: "HDUSDT",      tick: "HD",      name: "홈디포",          cap: 0.380 },
     { sym: "AMDUSDT",     tick: "AMD",     name: "AMD",             cap: 0.350 }
   ];
+
+  // 업종 그룹
+  var SECTOR = {
+    AAPLUSDT: "기술", MSFTUSDT: "기술", ORCLUSDT: "기술", ANTUSDT: "기술",
+    NVDAUSDT: "반도체", AVGOUSDT: "반도체", MUUSDT: "반도체",
+    SAMSUNGUSDT: "반도체", SKHYNIXUSDT: "반도체", AMDUSDT: "반도체",
+    GOOGLUSDT: "커뮤니케이션", METAUSDT: "커뮤니케이션", NFLXUSDT: "커뮤니케이션",
+    AMZNUSDT: "경기소비재", TSLAUSDT: "경기소비재", HDUSDT: "경기소비재",
+    WMTUSDT: "필수소비재", COSTUSDT: "필수소비재",
+    BRKBUSDT: "금융", JPMUSDT: "금융", VUSDT: "금융",
+    LLYUSDT: "헬스케어", JNJUSDT: "헬스케어",
+    XOMUSDT: "에너지·산업재", SPCXUSDT: "에너지·산업재"
+  };
 
   // www.binance.com도 같은 /fapi/v1 경로를 제공한다 (fapi 호스트가 막힌 환경 대비, 기존 대시보드와 동일)
   var HOSTS = ["https://fapi.binance.com", "https://www.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
@@ -203,44 +231,93 @@
     return p.toFixed(2);
   }
 
+  var sectorLabels = {};   // 업종명 -> element
+  var HEADER_H = 26;
+
   function render() {
     var w = window.innerWidth, h = window.innerHeight;
-    var rects = layout(ASSETS, 0, 0, w, h);
-    rects.forEach(function (r) {
-      var a = r.item;
-      var t = tiles[a.sym];
-      if (!t) {
-        var el = document.createElement("div");
-        el.className = "tile";
-        el.innerHTML = '<div class="tick"></div><div class="name"></div><div class="chg"></div><div class="price"></div>';
-        mapEl.appendChild(el);
-        t = tiles[a.sym] = {
-          el: el,
-          tick: el.children[0], name: el.children[1],
-          chg: el.children[2], price: el.children[3]
-        };
-        t.tick.textContent = a.tick;
-        t.name.textContent = a.name;
+
+    // 업종별로 묶고 업종 시총 합으로 정렬
+    var groups = {};
+    ASSETS.forEach(function (a) {
+      var name = SECTOR[a.sym] || "기타";
+      if (!groups[name]) groups[name] = { name: name, cap: 0, items: [] };
+      groups[name].cap += a.cap;
+      groups[name].items.push(a);
+    });
+    var sectors = Object.keys(groups).map(function (k) { return groups[k]; });
+    sectors.sort(function (a, b) { return b.cap - a.cap; });
+    sectors.forEach(function (g) { g.items.sort(function (a, b) { return b.cap - a.cap; }); });
+
+    layout(sectors, 0, 0, w, h).forEach(function (sr) {
+      var g = sr.item;
+
+      // 업종 라벨 (이름 + 시총 가중 평균 등락률)
+      var lab = sectorLabels[g.name];
+      if (!lab) {
+        lab = document.createElement("div");
+        lab.className = "sector-label";
+        lab.innerHTML = '<span class="sname"></span><span class="avg"></span>';
+        lab.children[0].textContent = g.name;
+        mapEl.appendChild(lab);
+        sectorLabels[g.name] = lab;
       }
-      t.el.style.left = r.x + "px";
-      t.el.style.top = r.y + "px";
-      t.el.style.width = r.w + "px";
-      t.el.style.height = r.h + "px";
+      lab.style.left = sr.x + "px";
+      lab.style.top = sr.y + "px";
+      lab.style.width = sr.w + "px";
+      lab.style.height = HEADER_H + "px";
+      lab.style.fontSize = Math.max(12, Math.min(17, sr.w * 0.045)) + "px";
+      var wsum = 0, csum = 0;
+      g.items.forEach(function (a) {
+        var st = state[a.sym];
+        if (st && !isNaN(st.chg)) { wsum += a.cap; csum += a.cap * st.chg; }
+      });
+      var avgEl = lab.children[1];
+      if (wsum > 0) {
+        var avg = csum / wsum;
+        avgEl.textContent = (avg >= 0 ? "+" : "") + avg.toFixed(2) + "%";
+        avgEl.style.color = avg >= 0 ? "#2ee6a8" : "#ff8d94";
+      } else {
+        avgEl.textContent = "";
+      }
 
-      var s = state[a.sym];
-      t.el.style.backgroundColor = colorFor(s ? s.chg : null);
-      var missing = validSyms && validSyms.indexOf(a.sym) === -1;
-      t.chg.textContent = missing ? "미상장"
-        : (s && !isNaN(s.chg) ? (s.chg >= 0 ? "+" : "") + s.chg.toFixed(2) + "%" : "—");
-      t.price.textContent = s ? "$" + fmtPrice(s.price) : "";
+      // 업종 내부 종목 타일
+      layout(g.items, sr.x, sr.y + HEADER_H, sr.w, Math.max(10, sr.h - HEADER_H)).forEach(function (r) {
+        var a = r.item;
+        var t = tiles[a.sym];
+        if (!t) {
+          var el = document.createElement("div");
+          el.className = "tile";
+          el.innerHTML = '<div class="tick"></div><div class="name"></div><div class="chg"></div><div class="price"></div>';
+          mapEl.appendChild(el);
+          t = tiles[a.sym] = {
+            el: el,
+            tick: el.children[0], name: el.children[1],
+            chg: el.children[2], price: el.children[3]
+          };
+          t.tick.textContent = a.tick;
+          t.name.textContent = a.name;
+        }
+        t.el.style.left = r.x + "px";
+        t.el.style.top = r.y + "px";
+        t.el.style.width = r.w + "px";
+        t.el.style.height = r.h + "px";
 
-      var base = Math.min(r.w, r.h);
-      t.tick.style.fontSize = Math.max(13, Math.min(base * 0.30, r.w * 0.22)) + "px";
-      t.chg.style.fontSize = Math.max(12, base * 0.20) + "px";
-      t.name.style.fontSize = Math.max(11, base * 0.13) + "px";
-      t.price.style.fontSize = Math.max(11, base * 0.13) + "px";
-      t.name.style.display = r.h > 86 ? "" : "none";
-      t.price.style.display = r.h > 118 ? "" : "none";
+        var s = state[a.sym];
+        t.el.style.backgroundColor = colorFor(s ? s.chg : null);
+        var missing = validSyms && validSyms.indexOf(a.sym) === -1;
+        t.chg.textContent = missing ? "미상장"
+          : (s && !isNaN(s.chg) ? (s.chg >= 0 ? "+" : "") + s.chg.toFixed(2) + "%" : "—");
+        t.price.textContent = s ? "$" + fmtPrice(s.price) : "";
+
+        var base = Math.min(r.w, r.h);
+        t.tick.style.fontSize = Math.max(13, Math.min(base * 0.30, r.w * 0.22)) + "px";
+        t.chg.style.fontSize = Math.max(12, base * 0.20) + "px";
+        t.name.style.fontSize = Math.max(11, base * 0.13) + "px";
+        t.price.style.fontSize = Math.max(11, base * 0.13) + "px";
+        t.name.style.display = r.h > 86 ? "" : "none";
+        t.price.style.display = r.h > 118 ? "" : "none";
+      });
     });
   }
 
