@@ -13,7 +13,32 @@
     cursor: default;
   }
   body.idle { cursor: none; }
-  #map { position: absolute; inset: 0; }
+  #ticker {
+    position: absolute; top: 0; left: 0; right: 0; height: 40px;
+    background: #0e1420; border-bottom: 1px solid #22304a;
+    overflow: hidden; z-index: 15;
+    display: flex; align-items: center;
+  }
+  #ticker .track {
+    display: inline-flex; white-space: nowrap; will-change: transform;
+    animation: ticker-scroll 45s linear infinite;
+  }
+  #ticker:hover .track { animation-play-state: paused; }
+  @keyframes ticker-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  #ticker .seq { display: inline-flex; align-items: center; }
+  #ticker .item {
+    display: inline-flex; align-items: baseline; gap: 7px;
+    padding: 0 22px; font-size: 17px; color: #9fb0c6; font-weight: 700;
+  }
+  #ticker .item .val { color: #f2f6fc; font-variant-numeric: tabular-nums; }
+  #ticker .item .chg { font-size: 15px; font-variant-numeric: tabular-nums; }
+  #ticker .item .chg.up { color: #2ee6a8; }
+  #ticker .item .chg.down { color: #ff8d94; }
+  #ticker .sep { color: #33445f; font-size: 13px; }
+  #map { position: absolute; inset: 40px 0 0 0; }
   .tile {
     position: absolute;
     border: 1px solid #0b0e14;
@@ -64,7 +89,7 @@
     border-radius: 8px; padding: 6px 14px; font-size: 14px; font-weight: 700; cursor: pointer;
   }
   #err {
-    position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+    position: absolute; top: 56px; left: 50%; transform: translateX(-50%);
     background: rgba(234,57,67,.92); color: #fff; font-weight: 700;
     padding: 10px 18px; border-radius: 10px; font-size: 15px;
     display: none; z-index: 20;
@@ -72,6 +97,7 @@
 </style>
 </head>
 <body>
+<div id="ticker"><div class="track" id="tickerTrack"></div></div>
 <div id="map"></div>
 <div id="err"></div>
 <div id="bar">
@@ -145,6 +171,110 @@
     MRKUSDT: "헬스케어", UNHUSDT: "헬스케어", AMGNUSDT: "헬스케어",
     CATUSDT: "에너지·산업재", GSUSDT: "금융", MCDUSDT: "경기소비재"
   };
+
+  // ---------- 상단 환율·비트코인 스크롤 티커 (우 → 좌) ----------
+  // 환율은 원화 기준. unit: 표시 단위 (일본 100엔, 베트남 100동)
+  var FX_ITEMS = [
+    { key: "usd", label: "🇺🇸 미국 달러", unit: 1,   digits: 1 },
+    { key: "cny", label: "🇨🇳 중국 위안", unit: 1,   digits: 1 },
+    { key: "jpy", label: "🇯🇵 일본 100엔", unit: 100, digits: 1 },
+    { key: "twd", label: "🇹🇼 대만 달러", unit: 1,   digits: 2 },
+    { key: "thb", label: "🇹🇭 태국 바트", unit: 1,   digits: 2 },
+    { key: "vnd", label: "🇻🇳 베트남 100동", unit: 100, digits: 2 },
+    { key: "aud", label: "🇦🇺 호주 달러", unit: 1,   digits: 1 },
+    { key: "cad", label: "🇨🇦 캐나다 달러", unit: 1, digits: 1 },
+    { key: "eur", label: "🇪🇺 유럽 유로", unit: 1,   digits: 1 }
+  ];
+  var fxKrwPerUsd = null;   // USD/KRW (비트코인 원화 환산용)
+  var btcState = null;      // {price, chg} 바이낸스 BTCUSDT 실시간
+
+  function buildTicker() {
+    var track = document.getElementById("tickerTrack");
+    if (!track || track.children.length) return;
+    for (var copy = 0; copy < 2; copy++) {
+      var seq = document.createElement("span");
+      seq.className = "seq";
+      FX_ITEMS.forEach(function (it) {
+        var el = document.createElement("span");
+        el.className = "item";
+        el.innerHTML = '<span class="lab"></span><span class="val" data-fx="' + it.key + '">—</span><span class="sep">●</span>';
+        el.children[0].textContent = it.label;
+        seq.appendChild(el);
+      });
+      var btc = document.createElement("span");
+      btc.className = "item";
+      btc.innerHTML = '<span class="lab">₿ 비트코인</span><span class="val" data-btc="price">—</span>' +
+        '<span class="chg" data-btc="chg"></span><span class="val" data-btc="krw"></span><span class="sep">●</span>';
+      seq.appendChild(btc);
+      var note = document.createElement("span");
+      note.className = "item";
+      note.innerHTML = '<span class="lab" data-fx="date">환율 불러오는 중…</span><span class="sep">●</span>';
+      seq.appendChild(note);
+      track.appendChild(seq);
+    }
+  }
+
+  function setTickerText(selector, text) {
+    var els = document.querySelectorAll(selector);
+    for (var i = 0; i < els.length; i++) els[i].textContent = text;
+  }
+
+  function updateBtcTicker() {
+    if (!btcState || isNaN(btcState.price)) return;
+    setTickerText('[data-btc="price"]',
+      "$" + Math.round(btcState.price).toLocaleString("en-US"));
+    var chgText = isNaN(btcState.chg) ? ""
+      : (btcState.chg >= 0 ? "+" : "") + btcState.chg.toFixed(2) + "%";
+    setTickerText('[data-btc="chg"]', chgText);
+    var chgEls = document.querySelectorAll('[data-btc="chg"]');
+    for (var i = 0; i < chgEls.length; i++) {
+      chgEls[i].className = "chg " + (btcState.chg >= 0 ? "up" : "down");
+    }
+    if (fxKrwPerUsd) {
+      var krw = btcState.price * fxKrwPerUsd;
+      setTickerText('[data-btc="krw"]',
+        "약 " + (krw / 10000).toLocaleString("ko-KR", { maximumFractionDigits: 0 }) + "만원");
+    }
+  }
+
+  function applyFx(rates, dateText) {
+    // rates: 1 USD = rates[통화] (예: krw 1325, jpy 161)
+    if (!rates || !rates.krw) return false;
+    fxKrwPerUsd = rates.krw;
+    FX_ITEMS.forEach(function (it) {
+      var perUsd = it.key === "usd" ? 1 : rates[it.key];
+      if (!perUsd) return;
+      var krw = (rates.krw / perUsd) * it.unit;
+      setTickerText('[data-fx="' + it.key + '"]',
+        krw.toLocaleString("ko-KR", {
+          minimumFractionDigits: it.digits, maximumFractionDigits: it.digits
+        }) + "원");
+    });
+    if (dateText) setTickerText('[data-fx="date"]', "환율 " + dateText + " 기준");
+    updateBtcTicker();
+    return true;
+  }
+
+  function loadFx() {
+    var urls = [
+      "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
+      "https://latest.currency-api.pages.dev/v1/currencies/usd.json",
+      "https://open.er-api.com/v6/latest/USD"
+    ];
+    var chain = Promise.reject(new Error("start"));
+    urls.forEach(function (url) {
+      chain = chain.catch(function () {
+        return fetchJSON(url, 10000).then(function (data) {
+          var rates = data && (data.usd || data.rates);
+          var dateText = (data && data.date) || "";
+          if (!applyFx(rates, dateText)) throw new Error("bad fx data");
+        });
+      });
+    });
+    chain.catch(function () {
+      setTickerText('[data-fx="date"]', "환율을 불러오지 못했습니다");
+    });
+  }
 
   // www.binance.com도 같은 /fapi/v1 경로를 제공한다 (fapi 호스트가 막힌 환경 대비, 기존 대시보드와 동일)
   var HOSTS = ["https://fapi.binance.com", "https://www.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
@@ -268,7 +398,7 @@
     sectors.sort(function (a, b) { return b.cap - a.cap; });
     sectors.forEach(function (g) { g.items.sort(function (a, b) { return b.cap - a.cap; }); });
 
-    layout(sectors, 0, 0, w, h).forEach(function (sr) {
+    layout(sectors, 0, 40, w, Math.max(10, h - 40)).forEach(function (sr) {
       var g = sr.item;
 
       // 업종 라벨 (이름 + 시총 가중 평균 등락률)
@@ -352,6 +482,11 @@
   }
 
   function applyTick(sym, price, chg) {
+    if (sym === "BTCUSDT") {
+      btcState = { price: price, chg: chg };
+      updateBtcTicker();
+      return;
+    }
     var prev = state[sym];
     state[sym] = { price: price, chg: chg };
     lastUpdate = Date.now();
@@ -406,6 +541,13 @@
           got++;
         }
       });
+      if (idx.BTCUSDT) {
+        btcState = {
+          price: parseFloat(idx.BTCUSDT.lastPrice),
+          chg: parseFloat(idx.BTCUSDT.priceChangePercent)
+        };
+        updateBtcTicker();
+      }
       if (got) { lastUpdate = Date.now(); render(); }
       return got;
     });
@@ -415,9 +557,9 @@
   var ws = null, wsAlive = false, reconnectTimer = null;
   function connectWS() {
     // 상장 확인된 종목만 구독한다 (없는 심볼이 섞이면 연결 전체가 끊길 수 있음)
-    var syms = (validSyms && validSyms.length)
+    var syms = ((validSyms && validSyms.length)
       ? validSyms
-      : ASSETS.map(function (a) { return a.sym; });
+      : ASSETS.map(function (a) { return a.sym; })).concat(["BTCUSDT"]);
     var streams = syms.map(function (s) { return s.toLowerCase() + "@ticker"; }).join("/");
     var base = WS_HOSTS[wsTryIdx % WS_HOSTS.length];
     try { ws = new WebSocket(base + streams); }
@@ -490,6 +632,9 @@
 
   window.addEventListener("resize", render);
 
+  buildTicker();
+  loadFx();
+  setInterval(loadFx, 30 * 60 * 1000);
   render();
   restLoad()
     .then(function () { connectWS(); })
