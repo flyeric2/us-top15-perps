@@ -320,10 +320,13 @@
   }
   .hm-box.is-fs .hm-fs-close{display:inline-flex;align-items:center;gap:5px}
   .hm-box.is-fs #hm-perps{height:100%;padding:8px}
-  .hm-box.is-fs .hm-t-tick{font-size:clamp(13px,1.5vw,22px)}
-  .hm-box.is-fs .hm-t-name{font-size:clamp(10.5px,1vw,14px)}
-  .hm-box.is-fs .hm-t-price{font-size:clamp(11px,1.2vw,17px)}
-  .hm-box.is-fs .hm-t-pct{font-size:clamp(11.5px,1.3vw,18px)}
+  .hm-box.is-fs .hm-t-tick{font-size:clamp(18px,2.2vw,32px);font-weight:800}
+  .hm-box.is-fs .hm-t-name{font-size:clamp(12.5px,1.25vw,18px);opacity:.9}
+  .hm-box.is-fs .hm-t-price{font-size:clamp(14px,1.55vw,23px);margin-top:4px}
+  .hm-box.is-fs .hm-t-pct{font-size:clamp(15px,1.75vw,25px);margin-top:2px}
+  .hm-box.is-fs .hm-t-sm .hm-t-tick{font-size:clamp(13px,1.4vw,19px)}
+  .hm-box.is-fs .hm-t-sm .hm-t-price{font-size:clamp(11px,1.15vw,15px);margin-top:2px}
+  .hm-box.is-fs .hm-t-sm .hm-t-pct{font-size:clamp(11.5px,1.2vw,16px)}
   @media (max-width:820px){
     #hm-perps{height:420px}
     .hm-t-tick{font-size:12px}
@@ -1449,6 +1452,7 @@
       try { hmBox.webkitRequestFullscreen(); } catch (e) {}
     }
     setTimeout(renderTreemap, 60);
+    setTimeout(renderTreemap, 240);
   }
   function exitHmFs() {
     if (!hmBox) return;
