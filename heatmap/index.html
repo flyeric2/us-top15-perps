@@ -99,7 +99,15 @@
     { sym: "JNJUSDT",     tick: "JNJ",     name: "존슨앤드존슨",    cap: 0.400 }
   ];
 
-  var HOSTS = ["https://fapi.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
+  // www.binance.com도 같은 /fapi/v1 경로를 제공한다 (fapi 호스트가 막힌 환경 대비, 기존 대시보드와 동일)
+  var HOSTS = ["https://fapi.binance.com", "https://www.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
+  // 2026-04-23 이후 선물 WS는 경로별(/public · /market · /private)로 분리됨.
+  // @ticker 같은 일반 시세는 /market 티어에서만 전달된다. 기존 /stream은 열리지만 데이터가 오지 않는다.
+  var WS_HOSTS = [
+    "wss://fstream.binance.com/market/stream?streams=",
+    "wss://fstream.binance.com/stream?streams="
+  ];
+  var wsTryIdx = 0;
   var mapEl = document.getElementById("map");
   var dotEl = document.getElementById("dot");
   var errEl = document.getElementById("err");
@@ -304,10 +312,18 @@
       ? validSyms
       : ASSETS.map(function (a) { return a.sym; });
     var streams = syms.map(function (s) { return s.toLowerCase() + "@ticker"; }).join("/");
-    try { ws = new WebSocket("wss://fstream.binance.com/stream?streams=" + streams); }
-    catch (e) { scheduleReconnect(); return; }
+    var base = WS_HOSTS[wsTryIdx % WS_HOSTS.length];
+    try { ws = new WebSocket(base + streams); }
+    catch (e) { wsTryIdx++; scheduleReconnect(); return; }
+    var gotMessage = false;
+    // 소켓은 열렸는데 데이터가 안 오는 경우(잘못된 티어 등) 다음 호스트로 넘어간다
+    var silentTimer = setTimeout(function () {
+      if (!gotMessage) { wsTryIdx++; try { ws.close(); } catch (e) {} }
+    }, 8000);
     ws.onopen = function () { wsAlive = true; dotEl.className = "dot"; errEl.style.display = "none"; };
     ws.onmessage = function (ev) {
+      gotMessage = true;
+      clearTimeout(silentTimer);
       try {
         var msg = JSON.parse(ev.data);
         var d = msg.data;
@@ -325,9 +341,9 @@
     }, 5000);
   }
 
-  // WS가 끊긴 동안은 REST 폴링으로 유지
+  // WS가 끊겼거나, 열려 있어도 데이터가 멈추면 REST 폴링으로 유지
   setInterval(function () {
-    if (!wsAlive) restLoad().catch(function () {});
+    if (!wsAlive || !lastUpdate || Date.now() - lastUpdate > 15000) restLoad().catch(function () {});
     if (lastUpdate && Date.now() - lastUpdate > 30000) {
       errEl.textContent = "시세를 불러오지 못하고 있습니다. 네트워크를 확인해 주세요.";
       errEl.style.display = "block";
