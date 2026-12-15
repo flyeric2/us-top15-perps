@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>KR 시세 API 테스트</title>
+<style>body{font-family:monospace;background:#0b0e14;color:#e9eef6;padding:20px;font-size:15px;line-height:1.6}
+.ok{color:#2ee6a8}.fail{color:#ff8d94}pre{white-space:pre-wrap;word-break:break-all;background:#131926;padding:10px;border-radius:8px}</style>
+</head>
+<body>
+<h2>한국 실시간 주가 API 접근 테스트 (github.io에서)</h2>
+<div id="out">테스트 중…</div>
+<script>
+var TESTS = [
+  ["네이버 폴링", "https://polling.finance.naver.com/api/realtime/domestic/stock/005930,000660"],
+  ["네이버 모바일 API", "https://m.stock.naver.com/api/stock/005930/basic"],
+  ["야후 차트", "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?interval=1m&range=1d"],
+  ["스투크 CSV", "https://stooq.com/q/l/?s=005930.kr&f=sd2t2ohlcv&h&e=csv"]
+];
+var out = document.getElementById("out");
+out.innerHTML = "";
+TESTS.forEach(function (t) {
+  var div = document.createElement("div");
+  div.innerHTML = "<h3>" + t[0] + "</h3><div>요청 중…</div>";
+  out.appendChild(div);
+  var start = Date.now();
+  fetch(t[1]).then(function (r) {
+    return r.text().then(function (txt) {
+      div.innerHTML = "<h3>" + t[0] + ' <span class="ok">HTTP ' + r.status + " (" + (Date.now() - start) + "ms)</span></h3><pre>" +
+        txt.slice(0, 600).replace(/</g, "&lt;") + "</pre>";
+    });
+  }).catch(function (e) {
+    div.innerHTML = "<h3>" + t[0] + ' <span class="fail">실패: ' + e.message + "</span></h3>";
+  });
+});
+</script>
+</body>
+</html>
