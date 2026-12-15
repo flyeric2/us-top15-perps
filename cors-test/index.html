@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><meta charset="UTF-8"><title>KR 시세 API 테스트</title>
+<head><meta charset="UTF-8"><title>KR 시세 프록시 테스트</title>
 <style>body{font-family:monospace;background:#0b0e14;color:#e9eef6;padding:20px;font-size:15px;line-height:1.6}
 .ok{color:#2ee6a8}.fail{color:#ff8d94}pre{white-space:pre-wrap;word-break:break-all;background:#131926;padding:10px;border-radius:8px}</style>
 </head>
 <body>
-<h2>한국 실시간 주가 API 접근 테스트 (github.io에서)</h2>
+<h2>네이버 시세 프록시 경유 테스트 (github.io에서)</h2>
 <div id="out">테스트 중…</div>
 <script>
+var NAVER = "https://polling.finance.naver.com/api/realtime/domestic/stock/005930,000660";
 var TESTS = [
-  ["네이버 폴링", "https://polling.finance.naver.com/api/realtime/domestic/stock/005930,000660"],
-  ["네이버 모바일 API", "https://m.stock.naver.com/api/stock/005930/basic"],
-  ["야후 차트", "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?interval=1m&range=1d"],
-  ["스투크 CSV", "https://stooq.com/q/l/?s=005930.kr&f=sd2t2ohlcv&h&e=csv"]
+  ["allorigins 경유 네이버", "https://api.allorigins.win/raw?url=" + encodeURIComponent(NAVER)],
+  ["corsproxy.io 경유 네이버", "https://corsproxy.io/?url=" + encodeURIComponent(NAVER)],
+  ["codetabs 경유 네이버", "https://api.codetabs.com/v1/proxy?quest=" + encodeURIComponent(NAVER)]
 ];
 var out = document.getElementById("out");
 out.innerHTML = "";
@@ -24,7 +24,7 @@ TESTS.forEach(function (t) {
   fetch(t[1]).then(function (r) {
     return r.text().then(function (txt) {
       div.innerHTML = "<h3>" + t[0] + ' <span class="ok">HTTP ' + r.status + " (" + (Date.now() - start) + "ms)</span></h3><pre>" +
-        txt.slice(0, 600).replace(/</g, "&lt;") + "</pre>";
+        txt.slice(0, 800).replace(/</g, "&lt;") + "</pre>";
     });
   }).catch(function (e) {
     div.innerHTML = "<h3>" + t[0] + ' <span class="fail">실패: ' + e.message + "</span></h3>";
