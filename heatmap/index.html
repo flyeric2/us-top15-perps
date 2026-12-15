@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>시총 TOP 25 히트맵 · 바이낸스 선물 실시간</title>
+<title>시총 TOP 30 히트맵 · 바이낸스 선물 실시간</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 100%; height: 100%; overflow: hidden; background: #0b0e14; }
@@ -76,7 +76,7 @@
 <div id="err"></div>
 <div id="bar">
   <span class="dot" id="dot"></span>
-  <span class="title">시총 TOP 25 히트맵</span>
+  <span class="title">시총 TOP 30 히트맵</span>
   <span>바이낸스 선물 · 24h 등락률</span>
   <span class="spacer"></span>
   <span id="clock"></span>
@@ -111,7 +111,12 @@
     { sym: "NFLXUSDT",    tick: "NFLX",    name: "넷플릭스",        cap: 0.430 },
     { sym: "JNJUSDT",     tick: "JNJ",     name: "존슨앤드존슨",    cap: 0.400 },
     { sym: "HDUSDT",      tick: "HD",      name: "홈디포",          cap: 0.380 },
-    { sym: "AMDUSDT",     tick: "AMD",     name: "AMD",             cap: 0.350 }
+    { sym: "AMDUSDT",     tick: "AMD",     name: "AMD",             cap: 0.350 },
+    { sym: "BACUSDT",     tick: "BAC",     name: "뱅크오브아메리카", cap: 0.340 },
+    { sym: "CVXUSDT",     tick: "CVX",     name: "셰브론",          cap: 0.320 },
+    { sym: "ABBVUSDT",    tick: "ABBV",    name: "애브비",          cap: 0.310 },
+    { sym: "KOUSDT",      tick: "KO",      name: "코카콜라",        cap: 0.300 },
+    { sym: "PLTRUSDT",    tick: "PLTR",    name: "팔란티어",        cap: 0.300 }
   ];
 
   // 업종 그룹
@@ -124,7 +129,8 @@
     WMTUSDT: "필수소비재", COSTUSDT: "필수소비재",
     BRKBUSDT: "금융", JPMUSDT: "금융", VUSDT: "금융",
     LLYUSDT: "헬스케어", JNJUSDT: "헬스케어",
-    XOMUSDT: "에너지·산업재", SPCXUSDT: "에너지·산업재"
+    XOMUSDT: "에너지·산업재", SPCXUSDT: "에너지·산업재", CVXUSDT: "에너지·산업재",
+    BACUSDT: "금융", ABBVUSDT: "헬스케어", KOUSDT: "필수소비재", PLTRUSDT: "기술"
   };
 
   // www.binance.com도 같은 /fapi/v1 경로를 제공한다 (fapi 호스트가 막힌 환경 대비, 기존 대시보드와 동일)
