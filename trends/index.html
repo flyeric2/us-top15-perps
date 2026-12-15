@@ -251,6 +251,7 @@
     #briefTip .bt-item { padding: 8px 0; border-top: 1px solid rgba(143,162,187,.18); }
     #briefTip .bt-head { font-size: 14px; font-weight: 700; line-height: 1.45; }
     #briefTip .bt-src { font-size: 12px; color: #8fa2bb; margin-top: 2px; }
+    #briefTip .bt-summary { font-size: 13.5px; line-height: 1.6; color: #d7e3f2; padding-bottom: 4px; }
     #briefTip .bt-loading { font-size: 13.5px; color: #aebfd4; padding: 6px 0 2px; }
   </style>
 </head>
@@ -563,28 +564,31 @@
       return Math.round(h / 24) + "일 전";
     }
     async function fetchBrief(kw) {
-      const rss = "https://news.google.com/rss/search?q=" + encodeURIComponent(kw) +
-        "&hl=ko&gl=KR&ceid=KR:ko";
-      try {
-        const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" +
-          encodeURIComponent(rss));
-        const data = await res.json();
-        const items = (data.items || []).slice(0, 3).map(it => {
-          let title = decodeEnt(it.title);
-          let src = "";
-          const cut = title.lastIndexOf(" - ");
-          if (cut > 0) { src = title.slice(cut + 3); title = title.slice(0, cut); }
-          return { title, src, when: timeAgo(it.pubDate) };
-        }).filter(it => it.title);
-        if (items.length) return items;
-      } catch (e) { /* 아래 대체 경로 */ }
-      const q = encodeURIComponent('"' + kw + '" sourcelang:kor');
-      const res2 = await fetch("https://api.gdeltproject.org/api/v2/doc/doc?query=" + q +
-        "&mode=ArtList&maxrecords=5&format=json&sort=DateDesc&timespan=3d");
-      const data2 = await res2.json();
-      return (data2.articles || []).slice(0, 3).map(a => ({
-        title: decodeEnt(a.title), src: a.domain || "", when: ""
-      })).filter(it => it.title);
+      const feeds = [
+        "https://www.bing.com/news/search?q=" + encodeURIComponent(kw) + "&format=rss",
+        "https://news.google.com/rss/search?q=" + encodeURIComponent(kw) +
+          "&hl=ko&gl=KR&ceid=KR:ko"
+      ];
+      for (const feed of feeds) {
+        try {
+          const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" +
+            encodeURIComponent(feed));
+          const data = await res.json();
+          const items = (data.items || []).slice(0, 3).map(it => {
+            let title = decodeEnt(it.title);
+            let src = "";
+            const cut = title.lastIndexOf(" - ");
+            if (cut > 0 && feed.indexOf("google") >= 0) {
+              src = title.slice(cut + 3); title = title.slice(0, cut);
+            }
+            const desc = decodeEnt(String(it.description || "")
+              .replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+            return { title, src, desc, when: timeAgo(it.pubDate) };
+          }).filter(it => it.title);
+          if (items.length) return items;
+        } catch (e) { /* 다음 경로 시도 */ }
+      }
+      return [];
     }
     function renderBrief(items) {
       const body = briefTip.querySelector(".bt-body");
@@ -592,10 +596,17 @@
         body.innerHTML = '<div class="bt-loading">관련 뉴스를 찾지 못했습니다</div>';
         return;
       }
-      body.innerHTML = items.map(it =>
+      let html = "";
+      const summary = (items[0].desc || "").slice(0, 240);
+      if (summary) {
+        html += '<div class="bt-summary">' + esc(summary) +
+          ((items[0].desc || "").length > 240 ? "…" : "") + "</div>";
+      }
+      html += items.map(it =>
         '<div class="bt-item"><div class="bt-head">' + esc(it.title) + "</div>" +
         '<div class="bt-src">' + esc([it.src, it.when].filter(Boolean).join(" · ")) +
         "</div></div>").join("");
+      body.innerHTML = html;
     }
     function moveBrief(x, y) {
       const w = 360, h = briefTip.offsetHeight || 220;
