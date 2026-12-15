@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>미국 시총 TOP 15 + 삼성전자·SK하이닉스 · 바이낸스 선물 실시간 시세</title>
-<meta name="description" content="미국 시총 상위 15개 기업과 삼성전자·SK하이닉스의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
+<title>미국 시총 TOP 20 + 삼성전자·SK하이닉스 · 바이낸스 선물 실시간 시세</title>
+<meta name="description" content="미국 시총 상위 20개 기업과 삼성전자·SK하이닉스의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e13'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23f0b90b' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -292,6 +292,16 @@
     text-align:center;text-decoration:none;color:#fff;overflow:hidden;
     padding:4px;transition:filter .15s,background-color .25s;
   }
+  @keyframes hmInvertUp{
+    0%{filter:invert(.82) brightness(1.25);box-shadow:inset 0 0 0 2px rgba(255,255,255,.8)}
+    100%{filter:none;box-shadow:none}
+  }
+  @keyframes hmInvertDown{
+    0%{filter:invert(.82) brightness(1.15);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+    100%{filter:none;box-shadow:none}
+  }
+  .hm-tile.hm-flash-up{animation:hmInvertUp .65s cubic-bezier(.22,1,.36,1)}
+  .hm-tile.hm-flash-down{animation:hmInvertDown .65s cubic-bezier(.22,1,.36,1)}
   .hm-tile:hover{filter:brightness(1.16);z-index:2;border-color:rgba(255,255,255,.55)}
   .hm-t-tick{font:700 14px/1.15 var(--sans);letter-spacing:-.2px;text-shadow:0 1px 3px rgba(0,0,0,.45)}
   .hm-t-name{font:500 10.5px/1.2 var(--sans);opacity:.82;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95%}
@@ -344,8 +354,8 @@
         <svg viewBox="0 0 32 32" fill="none"><path d="M5 22l6.5-7.5 4.5 4.5L26 8" stroke="#f0b90b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8h6v6" stroke="#f0b90b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div>
-        <h1>미국 시총 TOP 15 + 삼성전자·SK하이닉스 <span>바이낸스 선물</span></h1>
-        <p>TradFi Perps · 17개 종목 24시간 실시간 시세</p>
+        <h1>미국 시총 TOP 20 + 삼성전자·SK하이닉스 <span>바이낸스 선물</span></h1>
+        <p>TradFi Perps · 22개 종목 24시간 실시간 시세</p>
       </div>
     </div>
     <div class="top-right">
@@ -372,7 +382,7 @@
     <div class="hm-head">
       <div class="hm-title">
         <h2>실시간 히트맵 그리드</h2>
-        <span>TOP 15 + 삼성·하이닉스 17종목 · 시총 비례 · 주가·24H 등락률</span>
+        <span>TOP 20 + 삼성·하이닉스 22종목 · 시총 비례 · 주가·24H 등락률</span>
       </div>
       <button type="button" class="hm-fs-btn" id="hm-fs-btn" aria-label="히트맵만 전체화면으로 보기">⛶ 전체화면</button>
     </div>
@@ -407,7 +417,7 @@
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
 
-  <div class="board" role="table" aria-label="미국 시총 상위 15개 기업과 삼성전자·SK하이닉스 선물 시세">
+  <div class="board" role="table" aria-label="미국 시총 상위 20개 기업과 삼성전자·SK하이닉스 선물 시세">
     <div class="head" role="row">
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">시가총액</div>
@@ -422,7 +432,7 @@
 
   <footer>
     <div class="note">
-      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 구성은 2026-12-16 01:54 KST(미국 12/15 장중 · KRX 12/15 마감) 기준 미국 시총 상위 15개 기업과 삼성전자·SK하이닉스이며, 17개 종목을 시가총액이 큰 순서대로 표시합니다. 삼성전자·SK하이닉스 시가총액은 companiesmarketcap.com 기준 2026-12-15 KRX 마감 달러 환산 시가총액($834.66B · $608.01B)을 반영했습니다.
+      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 구성은 2026-12-16 05:47 KST(미국 12/15 장중 · KRX 12/15 마감) 기준 미국 시총 상위 20개 기업과 삼성전자·SK하이닉스이며, 22개 종목을 시가총액이 큰 순서대로 표시합니다. 삼성전자·SK하이닉스 시가총액은 companiesmarketcap.com 기준 2026-12-15 KRX 마감 달러 환산 시가총액($834.20B · $607.67B)을 반영했습니다.
       미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
       통신 환경상 이력을 받지 못한 종목은 실시간 체결가로 그래프를 대신 그리며, 데이터가 없으면 '차트 대기'로 표시됩니다.
       본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
@@ -437,26 +447,31 @@
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-16 01:54 KST · 미국 12/15 장중 / KRX 12/15 마감 시총 큰 순서) ───
-     미국 시총 상위 15개 기업(AAPL~V) + 삼성전자·SK하이닉스 = 17종목.      */
+  /* ── 대상 종목 (2026-12-16 05:47 KST · 미국 12/15 장중 / KRX 12/15 마감 시총 큰 순서) ───
+     미국 시총 상위 20개 기업(AAPL~MA) + 삼성전자·SK하이닉스 = 22종목.      */
   var ASSETS = [
-    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.797 },
-    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.227 },
-    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.161 },
-    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 2.926 },
-    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.753 },
-    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.014 },
-    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 1.736 },
-    { rank: 8,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.718 },
-    { rank: 9,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.700 },
-    { rank: 10, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.462 },
-    { rank: 11, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.203 },
-    { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.176 },
-    { rank: 13, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.96114 },
-    { rank: 14, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.87616 },
-    { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.83466 },
-    { rank: 16, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.78826 },
-    { rank: 17, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.60801 }
+    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.783 },
+    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.195 },
+    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.142 },
+    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 2.891 },
+    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.726 },
+    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.041 },
+    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 1.753 },
+    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.699 },
+    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.695 },
+    { rank: 10, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.452 },
+    { rank: 11, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.207 },
+    { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.178 },
+    { rank: 13, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.95710 },
+    { rank: 14, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.85714 },
+    { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.83420 },
+    { rank: 16, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.77926 },
+    { rank: 17, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.77732 },
+    { rank: 18, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.70184 },
+    { rank: 19, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.61816 },
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.60767 },
+    { rank: 21, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.59880 },
+    { rank: 22, sym: "MAUSDT",      name: "마스터카드",      tick: "MA",           c: "#f97316", cap: 0.55908 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
@@ -1413,6 +1428,7 @@
       layoutSquarify(right, x, y + lh, w, h - lh, out);
     }
   }
+  var lastHmPrice = {};
   function renderTreemap() {
     if (!tmEl) return;
     var rect = tmEl.getBoundingClientRect();
@@ -1423,10 +1439,17 @@
     for (var i = 0; i < rects.length; i++) {
       var r = rects[i], a = r.item, s = state[a.sym];
       var pct = s ? s.pct : null;
-      var priceStr = (s && isFinite(s.price)) ? ("$" + fPrice(s.price)) : "—";
+      var curPrice = (s && isFinite(s.price)) ? s.price : null;
+      var priceStr = curPrice != null ? ("$" + fPrice(curPrice)) : "—";
+      var prevP = lastHmPrice[a.sym];
+      var flashCls = "";
+      if (curPrice != null && prevP != null && curPrice !== prevP) {
+        flashCls = curPrice > prevP ? " hm-flash-up" : " hm-flash-down";
+      }
+      if (curPrice != null) lastHmPrice[a.sym] = curPrice;
       var small = (r.w < 96 || r.h < 78) ? " hm-t-sm" : "";
       var tickLabel = a.tick.replace(" · KRX", "");
-      html += '<a class="hm-tile' + small + '" href="https://www.binance.com/en/futures/' + a.sym +
+      html += '<a class="hm-tile' + small + flashCls + '" href="https://www.binance.com/en/futures/' + a.sym +
         '" target="_blank" rel="noopener" style="left:' + (r.x / W * 100).toFixed(3) + '%;top:' +
         (r.y / H * 100).toFixed(3) + '%;width:' + (r.w / W * 100).toFixed(3) + '%;height:' +
         (r.h / H * 100).toFixed(3) + '%;background:' + tileColor(pct) + '">' +
