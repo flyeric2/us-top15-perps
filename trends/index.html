@@ -239,6 +239,19 @@
     .rank-num.top3 { background: var(--accent); color: #fff; }
     .rank-kw { font-size: 14.5px; font-weight: 700; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .rank-src { font-size: 11.5px; color: var(--muted); flex-shrink: 0; }
+
+    #briefTip {
+      position: fixed; width: 360px; max-width: calc(100vw - 24px); z-index: 200;
+      pointer-events: none; display: none;
+      background: rgba(13,18,28,.97); border: 1px solid #2c3a52; border-radius: 14px;
+      padding: 14px 16px; box-shadow: 0 14px 36px rgba(0,0,0,.55); color: #eef4fb;
+    }
+    #briefTip .bt-title { font-size: 16px; font-weight: 800; line-height: 1.35; }
+    #briefTip .bt-meta { font-size: 12px; color: #8fa2bb; margin: 3px 0 10px; }
+    #briefTip .bt-item { padding: 8px 0; border-top: 1px solid rgba(143,162,187,.18); }
+    #briefTip .bt-head { font-size: 14px; font-weight: 700; line-height: 1.45; }
+    #briefTip .bt-src { font-size: 12px; color: #8fa2bb; margin-top: 2px; }
+    #briefTip .bt-loading { font-size: 13.5px; color: #aebfd4; padding: 6px 0 2px; }
   </style>
 </head>
 <body>
@@ -287,6 +300,12 @@
     </div>
   </div>
 
+
+  <div id="briefTip">
+    <div class="bt-title"></div>
+    <div class="bt-meta"></div>
+    <div class="bt-body"><div class="bt-loading">관련 내용 불러오는 중…</div></div>
+  </div>
   <script>
     const THEMES = {
       aurora: {
@@ -376,7 +395,9 @@
           el.target = "_blank";
           el.rel = "noopener";
           el.textContent = item.keyword;
-          el.title = `${item.rank}위 · ${item.source} (클릭 시 네이버 검색)`;
+          el.dataset.kw = item.keyword;
+          el.dataset.rank = item.rank;
+          el.dataset.src = item.source;
           el.style.fontSize = fontSize + "px";
 
           const color = palette[(idx * 3 + item.rank) % palette.length];
@@ -461,7 +482,7 @@
 
     function renderRanks() {
       document.getElementById("rankGrid").innerHTML = keywords.map(k => `
-        <a class="rank-row" href="${esc(k.url)}" target="_blank" rel="noopener">
+        <a class="rank-row" href="${esc(k.url)}" target="_blank" rel="noopener" data-kw="${esc(k.keyword)}" data-rank="${k.rank}" data-src="${esc(k.source)}">
           <span class="rank-num ${k.rank <= 3 ? "top3" : ""}">${k.rank}</span>
           <span class="rank-kw">${esc(k.keyword)}</span>
           <span class="rank-src">${esc(k.source)}</span>
@@ -521,6 +542,104 @@
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(layoutCloud, 150);
     });
+
+
+    // ---------- 검색어 호버: 관련 내용 브리핑 ----------
+    const briefTip = document.getElementById("briefTip");
+    const briefCache = {};
+    let briefKw = null;
+    function decodeEnt(t) {
+      return String(t || "").replace(/&amp;/g, "&").replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'");
+    }
+    function timeAgo(dateStr) {
+      const t = Date.parse(dateStr);
+      if (isNaN(t)) return "";
+      const m = Math.round((Date.now() - t) / 60000);
+      if (m < 1) return "방금";
+      if (m < 60) return m + "분 전";
+      const h = Math.round(m / 60);
+      if (h < 24) return h + "시간 전";
+      return Math.round(h / 24) + "일 전";
+    }
+    async function fetchBrief(kw) {
+      const rss = "https://news.google.com/rss/search?q=" + encodeURIComponent(kw) +
+        "&hl=ko&gl=KR&ceid=KR:ko";
+      try {
+        const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" +
+          encodeURIComponent(rss));
+        const data = await res.json();
+        const items = (data.items || []).slice(0, 3).map(it => {
+          let title = decodeEnt(it.title);
+          let src = "";
+          const cut = title.lastIndexOf(" - ");
+          if (cut > 0) { src = title.slice(cut + 3); title = title.slice(0, cut); }
+          return { title, src, when: timeAgo(it.pubDate) };
+        }).filter(it => it.title);
+        if (items.length) return items;
+      } catch (e) { /* 아래 대체 경로 */ }
+      const q = encodeURIComponent('"' + kw + '" sourcelang:kor');
+      const res2 = await fetch("https://api.gdeltproject.org/api/v2/doc/doc?query=" + q +
+        "&mode=ArtList&maxrecords=5&format=json&sort=DateDesc&timespan=3d");
+      const data2 = await res2.json();
+      return (data2.articles || []).slice(0, 3).map(a => ({
+        title: decodeEnt(a.title), src: a.domain || "", when: ""
+      })).filter(it => it.title);
+    }
+    function renderBrief(items) {
+      const body = briefTip.querySelector(".bt-body");
+      if (!items.length) {
+        body.innerHTML = '<div class="bt-loading">관련 뉴스를 찾지 못했습니다</div>';
+        return;
+      }
+      body.innerHTML = items.map(it =>
+        '<div class="bt-item"><div class="bt-head">' + esc(it.title) + "</div>" +
+        '<div class="bt-src">' + esc([it.src, it.when].filter(Boolean).join(" · ")) +
+        "</div></div>").join("");
+    }
+    function moveBrief(x, y) {
+      const w = 360, h = briefTip.offsetHeight || 220;
+      let left = x + 18, top = y + 18;
+      if (left + w > window.innerWidth - 8) left = x - w - 18;
+      if (top + h > window.innerHeight - 8) top = y - h - 18;
+      briefTip.style.left = Math.max(8, left) + "px";
+      briefTip.style.top = Math.max(8, top) + "px";
+    }
+    function showBrief(el, x, y) {
+      const kw = el.dataset.kw;
+      if (!kw || briefKw === kw) { if (kw) moveBrief(x, y); return; }
+      briefKw = kw;
+      briefTip.querySelector(".bt-title").textContent = kw;
+      briefTip.querySelector(".bt-meta").textContent =
+        el.dataset.rank + "위 · " + el.dataset.src + " · 관련 뉴스 브리핑";
+      briefTip.querySelector(".bt-body").innerHTML =
+        '<div class="bt-loading">관련 내용 불러오는 중…</div>';
+      briefTip.style.display = "block";
+      moveBrief(x, y);
+      const cached = briefCache[kw];
+      if (cached && Date.now() - cached.at < 10 * 60 * 1000) {
+        renderBrief(cached.items); moveBrief(x, y); return;
+      }
+      fetchBrief(kw).then(items => {
+        briefCache[kw] = { at: Date.now(), items };
+        if (briefKw === kw) { renderBrief(items); }
+      }).catch(() => {
+        if (briefKw === kw) {
+          briefTip.querySelector(".bt-body").innerHTML =
+            '<div class="bt-loading">관련 내용을 불러오지 못했습니다</div>';
+        }
+      });
+    }
+    function hideBrief() { briefKw = null; briefTip.style.display = "none"; }
+    document.addEventListener("mouseover", e => {
+      const el = e.target.closest ? e.target.closest("[data-kw]") : null;
+      if (el) showBrief(el, e.clientX, e.clientY); else hideBrief();
+    });
+    document.addEventListener("mousemove", e => {
+      if (briefKw) moveBrief(e.clientX, e.clientY);
+    });
+    document.addEventListener("mouseleave", hideBrief);
+    window.addEventListener("scroll", hideBrief, { passive: true });
 
     fetch("data.json?t=" + Date.now())
       .then(r => r.json())
