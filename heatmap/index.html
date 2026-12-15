@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시총 TOP 25 히트맵 · 바이낸스 선물 실시간</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #0b0e14; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color: #e9eef6;
+    cursor: default;
+  }
+  body.idle { cursor: none; }
+  #map { position: absolute; inset: 0; }
+  .tile {
+    position: absolute;
+    border: 1px solid #0b0e14;
+    border-radius: 6px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    transition: background-color .6s ease, filter .7s ease;
+    padding: 4px;
+    user-select: none;
+  }
+  .tile .tick { font-weight: 800; line-height: 1.05; letter-spacing: .2px; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
+  .tile .name { opacity: .85; line-height: 1.15; text-shadow: 0 1px 3px rgba(0,0,0,.45); white-space: nowrap; }
+  .tile .chg { font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
+  .tile .price { opacity: .8; line-height: 1.15; font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
+  #bar {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    display: flex; align-items: center; gap: 14px;
+    padding: 8px 16px;
+    background: rgba(11,14,20,.82);
+    font-size: 14px; color: #8792a4;
+    transition: opacity .5s ease;
+    z-index: 10;
+  }
+  body.idle #bar { opacity: 0; }
+  #bar .title { color: #e9eef6; font-weight: 700; }
+  #bar .dot { width: 8px; height: 8px; border-radius: 50%; background: #16c784; flex: none; }
+  #bar .dot.off { background: #ea3943; }
+  #bar .spacer { flex: 1; }
+  #bar button {
+    background: #1a2130; color: #e9eef6; border: 1px solid #2a3448;
+    border-radius: 8px; padding: 6px 14px; font-size: 14px; font-weight: 700; cursor: pointer;
+  }
+  #err {
+    position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+    background: rgba(234,57,67,.92); color: #fff; font-weight: 700;
+    padding: 10px 18px; border-radius: 10px; font-size: 15px;
+    display: none; z-index: 20;
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="err"></div>
+<div id="bar">
+  <span class="dot" id="dot"></span>
+  <span class="title">시총 TOP 25 히트맵</span>
+  <span>바이낸스 선물 · 24h 등락률</span>
+  <span class="spacer"></span>
+  <span id="clock"></span>
+  <span id="updated"></span>
+  <button id="fsBtn" type="button">전체화면</button>
+</div>
+
+<script>
+  // 시가총액 순 (cap: 조 달러, 2026-12 기준 근사치 — 타일 크기 비율용)
+  var ASSETS = [
+    { sym: "AAPLUSDT",    tick: "AAPL",    name: "애플",            cap: 4.797 },
+    { sym: "GOOGLUSDT",   tick: "GOOGL",   name: "알파벳",          cap: 3.227 },
+    { sym: "MSFTUSDT",    tick: "MSFT",    name: "마이크로소프트",  cap: 3.161 },
+    { sym: "NVDAUSDT",    tick: "NVDA",    name: "엔비디아",        cap: 2.926 },
+    { sym: "AMZNUSDT",    tick: "AMZN",    name: "아마존",          cap: 2.753 },
+    { sym: "SPCXUSDT",    tick: "SPCX",    name: "스페이스X",       cap: 2.014 },
+    { sym: "ANTUSDT",     tick: "ANT",     name: "앤트로픽",        cap: 1.736 },
+    { sym: "METAUSDT",    tick: "META",    name: "메타",            cap: 1.718 },
+    { sym: "AVGOUSDT",    tick: "AVGO",    name: "브로드컴",        cap: 1.700 },
+    { sym: "TSLAUSDT",    tick: "TSLA",    name: "테슬라",          cap: 1.462 },
+    { sym: "LLYUSDT",     tick: "LLY",     name: "일라이 릴리",     cap: 1.203 },
+    { sym: "BRKBUSDT",    tick: "BRK.B",   name: "버크셔 해서웨이", cap: 1.176 },
+    { sym: "WMTUSDT",    tick: "WMT",     name: "월마트",          cap: 0.961 },
+    { sym: "MUUSDT",      tick: "MU",      name: "마이크론",        cap: 0.876 },
+    { sym: "SAMSUNGUSDT", tick: "삼성전자", name: "005930 · KRX",   cap: 0.835 },
+    { sym: "JPMUSDT",     tick: "JPM",     name: "JP모건",          cap: 0.820 },
+    { sym: "VUSDT",       tick: "V",       name: "비자",            cap: 0.788 },
+    { sym: "SKHYNIXUSDT", tick: "SK하이닉스", name: "000660 · KRX", cap: 0.608 },
+    { sym: "XOMUSDT",     tick: "XOM",     name: "엑슨모빌",        cap: 0.550 },
+    { sym: "MAUSDT",      tick: "MA",      name: "마스터카드",      cap: 0.500 },
+    { sym: "COSTUSDT",    tick: "COST",    name: "코스트코",        cap: 0.450 },
+    { sym: "ORCLUSDT",    tick: "ORCL",    name: "오라클",          cap: 0.440 },
+    { sym: "NFLXUSDT",    tick: "NFLX",    name: "넷플릭스",        cap: 0.430 },
+    { sym: "PGUSDT",      tick: "PG",      name: "P&G",             cap: 0.400 },
+    { sym: "JNJUSDT",     tick: "JNJ",     name: "존슨앤드존슨",    cap: 0.400 }
+  ];
+
+  var HOSTS = ["https://fapi.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
+  var mapEl = document.getElementById("map");
+  var dotEl = document.getElementById("dot");
+  var errEl = document.getElementById("err");
+  var clockEl = document.getElementById("clock");
+  var updatedEl = document.getElementById("updated");
+  var state = {};   // sym -> {price, chg}
+  var tiles = {};   // sym -> element refs
+  var lastUpdate = 0;
+
+  // ---------- squarified treemap ----------
+  function layout(items, x, y, w, h) {
+    var total = items.reduce(function (s, i) { return s + i.cap; }, 0);
+    var scale = (w * h) / total;
+    var rects = [];
+    var row = [];
+    function worst(row, side) {
+      var s = row.reduce(function (a, i) { return a + i.cap * scale; }, 0);
+      var mx = Math.max.apply(null, row.map(function (i) { return i.cap * scale; }));
+      var mn = Math.min.apply(null, row.map(function (i) { return i.cap * scale; }));
+      return Math.max((side * side * mx) / (s * s), (s * s) / (side * side * mn));
+    }
+    function placeRow(row, x, y, w, h) {
+      var s = row.reduce(function (a, i) { return a + i.cap * scale; }, 0);
+      if (w >= h) {
+        var rw = s / h, cy = y;
+        row.forEach(function (i) {
+          var ih = (i.cap * scale) / rw;
+          rects.push({ item: i, x: x, y: cy, w: rw, h: ih });
+          cy += ih;
+        });
+        return { x: x + rw, y: y, w: w - rw, h: h };
+      } else {
+        var rh = s / w, cx = x;
+        row.forEach(function (i) {
+          var iw = (i.cap * scale) / rh;
+          rects.push({ item: i, x: cx, y: y, w: iw, h: rh });
+          cx += iw;
+        });
+        return { x: x, y: y + rh, w: w, h: h - rh };
+      }
+    }
+    var rest = items.slice();
+    var cx = x, cy = y, cw = w, ch = h;
+    while (rest.length) {
+      var side = Math.min(cw, ch);
+      if (!row.length || worst(row.concat([rest[0]]), side) <= worst(row, side)) {
+        row.push(rest.shift());
+      } else {
+        var r = placeRow(row, cx, cy, cw, ch);
+        cx = r.x; cy = r.y; cw = r.w; ch = r.h;
+        row = [];
+      }
+    }
+    if (row.length) placeRow(row, cx, cy, cw, ch);
+    return rects;
+  }
+
+  // 등락률 구간별 색상 (작은 움직임도 구분되고, 큰 움직임은 진하게)
+  var COLOR_STOPS = [
+    [-5.0, [165, 15, 21]],
+    [-3.0, [203, 24, 29]],
+    [-2.0, [239, 59, 44]],
+    [-1.0, [251, 106, 74]],
+    [-0.5, [252, 146, 114]],
+    [-0.2, [120, 84, 84]],
+    [ 0.0, [52, 60, 74]],
+    [ 0.2, [74, 104, 84]],
+    [ 0.5, [116, 196, 118]],
+    [ 1.0, [65, 171, 93]],
+    [ 2.0, [35, 139, 69]],
+    [ 3.0, [0, 120, 58]],
+    [ 5.0, [0, 96, 44]]
+  ];
+  function colorFor(chg) {
+    if (chg === null || chg === undefined || isNaN(chg)) return "#232a38";
+    var c = Math.max(-5, Math.min(5, chg));
+    for (var i = 1; i < COLOR_STOPS.length; i++) {
+      if (c <= COLOR_STOPS[i][0]) {
+        var a = COLOR_STOPS[i - 1], b = COLOR_STOPS[i];
+        var t = (c - a[0]) / (b[0] - a[0]);
+        var rgb = a[1].map(function (v, j) { return Math.round(v + (b[1][j] - v) * t); });
+        return "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+      }
+    }
+    var last = COLOR_STOPS[COLOR_STOPS.length - 1][1];
+    return "rgb(" + last[0] + "," + last[1] + "," + last[2] + ")";
+  }
+
+  function fmtPrice(p) {
+    if (p === null || p === undefined || isNaN(p)) return "—";
+    if (p >= 1000) return p.toLocaleString("en-US", { maximumFractionDigits: 0 });
+    if (p >= 100) return p.toFixed(1);
+    return p.toFixed(2);
+  }
+
+  function render() {
+    var w = window.innerWidth, h = window.innerHeight;
+    var rects = layout(ASSETS, 0, 0, w, h);
+    rects.forEach(function (r) {
+      var a = r.item;
+      var t = tiles[a.sym];
+      if (!t) {
+        var el = document.createElement("div");
+        el.className = "tile";
+        el.innerHTML = '<div class="tick"></div><div class="name"></div><div class="chg"></div><div class="price"></div>';
+        mapEl.appendChild(el);
+        t = tiles[a.sym] = {
+          el: el,
+          tick: el.children[0], name: el.children[1],
+          chg: el.children[2], price: el.children[3]
+        };
+        t.tick.textContent = a.tick;
+        t.name.textContent = a.name;
+      }
+      t.el.style.left = r.x + "px";
+      t.el.style.top = r.y + "px";
+      t.el.style.width = r.w + "px";
+      t.el.style.height = r.h + "px";
+
+      var s = state[a.sym];
+      t.el.style.backgroundColor = colorFor(s ? s.chg : null);
+      t.chg.textContent = s && !isNaN(s.chg) ? (s.chg >= 0 ? "+" : "") + s.chg.toFixed(2) + "%" : "—";
+      t.price.textContent = s ? "$" + fmtPrice(s.price) : "";
+
+      var base = Math.min(r.w, r.h);
+      t.tick.style.fontSize = Math.max(13, Math.min(base * 0.30, r.w * 0.22)) + "px";
+      t.chg.style.fontSize = Math.max(12, base * 0.20) + "px";
+      t.name.style.fontSize = Math.max(11, base * 0.13) + "px";
+      t.price.style.fontSize = Math.max(11, base * 0.13) + "px";
+      t.name.style.display = r.h > 86 ? "" : "none";
+      t.price.style.display = r.h > 118 ? "" : "none";
+    });
+  }
+
+  function applyTick(sym, price, chg) {
+    var prev = state[sym];
+    state[sym] = { price: price, chg: chg };
+    lastUpdate = Date.now();
+    render();
+    // 체결 방향으로 타일이 잠깐 밝아졌다 돌아오는 플래시
+    var t = tiles[sym];
+    if (t && prev && !isNaN(prev.price) && !isNaN(price) && price !== prev.price) {
+      t.el.style.transition = "none";
+      t.el.style.filter = price > prev.price ? "brightness(1.45)" : "brightness(0.72)";
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          t.el.style.transition = "background-color .6s ease, filter .7s ease";
+          t.el.style.filter = "";
+        });
+      });
+    }
+  }
+
+  // ---------- REST (초기 로딩 + 폴백) ----------
+  function fetchJSON(url, timeout) {
+    return new Promise(function (resolve, reject) {
+      var ctrl = ("AbortController" in window) ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("timeout")); }, timeout || 8000);
+      fetch(url, ctrl ? { signal: ctrl.signal } : {})
+        .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(resolve, function (e) { clearTimeout(timer); reject(e); });
+    });
+  }
+
+  function restLoad() {
+    var syms = encodeURIComponent(JSON.stringify(ASSETS.map(function (a) { return a.sym; })));
+    var chain = Promise.reject(new Error("start"));
+    HOSTS.forEach(function (host) {
+      chain = chain.catch(function () {
+        return fetchJSON(host + "/fapi/v1/ticker/24hr?symbols=" + syms);
+      });
+    });
+    return chain.then(function (data) {
+      var got = 0;
+      (Array.isArray(data) ? data : []).forEach(function (d) {
+        if (d && d.symbol) {
+          state[d.symbol] = { price: parseFloat(d.lastPrice), chg: parseFloat(d.priceChangePercent) };
+          got++;
+        }
+      });
+      if (got) { lastUpdate = Date.now(); render(); }
+      return got;
+    });
+  }
+
+  // ---------- WebSocket 실시간 ----------
+  var ws = null, wsAlive = false, reconnectTimer = null;
+  function connectWS() {
+    var streams = ASSETS.map(function (a) { return a.sym.toLowerCase() + "@ticker"; }).join("/");
+    try { ws = new WebSocket("wss://fstream.binance.com/stream?streams=" + streams); }
+    catch (e) { scheduleReconnect(); return; }
+    ws.onopen = function () { wsAlive = true; dotEl.className = "dot"; errEl.style.display = "none"; };
+    ws.onmessage = function (ev) {
+      try {
+        var msg = JSON.parse(ev.data);
+        var d = msg.data;
+        if (d && d.s) applyTick(d.s, parseFloat(d.c), parseFloat(d.P));
+      } catch (e) {}
+    };
+    ws.onclose = function () { wsAlive = false; dotEl.className = "dot off"; scheduleReconnect(); };
+    ws.onerror = function () { try { ws.close(); } catch (e) {} };
+  }
+  function scheduleReconnect() {
+    if (reconnectTimer) return;
+    reconnectTimer = setTimeout(function () { reconnectTimer = null; connectWS(); }, 5000);
+  }
+
+  // WS가 끊긴 동안은 REST 폴링으로 유지
+  setInterval(function () {
+    if (!wsAlive) restLoad().catch(function () {});
+    if (lastUpdate && Date.now() - lastUpdate > 30000) {
+      errEl.textContent = "시세를 불러오지 못하고 있습니다. 네트워크를 확인해 주세요.";
+      errEl.style.display = "block";
+    } else {
+      errEl.style.display = "none";
+    }
+  }, 5000);
+
+  // ---------- 시계 / 전체화면 / 유휴 숨김 ----------
+  setInterval(function () {
+    var now = new Date();
+    clockEl.textContent = now.toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    updatedEl.textContent = lastUpdate
+      ? "업데이트 " + new Date(lastUpdate).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+      : "";
+  }, 1000);
+
+  function toggleFS() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen().catch(function () {});
+  }
+  document.getElementById("fsBtn").addEventListener("click", function (e) { e.stopPropagation(); toggleFS(); });
+  document.addEventListener("dblclick", toggleFS);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "f" || e.key === "F") toggleFS();
+  });
+
+  var idleTimer = null;
+  function poke() {
+    document.body.classList.remove("idle");
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(function () { document.body.classList.add("idle"); }, 4000);
+  }
+  document.addEventListener("mousemove", poke);
+  document.addEventListener("touchstart", poke);
+  poke();
+
+  window.addEventListener("resize", render);
+
+  render();
+  restLoad().catch(function () {});
+  connectWS();
+</script>
+</body>
+</html>
