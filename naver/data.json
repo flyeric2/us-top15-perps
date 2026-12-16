@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16 14:24 KST",
+  "updated_at": "2026-12-16 15:23 KST",
   "markets": [
     {
       "code": "KOSPI",
       "name": "코스피",
-      "price": "5,074.18",
-      "pct": "+1.28%",
+      "price": "5,050.59",
+      "pct": "+0.81%",
       "dir": "up"
     },
     {
       "code": "KOSDAQ",
       "name": "코스닥",
-      "price": "734.38",
-      "pct": "-0.83%",
+      "price": "732.36",
+      "pct": "-1.10%",
       "dir": "down"
     },
     {
       "code": "USDKRW",
       "name": "원/달러",
-      "price": "1,347.90",
-      "pct": "+0.51%",
+      "price": "1,349.00",
+      "pct": "+0.60%",
       "dir": "up"
     }
   ],
@@ -27,16 +27,16 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "price": "174,800원",
-      "pct": "+1.81%",
+      "price": "174,600원",
+      "pct": "+1.69%",
       "dir": "up",
       "url": "https://finance.naver.com/item/main.naver?code=005930"
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": "1,194,500원",
-      "pct": "+3.42%",
+      "price": "1,185,000원",
+      "pct": "+2.60%",
       "dir": "up",
       "url": "https://finance.naver.com/item/main.naver?code=000660"
     }
@@ -76,24 +76,14 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VkNaOERxWFVfcjc4cUFNS0dHUWVENHFOVk5JbEhVemN0T1hTRVZIU3k2OThXa2NObjhCVTRZWjV1STE5bDJ2WFdlSWwtMGY0VGQ2Vms0UER1QdIBWEFVX3lxTE1fQmZzd3lSbDhSSmlWU05XOVJtNGNxSjZ3UmdfVk1FdC14RXNlakRoV19jMDFaQU5VblhDRVI0WGE0cDhYby1PSGlWUDNaLXJVRmJlemtLN1Y?oc=5"
       },
       {
-        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-        "source": "다나와 자동차",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGJtTGtuVFFNNG55eWRCM3hQTHFXTWhGMHRXTmZlVXQ4bXg5cEQtS3hudVZ2WFgyUkhOZVZ6cHBDZlVFcEN2QW5JYkxnbVFwMkNWUHNtZE1CQjBWN0U4bDZKRUpSTFNzUFF4c01FQWlXeFYtN1N2STUtUi05eWJTVU00Ri1TN0pQZlZDcFlDYXUwNXo4d01rejFfc3ZHZ01DZFVUQTAxUlBwYkR1SldPZDJZYlZPX2NseEc0TExaX3JReHh6eWZhX2FlVU9lYkN4Mjd4WlEwaXlKdEhnNlVaZk1NTmdVYU0?oc=5"
-      },
-      {
         "title": "테슬라, 차세대 FSD V15 배포 돌입…2027년 로보택시 사업 확대 청신호",
         "source": "제민일보",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00VzhmcEhDU05URWtyTEhKVjJJXzkzYzFyekZQaEhrVlhGdUdtd2t2WGVjYjRZVHN1RVd6UUJZcUlvQlZUNGttWTdnRWoyelFycHRGZGY4QUROcTc1MldlNXFjWnJISmc?oc=5"
       },
       {
-        "title": "[美증시 특징주] 테슬라 오랜만에 급등…저가 매수세+로보택시 기대감",
-        "source": "미디어펜",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10VVN5YUhHdzROVXNFOXp5aDFmNVBMVVU0RjgxXzZLSnNlTWRLSTNMWW5xZkFobnRVcndmdmNNSlluMEdHMGtVdEF4eGFsVEowYTVOc9IBWEFVX3lxTE9GaUFBZUpPcXdNRVRVR0Y1dm1OS1VveWxxbUlaTDdqVElaMVVZMmRESXlUdGFqZnV3MHJCekh3dk9YU0FWQ2xmS0FQM0pQeGIyaHprbjNRWTk?oc=5"
-      },
-      {
-        "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
-        "source": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcG9KV2RKVElSRUNDRDVvWU0wcWlSaHh3YWJzdURZSUFibE1rZkVzMjR6NC10STJURzRGOTZEMGh3MlFSTF9JcXY5dTJMS2pHeE5zc2ZLQkxiTmxQWm5UN2NVMzdGSU9VYy1ZQkU1d0pwWE1MdjEwOHgwVHo1M09PNE1iZnprb29zaFNCUVVyazhKaGdiMGVHODFXZ3VDMkpBM1VXbV9weVg4YjlRUGMw?oc=5"
+        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+        "source": "mauto.danawa.com",
+        "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOZ1VvRkFKLU1wdzFNMHg5WkFDcHhkNzhBQU1mMkdYUmtjRlJZR0x5VFU3cW5sU09DQUZaeVJtNzZOWDd1YWpBV3BrQXZhVFMxYVdpSkdlUEktdTVwZks3WlhMbzBmOF90ajc3TVZTakgxaWxrUHIyM1BPYUtmODhVbHJzZ2JXWi14ZFZEZDNRVnRKbUsycHRzR2RNV1o4Rzc3eFBEcGhVbWZQVTFOZXByaXNGTTdCWHpEVHN3ZlJwaDREbkFOWnNBTUd5QmhxbDZIZ1NQd1g2b1R3ZDlwdmdZOGplNndNcWk5aUlVS3VRWTVhQVQ2YmhUSFNnWmxiRTl6eXBraFNwMmhvTkdydlNZb3EwbElCV1hIMkphWHJVYlZBRzZKdTBEbzBkc0FKYzg?oc=5"
       },
       {
         "title": "테슬라 FSD v15, 로보택시의 판이 바뀌기 시작했습니다. [미스터팍의 메가트렌드]",
@@ -101,27 +91,78 @@
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmNyTFVBM1hJX3cxU21BLTNxT21FQXRIS1UzaTBYTTlERFlINHR2UWRlVDBWQTd5NC1qdk1xWjN0ZW9SRzBKWkJMa3RXNkFtd1Y5a3NIWXdzWlo2Ym1ETFRncTZRSkpOUVJkWmtPMU1kLXJxWFZzMGJLUjJGZFRBakh2VjJqaUxBMzhZ?oc=5"
       },
       {
-        "title": "머스크 “테슬라 FSD V15, 승객 하차 뒤 차량 단독 귀가 가능”",
-        "source": "글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUFTUkswSXJvWVhORVpaXzhwWmdrZHJRQ2ZOTjIyaDhaZDdIUFMwV1BldUJOQVpzZXliYW5FNjlXN1BBb05peGlfR0xGTm1uUnFVTWlBZGhTT1hqN0pJTjZGUEtwa09MSnRqcXE3a2JPcjJzVzR0eFkyQjF0ZmZsLU53?oc=5"
+        "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcG9KV2RKVElSRUNDRDVvWU0wcWlSaHh3YWJzdURZSUFibE1rZkVzMjR6NC10STJURzRGOTZEMGh3MlFSTF9JcXY5dTJMS2pHeE5zc2ZLQkxiTmxQWm5UN2NVMzdGSU9VYy1ZQkU1d0pwWE1MdjEwOHgwVHo1M09PNE1iZnprb29zaFNCUVVyazhKaGdiMGVHODFXZ3VDMkpBM1VXbV9weVg4YjlRUGMw?oc=5"
       },
       {
-        "title": "테슬라, 호재 쏟아지는데 돈은 스페이스X로 몰린 이유",
-        "source": "디지털투데이",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80YS1NRUtPSzlPSHlvMENyb21OcG5JQlg1S1dSU2VBLU9DVEZlU0VZSThVUGRKVDVZQldwbTFVYVRwcTlhWkJCQmJ4NTNLcjBtSHhabEtyVFI3Vkp5Q0F6bHg1d1VfLUU1RlRMbmRJa3pmUmc?oc=5"
+        "title": "테슬라 주가, 내년 30% 상승 가능성 있을까…관건은 로보택시·FSD",
+        "source": "글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckRaQXJHa2M2RzJvWUJ4VkUyNzFRNDBFMWVHM051RXkzSU9hNEc2eDgwajFlZDRQYmFyaDIyN05DYm5mUnE1U2F3MjlfV3JOVmhyQ3N4cm4wdFA5RjJHdzJQSnV5YzRJdnh1VFRCcmUyV19iSHFqai02Y25icnlMOUJ4VXE5U3FW?oc=5"
+      },
+      {
+        "title": "[美증시 특징주] 테슬라 오랜만에 급등…저가 매수세+로보택시 기대감",
+        "source": "미디어펜",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10VVN5YUhHdzROVXNFOXp5aDFmNVBMVVU0RjgxXzZLSnNlTWRLSTNMWW5xZkFobnRVcndmdmNNSlluMEdHMGtVdEF4eGFsVEowYTVOc9IBWEFVX3lxTE9GaUFBZUpPcXdNRVRVR0Y1dm1OS1VveWxxbUlaTDdqVElaMVVZMmRESXlUdGFqZnV3MHJCekh3dk9YU0FWQ2xmS0FQM0pQeGIyaHprbjNRWTk?oc=5"
+      },
+      {
+        "title": "현실처럼 도로 그리는 테슬라 FSD v15…자율주행 '눈'은 로봇으로",
+        "source": "전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51ekpHZC1IRXREYUVpOEREVWVub0JaN3dZTDE2NGZlRE9PVy0zSGx6UlA3ZkR1a0p0b1RtX0kwdnhsUWx2TFcxNUh6SndBYTBJQ2hoS2lPRkhwWnNOMmZiTS1OYXAtRmJlU2c5RW5oQQ?oc=5"
       }
     ],
-    "realestate": [],
-    "transfer": [
+    "realestate": [
       {
-        "title": "[단독] ‘역설적 수요자친화’ 변표반영 대학자체 상담.. 성대 이대 건대 인하대 숭실대 등 8개대 ‘주목'",
-        "source": "베리타스알파",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SLTRLa3MzSFlYb284cUFhb0JabUI2VEFHb0lmUFp1VWt4bUwyZHBxNHd1bmIwRzZqR1kxbzlBVTJtMFdSb0hHeW9CNWxaNFBPOTJOdE1OVU5HeWNNaG5xVnNuQWFoTHQ2Mzl4Wg?oc=5"
+        "title": "경기남부광역철도, 국가철도망 계획안에 들어갔다 - 신봉·성복을 지나 잠실까지 연결",
+        "source": "네이버 프리미엄콘텐츠",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YSWJEX1JEOFljdWdRWHB3ZWxWdzQweDVPMnNnQ2JwZzN3dWVjd3VBLWxybmRZOGRJZDNCV0ZwSEZ0WjFvS2tBTTcybFZoZU1vTHh2azhmY0VxX2FfSkZ3elo5bzF6clNQQUh1NWpSWE9pS3YtNHV4X2tLQkQ?oc=5"
       },
+      {
+        "title": "[단독] 용인 수지도 국평 20억 시대…토허제 풍선효과 위력",
+        "source": "땅집고",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0WDRieWs2UmJHQ2xKai1zV1BBN3dHaWF4NkRnMzhvVVA4ZjF3MnZfZFg0aDMwWllXZDBnZjNPNC1HWlBjcDROSGFLRnlUYXlWdW1aMEYzaWRHYmdoTzg2dW9KaWRGZmN6STY1QUx4Qmxua1YwTkRwbUFyalQ3RVXSAXNBVV95cUxQd05DWHg1VFlVTmw4UDZDajV5eHpnTUE0aWhvb0xSV21EZHRzQXVDV2JPVVdvdmZBMTc0cEgybEFSalRnOVJrNGU4ek1NdUVFYzRJMFZkWmR1U0FhRV9XMDNXS2RNZ0p3dWR2MDVfTEdrcFpV?oc=5"
+      },
+      {
+        "title": "용인 철도망 사업, 부동산 지도 바꾼다.",
+        "source": "용인신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5NHByeGc3YktaNEpvNTFpZHJ0VVhOUVRhZ00zbUdGaVp3X1d3RUpYOWJpcWFMcWRtZ19fNnZOb3ZzLWFHUzk2OV9vVzBRZGR4eEVfcDc1V3NIUGlTRS1wN0IzQl8?oc=5"
+      },
+      {
+        "title": "제2용인~서울고속도로 사업 속도···‘수지·광교’ 교통여건 개선 기대",
+        "source": "시사저널e",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlazJCajJIV2pZUDdrRUgtazhnUlJESlpfVVlPUW9VQzhsQjdHUFoxTzcySkV3YlluUmVuMHlLRDRBLS1VemhITGUxanRQSDFkOUVTT2JvdEw4bXZCanZJS1VHbDhVQkRfUWowcFlKUVliUdIBdkFVX3lxTFAtV2kxSGVaYkJMYmxoa2RMTWZ4b2g4LTllSGx4bGVKaWZrM1NkYk1IMUhzU0xJZHhqVmsyNU0wU0wtM2NKVnVhbXpKZnF2eFk5QzctbmY4SHF5eEJhOURnUFZib3ljQkw4OXlsTnVoVDJRQ2w4dFE?oc=5"
+      },
+      {
+        "title": "경기남부광역철도, 잠실~봉담 잇는다는데…왜 ‘미확정’?",
+        "source": "창원특례신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdURiX2JWUENaakFBcVQ4Mjh1QVRyREtGNkhWckNXOWg4QzE2SEtJVkdTZU1EWGtoc1hlYXRiMWVQYjVORGRTaVQ4ejNIUE5uZWptUnVkbDNvWU04YjRHc0xzSEdOR3PSAWtBVV95cUxNVDdyUFFOWmczanNCdWdJRUZhWmIwVktuR29VRG1RRUcySUZVZnhjX1U0Xy04cDFzOTJPZENKbmJ2ZEpyRmp3WEdUUmY0aUlmNTZ6eXNTenhjcGZoZHZpU0lrVVJIekJ1eV80cw?oc=5"
+      },
+      {
+        "title": "강남은 겨울인데 수지는 봄…'나홀로 질주' 이유 [돈앤톡]",
+        "source": "한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeXdBNEpqWkx0Z3pMdzFFaFBub0d4S3gtQkZydzJGWWhtQWxKS1VjYk1qUV9jVnJOZHFqQ3FFMGZjQUw1ZkNjTVFub3lUUHFVTk5DUFgwajB3Zw?oc=5"
+      },
+      {
+        "title": "5억이면 가능? 명문학군에 신분당선 품은 용인 수지 풍덕천동 갓성비 아파트",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVUyb2RaSWJDSE5EWkhzWm5XX1pJOFVMOXZJV2R1WGlhb3dpWFV4NTBVU1U0UFNDRjJja2Q4MUdUQkIwc1lBd3dndmtPTGRxRDhveUZsM3pEUEkyckhOVkctSFdHMlQ3NGZ4aXpUS2Z4Y0k0bE1qbmROQUgxOTBXSERkaEEtS0hmT2ZZQU41WkFJMGRhRXBkdEMwVkVHVDlVN0E?oc=5"
+      },
+      {
+        "title": "용인시, 이천시 주요 아파트 입지분석",
+        "source": "브런치",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YU3dKTUNsZUF4M215VzhzdEJlOFpPX3JZeUxKUXNWV25abVp0THp0anRIVFlBZUZtY0dYQVFOUHF0X2JZY0Z0LUY3cWNXX1pHTEE?oc=5"
+      }
+    ],
+    "transfer": [
       {
         "title": "[2027정시] 박람회 끝나도 대학에 직접 묻는다.. 28개교 상담과 설명회 1차 종합",
         "source": "한입신문",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94clVreXVJRF96c0I4WnVVNUxOcHkwNnI1WFVBTWxOaWRwS0pMb2JOZVpEMVhKMUJreGRPWGtWam5MdGRKLXA5czlPaWJpbGkwdDkzMldMUWFsMFNzUUptOW15R0RMUkJlSHc?oc=5"
+      },
+      {
+        "title": "[단독] ‘역설적 수요자친화’ 변표반영 대학자체 상담.. 성대 이대 건대 인하대 숭실대 등 8개대 ‘주목'",
+        "source": "베리타스알파",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SLTRLa3MzSFlYb284cUFhb0JabUI2VEFHb0lmUFp1VWt4bUwyZHBxNHd1bmIwRzZqR1kxbzlBVTJtMFdSb0hHeW9CNWxaNFBPOTJOdE1OVU5HeWNNaG5xVnNuQWFoTHQ2Mzl4Wg?oc=5"
       },
       {
         "title": "[2027 정시] 한국외대·성균관대·이화여대·건국대 상담 마감 임박… 수도권대·지거국 정시 1대1 상담 일정 총정리",
@@ -186,16 +227,57 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Qk1mOHAzdHBmLVRON25xVExsSWE3dzBXRS1ZWjc0MlE3ZnRLSjI0T1VCWmktYW1vc0QwZ3pqWl9XRDJ1MzN4eXZVRzFhTmR0TVd3Y2M3TWNsQQ?oc=5"
       },
       {
+        "title": "코스피, 낙폭 만회하며 5000선 회복...외국인은 9일째 ‘팔자’",
+        "source": "조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2l4WnVTSG5BRVFmYVJKR1lpYTVGeGkwd1h5am1hRnpfTTNGaWNhNHVsSTR2RlkxR3JZUTNVeElTQXlvRmZQcHJpMUhScnU0QmhYQ0dlQndwblJzcmhpQlZoRE9WTXZySEk1ejFuTUtqMnJJakdSSjAwYS00V3J5WQ?oc=5"
+      },
+      {
         "title": "토스증권 “내년 코스피, 하반기 반등...올해 고점 넘기는 어려워”",
         "source": "스트레이트뉴스",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKbW9hU213eDlSdkREM05YYWhfeER2Q2d4WVVwX1VsVWRDM2tLVkwzc0tNOVlHY0FMTWJIM2hiUW9nMHN5RGQ4N0k1TE1rOWFxMWI4Wm9fUHRLbEc3bEk4SXVHRld6UEVqZkFIdk5MLWZycHPSAXdBVV95cUxOcU43MFpJYnQ2QnlueWZjX192ck1NUW05anZ0Tl9aeGdCZWpTcUl4QkotdGc2TVZKMzlDZ012eWNGWDlsX3hXT1dvV0NOcllBUFdtLXN1Q0NZRGhISVByZ0lMTVdCZnpYQnRIUjVUWXZBUk9hUUQwTQ?oc=5"
-      },
-      {
-        "title": "코스피, 반도체 매수세 전환에 반등 5000선 회복…코스닥은 약보합",
-        "source": "강원도민일보",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Vdkt4NnBqYUVUNTR2M2tPR194Ukk4TlRPd0tLSzVwMnVJQ3M3Y0RobnN3M19QRGFneENfd0hMWjR1SXk5bTdCY2ZQWnU4Zi1OSlFrMnZoeWFndE9EdFdFSVZzV1NmaVFM?oc=5"
       }
     ],
-    "all": []
+    "all": [
+      {
+        "title": "[속보] 서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
+        "source": "한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+      },
+      {
+        "title": "석달 만에 다시 마주앉는 한미정상…핵잠 등 안보협의 진전 주목",
+        "source": "연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNzNZQXZrOFNzN2FnNmpDNHZ3SDlKSjZzSVl3bTJlOEpRRWZfTENXdy1CUENELW5mNXRZSVR5TDJRTm50VlhCamdYYUQzOEEyVVdDTHRVU3pRWUHSAWBBVV95cUxPckNsVnZfRWswU0U1VWlFTG1WdnF3a0pubXY5Y2JMMWw2QU93Q05YeUlMcHNqRVJHYnBySTE5OEI2RVhrRzBMaDBzbHRrMWx1WUk5TEt5YUN3dzlBcERyVGo?oc=5"
+      },
+      {
+        "title": "민주 \"시국선언 진정성 안다\"…청년층 달래기 부심",
+        "source": "연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YTMwWDQ0UkZ2OUxIOVNJb3JOdDVkN1RaNFNpd0gtWHFKUkk2YUI1dGFJVnI2Uzk4aUNwX2dlaFdNakxqTzZkdlFZcWFHMkRIQjRHWlVPSm5sQmRUZEd3cmtXc1NNQ3c?oc=5"
+      },
+      {
+        "title": "대구가정법원 판사들도 \"대법원장 탄핵소추 의결에 깊은 유감\" 의견 표명",
+        "source": "조선일보",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2hQS1luUHMxV3VkN0cwcEdKa0FQTkRQWTJ3b0JrYm1PTzlXM1FESEJpZ0duY0tqenFFSm5ZM1Q0aDZvUEZpOTVueG8yUWlHeHZwdDNJTXJhRm1xOWFQTjVGdG5QanZXSGlncmlYY0dwR0xqbm1ESEktSkNHM0dXMHBIajVZUzQ?oc=5"
+      },
+      {
+        "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것”",
+        "source": "한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
+      },
+      {
+        "title": "'우크라이나 둘러싼 의견 대립'으로 빛바랜 트럼프의 G20 정상회의",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVeHROWGpQOUl0VFJoeUJHd3BlQ2RZUkh0SFZfczFiTmJKWVlaZFE1bG1wZkZEOHQwaTlTUVAzWmo4WXhFU054Z0RvZTVFRHlKcUVFTVh6V21BdldmVUHSAWNBVV95cUxPeThwdkZVZ1NhaldYbmhvbzZJQ0FhYXlrQjhzdmVjYkJ3ZWVGcFI4ZnQtcWc2cXU2NzMxXzZjSkVUTXplY2d3NzYxbEZjSlNUdEc3bk5jeHF2ZmR2UmhEcWFjbUU?oc=5"
+      },
+      {
+        "title": "빌라 화재로 2명 심정지 이송…‘담배 피우다 불?’ 입주민 입건",
+        "source": "KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIVU5Gd1JXTXE0SjJyeG5NdEQ4NVd0VGhEd0FrT1BjQTN5cXU4enEwM2hRc0g5OWNRRnoyc2J4Vk81bGtlX1ptbVc1WV9yRENZQ0M2VUZHQjI2ODE0SUMxSDh2TzZ6QQ?oc=5"
+      },
+      {
+        "title": "李, ‘K팝 팬’ 멜로니 딸 그림 선물 공개 “이탈리아도 한국 사랑”",
+        "source": "동아일보",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oUGFCT0duM2puNUszVTM2d3MxV0UyczRORkphRTZPd0JaWC0ySnFIUWRRQUJESUNuZW5kcm1jc1RrZUNKUlZwaS1kZ3NjV0hWZTBiUmRBQ3VrZTNEeGczaHlpOUpkS0R4RWFXSjZjUmhubVZWZ3NR0gFmQVVfeXFMTnVjXzVfNk9XV3BlTF9SV1MwWmpuMXFQMFJLUFBINzlnVzNucEpvdnE0dVI3VGc5enJtQVNfUm5RRzNlMDZ6NVBxTWRmbjU2a0R3dGMwamQ3TXNlTWs1eUdfdjhiWGRn?oc=5"
+      }
+    ]
   }
 }
