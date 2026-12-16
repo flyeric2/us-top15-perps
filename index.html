@@ -1505,7 +1505,16 @@
   apiBase = readCachedBase() || null;
   apiBaseAt = apiBase ? Date.now() : 0;
   loadSnapshot().catch(function () {});
-  loadAllHistory();
+  // 같은 도메인 klines.json(맥미니가 주기 수집)을 먼저 채우고, API는 백그라운드 갱신
+  fetch("klines.json?v=" + Math.floor(Date.now()/600000), {cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+    var d=(j&&j.data)||{};
+    Object.keys(d).forEach(function(sym){
+      var rows=d[sym]; if(!rows||rows.length<2) return;
+      hist[sym]={closes:rows.map(function(r){return r[1];}),times:rows.map(function(r){return r[0];}),ready:true,live:false,at:Date.now()};
+      var n=nodes[sym]; if(n){n.failed=false;setSparkState(sym);}
+      drawSpark(sym);
+    });
+  }).catch(function(){}).then(function(){ loadAllHistory(); });
   setInterval(function () { loadAllHistory(true); }, HIST_REFRESH);
   // 초기에 그래프가 그려질 수 있도록 한 프레임 뒤 한 번 더 시도(구형 사파리 첫 페인트 대비)
   setTimeout(function () { ASSETS.forEach(function (a) { drawSpark(a.sym); }); }, 400);
