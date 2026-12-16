@@ -480,15 +480,12 @@
   var API_HOSTS = [
     "https://fapi.binance.com",
     "https://www.binance.com",
-    "https://fapi1.binance.com",
-    "https://fapi2.binance.com",
-    "https://fapi4.binance.com"
   ];
   var API_TICKER = "/fapi/v1/ticker/24hr";
   var API_KLINES = "/fapi/v1/klines";
   var FETCH_TIMEOUT = 8000;           // 요청당 타임아웃(무한 대기 방지)
-  var HIST_BATCH = 1;                 // klines 동시 요청 수(모바일 연결 한도·429 회피)
-  var HIST_GAP = 250;                 // 배치 사이 간격(ms)
+  var HIST_BATCH = 3;                 // klines 동시 요청 수(모바일 연결 한도·429 회피)
+  var HIST_GAP = 300;                 // 배치 사이 간격(ms)
   var HIST_RETRY_WAIT = 3000;         // 실패 종목 재시도 전 대기(ms)
   var HIST_RETRY_ROUND = 30000;       // 이력 전면 실패 시 자동 재시도 간격(ms)
   var API_CACHE_KEY = "utp.apiBase";
