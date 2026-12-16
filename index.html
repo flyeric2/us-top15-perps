@@ -428,7 +428,7 @@
 
   <footer>
     <div class="note">
-      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 구성은 2026-12-16 23:47 KST(미국 12/16 장중 · KRX 12/16 마감) 기준 미국 시총 상위 20개 기업과 삼성전자·SK하이닉스이며, 22개 종목을 시가총액이 큰 순서대로 표시합니다. 삼성전자·SK하이닉스 시가총액은 companiesmarketcap.com 기준 2026-12-16 KRX 마감 달러 환산 시가총액($839.65B · $614.53B)을 반영했습니다.
+      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 구성은 2026-12-17 05:47 KST(미국 12/16 마감 부근 · KRX 12/16 마감) 기준 미국 시총 상위 20개 기업과 삼성전자·SK하이닉스이며, 22개 종목을 시가총액이 큰 순서대로 표시합니다. 삼성전자·SK하이닉스 시가총액은 companiesmarketcap.com 기준 2026-12-16 KRX 마감 달러 환산 시가총액($839.65B · $614.53B)을 반영했습니다.
       미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
       통신 환경상 이력을 받지 못한 종목은 실시간 체결가로 그래프를 대신 그리며, 데이터가 없으면 '차트 대기'로 표시됩니다.
       본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
@@ -443,31 +443,31 @@
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-16 23:47 KST · 미국 12/16 장중 / KRX 12/16 마감 시총 큰 순서) ───
+  /* ── 대상 종목 (2026-12-17 05:47 KST · 미국 12/16 마감 부근 / KRX 12/16 마감 시총 큰 순서) ───
      미국 시총 상위 20개 기업(AAPL~MA) + 삼성전자·SK하이닉스 = 22종목.      */
   var ASSETS = [
-    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.728 },
-    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.178 },
-    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.139 },
-    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 2.945 },
-    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.676 },
-    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.029 },
-    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 1.784 },
-    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.723 },
-    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.712 },
-    { rank: 10, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.446 },
-    { rank: 11, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.187 },
-    { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.171 },
-    { rank: 13, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.95298 },
-    { rank: 14, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.89355 },
+    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.729 },
+    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.220 },
+    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.145 },
+    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 2.960 },
+    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.701 },
+    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.014 },
+    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 1.763 },
+    { rank: 8,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.737 },
+    { rank: 9,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.734 },
+    { rank: 10, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.442 },
+    { rank: 11, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.181 },
+    { rank: 12, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.180 },
+    { rank: 13, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.94764 },
+    { rank: 14, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.91686 },
     { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.83965 },
-    { rank: 16, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.77603 },
-    { rank: 17, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.76571 },
-    { rank: 18, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.72170 },
+    { rank: 16, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.78150 },
+    { rank: 17, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.77440 },
+    { rank: 18, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.75936 },
     { rank: 19, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.61453 },
-    { rank: 20, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.60943 },
-    { rank: 21, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.59789 },
-    { rank: 22, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.55 }
+    { rank: 20, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.61252 },
+    { rank: 21, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.59785 },
+    { rank: 22, sym: "MAUSDT",      name: "마스터카드",      tick: "MA",           c: "#eb001b", cap: 0.55968 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
