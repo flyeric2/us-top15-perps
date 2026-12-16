@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:23 KST",
+  "updated_at": "2026-12-16 18:23 KST",
   "markets": [
     {
       "code": "KOSPI",
@@ -18,8 +18,8 @@
     {
       "code": "USDKRW",
       "name": "원/달러",
-      "price": "1,352.70",
-      "pct": "+0.87%",
+      "price": "1,357.80",
+      "pct": "+1.25%",
       "dir": "up"
     }
   ],
@@ -27,16 +27,16 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "price": "173,900원",
-      "pct": "+1.28%",
+      "price": "174,700원",
+      "pct": "+1.75%",
       "dir": "up",
       "url": "https://finance.naver.com/item/main.naver?code=005930"
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": "1,177,000원",
-      "pct": "+1.90%",
+      "price": "1,181,000원",
+      "pct": "+2.25%",
       "dir": "up",
       "url": "https://finance.naver.com/item/main.naver?code=000660"
     }
@@ -71,14 +71,14 @@
   "news": {
     "tesla": [
       {
-        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-        "source": "다나와 자동차",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGJtTGtuVFFNNG55eWRCM3hQTHFXTWhGMHRXTmZlVXQ4bXg5cEQtS3hudVZ2WFgyUkhOZVZ6cHBDZlVFcEN2QW5JYkxnbVFwMkNWUHNtZE1CQjBWN0U4bDZKRUpSTFNzUFF4c01FQWlXeFYtN1N2STUtUi05eWJTVU00Ri1TN0pQZlZDcFlDYXUwNXo4d01rejFfc3ZHZ01DZFVUQTAxUlBwYkR1SldPZDJZYlZPX2NseEc0TExaX3JReHh6eWZhX2FlVU9lYkN4Mjd4WlEwaXlKdEhnNlVaZk1NTmdVYU0?oc=5"
-      },
-      {
         "title": "[특징주]테슬라 FSD 유럽 승인에 자율주행 강세…스마트레이더 30%·팅크웨어 25% 급등",
         "source": "아주경제",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VkNaOERxWFVfcjc4cUFNS0dHUWVENHFOVk5JbEhVemN0T1hTRVZIU3k2OThXa2NObjhCVTRZWjV1STE5bDJ2WFdlSWwtMGY0VGQ2Vms0UER1QdIBWEFVX3lxTE1fQmZzd3lSbDhSSmlWU05XOVJtNGNxSjZ3UmdfVk1FdC14RXNlakRoV19jMDFaQU5VblhDRVI0WGE0cDhYby1PSGlWUDNaLXJVRmJlemtLN1Y?oc=5"
+      },
+      {
+        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+        "source": "mauto.danawa.com",
+        "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOZ1VvRkFKLU1wdzFNMHg5WkFDcHhkNzhBQU1mMkdYUmtjRlJZR0x5VFU3cW5sU09DQUZaeVJtNzZOWDd1YWpBV3BrQXZhVFMxYVdpSkdlUEktdTVwZks3WlhMbzBmOF90ajc3TVZTakgxaWxrUHIyM1BPYUtmODhVbHJzZ2JXWi14ZFZEZDNRVnRKbUsycHRzR2RNV1o4Rzc3eFBEcGhVbWZQVTFOZXByaXNGTTdCWHpEVHN3ZlJwaDREbkFOWnNBTUd5QmhxbDZIZ1NQd1g2b1R3ZDlwdmdZOGplNndNcWk5aUlVS3VRWTVhQVQ2YmhUSFNnWmxiRTl6eXBraFNwMmhvTkdydlNZb3EwbElCV1hIMkphWHJVYlZBRzZKdTBEbzBkc0FKYzg?oc=5"
       },
       {
         "title": "테슬라, 차세대 FSD V15 배포 돌입…2027년 로보택시 사업 확대 청신호",
@@ -101,9 +101,9 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10VVN5YUhHdzROVXNFOXp5aDFmNVBMVVU0RjgxXzZLSnNlTWRLSTNMWW5xZkFobnRVcndmdmNNSlluMEdHMGtVdEF4eGFsVEowYTVOc9IBWEFVX3lxTE9GaUFBZUpPcXdNRVRVR0Y1dm1OS1VveWxxbUlaTDdqVElaMVVZMmRESXlUdGFqZnV3MHJCekh3dk9YU0FWQ2xmS0FQM0pQeGIyaHprbjNRWTk?oc=5"
       },
       {
-        "title": "머스크 “테슬라 FSD V15, 승객 하차 뒤 차량 단독 귀가 가능”",
+        "title": "테슬라 주가, 내년 30% 상승 가능성 있을까…관건은 로보택시·FSD",
         "source": "글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUFTUkswSXJvWVhORVpaXzhwWmdrZHJRQ2ZOTjIyaDhaZDdIUFMwV1BldUJOQVpzZXliYW5FNjlXN1BBb05peGlfR0xGTm1uUnFVTWlBZGhTT1hqN0pJTjZGUEtwa09MSnRqcXE3a2JPcjJzVzR0eFkyQjF0ZmZsLU53?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckRaQXJHa2M2RzJvWUJ4VkUyNzFRNDBFMWVHM051RXkzSU9hNEc2eDgwajFlZDRQYmFyaDIyN05DYm5mUnE1U2F3MjlfV3JOVmhyQ3N4cm4wdFA5RjJHdzJQSnV5YzRJdnh1VFRCcmUyV19iSHFqai02Y25icnlMOUJ4VXE5U3FW?oc=5"
       },
       {
         "title": "현실처럼 도로 그리는 테슬라 FSD v15…자율주행 '눈'은 로봇으로",
@@ -217,41 +217,46 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mWHRZTzJsZUZSY0lNWXRJS2V1TlpFSmpsMG9CSnlMcmJBRnJabUhQR3dQWi04WndIcldINlRuaEdORFZRSFdNUURPd3I5eHMtSmF2VDJMaE1fdGlD?oc=5"
       },
       {
-        "title": "코스피 전망, 미국증시 추가 하락에 5000선 위태…삼성전자·SK하이닉스 향방은",
-        "source": "톱스타뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IaVAtN2pRNERWWGNDblNVLTZKS1FjdWQ3TTN0Mjc1STZVdG9ROUYyWVQ4bFpmQXhSamxaVzZNVkRyODlWdXA4LVdnS1QxVWEwRUF1ckh2N3Zjc1MtbmtNT1VwcVc1ME84R3I4bnQxd1U5QQ?oc=5"
-      },
-      {
         "title": "코스피 흔든 EWY 분배금···국민연금이 놓친 ‘리밸런싱 과실’이었다",
         "source": "시사저널e",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYYWVLWnk4bGR1d1dpTGNITWVRWVZfc2hqcVBVNzI0TmxKcDVycHlLNjVMZ2FDVzQzUklaMmo4STMybFJTQmMwc1JRcXJTbEh3Z0t1ZnNaM0dELVNtcDNHQW1SZTFCUWtiRE9NZ2VCVmtOd9IBdkFVX3lxTE9kWEV4d0U4cFd4dS0zRlhQcDZpM0RTNmNBa1Q5cHRZc09GQ1llbmwtdlJyNGVXdjBUb3lwOFhMR00wYXdzZDdiZnUxWmhIU1IzalVSLXROd08wN05KWWJuZXRhYnZjUjEwNjdoRlBWb3BzMGdGTkE?oc=5"
       },
       {
-        "title": "코스피, 반도체 매수세 전환에 반등 5000선 회복…코스닥은 약보합",
-        "source": "강원도민일보",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Vdkt4NnBqYUVUNTR2M2tPR194Ukk4TlRPd0tLSzVwMnVJQ3M3Y0RobnN3M19QRGFneENfd0hMWjR1SXk5bTdCY2ZQWnU4Zi1OSlFrMnZoeWFndE9EdFdFSVZzV1NmaVFM?oc=5"
-      },
-      {
         "title": "[특징주] 삼성전자·SK하이닉스, 美 AI 반도체주 약세에 동반 하락",
         "source": "브릿지경제",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Qk1mOHAzdHBmLVRON25xVExsSWE3dzBXRS1ZWjc0MlE3ZnRLSjI0T1VCWmktYW1vc0QwZ3pqWl9XRDJ1MzN4eXZVRzFhTmR0TVd3Y2M3TWNsQQ?oc=5"
+      },
+      {
+        "title": "코스피, 낙폭 만회하며 5000선 회복...외국인은 9일째 ‘팔자’",
+        "source": "조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2l4WnVTSG5BRVFmYVJKR1lpYTVGeGkwd1h5am1hRnpfTTNGaWNhNHVsSTR2RlkxR3JZUTNVeElTQXlvRmZQcHJpMUhScnU0QmhYQ0dlQndwblJzcmhpQlZoRE9WTXZySEk1ejFuTUtqMnJJakdSSjAwYS00V3J5WQ?oc=5"
+      },
+      {
+        "title": "토스증권 “내년 코스피, 하반기 반등...올해 고점 넘기는 어려워”",
+        "source": "스트레이트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKbW9hU213eDlSdkREM05YYWhfeER2Q2d4WVVwX1VsVWRDM2tLVkwzc0tNOVlHY0FMTWJIM2hiUW9nMHN5RGQ4N0k1TE1rOWFxMWI4Wm9fUHRLbEc3bEk4SXVHRld6UEVqZkFIdk5MLWZycHPSAXdBVV95cUxOcU43MFpJYnQ2QnlueWZjX192ck1NUW05anZ0Tl9aeGdCZWpTcUl4QkotdGc2TVZKMzlDZ012eWNGWDlsX3hXT1dvV0NOcllBUFdtLXN1Q0NZRGhISVByZ0lMTVdCZnpYQnRIUjVUWXZBUk9hUUQwTQ?oc=5"
       }
     ],
     "all": [
       {
-        "title": "李 대통령 지지율, 서울서 20%대도 깨졌다",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaLUg1R1pkeFlMeXl3NTE5bDI1a2JnTzk0WkFDYTZlWFJQbmFoeHBKbU5xTDlIajBBeDlieFF4WDVHQmQ3NGNhSWtRbGZodEcyUGRtZ2hjZnBKQQ?oc=5"
-      },
-      {
-        "title": "이 대통령, 19일 트럼프와 마이애미서 정상회담…“한반도 평화 공조방안 논의”",
+        "title": "이재명 정부, 레임덕 위기…“대통령 스타일과 국정기조 전환해야”",
         "source": "경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX1huY2lSZFkxNVdUdWFvN3h3WTI3aDc5Yk5QcWQ2cFNfdEF5Y3BzbkVmbGRCdjBwU2Ffekt4YkhSbnlzTUp6TUl6ZENMbUJzXzE0UkRoX0ZXUdIBX0FVX3lxTE42bGU2Mkl6ZURBNzg3eTllTUR1RThYUDQzYW51Wk94VjBVUksxZU83dHpmZXJKbW9IZC03VlotdUJUTVV2UkFjOVE5Z3F6bTZZTVljNHJrUkV6Y0ZQNnpZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
       },
       {
-        "title": "윤상도 서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
+        "title": "믹타 (MIKTA) 정상 회동 - 사진 | 멀티미디어",
+        "source": "정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zc2Q3TXY1YjV5b0JCcUU3a2p0LVdpbzR6WmRaZTVDUVF2eS1ZVi1pekxZNXU0aUlrd0YxN2tuWXFTOFptZzRmUlJyQnlJMmlwMlhhMmNJQ3VqaXhaWW5UQU91eWhfV3U5VE5XOUp2cGF4UmUzZ25nejRB?oc=5"
+      },
+      {
+        "title": "민주당, 유엔 보고관에 “조희대 탄핵, 처음부터 꺼낸 수단 아냐” 서한",
         "source": "한겨레",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ZUZ1YmpudHhzM3NMcG9ONlBkYXNnN3cxUDZrUTJIQjB5emdzOTQ4UEY1YVowTzJURjJKVS1DdGFkVE5ZalJoRm5NcVBMb1JlNEpsVE9zSHhNVWlFSExsZElQWGFaQ29QTXdVRXFFdTR5dzdh?oc=5"
+      },
+      {
+        "title": "헌재, 내일 정기 전원재판부 평의...탄핵 진행 상황 논의할 듯",
+        "source": "YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNDF6RzlXZTdCWW1uLXJYOGpIUW15d0NGTVdrbzFQUmRFdVllUnVFbmhxOUNpU2VGZ00yRnV5ZUtWeHlFcGx4TlZrb0hadkU1bXJHa1BLWnZMSEVCY1E?oc=5"
       },
       {
         "title": "미·중 정상회담서 트럼프 \"中에 반도체 더 수출\"",
@@ -259,24 +264,19 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFF6TWJYOWZWRU5sV3dPNUdDZlNqMVZ4V0Nib2ZfVFBNVzlmZEZjLVhPWEYxakhDNU9MRUlNcklFcnl6UDRERURFZnhmSEJvWHI3bU5qYzVmdGNnNE12VV9XQm42d0RfQlFEWE5DNUM4MTZ4b2tYV3YwMGJiTEx4dFFQbzljQ0RqUUZCSEhtSHRkZ2ZBeW1oSGZjYktTUQ?oc=5"
       },
       {
-        "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것”",
-        "source": "한겨레",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
+        "title": "이 대통령, 임웅순·강금실·홍익표 인사청문보고서 송부 요청",
+        "source": "KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1QnVmQTd4bG9pRzk5cTRfTWcza3p1bFFmNWpVSUdfVjZKLTZYa1kyTUkyQ0RZVEd4QUxrY0tlOTJkUzlfUE9mOUVmM2sxTzJTaG1rSUdhY3kwTlU?oc=5"
       },
       {
-        "title": "‘시국선언문 복붙 발언’ 여론 악화에 자세 낮춘 민주당…“사과드린다”",
-        "source": "한겨레",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6SjROZ2NybUJmNjFWY3JtendNNnZIOTBlczNJMkFscTRqelR0YlJzbHhzMnV5dllwdlhXX1VhUTA0UUFRNzVOdTlxRm5zMEFMZHdLX2IwZ3JqcTdJSWJVakEyaXZHSnp6cjEyQjU1SkF3UzFZ?oc=5"
-      },
-      {
-        "title": "오세훈 등 국힘 시·도지사 4명 \"조희대 탄핵은 헌정질서 파괴\"",
-        "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2FlaWhMa0RYeXVJZXlfX09IMEpWLTN2aG5rR3hnU0xwS1ZxZ2xxU2ZzMXlkbTZGaXZ6ZUN0NzE0LTFTUWw3NlYxNUVpZF84WllkajZiSjk1NlRLaWJ1WU9xTFl0bW9qUGV1anVNNXdiSkh4WVRGSmtPOVRNUzRHc1U5TlNKdw?oc=5"
-      },
-      {
-        "title": "행안부, 한준호 '이해충돌 직무회피' 대상 여부 권익위에 의견 문의",
+        "title": "검사들, 박상용 면직에 \"권력자 수사 이유로 탄압\"‥\"끝까지 싸울 것\"",
         "source": "MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xVnZnY0Jka1c1TzRsR2p6NGNZTHd6YjVWWXltVTBqTUc3N3JXaHpmbk1zaEtXUGRzV0NpcUdLU1FnVnk0d19PcEpJdXNSWi1oMDVpZG9Ob2dNemlYZ2JOQ2M1WDJSOE1yejB0LXJhWEtTSU0wSWhqTdIBeEFVX3lxTE1Lci1nNXloUEpJZTJsRHVxV21VRHRtVUJwQ05vZUZINEZMVS1nN2FyS3Y3SU1HVTlHTWVCQW1QbzliUWRBZ3pmdEVEQkY1MW5wUG1wZzEwSGhWN2JtSEVEc2Y4SlEzMVhHcDR3RUtyamlEME52T0IySA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTlhfdEN3SkswTzVRXy1LUTZMUGgtQ0tkZjJ2Mk1Qb25CZHBQQVlfb2IzM3VfWEpvMm90T0QyWjhHajhuTmszLTRqS3pfXzZ1c0tCTjhHV0ZUU1JRWW1oSUFlcHh3dkxUX19EMjB3em5KZkViQUVUZtIBeEFVX3lxTFB4bnJVWEFZbll6VTIteTh6ZDFCUjhEQkdILUQ3aXJQOElHcnk3R1VsWjJaejR6WHdoM1l6V1VsSUdPaTM2QTlYTnZJeEE0alNtTnVuQnM1MnR6TXJnUUFKcTIyeTN3OWpDY2Y1WGZVMEpnVmxNSUotVg?oc=5"
+      },
+      {
+        "title": "대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변",
+        "source": "연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxNlY1WTBFcnV0NDM3clBpeUxURy1CWFBfeXRhRnpoalNOMnNXdG1GYmpRdHJnMm9KaWUtc002dFFvWjU0QmowaDBQNTZRQUJ3Y19URFc4QWJoUmPSAWBBVV95cUxOT3VSRjExRTI2a2tnSkN2TFU1RWFHYWR0ZWVXb013SDd5LUQtbG9DckVrQ1lDVDR0MFJqYnNiLXJmdWFmV3Ftd2hjMWNST3BKYk9FTEFmUm9Ka3ZRNGg2WnY?oc=5"
       }
     ]
   }
