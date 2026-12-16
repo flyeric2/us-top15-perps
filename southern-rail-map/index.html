@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>경기남부광역철도 공청회 노선도 (추정 선형 · Google 지도)</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: #0f172a; color: #0f172a; }
+    #map { width: 100%; height: 100%; }
+
+    .top-bar {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 1000;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      pointer-events: none;
+    }
+    .panel {
+      pointer-events: auto;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14);
+      padding: 10px 14px;
+    }
+    .title-box h1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+    .title-box p {
+      font-size: 11.5px;
+      color: #475569;
+      margin-top: 2px;
+    }
+    .badge-warn {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 600;
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    .btn-group {
+      pointer-events: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .btn {
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      background: rgba(255, 255, 255, 0.96);
+      color: #1e293b;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: #f1f5f9; }
+    .btn.primary {
+      background: #2563eb;
+      color: #fff;
+      border-color: #1d4ed8;
+    }
+    .btn.primary:hover { background: #1d4ed8; }
+    .btn.tunnel {
+      background: #dc2626;
+      color: #fff;
+      border-color: #b91c1c;
+    }
+    .btn.tunnel:hover { background: #b91c1c; }
+
+    .legend {
+      position: fixed;
+      bottom: 14px;
+      left: 12px;
+      z-index: 1000;
+      max-width: 310px;
+      font-size: 11.5px;
+      line-height: 1.5;
+    }
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .legend-row:first-child { margin-top: 0; }
+    .line-sample {
+      width: 22px;
+      height: 4px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .line-sample.dashed {
+      height: 0;
+      border-top: 3px dashed #9333ea;
+    }
+    .dot-sample {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.25);
+    }
+
+    .station-label {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(37, 99, 235, 0.45);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #1e3a8a;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.16);
+    }
+    .tunnel-label {
+      background: #dc2626;
+      border: 1.5px solid #fff;
+      border-radius: 6px;
+      padding: 3px 7px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(220, 38, 38, 0.35);
+    }
+    .sub-label {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(147, 51, 234, 0.45);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #6b21a8;
+      white-space: nowrap;
+    }
+
+    .leaflet-top.leaflet-right {
+      top: 76px;
+    }
+
+    @media (max-width: 640px) {
+      .top-bar { top: 8px; left: 8px; right: 8px; }
+      .panel { padding: 8px 10px; }
+      .title-box h1 { font-size: 13.5px; }
+      .title-box p { font-size: 10.5px; }
+      .btn { padding: 6px 9px; font-size: 11px; }
+      .legend { bottom: 10px; left: 8px; max-width: 250px; font-size: 10.5px; }
+      .leaflet-top.leaflet-right { top: 108px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="panel title-box">
+      <h1>🚇 경기남부광역철도 공청회 노선도 <span class="badge-warn">추정 선형 · 역 위치 미확정</span></h1>
+      <p>제5차 국가철도망(2026.12.4 공청회) 신규사업 · 잠실~판교~신봉·성복~광교~봉담 (50.7km)</p>
+    </div>
+    <div class="btn-group">
+      <button class="btn primary" onclick="fitAll()">🗺️ 전체 노선</button>
+      <button class="btn tunnel" onclick="focusSuji()">🔍 수지중앙터널·성복 확대</button>
+      <button class="btn" onclick="focusPangyo()">판교·대장</button>
+      <button class="btn" onclick="focusSuwon()">광교·봉담</button>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <div class="panel legend">
+    <div class="legend-row">
+      <span class="line-sample" style="background:#2563eb;"></span>
+      <span><strong>경기남부광역철도 추정 축</strong> (공청회 보도·경유지 기반)</span>
+    </div>
+    <div class="legend-row">
+      <span class="dot-sample" style="background:#dc2626;"></span>
+      <span><strong>수지중앙터널 통과 축</strong> (신봉~성복 서측 연결)</span>
+    </div>
+    <div class="legend-row">
+      <span class="line-sample dashed"></span>
+      <span>기존 신분당선 (성복역 위치 비교용)</span>
+    </div>
+    <div style="margin-top:6px;color:#64748b;font-size:10.5px;">
+      ※ 22개 정거장 위치·세부 선형은 기본계획 수립 시 확정됩니다.
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // Google Maps 타일 레이어 (한국어 라벨)
+    var googleRoad = L.tileLayer("https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}&hl=ko", {
+      maxZoom: 20,
+      attribution: "Map data &copy; Google"
+    });
+    var googleHybrid = L.tileLayer("https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}&hl=ko", {
+      maxZoom: 20,
+      attribution: "Map data &copy; Google"
+    });
+    var googleTerrain = L.tileLayer("https://mt1.google.com/vt/lyrs=p&x={x}&y={y}&z={z}&hl=ko", {
+      maxZoom: 20,
+      attribution: "Map data &copy; Google"
+    });
+
+    var map = L.map("map", {
+      center: [37.3229, 127.0671],
+      zoom: 12,
+      layers: [googleRoad],
+      zoomControl: false
+    });
+
+    L.control.zoom({ position: "topright" }).addTo(map);
+    L.control.layers({
+      "구글 일반지도": googleRoad,
+      "구글 위성+도로": googleHybrid,
+      "구글 지형도": googleTerrain
+    }, null, { position: "topright" }).addTo(map);
+
+    // 경기남부광역철도 공청회 추정 선형 좌표
+    var routePoints = [
+      { name: "잠실종합운동장", desc: "시점 · 2·9호선 환승", lat: 37.511037, lng: 127.073674, kind: "major" },
+      { name: "수서역", desc: "SRT · 3호선 · 수인분당선 · GTX-A", lat: 37.4874685, lng: 127.1013245, kind: "major" },
+      { name: "고등지구 (추정)", desc: "성남 수정구 경유 축", lat: 37.428264, lng: 127.101345, kind: "est" },
+      { name: "판교 권역", desc: "판교역/제3판교 TV 일대 (미확정)", lat: 37.394776, lng: 127.111160, kind: "major" },
+      { name: "대장지구 (추정)", desc: "성남 분당구 대장동 경유 축", lat: 37.370949, lng: 127.063777, kind: "est" },
+      { name: "신봉동 일대 (추정)", desc: "동백신봉선 연계 거론 · 세부 위치 미정", lat: 37.329193, lng: 127.066426, kind: "est" },
+      { name: "수지중앙터널", desc: "지형상 노선 통과 추정 축 (성복동~신봉동 연결)", lat: 37.322894, lng: 127.067121, kind: "tunnel" },
+      { name: "성복 서측 일대 (추정)", desc: "성복도서관·성복동 행정복지센터 주변 거론 (미확정)", lat: 37.316700, lng: 127.066000, kind: "est" },
+      { name: "광교중앙역 권역", desc: "신분당선 환승 축", lat: 37.288412, lng: 127.051658, kind: "major" },
+      { name: "매탄권선 일대 (추정)", desc: "수원 권선·매탄 경유 축", lat: 37.252704, lng: 127.040661, kind: "est" },
+      { name: "화성 봉담", desc: "종점 · 봉담지구 일대", lat: 37.216036, lng: 126.948059, kind: "major" }
+    ];
+
+    var latlngs = routePoints.map(function (p) { return [p.lat, p.lng]; });
+
+    // 외곽선 + 메인 노선
+    L.polyline(latlngs, {
+      color: "#ffffff",
+      weight: 9,
+      opacity: 0.85
+    }).addTo(map);
+
+    var mainLine = L.polyline(latlngs, {
+      color: "#2563eb",
+      weight: 5.5,
+      opacity: 0.92
+    }).addTo(map);
+
+    // 수지중앙터널 통과 구간 하이라이트 (신봉~터널~성복 서측)
+    L.polyline([
+      [37.329193, 127.066426],
+      [37.322894, 127.067121],
+      [37.316700, 127.066000]
+    ], {
+      color: "#dc2626",
+      weight: 7,
+      opacity: 0.85,
+      dashArray: "8, 6"
+    }).addTo(map);
+
+    // 기존 신분당선 참고선 (판교 ~ 정자 ~ 미금 ~ 동천 ~ 수지구청 ~ 성복 ~ 상현 ~ 광교중앙)
+    var shinbundang = [
+      [37.394776, 127.111160], // 판교
+      [37.367060, 127.108110], // 정자
+      [37.350100, 127.108900], // 미금
+      [37.337900, 127.102900], // 동천
+      [37.322700, 127.095100], // 수지구청
+      [37.313557, 127.080341], // 성복역(신분당선)
+      [37.297700, 127.069400], // 상현
+      [37.288412, 127.051658]  // 광교중앙
+    ];
+    L.polyline(shinbundang, {
+      color: "#9333ea",
+      weight: 3,
+      opacity: 0.7,
+      dashArray: "5, 7"
+    }).addTo(map);
+
+    // 신분당선 성복역 비교 마커
+    L.circleMarker([37.313557, 127.080341], {
+      radius: 6,
+      color: "#fff",
+      weight: 2,
+      fillColor: "#9333ea",
+      fillOpacity: 1
+    }).addTo(map)
+      .bindTooltip("기존 신분당선 성복역", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" })
+      .bindPopup("<strong>기존 신분당선 성복역</strong><br/>경기남부광역철도 공청회 축은 이보다 서쪽(성복동 서측·수지중앙터널 라인)을 지납니다.");
+
+    // 주요 지점 마커
+    routePoints.forEach(function (p) {
+      var isTunnel = p.kind === "tunnel";
+      var marker = L.circleMarker([p.lat, p.lng], {
+        radius: isTunnel ? 9 : (p.kind === "major" ? 7.5 : 6),
+        color: "#ffffff",
+        weight: 2.5,
+        fillColor: isTunnel ? "#dc2626" : (p.kind === "major" ? "#1d4ed8" : "#60a5fa"),
+        fillOpacity: 1
+      }).addTo(map);
+
+      marker.bindPopup("<strong>" + p.name + "</strong><br/><span style='font-size:12px;color:#475569;'>" + p.desc + "</span>");
+
+      if (isTunnel) {
+        marker.bindTooltip("🚇 수지중앙터널 (노선 통과 축)", {
+          permanent: true,
+          direction: "right",
+          offset: [10, 0],
+          className: "tunnel-label"
+        });
+      } else {
+        marker.bindTooltip(p.name, {
+          permanent: true,
+          direction: p.name === "판교 권역" ? "right" : "left",
+          offset: p.name === "판교 권역" ? [8, 0] : [-8, 0],
+          className: "station-label"
+        });
+      }
+    });
+
+    // 성복도서관 & 성복동 행정복지센터 참고 핀 (수지 구간 확대 시 유용)
+    var sujiRefs = [
+      { name: "성복도서관", lat: 37.3169491, lng: 127.0631635 },
+      { name: "성복동 행정복지센터", lat: 37.3164281, lng: 127.0689677 }
+    ];
+    sujiRefs.forEach(function (r) {
+      L.circleMarker([r.lat, r.lng], {
+        radius: 4.5,
+        color: "#fff",
+        weight: 1.5,
+        fillColor: "#0f766e",
+        fillOpacity: 0.9
+      }).addTo(map).bindPopup("<strong>" + r.name + "</strong><br/>성복동 서측 예상 정거장 후보 인근 지점");
+    });
+
+    function fitAll() {
+      map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
+    }
+    function focusSuji() {
+      map.setView([37.3210, 127.0695], 15);
+    }
+    function focusPangyo() {
+      map.setView([37.3820, 127.0880], 13);
+    }
+    function focusSuwon() {
+      map.setView([37.2600, 127.0200], 12);
+    }
+
+    // 초기 뷰: 전체 노선 보기
+    fitAll();
+  </script>
+</body>
+</html>
