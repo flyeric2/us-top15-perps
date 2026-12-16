@@ -292,7 +292,7 @@
       return out;
     }
 
-    var smoothLatLngs = catmullRomSpline(curveWaypoints, 12);
+    var smoothLatLngs = curveWaypoints;
 
     // 외곽선 + 메인 노선 (부드러운 곡선)
     L.polyline(smoothLatLngs, {
@@ -308,7 +308,7 @@
     }).addTo(map);
 
     // 수지중앙터널 통과 구간 하이라이트 (신봉~터널~성복 서측 곡선 슬라이스)
-    var tunnelSlice = smoothLatLngs.slice(12 * 12, 14 * 12 + 1);
+    var tunnelSlice = smoothLatLngs.slice(12, 15);
     L.polyline(tunnelSlice, {
       color: "#dc2626",
       weight: 7,
