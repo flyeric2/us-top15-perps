@@ -174,12 +174,12 @@
   <div class="top-bar">
     <div class="panel title-box">
       <h1>🚇 경기남부광역철도 공청회 노선도 <span class="badge-warn">추정 선형 · 역 위치 미확정</span></h1>
-      <p>제5차 국가철도망(2026.12.4 공청회) 신규사업 · 잠실~판교~신봉·성복~광교~봉담 (50.7km)</p>
+      <p>제5차 국가철도망(2026.12.4 공청회) 신규사업 · 잠실~수서~서판교~신봉·성복~광교~봉담 (50.7km)</p>
     </div>
     <div class="btn-group">
       <button class="btn primary" onclick="fitAll()">🗺️ 전체 노선</button>
       <button class="btn tunnel" onclick="focusSuji()">🔍 수지중앙터널·성복 확대</button>
-      <button class="btn" onclick="focusPangyo()">판교·대장</button>
+      <button class="btn" onclick="focusPangyo()">서판교·대장</button>
       <button class="btn" onclick="focusSuwon()">광교·봉담</button>
     </div>
   </div>
@@ -234,12 +234,12 @@
       "구글 지형도": googleTerrain
     }, null, { position: "topright" }).addTo(map);
 
-    // 경기남부광역철도 공청회 추정 선형 좌표
+    // 경기남부광역철도 공청회 추정 선형 좌표 (서판교 통과 축 반영)
     var routePoints = [
       { name: "잠실종합운동장", desc: "시점 · 2·9호선 환승", lat: 37.511037, lng: 127.073674, kind: "major" },
       { name: "수서역", desc: "SRT · 3호선 · 수인분당선 · GTX-A", lat: 37.4874685, lng: 127.1013245, kind: "major" },
-      { name: "고등지구 (추정)", desc: "성남 수정구 경유 축", lat: 37.428264, lng: 127.101345, kind: "est" },
-      { name: "판교 권역", desc: "판교역/제3판교 TV 일대 (미확정)", lat: 37.394776, lng: 127.111160, kind: "major" },
+      { name: "고등·금토 (추정)", desc: "성남 수정구 경유 · 제3판교 축", lat: 37.418000, lng: 127.086000, kind: "est" },
+      { name: "서판교 일대 (추정)", desc: "운중동·서판교 축 (기존 판교역 서측 통과 · 세부 위치 미정)", lat: 37.390471, lng: 127.077769, kind: "major" },
       { name: "대장지구 (추정)", desc: "성남 분당구 대장동 경유 축", lat: 37.370949, lng: 127.063777, kind: "est" },
       { name: "신봉동 일대 (추정)", desc: "동백신봉선 연계 거론 · 세부 위치 미정", lat: 37.329193, lng: 127.066426, kind: "est" },
       { name: "수지중앙터널", desc: "지형상 노선 통과 추정 축 (성복동~신봉동 연결)", lat: 37.322894, lng: 127.067121, kind: "tunnel" },
@@ -294,7 +294,17 @@
       dashArray: "5, 7"
     }).addTo(map);
 
-    // 신분당선 성복역 비교 마커
+    // 신분당선 비교 마커 (판교역 · 성복역)
+    L.circleMarker([37.394776, 127.111160], {
+      radius: 6,
+      color: "#fff",
+      weight: 2,
+      fillColor: "#9333ea",
+      fillOpacity: 1
+    }).addTo(map)
+      .bindTooltip("기존 신분당선 판교역", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" })
+      .bindPopup("<strong>기존 신분당선·경강선 판교역</strong><br/>공청회 도면의 빨간 실선은 판교역 서쪽(서판교 축)을 지나는 형태입니다.");
+
     L.circleMarker([37.313557, 127.080341], {
       radius: 6,
       color: "#fff",
@@ -328,8 +338,8 @@
       } else {
         marker.bindTooltip(p.name, {
           permanent: true,
-          direction: p.name === "판교 권역" ? "right" : "left",
-          offset: p.name === "판교 권역" ? [8, 0] : [-8, 0],
+          direction: "left",
+          offset: [-8, 0],
           className: "station-label"
         });
       }
@@ -357,7 +367,7 @@
       map.setView([37.3210, 127.0695], 15);
     }
     function focusPangyo() {
-      map.setView([37.3820, 127.0880], 13);
+      map.setView([37.3820, 127.0850], 13);
     }
     function focusSuwon() {
       map.setView([37.2600, 127.0200], 12);
