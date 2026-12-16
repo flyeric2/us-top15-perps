@@ -292,13 +292,6 @@
       <div class="cloud-stage" id="cloudStage"></div>
     </div>
 
-    <div class="rank-section">
-      <div class="rank-head">
-        <span>📋 실시간 인기 검색어 1~30위</span>
-        <span style="font-size:13px;color:var(--muted);font-weight:600;">클릭 시 네이버 통합검색</span>
-      </div>
-      <div class="rank-grid" id="rankGrid"></div>
-    </div>
   </div>
 
 
@@ -481,15 +474,6 @@
       }
     }
 
-    function renderRanks() {
-      document.getElementById("rankGrid").innerHTML = keywords.map(k => `
-        <a class="rank-row" href="${esc(k.url)}" target="_blank" rel="noopener" data-kw="${esc(k.keyword)}" data-rank="${k.rank}" data-src="${esc(k.source)}">
-          <span class="rank-num ${k.rank <= 3 ? "top3" : ""}">${k.rank}</span>
-          <span class="rank-kw">${esc(k.keyword)}</span>
-          <span class="rank-src">${esc(k.source)}</span>
-        </a>
-      `).join("");
-    }
 
     function shuffleWords() {
       const top3 = keywords.slice(0, 3);
@@ -659,7 +643,6 @@
         document.getElementById("updatedAt").textContent = d.updated_at ? `기준: ${d.updated_at}` : "";
         document.getElementById("fsTitle").textContent = `실시간 인기 검색어 TOP 30 (${d.updated_at || ""})`;
         if (d.note) document.getElementById("noteText").textContent = d.note + " (단어 클릭 시 네이버 검색 · 전체화면 단축키 F)";
-        renderRanks();
         layoutCloud();
       });
   </script>
