@@ -325,7 +325,7 @@
     // 외곽선 + 메인 노선 (두텁고 선명한 선형)
     L.polyline(smoothLatLngs, {
       color: "#ffffff",
-      weight: 6,
+      weight: 11,
       opacity: 0.9
     }).addTo(map);
 
@@ -362,6 +362,7 @@
       [37.297700, 127.069400], // 상현
       [37.288412, 127.051658]  // 광교중앙
     ];
+    L.polyline(shinbundang, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing shinbundang
     L.polyline(shinbundang, {
       color: "#dc2626",
       weight: 6,
@@ -437,6 +438,7 @@
       [37.404700, 126.616700], // 신포
       [37.412800, 126.617200]  // 인천
     ];
+    L.polyline(bundang, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing bundang
     L.polyline(bundang, { color: "#ec4899", weight: 6, opacity: 0.9 }).addTo(map);
 
     // 월판선 (녹색): 청계~서판교~판교
@@ -457,6 +459,7 @@
       [37.394000, 127.095000],
       [37.394776, 127.111160]  // 판교
     ];
+    L.polyline(wolpan, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing wolpan
     L.polyline(wolpan, { color: "#16a34a", weight: 6, opacity: 0.9 }).addTo(map);
 
 
@@ -474,6 +477,7 @@
       [37.305000, 127.065000],
       [37.285000, 127.060000]
     ];
+    L.polyline(yongseo, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing yongseo
     L.polyline(yongseo, { color: "#eab308", weight: 6, opacity: 0.95 }).addTo(map);
 
     // 동백신봉선 경전철 (녹색): 동백~성복~신봉
@@ -494,6 +498,7 @@
       [37.335000, 127.063000], // 신봉1로 (동부센트레빌 앞)
       [37.338000, 127.060000] // 종점역 (명택·센트레빌 사거리)
     ];
+    L.polyline(dongbaek, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing dongbaek
     L.polyline(dongbaek, { color: "#16a34a", weight: 6, opacity: 0.9, dashArray: "8 6" }).addTo(map);
 
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
