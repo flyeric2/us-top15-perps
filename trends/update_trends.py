@@ -17,9 +17,18 @@ KST = timezone(timedelta(hours=9))
 
 
 def fetch(url, encoding="utf-8"):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=15) as res:
-        return res.read().decode(encoding, errors="ignore")
+    # Retry: Nate intermittently closes the connection (2026-12-17/18).
+    import time
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=15) as res:
+                return res.read().decode(encoding, errors="ignore")
+        except Exception as e:
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise last
 
 
 def from_signal():
