@@ -487,6 +487,18 @@
 
     // 광교 중흥 어뮤즈스퀘어 레드 스타
 
+
+    // 용인경전철 에버라인 전체
+    var everline = [
+      [37.275925,127.114576],[37.271302,127.125495],[37.269546,127.135618],[37.275575,127.143729],
+      [37.269100,127.152690],[37.260010,127.159542],[37.242285,127.168021],[37.238059,127.178816],
+      [37.237851,127.191044],[37.237303,127.198656],[37.237899,127.209066],[37.244694,127.214222],
+      [37.259028,127.218465],[37.267155,127.213625],[37.285064,127.219125]
+    ];
+    L.polyline(everline, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(everline, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
+    everline.forEach(function(pt){ L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#6aab2e",fillOpacity:1}).addTo(map); });
+
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
     }
