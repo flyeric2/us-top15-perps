@@ -207,9 +207,6 @@
       <span class="line-sample" style="background:#ec4899;"></span>
       <span><strong>분당선</strong> (Pink line)</span>
     </div>
-    <div class="legend-row">
-      <span class="line-sample" style="background:#eab308;"></span>
-      <span><strong>용인서울고속도로</strong> (Yellow)</span>
     </div>
     <div style="margin-top:6px;color:#64748b;font-size:10.5px;">
       ※ 22개 정거장 위치·세부 선형은 기본계획 수립 시 확정됩니다.
@@ -463,22 +460,6 @@
     L.polyline(wolpan, { color: "#16a34a", weight: 6, opacity: 0.9 }).addTo(map);
 
 
-
-    // 용인서울고속도로 (노란색): 강남~헌릉~서초~고등~판교~서분당~서수지~광교상현~흥덕
-    var yongseo = [
-      [37.480000, 127.040000],
-      [37.460000, 127.055000],
-      [37.445000, 127.065000],
-      [37.425000, 127.080000],
-      [37.405000, 127.095000],
-      [37.385000, 127.090000],
-      [37.355000, 127.085000],
-      [37.325000, 127.075000],
-      [37.305000, 127.065000],
-      [37.285000, 127.060000]
-    ];
-    L.polyline(yongseo, { color: \"#ffffff\", weight: 11, opacity: 0.95 }).addTo(map); // casing yongseo
-    L.polyline(yongseo, { color: "#eab308", weight: 6, opacity: 0.95 }).addTo(map);
 
     // 동백신봉선 경전철 (녹색): 동백~성복~신봉
     var dongbaek = [
