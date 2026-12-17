@@ -453,9 +453,6 @@
       [37.432169,127.129117]
     ];   L.polyline(line8, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     L.polyline(line8, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
-    line8.forEach(function(pt){
-      L.circleMarker(pt,{radius:3,color:"#fff",weight:2.5,fillColor:"#d81b7a",fillOpacity:1}).addTo(map);
-    });
 
 
     // 8호선 모란~봇들마을사거리~판교 연장 추정
@@ -470,9 +467,6 @@
       [37.394761,127.111136]
     ];    L.polyline(line8ext, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     L.polyline(line8ext, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
-    [[37.403207,127.112921]].forEach(function(pt){
-      L.circleMarker(pt,{radius:3,color:"#fff",weight:2.5,fillColor:"#d81b7a",fillOpacity:1}).addTo(map);
-    });
 
 
     // 유스페이스2 B동 레드 스타
