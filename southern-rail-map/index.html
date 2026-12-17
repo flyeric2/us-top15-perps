@@ -472,13 +472,13 @@
     var line8ext = [
       [37.432169,127.129117], // 모란
       [37.420000,127.122000],
-      [37.402692,127.116548], // 봇들마을 사거리 예정
+      [37.403500,127.115500], // 봇들마을 사거리 예정
       [37.397000,127.111000],
       [37.394761,127.111136]  // 판교
     ];
     L.polyline(line8ext, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map);
     L.polyline(line8ext, { color: "#7c3aed", weight: 6, opacity: 0.9, dashArray: "8 6" }).addTo(map);
-    [[37.402692,127.116548]].forEach(function(pt){
+    [[37.403500,127.115500]].forEach(function(pt){
       L.circleMarker(pt,{radius:7,color:"#fff",weight:2.5,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
     });
 
