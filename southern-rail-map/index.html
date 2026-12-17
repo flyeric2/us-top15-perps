@@ -145,13 +145,13 @@
       box-shadow: 0 3px 10px rgba(220, 38, 38, 0.35);
     }
     .sub-label {
-      background: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 255, 255, 0.95);
       border: 1px solid rgba(147, 51, 234, 0.45);
       border-radius: 6px;
       padding: 2px 6px;
-      font-size: 10.5px;
-      font-weight: 600;
-      color: #6b21a8;
+      font-size: 13px;
+      font-weight: 800;
+      color: #111827;
       white-space: nowrap;
     }
 
@@ -206,6 +206,10 @@
     <div class="legend-row">
       <span class="line-sample" style="background:#ec4899;"></span>
       <span><strong>분당선</strong> (Pink line)</span>
+    </div>
+    <div class="legend-row">
+      <span class="line-sample" style="background:#eab308;"></span>
+      <span><strong>용인서울고속도로</strong> (Yellow)</span>
     </div>
     <div style="margin-top:6px;color:#64748b;font-size:10.5px;">
       ※ 22개 정거장 위치·세부 선형은 기본계획 수립 시 확정됩니다.
@@ -439,15 +443,42 @@
 
     // 월판선 (녹색): 청계~서판교~판교
     var wolpan = [
-      [37.385000, 127.020000],
+      [37.297200, 126.723600], // 월곶
+      [37.316800, 126.745500], // 장곡
+      [37.343900, 126.774400], // 시흥능곡
+      [37.380600, 126.802900], // 시흥시청
+      [37.383300, 126.833300], // 매화
+      [37.380000, 126.860000], // 목감
+      [37.416700, 126.880000], // 광명
+      [37.397000, 126.918000], // 안양
+      [37.398600, 126.953300], // 안양운동장
+      [37.401400, 126.976900], // 인덕원
+      [37.385000, 127.020000], // 청계
       [37.390000, 127.050000],
-      [37.391815, 127.075831],
+      [37.391815, 127.075831], // 서판교
       [37.394000, 127.095000],
-      [37.394776, 127.111160]
+      [37.394776, 127.111160]  // 판교
     ];
     L.polyline(wolpan, { color: "#16a34a", weight: 6, opacity: 0.9 }).addTo(map)
       .bindTooltip("월판선", { permanent: true, direction: "top", offset: [0, -8], className: "sub-label" });
 
+
+
+    // 용인서울고속도로 (노란색): 강남~헌릉~서초~고등~판교~서분당~서수지~광교상현~흥덕
+    var yongseo = [
+      [37.480000, 127.040000],
+      [37.460000, 127.055000],
+      [37.445000, 127.065000],
+      [37.425000, 127.080000],
+      [37.405000, 127.095000],
+      [37.385000, 127.090000],
+      [37.355000, 127.085000],
+      [37.325000, 127.075000],
+      [37.305000, 127.065000],
+      [37.285000, 127.060000]
+    ];
+    L.polyline(yongseo, { color: "#eab308", weight: 6, opacity: 0.95 }).addTo(map)
+      .bindTooltip("용인서울고속도로", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" });
 
     // 동백신봉선 경전철 (녹색): 동백~성복~신봉
     var dongbaek = [
