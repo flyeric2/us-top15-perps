@@ -468,6 +468,21 @@
       L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
     });
 
+
+    // 8호선 모란~봇들마을사거리~판교 연장 추정
+    var line8ext = [
+      [37.410000,127.129000], // 모란
+      [37.405000,127.120000],
+      [37.400000,127.110000], // 봇들마을 사거리 예정
+      [37.397000,127.111000],
+      [37.394761,127.111136]  // 판교
+    ];
+    L.polyline(line8ext, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map);
+    L.polyline(line8ext, { color: "#7c3aed", weight: 6, opacity: 0.9, dashArray: "8 6" }).addTo(map);
+    [[37.400000,127.110000]].forEach(function(pt){
+      L.circleMarker(pt,{radius:7,color:"#fff",weight:2.5,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
+    });
+
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
     }
