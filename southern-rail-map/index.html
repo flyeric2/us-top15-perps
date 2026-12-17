@@ -367,6 +367,20 @@
       .bindTooltip("기존 신분당선 성복역", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" })
       .bindPopup("<strong>기존 신분당선 성복역</strong><br/>경기남부광역철도 공청회 축은 이보다 서쪽(성복동 서측·수지중앙터널 라인)을 지납니다.");
 
+
+    // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
+    [
+      { lat: 37.391500, lng: 127.070700, name: "서판교역 (월판선 환승)" },
+      { lat: 37.326117, lng: 127.071026, name: "신봉역 (예상)" },
+      { lat: 37.316700, lng: 127.062850, name: "성복역 (예상)" },
+      { lat: 37.288412, lng: 127.051658, name: "광교중앙역 (신분당선 환승)" }
+    ].forEach(function (st) {
+      L.circleMarker([st.lat, st.lng], {
+        radius: 8, color: "#fff", weight: 2.5, fillColor: "#dc2626", fillOpacity: 1
+      }).addTo(map)
+        .bindTooltip(st.name, { permanent: true, direction: "right", offset: [10, 0], className: "sub-label" });
+    });
+
     // 주요 지점 마커
     routePoints.forEach(function (p) {
       var isTunnel = p.kind === "tunnel";
