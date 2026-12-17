@@ -503,16 +503,14 @@
     // 기흥~광교 노선
     var giheungGwanggyo = [
       [37.275925,127.114576],
-      [37.272000,127.102000],
-      [37.268000,127.092000],
-      [37.270000,127.080000],
-      [37.273539,127.087827],
-      [37.272000,127.075000],
-      [37.271000,127.065000],
-      [37.275000,127.058000],
-      [37.280000,127.054000],
+      [37.270000,127.100000],
+      [37.268000,127.090000],
+      [37.270000,127.078000],
+      [37.272000,127.068000],
+      [37.276000,127.058000],
+      [37.282000,127.053000],
       [37.288412,127.051658]
-    ];   L.polyline(giheungGwanggyo, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    ];  L.polyline(giheungGwanggyo, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     L.polyline(giheungGwanggyo, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
     giheungGwanggyo.forEach(function(pt){ L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#6aab2e",fillOpacity:1}).addTo(map); });
 
