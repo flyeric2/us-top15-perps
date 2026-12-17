@@ -366,6 +366,21 @@
     L.polyline(wolpan, { color: "#16a34a", weight: 5, opacity: 0.9 }).addTo(map)
       .bindTooltip("월판선", { permanent: true, direction: "top", offset: [0, -8], className: "sub-label" });
 
+
+    // 동백신봉선 경전철 (녹색): 동백~성복~신봉
+    var dongbaek = [
+      [37.275000, 127.110000],
+      [37.290000, 127.095000],
+      [37.300000, 127.080000],
+      [37.310000, 127.070000],
+      [37.316932, 127.062460],
+      [37.319200, 127.065900],
+      [37.326117, 127.071026],
+      [37.335000, 127.075000]
+    ];
+    L.polyline(dongbaek, { color: "#16a34a", weight: 5, opacity: 0.9, dashArray: "8 6" }).addTo(map)
+      .bindTooltip("동백신봉선 경전철", { permanent: true, direction: "top", offset: [0, -8], className: "sub-label" });
+
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
     [
       { lat: 37.511037, lng: 127.073674, name: "종합운동장역" },
