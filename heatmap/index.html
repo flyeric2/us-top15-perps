@@ -300,6 +300,17 @@
   }
 
   function loadFx() {
+    // 실시간: 업비트 KRW-USDT (달러 환율 대용), 실패 시 일별 환율 소스
+    fetchJSON("https://api.upbit.com/v1/ticker?markets=KRW-USDT", 8000).then(function (d) {
+      var t = d && d[0];
+      if (!t || !t.trade_price) throw new Error("no upbit");
+      var now = new Date();
+      var hh = String(now.getHours()).padStart(2, "0"), mm = String(now.getMinutes()).padStart(2, "0");
+      if (!applyFx({ krw: t.trade_price }, "실시간 " + hh + ":" + mm)) throw new Error("bad");
+    }).catch(function () {});
+    loadFxDaily();
+  }
+  function loadFxDaily() {
     var urls = [
       "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
       "https://latest.currency-api.pages.dev/v1/currencies/usd.json",
@@ -881,9 +892,9 @@
 
   buildTicker();
   loadFx();
-  setInterval(loadFx, 30 * 60 * 1000);
+  setInterval(loadFx, 60 * 1000);
   loadNews();
-  setInterval(loadNews, 5 * 60 * 1000);
+  setInterval(loadNews, 2 * 60 * 1000);
   render();
   restLoad()
     .then(function () { connectWS(); })
