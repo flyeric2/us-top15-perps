@@ -348,33 +348,13 @@
       dashArray: "5, 7"
     }).addTo(map);
 
-    // 신분당선 비교 마커 (판교역 · 성복역)
-    L.circleMarker([37.394776, 127.111160], {
-      radius: 6,
-      color: "#fff",
-      weight: 2,
-      fillColor: "#9333ea",
-      fillOpacity: 1
-    }).addTo(map)
-      .bindTooltip("기존 신분당선 판교역", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" })
-      .bindPopup("<strong>기존 신분당선·경강선 판교역</strong><br/>공청회 도면의 빨간 실선은 판교역 서쪽(서판교 축)을 지나는 형태입니다.");
-
-    L.circleMarker([37.313557, 127.080341], {
-      radius: 6,
-      color: "#fff",
-      weight: 2,
-      fillColor: "#9333ea",
-      fillOpacity: 1
-    }).addTo(map)
-      .bindTooltip("기존 신분당선 성복역", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" })
-      .bindPopup("<strong>기존 신분당선 성복역</strong><br/>경기남부광역철도 공청회 축은 이보다 서쪽(성복동 서측·수지중앙터널 라인)을 지납니다.");
 
 
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
     [
       { lat: 37.391815, lng: 127.075831, name: "서판교역 (위치 확정·월판선 환승)" },
       { lat: 37.369000, lng: 127.070500, name: "대장동역 (위치 확정)" },
-      { lat: 37.326117, lng: 127.071026, name: "신봉역 (예상)" },
+      { lat: 37.322894, lng: 127.067121, name: "수지중앙터널" },
       { lat: 37.288412, lng: 127.051658, name: "광교중앙역 (위치 확정·신분당선 환승)" }
     ].forEach(function (st) {
       L.circleMarker([st.lat, st.lng], {
@@ -383,60 +363,6 @@
         .bindTooltip(st.name, { permanent: true, direction: "right", offset: [10, 0], className: "sub-label" });
     });
 
-    // 주요 지점 마커
-    routePoints.forEach(function (p) {
-      var isTunnel = p.kind === "tunnel";
-      var marker = L.circleMarker([p.lat, p.lng], {
-        radius: isTunnel ? 9 : (p.kind === "major" ? 7.5 : 6),
-        color: "#ffffff",
-        weight: 2.5,
-        fillColor: isTunnel ? "#dc2626" : (p.kind === "major" ? "#1d4ed8" : "#60a5fa"),
-        fillOpacity: 1
-      }).addTo(map);
-
-      marker.bindPopup("<strong>" + p.name + "</strong><br/><span style='font-size:12px;color:#475569;'>" + p.desc + "</span>");
-
-      if (isTunnel) {
-        marker.bindTooltip("② 수지중앙터널", {
-          permanent: true,
-          direction: "right",
-          offset: [10, 0],
-          className: "tunnel-label"
-        });
-      } else {
-        marker.bindTooltip(p.name, {
-          permanent: true,
-          direction: "left",
-          offset: [-8, 0],
-          className: "station-label"
-        });
-      }
-    });
-
-    // 신봉~성복 도로 경유 지표 6곳 (요청 순서대로 마커 + 라벨 표시, curveWaypoints와 동일 좌표)
-    var sujiRoadMarkers = [
-      { name: "① 신봉1로138번길", lat: 37.327954, lng: 127.072295, dir: "right" },
-      { name: "③ 성복교", lat: 37.318886, lng: 127.065662, dir: "right" },
-      { name: "④ 성복1로164번길", lat: 37.318000, lng: 127.063450, dir: "left" },
-      { name: "⑤ 성복도서관 사거리", lat: 37.317350, lng: 127.062050, dir: "left" },
-      { name: "⑥ 성복1로163번길", lat: 37.316620, lng: 127.061250, dir: "right" }
-    ];
-    sujiRoadMarkers.forEach(function (m) {
-      L.circleMarker([m.lat, m.lng], {
-        radius: 6.5,
-        color: "#ffffff",
-        weight: 2.5,
-        fillColor: "#dc2626",
-        fillOpacity: 1
-      }).addTo(map)
-        .bindTooltip(m.name, {
-          permanent: true,
-          direction: m.dir,
-          offset: m.dir === "right" ? [8, 0] : [-8, 0],
-          className: "station-label"
-        })
-        .bindPopup("<strong>" + m.name + "</strong><br/>노선 경유 도로 지표");
-    });
 
     // 성복도서관 & 성복동 행정복지센터 참고 핀 (수지 구간 확대 시 유용)
     var sujiRefs = [
