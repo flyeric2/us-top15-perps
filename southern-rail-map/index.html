@@ -81,7 +81,7 @@
     }
     .btn.primary:hover { background: #1d4ed8; }
     .btn.tunnel {
-      background: #dc2626;
+      background: #7c3aed;
       color: #fff;
       border-color: #b91c1c;
     }
@@ -134,7 +134,7 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.16);
     }
     .tunnel-label {
-      background: #dc2626;
+      background: #7c3aed;
       border: 1.5px solid #fff;
       border-radius: 6px;
       padding: 3px 7px;
@@ -407,7 +407,7 @@
       { lat: 37.313199, lng: 127.080195, name: "성복역" }
     ].forEach(function (st) {
       L.circleMarker([st.lat, st.lng], {
-        radius: 8, color: "#fff", weight: 2.5, fillColor: "#dc2626", fillOpacity: 1
+        radius: 8, color: "#fff", weight: 2.5, fillColor: "#7c3aed", fillOpacity: 1
       }).addTo(map);
     });
 
@@ -502,19 +502,19 @@
 
 
     // 유스페이스2 B동 레드 스타
-    L.circleMarker([37.402033,127.107060],{radius:6,color:"#fff",weight:2,fillColor:"#dc2626",fillOpacity:1}).addTo(map);
+    L.circleMarker([37.402033,127.107060],{radius:6,color:"#fff",weight:2,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
 
 
     // 성복 힐스테이트3차 레드 스타
-    L.circleMarker([37.320636,127.062646],{radius:6,color:"#fff",weight:2,fillColor:"#dc2626",fillOpacity:1}).addTo(map);
+    L.circleMarker([37.320636,127.062646],{radius:6,color:"#fff",weight:2,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
 
 
     // 천호동 광진빌라 레드 스타
-    L.circleMarker([37.542354,127.123152],{radius:6,color:"#fff",weight:2,fillColor:"#dc2626",fillOpacity:1}).addTo(map);
+    L.circleMarker([37.542354,127.123152],{radius:6,color:"#fff",weight:2,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
 
 
     // 광교 중흥 어뮤즈스퀘어 레드 스타
-    L.circleMarker([37.284299,127.056302],{radius:6,color:"#fff",weight:2,fillColor:"#dc2626",fillOpacity:1}).addTo(map);
+    L.circleMarker([37.284299,127.056302],{radius:6,color:"#fff",weight:2,fillColor:"#7c3aed",fillOpacity:1}).addTo(map);
 
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
