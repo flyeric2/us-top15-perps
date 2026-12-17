@@ -1,73 +1,73 @@
 {
-  "updated_at": "2026-12-17 22:23 KST",
+  "updated_at": "2026-12-17 23:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "고려대 학생총회 소집",
+      "keyword": "고려대 총회 무산 위기",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EC%86%8C%EC%A7%91"
+      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EC%B4%9D%ED%9A%8C%20%EB%AC%B4%EC%82%B0%20%EC%9C%84%EA%B8%B0"
     },
     {
       "rank": 2,
-      "keyword": "서울라이트 DDP 겨울 개막",
+      "keyword": "김우석·강나언, 7개월 만에 결별",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%20DDP%20%EA%B2%A8%EC%9A%B8%20%EA%B0%9C%EB%A7%89"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9A%B0%EC%84%9D%C2%B7%EA%B0%95%EB%82%98%EC%96%B8%2C%207%EA%B0%9C%EC%9B%94%20%EB%A7%8C%EC%97%90%20%EA%B2%B0%EB%B3%84"
     },
     {
       "rank": 3,
-      "keyword": "미중 무역휴전 연장",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5"
-    },
-    {
-      "rank": 4,
       "keyword": "영국 기준금리 동결",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%98%81%EA%B5%AD%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EB%8F%99%EA%B2%B0"
     },
     {
-      "rank": 5,
-      "keyword": "이우석 3점슛 기쁨",
+      "rank": 4,
+      "keyword": "김병주 MBK 기소 권고",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9A%B0%EC%84%9D%203%EC%A0%90%EC%8A%9B%20%EA%B8%B0%EC%81%A8"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%B3%91%EC%A3%BC%20MBK%20%EA%B8%B0%EC%86%8C%20%EA%B6%8C%EA%B3%A0"
+    },
+    {
+      "rank": 5,
+      "keyword": "미중 무역휴전 연장",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5"
     },
     {
       "rank": 6,
-      "keyword": "전인화",
+      "keyword": "은행 10곳 해킹됐다",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%9D%B8%ED%99%94"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%80%ED%96%89%2010%EA%B3%B3%20%ED%95%B4%ED%82%B9%EB%90%90%EB%8B%A4"
     },
     {
       "rank": 7,
-      "keyword": "김정은, 김정일 15주기 추모",
+      "keyword": "정동원",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%2C%20%EA%B9%80%EC%A0%95%EC%9D%BC%2015%EC%A3%BC%EA%B8%B0%20%EC%B6%94%EB%AA%A8"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%8F%99%EC%9B%90"
     },
     {
       "rank": 8,
-      "keyword": "가정폭력",
+      "keyword": "박웅, 아내 사별 후 자책과 오열",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%9B%85%2C%20%EC%95%84%EB%82%B4%20%EC%82%AC%EB%B3%84%20%ED%9B%84%20%EC%9E%90%EC%B1%85%EA%B3%BC%20%EC%98%A4%EC%97%B4"
     },
     {
       "rank": 9,
-      "keyword": "욕망의 덫",
+      "keyword": "수익률",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%95%EB%A7%9D%EC%9D%98%20%EB%8D%AB"
+      "url": "https://search.naver.com/search.naver?query=%EC%88%98%EC%9D%B5%EB%A5%A0"
     },
     {
       "rank": 10,
-      "keyword": "80대 한인 폭행 사망",
+      "keyword": "소방관",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=80%EB%8C%80%20%ED%95%9C%EC%9D%B8%20%ED%8F%AD%ED%96%89%20%EC%82%AC%EB%A7%9D"
+      "url": "https://search.naver.com/search.naver?query=%EC%86%8C%EB%B0%A9%EA%B4%80"
     },
     {
       "rank": 11,
-      "keyword": "우리·SC은행 해킹 사고 10곳",
+      "keyword": "박웅, 아내 사별 후 오열",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%C2%B7SC%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9%20%EC%82%AC%EA%B3%A0%2010%EA%B3%B3"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%9B%85%2C%20%EC%95%84%EB%82%B4%20%EC%82%AC%EB%B3%84%20%ED%9B%84%20%EC%98%A4%EC%97%B4"
     },
     {
       "rank": 12,
@@ -77,111 +77,111 @@
     },
     {
       "rank": 13,
-      "keyword": "전인화 만능 맛간장 공개",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%9D%B8%ED%99%94%20%EB%A7%8C%EB%8A%A5%20%EB%A7%9B%EA%B0%84%EC%9E%A5%20%EA%B3%B5%EA%B0%9C"
-    },
-    {
-      "rank": 14,
       "keyword": "목포 여고생 숨진채 발견",
       "source": "네이트(실검)",
       "url": "https://search.naver.com/search.naver?query=%EB%AA%A9%ED%8F%AC%20%EC%97%AC%EA%B3%A0%EC%83%9D%20%EC%88%A8%EC%A7%84%EC%B1%84%20%EB%B0%9C%EA%B2%AC"
     },
     {
+      "rank": 14,
+      "keyword": "전인화 아들 첫 공개, 엄마 사랑 듬뿍",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%9D%B8%ED%99%94%20%EC%95%84%EB%93%A4%20%EC%B2%AB%20%EA%B3%B5%EA%B0%9C%2C%20%EC%97%84%EB%A7%88%20%EC%82%AC%EB%9E%91%20%EB%93%AC%EB%BF%8D"
+    },
+    {
       "rank": 15,
+      "keyword": "내일부터 영하 눈 소식",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%82%B4%EC%9D%BC%EB%B6%80%ED%84%B0%20%EC%98%81%ED%95%98%20%EB%88%88%20%EC%86%8C%EC%8B%9D"
+    },
+    {
+      "rank": 16,
       "keyword": "서울라이트 DDP 2026 겨울",
       "source": "네이트(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%20DDP%202026%20%EA%B2%A8%EC%9A%B8"
     },
     {
-      "rank": 16,
-      "keyword": "한류는 정부가 만들었다.",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%A5%98%EB%8A%94%20%EC%A0%95%EB%B6%80%EA%B0%80%20%EB%A7%8C%EB%93%A4%EC%97%88%EB%8B%A4."
-    },
-    {
       "rank": 17,
-      "keyword": "흑인 노숙자 폭행 한인 경비원 사망",
+      "keyword": "미스터 트롯4",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%9D%91%EC%9D%B8%20%EB%85%B8%EC%88%99%EC%9E%90%20%ED%8F%AD%ED%96%89%20%ED%95%9C%EC%9D%B8%20%EA%B2%BD%EB%B9%84%EC%9B%90%20%EC%82%AC%EB%A7%9D"
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4"
     },
     {
       "rank": 18,
-      "keyword": "주말에 눈 온다",
+      "keyword": "장미자 사고 자책",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%EC%97%90%20%EB%88%88%20%EC%98%A8%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%AF%B8%EC%9E%90%20%EC%82%AC%EA%B3%A0%20%EC%9E%90%EC%B1%85"
     },
     {
       "rank": 19,
-      "keyword": "이우석 3점슛 환호",
+      "keyword": "우리 SC제일은행 해킹 사례",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9A%B0%EC%84%9D%203%EC%A0%90%EC%8A%9B%20%ED%99%98%ED%98%B8"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%20SC%EC%A0%9C%EC%9D%BC%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9%20%EC%82%AC%EB%A1%80"
     },
     {
       "rank": 20,
-      "keyword": "소방관",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%8C%EB%B0%A9%EA%B4%80"
+      "keyword": "김병주 기소 권고",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%B3%91%EC%A3%BC%20%EA%B8%B0%EC%86%8C%20%EA%B6%8C%EA%B3%A0"
     },
     {
       "rank": 21,
+      "keyword": "스타필드 빌리지 청주",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
+    },
+    {
+      "rank": 22,
       "keyword": "검단신도시",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "keyword": "조혜련",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%98%9C%EB%A0%A8"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "keyword": "모더나",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%8D%94%EB%82%98"
     },
     {
-      "rank": 24,
+      "rank": 25,
+      "keyword": "전인화",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%9D%B8%ED%99%94"
+    },
+    {
+      "rank": 26,
+      "keyword": "가정폭력",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+    },
+    {
+      "rank": 27,
       "keyword": "xsmb",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=xsmb"
     },
     {
-      "rank": 25,
-      "keyword": "대한민국 국세청",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EC%84%B8%EC%B2%AD"
-    },
-    {
-      "rank": 26,
-      "keyword": "추재현",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%B6%94%EC%9E%AC%ED%98%84"
-    },
-    {
-      "rank": 27,
-      "keyword": "어린이",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%A6%B0%EC%9D%B4"
-    },
-    {
       "rank": 28,
-      "keyword": "비 그치고 '겨울 추위'…내일 중부 내륙 영하권",
+      "keyword": "헌재 평의서 탄핵 논의 안돼…다음주 본격화 전망",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EB%B9%84%20%EA%B7%B8%EC%B9%98%EA%B3%A0%20%27%EA%B2%A8%EC%9A%B8%20%EC%B6%94%EC%9C%84%27%E2%80%A6%EB%82%B4%EC%9D%BC%20%EC%A4%91%EB%B6%80%20%EB%82%B4%EB%A5%99%20%EC%98%81%ED%95%98%EA%B6%8C"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%ED%8F%89%EC%9D%98%EC%84%9C%20%ED%83%84%ED%95%B5%20%EB%85%BC%EC%9D%98%20%EC%95%88%EB%8F%BC%E2%80%A6%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EB%B3%B8%EA%B2%A9%ED%99%94%20%EC%A0%84%EB%A7%9D"
     },
     {
       "rank": 29,
-      "keyword": "부장판사도 탄핵 항의 사직…집단 행동 이어지나",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%9E%A5%ED%8C%90%EC%82%AC%EB%8F%84%20%ED%83%84%ED%95%B5%20%ED%95%AD%EC%9D%98%20%EC%82%AC%EC%A7%81%E2%80%A6%EC%A7%91%EB%8B%A8%20%ED%96%89%EB%8F%99%20%EC%9D%B4%EC%96%B4%EC%A7%80%EB%82%98"
-    },
-    {
-      "rank": 30,
       "keyword": "한준호 \"100일간 집중\"…이해충돌 우려 여전",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%22100%EC%9D%BC%EA%B0%84%20%EC%A7%91%EC%A4%91%22%E2%80%A6%EC%9D%B4%ED%95%B4%EC%B6%A9%EB%8F%8C%20%EC%9A%B0%EB%A0%A4%20%EC%97%AC%EC%A0%84"
+    },
+    {
+      "rank": 30,
+      "keyword": "[날씨] 찬 바람 불며 기온 '뚝'…일요일 전국 비·눈",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%5B%EB%82%A0%EC%94%A8%5D%20%EC%B0%AC%20%EB%B0%94%EB%9E%8C%20%EB%B6%88%EB%A9%B0%20%EA%B8%B0%EC%98%A8%20%27%EB%9A%9D%27%E2%80%A6%EC%9D%BC%EC%9A%94%EC%9D%BC%20%EC%A0%84%EA%B5%AD%20%EB%B9%84%C2%B7%EB%88%88"
     }
   ]
 }
