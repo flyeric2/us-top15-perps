@@ -317,13 +317,13 @@
     // 외곽선 + 메인 노선 (두텁고 선명한 선형)
     L.polyline(smoothLatLngs, {
       color: "#ffffff",
-      weight: 11,
+      weight: 7,
       opacity: 0.9
     }).addTo(map);
 
     var mainLine = L.polyline(smoothLatLngs, {
       color: "#2563eb",
-      weight: 6,
+      weight: 4,
       opacity: 0.95
     }).addTo(map);
 
@@ -331,7 +331,7 @@
     var tunnelSlice = smoothLatLngs.slice(13, 24);
     L.polyline(tunnelSlice, {
       color: "#2563eb",
-      weight: 6,
+      weight: 4,
       opacity: 0.85,
     }).addTo(map);
 
@@ -358,8 +358,8 @@
       [37.391815, 127.075831], // 서판교 중산운사거리
       [37.394761, 127.111136]  // 판교 판교역로 지하160
     ];
-    L.polyline(wolpan, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map); // casing wolpan
-    L.polyline(wolpan, { color: "#16a34a", weight: 6, opacity: 0.9 }).addTo(map);
+    L.polyline(wolpan, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map); // casing wolpan
+    L.polyline(wolpan, { color: "#16a34a", weight: 4, opacity: 0.9 }).addTo(map);
 
 
 
@@ -378,8 +378,8 @@
       [37.282,127.15],
       [37.275,127.155],
       [37.2691,127.15269]
-    ];  L.polyline(dongbaek, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map); // casing dongbaek
-    L.polyline(dongbaek, { color: "#ec4899", weight: 6, opacity: 0.9 }).addTo(map);
+    ];  L.polyline(dongbaek, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map); // casing dongbaek
+    L.polyline(dongbaek, { color: "#ec4899", weight: 4, opacity: 0.9 }).addTo(map);
 
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
     [
@@ -456,8 +456,8 @@
       [37.440861,127.147611],
       [37.437417,127.140722],
       [37.432169,127.129117]
-    ];   L.polyline(line8, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map);
-    L.polyline(line8, { color: "#d81b7a", weight: 6, opacity: 0.9 }).addTo(map);
+    ];   L.polyline(line8, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(line8, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
     line8.forEach(function(pt){
       L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#d81b7a",fillOpacity:1}).addTo(map);
     });
@@ -473,8 +473,8 @@
       [37.403207,127.112921],
       [37.398000,127.112000],
       [37.394761,127.111136]
-    ];    L.polyline(line8ext, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map);
-    L.polyline(line8ext, { color: "#d81b7a", weight: 6, opacity: 0.9 }).addTo(map);
+    ];    L.polyline(line8ext, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(line8ext, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
     [[37.403207,127.112921]].forEach(function(pt){
       L.circleMarker(pt,{radius:7,color:"#fff",weight:2.5,fillColor:"#d81b7a",fillOpacity:1}).addTo(map);
     });
