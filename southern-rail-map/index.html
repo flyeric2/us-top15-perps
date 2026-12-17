@@ -423,7 +423,6 @@
     });
 
 
-    dongbaek.forEach(function(pt){ L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#ec4899",fillOpacity:1}).addTo(map); });
 
 
     // 8호선 별내~모란
@@ -497,7 +496,6 @@
     ];
     L.polyline(everline, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     L.polyline(everline, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
-    everline.forEach(function(pt){ L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#6aab2e",fillOpacity:1}).addTo(map); });
 
 
     // 기흥~광교 노선
@@ -514,7 +512,6 @@
       [37.288412,127.051658]
     ]; L.polyline(giheungGwanggyo, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     L.polyline(giheungGwanggyo, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
-    giheungGwanggyo.forEach(function(pt){ L.circleMarker(pt,{radius:6,color:"#fff",weight:2.5,fillColor:"#6aab2e",fillOpacity:1}).addTo(map); });
 
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
