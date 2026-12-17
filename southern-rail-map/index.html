@@ -384,20 +384,6 @@
     });
 
 
-    // 성복도서관 & 성복동 행정복지센터 참고 핀 (수지 구간 확대 시 유용)
-    var sujiRefs = [
-      { name: "성복도서관", lat: 37.3169491, lng: 127.0631635 },
-      { name: "성복동 행정복지센터", lat: 37.3164281, lng: 127.0689677 }
-    ];
-    sujiRefs.forEach(function (r) {
-      L.circleMarker([r.lat, r.lng], {
-        radius: 4.5,
-        color: "#fff",
-        weight: 1.5,
-        fillColor: "#0f766e",
-        fillOpacity: 0.9
-      }).addTo(map).bindPopup("<strong>" + r.name + "</strong><br/>성복동 서측 예상 정거장 후보 인근 지점");
-    });
 
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
