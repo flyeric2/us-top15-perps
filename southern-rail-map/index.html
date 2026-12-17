@@ -196,10 +196,6 @@
       <span><strong>수지중앙터널 통과 축</strong> (신봉~성복 서측 연결)</span>
     </div>
     <div class="legend-row">
-      <span class="line-sample" style="background:#dc2626;"></span>
-      <span><strong>신분당선</strong> (Red line)</span>
-    </div>
-    <div class="legend-row">
       <span class="line-sample" style="background:#16a34a;"></span>
       <span><strong>월판선</strong> (Green line)</span>
     </div>
@@ -339,31 +335,6 @@
       weight: 6,
       opacity: 0.85,
       dashArray: "10, 8"
-    }).addTo(map);
-
-    // 기존 신분당선 참고선 (판교 ~ 정자 ~ 미금 ~ 동천 ~ 수지구청 ~ 성복 ~ 상현 ~ 광교중앙)
-    var shinbundang = [
-      [37.516300, 127.020300], // 신사
-      [37.504500, 127.024600], // 논현
-      [37.493400, 127.030600], // 신논현
-      [37.480700, 127.035300], // 강남
-      [37.470200, 127.038800], // 양재
-      [37.448800, 127.055700], // 양재시민의숲
-      [37.428300, 127.072500], // 청계산입구
-      [37.394776, 127.111160], // 판교
-      [37.367060, 127.108110], // 정자
-      [37.350100, 127.108900], // 미금
-      [37.337900, 127.102900], // 동천
-      [37.322700, 127.095100], // 수지구청
-      [37.313557, 127.080341], // 성복역(신분당선)
-      [37.297700, 127.069400], // 상현
-      [37.288412, 127.051658]  // 광교중앙
-    ];
-    L.polyline(shinbundang, { color: "#ffffff", weight: 11, opacity: 0.95 }).addTo(map); // casing shinbundang
-    L.polyline(shinbundang, {
-      color: "#dc2626",
-      weight: 6,
-      opacity: 0.9
     }).addTo(map);
 
 
