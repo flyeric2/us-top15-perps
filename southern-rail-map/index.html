@@ -321,13 +321,13 @@
     // 외곽선 + 메인 노선 (두텁고 선명한 선형)
     L.polyline(smoothLatLngs, {
       color: "#ffffff",
-      weight: 14,
+      weight: 6,
       opacity: 0.9
     }).addTo(map);
 
     var mainLine = L.polyline(smoothLatLngs, {
       color: "#2563eb",
-      weight: 9,
+      weight: 6,
       opacity: 0.95
     }).addTo(map);
 
@@ -335,7 +335,7 @@
     var tunnelSlice = smoothLatLngs.slice(13, 24);
     L.polyline(tunnelSlice, {
       color: "#2563eb",
-      weight: 10,
+      weight: 6,
       opacity: 0.85,
       dashArray: "10, 8"
     }).addTo(map);
@@ -353,7 +353,7 @@
     ];
     L.polyline(shinbundang, {
       color: "#dc2626",
-      weight: 5,
+      weight: 6,
       opacity: 0.9
     }).addTo(map)
       .bindTooltip("신분당선", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" });
@@ -374,7 +374,7 @@
       [37.299010, 127.105750], // 구성
       [37.275600, 127.115800]  // 기흥
     ];
-    L.polyline(bundang, { color: "#ec4899", weight: 5, opacity: 0.9 }).addTo(map)
+    L.polyline(bundang, { color: "#ec4899", weight: 6, opacity: 0.9 }).addTo(map)
       .bindTooltip("분당선", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" });
 
     // 월판선 (녹색): 청계~서판교~판교
@@ -385,7 +385,7 @@
       [37.394000, 127.095000],
       [37.394776, 127.111160]
     ];
-    L.polyline(wolpan, { color: "#16a34a", weight: 5, opacity: 0.9 }).addTo(map)
+    L.polyline(wolpan, { color: "#16a34a", weight: 6, opacity: 0.9 }).addTo(map)
       .bindTooltip("월판선", { permanent: true, direction: "top", offset: [0, -8], className: "sub-label" });
 
 
@@ -407,7 +407,7 @@
       [37.335000, 127.063000], // 신봉1로 (동부센트레빌 앞)
       [37.338000, 127.060000] // 종점역 (명택·센트레빌 사거리)
     ];
-    L.polyline(dongbaek, { color: "#16a34a", weight: 5, opacity: 0.9, dashArray: "8 6" }).addTo(map)
+    L.polyline(dongbaek, { color: "#16a34a", weight: 6, opacity: 0.9, dashArray: "8 6" }).addTo(map)
       .bindTooltip("동백신봉선 경전철", { permanent: true, direction: "top", offset: [0, -8], className: "sub-label" });
 
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
