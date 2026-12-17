@@ -196,8 +196,12 @@
       <span><strong>수지중앙터널 통과 축</strong> (신봉~성복 서측 연결)</span>
     </div>
     <div class="legend-row">
-      <span class="line-sample dashed"></span>
-      <span>기존 신분당선 (성복역 위치 비교용)</span>
+      <span class="line-sample" style="background:#dc2626;"></span>
+      <span><strong>신분당선</strong> (Red line)</span>
+    </div>
+    <div class="legend-row">
+      <span class="line-sample" style="background:#16a34a;"></span>
+      <span><strong>월판선</strong> (Green line)</span>
     </div>
     <div style="margin-top:6px;color:#64748b;font-size:10.5px;">
       ※ 22개 정거장 위치·세부 선형은 기본계획 수립 시 확정됩니다.
@@ -345,10 +349,10 @@
     ];
     L.polyline(shinbundang, {
       color: "#dc2626",
-      weight: 3,
-      opacity: 0.7,
-      dashArray: "5, 7"
-    }).addTo(map);
+      weight: 5,
+      opacity: 0.9
+    }).addTo(map)
+      .bindTooltip("신분당선", { permanent: true, direction: "right", offset: [8, 0], className: "sub-label" });
 
 
 
