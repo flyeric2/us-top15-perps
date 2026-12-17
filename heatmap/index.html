@@ -299,33 +299,18 @@
   }
 
   function loadFx() {
-    // 실시간: 업비트 KRW-USDT (달러 환율 대용), 실패 시 일별 환율 소스
-    fetchJSON("https://api.upbit.com/v1/ticker?markets=KRW-USDT", 8000).then(function (d) {
-      var t = d && d[0];
-      if (!t || !t.trade_price) throw new Error("no upbit");
-      var now = new Date();
-      var hh = String(now.getHours()).padStart(2, "0"), mm = String(now.getMinutes()).padStart(2, "0");
-      if (!applyFx({ krw: t.trade_price }, "실시간 " + hh + ":" + mm)) throw new Error("bad");
-    }).catch(function () {});
-    loadFxDaily();
-  }
-  function loadFxDaily() {
-    var urls = [
-      "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
-      "https://latest.currency-api.pages.dev/v1/currencies/usd.json",
-      "https://open.er-api.com/v6/latest/USD"
-    ];
-    var chain = Promise.reject(new Error("start"));
-    urls.forEach(function (url) {
-      chain = chain.catch(function () {
-        return fetchJSON(url, 10000).then(function (data) {
-          var rates = data && (data.usd || data.rates);
-          var dateText = (data && data.date) || "";
-          if (!applyFx(rates, dateText)) throw new Error("bad fx data");
-        });
+    // 국내 소스 통일: 네이버 금융(하나은행 고시) 시간당 수집 fx.json
+    fetchJSON("fx.json?t=" + Date.now(), 8000).then(function (d) {
+      if (!d || !d.usd) throw new Error("bad fx");
+      fxKrwPerUsd = d.usd;
+      FX_ITEMS.forEach(function (it) {
+        if (!d[it.key]) return;
+        setTickerText('[data-fx="' + it.key + '"]',
+          d[it.key].toLocaleString("ko-KR", { minimumFractionDigits: it.digits, maximumFractionDigits: it.digits }) + "원");
       });
-    });
-    chain.catch(function () {
+      setTickerText('[data-fx="date"]', "환율 네이버 금융 " + (d.updated || "") + " 기준");
+      updateBtcTicker();
+    }).catch(function () {
       setTickerText('[data-fx="date"]', "환율을 불러오지 못했습니다");
     });
   }
@@ -891,7 +876,7 @@
 
   buildTicker();
   loadFx();
-  setInterval(loadFx, 60 * 1000);
+  setInterval(loadFx, 60 * 60 * 1000);
   
   render();
   restLoad()
