@@ -259,7 +259,7 @@
 
   function setTickerText(selector, text) {
     var els = document.querySelectorAll(selector);
-    for (var i = 0; i < els.length; i++) els[i].textContent = text;
+    for (var i = 0; i < els.length; i++) if(els[i].textContent!==text) els[i].textContent = text;
   }
 
   function updateBtcTicker() {
