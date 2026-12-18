@@ -17,8 +17,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Got
 .dots i:nth-child(1){background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
 h1{font-size:19px;letter-spacing:-.02em}
 .sub{font-size:12px;color:var(--muted);margin-top:2px}
-.seg{margin-left:auto;display:flex;background:rgba(120,120,128,.16);border-radius:10px;padding:2px}
-.seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:14px;font-weight:600;padding:6px 18px;border-radius:8px;cursor:pointer}
+.seg{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;background:rgba(120,120,128,.16);border-radius:10px;padding:2px;max-width:100%}
+.seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
 .seg button.on{background:var(--win);box-shadow:0 1px 4px rgba(0,0,0,.18)}
 .legend{display:flex;gap:16px;padding:10px 18px;font-size:12px;color:var(--muted);flex-wrap:wrap;border-bottom:1px solid var(--border)}
 .legend b{color:var(--up)}.legend b.d{color:var(--down)}
@@ -53,9 +53,17 @@ th{color:var(--muted);font-weight:600}
 <div class="window">
 <div class="toolbar"><div class="dots"><i></i><i></i><i></i></div>
 <div><h1>서울·경기남부 아파트 가격 지도</h1><div class="sub">구별 매매가 · 전주 대비 상승가 · 상승률 — 주식 히트맵 방식</div></div>
-<div class="seg"><button id="b84" class="on" onclick="setSize(84)">84㎡</button><button id="b59" onclick="setSize(59)">59㎡</button></div>
+<div class="seg" id="seg">
+<button data-size="59" onclick="setSize(59)">59㎡</button>
+<button data-size="84" class="on" onclick="setSize(84)">84㎡</button>
+<button data-size="120" onclick="setSize(120)">120㎡·36평</button>
+<button data-size="153" onclick="setSize(153)">153㎡·46평</button>
+<button data-size="167" onclick="setSize(167)">167㎡·50평</button>
+<button data-size="184" onclick="setSize(184)">184㎡·55평</button>
+<button data-size="201" onclick="setSize(201)">201㎡·60평</button>
 </div>
-<div class="legend"><span><b>▲ 상승</b></span><span><b class="d">▼ 하락</b></span><span>타일 색 진하기 = 상승률 크기</span><span>가격 = 전용 84㎡ 중위 매매가(억)</span><span>타일 오버: 연간 변화 그래프 · 클릭: 5년 → 10년</span></div>
+</div>
+<div class="legend"><span><b>▲ 상승</b></span><span><b class="d">▼ 하락</b></span><span>타일 색 진하기 = 상승률 크기</span><span id="priceLegend">가격 = 전용 84㎡ 중위 매매가(억)</span><span>타일 오버: 연간 변화 그래프 · 클릭: 5년 → 10년</span></div>
 <div class="legend" id="cycle"></div>
 <div class="grid" id="grid"></div>
 <section><h2 id="rankTitle">상승가 순위</h2><div id="table"></div></section>
@@ -80,8 +88,18 @@ const D=[
 // 연간 매매가격지수 (매년 11월, 2016-11=100) 한국부동산원 R-ONE
 const SERIES={"도봉구": [100, 102.83, 108.35, 108.01, 112.96, 122.97, 113.04, 101.41, 101.67, 102.45, 114.44], "강북구": [100, 101.75, 110.37, 111.47, 117.04, 123.26, 114.9, 104.83, 106.23, 107.31, 121.59], "노원구": [100, 103.66, 108.19, 107.81, 113.43, 127.18, 116.73, 107.21, 108.62, 110.43, 126.43], "은평구": [100, 103.6, 110.61, 110.8, 114.72, 122.89, 114.77, 107.09, 110.56, 113.03, 124.9], "성북구": [100, 102.35, 111.77, 111.95, 116.04, 124.06, 115.59, 107.84, 111.91, 115.36, 137.15], "중랑구": [100, 101.76, 106.36, 106.36, 110.13, 116.62, 111.51, 104.46, 107.3, 108.11, 122.74], "종로구": [100, 103.78, 112.57, 113.21, 116.66, 122.17, 115.88, 109.95, 114.03, 118.89, 133.44], "서대문구": [100, 103.11, 111.06, 111.45, 114.89, 120.91, 113.94, 105.4, 110.23, 114.66, 133.08], "동대문구": [100, 102.73, 110.3, 109.47, 114.45, 120.77, 115.2, 108.31, 111.86, 115.47, 132.96], "마포구": [100, 104.15, 116.2, 116.95, 121.39, 132.21, 126.07, 120.51, 128.79, 146.01, 161.86], "중구": [100, 103.37, 114.56, 115.44, 118.14, 124.68, 117.7, 109.58, 113.91, 121.07, 137.64], "성동구": [100, 103.72, 114.81, 114.17, 118.28, 123.99, 120.83, 118.32, 129.75, 152.19, 168.52], "광진구": [100, 104.37, 113.94, 114.59, 117.87, 123.59, 120.41, 113.63, 120.63, 134.21, 147.98], "강서구": [100, 105.41, 115.84, 115.39, 120.11, 129.05, 123.31, 112.91, 116.15, 121.13, 140.09], "양천구": [100, 103.49, 114.95, 114.28, 120.68, 128.14, 123.75, 120.66, 125.28, 140.57, 152.73], "영등포구": [100, 105.01, 115.45, 116.36, 121.11, 129.26, 124.08, 117.93, 124.19, 136.4, 154.7], "용산구": [100, 103.96, 116, 115.46, 118.9, 127.9, 125.33, 121.28, 129.7, 145.2, 153.6], "강남구": [100, 104.62, 117.06, 115.62, 118.81, 131.04, 127.89, 126.51, 135.24, 154.03, 150.88], "송파구": [100, 106.14, 120.53, 120.34, 125.09, 138.6, 130.57, 131.56, 142.44, 172.29, 178.88], "강동구": [100, 104.41, 118.76, 115.48, 121.34, 131.21, 125.09, 121.3, 126.6, 141.69, 153.48], "구로구": [100, 104.08, 111.24, 111.75, 117.6, 125, 120.37, 112.58, 114.69, 118.06, 135.97], "동작구": [100, 104.61, 116.14, 115.54, 120.31, 130.7, 127.09, 120.6, 125.84, 138.52, 151.01], "서초구": [100, 103.13, 113.82, 113.04, 114.87, 127.06, 126.01, 125.41, 136.53, 156.02, 155.82], "금천구": [100, 103.92, 108.15, 109.13, 113.51, 119.79, 114.01, 104.79, 106.31, 107.44, 118.37], "관악구": [100, 104.53, 110.32, 110.1, 115.39, 124.22, 118.98, 110.55, 111.85, 115.41, 132.82], "구리시": [100, 101.93, 110.72, 115.35, 141.27, 162.8, 156.19, 142.27, 143.86, 146.57, 169.37], "하남시": [100, 101.98, 111.24, 110.36, 128.26, 141.97, 131.64, 124.0, 128.24, 135.49, 159.71], "과천시": [100, 101.41, 115.58, 121.63, 127.12, 140.56, 131.2, 124.96, 132.21, 156.5, 163.34], "광명시": [100, 103.75, 115.61, 116.1, 136.17, 160.55, 143.81, 134.99, 136.48, 141.36, 172.11], "수정구": [100, 103.12, 111.0, 112.17, 125.53, 141.33, 131.59, 125.81, 129.45, 135.19, 153.85], "중원구": [100, 102.78, 107.8, 109.2, 120.78, 142.26, 131.27, 122.1, 122.1, 125.14, 147.28], "분당구": [100, 106.7, 121.42, 120.06, 128.05, 144.06, 139.69, 134.84, 140.3, 164.32, 197.33], "동안구": [100, 103.09, 109.32, 107.77, 123.35, 170.23, 154.93, 141.41, 143.58, 154.22, 186.94], "의왕시": [100, 101.98, 106.07, 103.59, 118.75, 166.15, 148.74, 129.72, 130.71, 133.32, 151.41], "수지구": [100, 99.72, 108.09, 107.17, 133.84, 155.32, 144.85, 132.38, 134.45, 143.86, 173.74], "장안구": [100, 101.34, 101.45, 101.31, 116.29, 133.54, 127.93, 114.17, 116.09, 117.97, 129.31], "팔달구": [100, 101.88, 107.79, 109.52, 135.8, 163.85, 155.73, 141.04, 143.13, 146.55, 162.09], "영통구": [100, 101.16, 104.63, 106.56, 134.18, 167.08, 147.38, 137.48, 143.64, 149.55, 181.35], "기흥구": [100, 100.24, 106.85, 105.78, 126.55, 153.21, 145.21, 131.08, 130.48, 131.77, 155.64], "동탄구": [100, 101.36, 102.53, 100.42, 115.92, 142.11, 127.31, 119.41, 121.81, 124.02, 141.61]};
 let size=84, period=1, tipName=null, pinned=false;
-function price(d){return size===84?d[3]:d[3]*0.87} // 59㎡는 추정
-function chg(d){return size===84?d[4]:d[5]}
+// 공급면적 기준 세그먼트. factor = 84㎡ 중위가 대비 배율(전용면적비 × 대형 ㎡당 단가 할인계수), 84 외 전부 추정
+const SIZES={
+ 59:{label:"59㎡",ex:59,factor:0.87,est:true},
+ 84:{label:"84㎡",ex:84,factor:1,est:false},
+ 120:{label:"120㎡·36평",ex:95.14,factor:(95.14/84)*0.98,est:true},
+ 153:{label:"153㎡·46평",ex:126.48,factor:(126.48/84)*0.95,est:true},
+ 167:{label:"167㎡·50평",ex:137.9,factor:(137.9/84)*0.94,est:true},
+ 184:{label:"184㎡·55평",ex:153.24,factor:(153.24/84)*0.93,est:true},
+ 201:{label:"201㎡·60평",ex:167.57,factor:(167.57/84)*0.92,est:true}
+};
+function price(d){return d[3]*SIZES[size].factor}
+function chg(d){return size===84?d[4]:size===59?d[5]:Math.round(d[4]*SIZES[size].factor)} // 대형 상승가는 추정
 function rate(d){const p=price(d)*10000,c=chg(d);return c/(p-c)*100}
 function color(r){
  if(Math.abs(r)<0.005)return"#8e8e93";
@@ -97,7 +115,7 @@ function render(){
   const d=cells[y*maxX+x];
   if(!d){h+='<div class="empty"></div>';continue}
   const r=rate(d),c=chg(d);
-  h+=`<div class="tile" data-name="${d[0]}" style="background:${color(r)}"><div class="n">${d[0]}</div><div class="p">${price(d).toFixed(1)}억${size===59?"*":""}</div><div class="c">${c>0?"▲":c<0?"▼":"−"} ${fmtC(c)} (${r>0?"+":""}${r.toFixed(2)}%)</div></div>`;
+  h+=`<div class="tile" data-name="${d[0]}" style="background:${color(r)}"><div class="n">${d[0]}</div><div class="p">${price(d).toFixed(1)}억${SIZES[size].est?"*":""}</div><div class="c">${c>0?"▲":c<0?"▼":"−"} ${fmtC(c)} (${r>0?"+":""}${r.toFixed(2)}%)</div></div>`;
  }
  document.getElementById("grid").innerHTML=h;
  document.querySelectorAll(".tile").forEach(el=>{
@@ -112,16 +130,18 @@ function render(){
   });
  });
  const sorted=[...D].sort((a,b)=>chg(b)-chg(a));
- document.getElementById("rankTitle").textContent=`${size}㎡ 전주 대비 상승가 순위`;
+ document.getElementById("rankTitle").textContent=`${SIZES[size].label} (전용 ${SIZES[size].ex}㎡) 전주 대비 상승가 순위${SIZES[size].est?" (추정)":""}`;
+ document.getElementById("priceLegend").textContent=SIZES[size].est?`가격 = 전용 ${SIZES[size].ex}㎡ 추정 매매가(억)*`:`가격 = 전용 84㎡ 중위 매매가(억)`;
  let t="<table><tr><th>지역</th><th>매매가</th><th>상승가</th><th>상승률</th></tr>";
  sorted.forEach(d=>{const c=chg(d),r=rate(d),cls=c>0?"up":c<0?"down":"";
-  t+=`<tr><td>${d[0]}</td><td>${price(d).toFixed(1)}억${size===59?"*":""}</td><td class="${cls}">${fmtC(c)}</td><td class="${cls}">${r>0?"+":""}${r.toFixed(2)}%</td></tr>`});
+  t+=`<tr><td>${d[0]}</td><td>${price(d).toFixed(1)}억${SIZES[size].est?"*":""}</td><td class="${cls}">${fmtC(c)}</td><td class="${cls}">${r>0?"+":""}${r.toFixed(2)}%</td></tr>`});
  document.getElementById("table").innerHTML=t+"</table>";
  document.getElementById("note").innerHTML=
  "출처·기준: 상승가(전주 대비)는 부동산114, 2026-11-06 기준(전주 2026-10-30 대비), 전용 84㎡/59㎡ 구별 변동액. "+
  "매매가는 국토교통부 아파트 매매 실거래 전용 82~86㎡ 중위값, 2026년 3~5월 신고분 누적(동탄구는 화성시 값으로 대체, 미확인). "+
  "상승률은 상승가÷(매매가−상승가)로 계산한 근사치입니다. "+
  "*59㎡ 매매가는 구별 실측값 미확인이라 84㎡ 중위가×0.87(서울 59/84 평균가 비율, 2026년 9월 실거래)로 추정한 값이며, 59㎡ 상승률도 그 추정 기준입니다. "+
+ "*대형 평형(공급 120㎡·전용 95.14㎡·36평 / 153㎡·126.48㎡·46평 / 167㎡·137.9㎡·50평 / 184㎡·153.24㎡·55평 / 201㎡·167.57㎡·60평)은 구별 실측 중위값이 미확인이라, 84㎡ 실거래 중위가에 전용면적 비율과 대형 평형 ㎡당 단가 할인계수(전용 95㎡ 0.98, 126㎡ 0.95, 137.9㎡ 0.94, 153㎡ 0.93, 167.6㎡ 0.92)를 곱해 추정한 값입니다. 대형 상승가도 84㎡ 변동액에 같은 가격 배율을 곱한 추정이라 상승률은 84㎡와 동일하게 표시됩니다. 단지·입지에 따라 실제 대형 가격은 크게 다를 수 있습니다. "+
  "그래프는 한국부동산원 R-ONE 월간 아파트 매매가격지수(대한청약 정리), 매년 11월 값, 2016-11=100, 면적대 무관 지역 전체 기준입니다(동탄구는 화성시 지수). "+
  "발표 주기: 한국부동산원 주간 아파트가격동향은 매주 목요일(조사 기준 월요일), KB부동산 주간 통계도 매주 목요일 공개, 부동산114도 주간 통계를 제공합니다. "+
  "한국부동산원 월간 전국주택가격동향은 익월 15일 공표(휴일이면 다음 날)됩니다. 국토부 실거래가는 계약 후 30일 이내 신고, 신고 다음 날 공개가 원칙이라 일 단위로 쌓입니다. "+
@@ -165,7 +185,7 @@ function moveTip(e){
 }
 function hideTip(){document.getElementById("tip").style.display="none";tipName=null}
 document.addEventListener("click",e=>{if(pinned&&!e.target.closest(".tile")){pinned=false;hideTip()}});
-function setSize(s){size=s;document.getElementById("b84").classList.toggle("on",s===84);document.getElementById("b59").classList.toggle("on",s===59);render()}
+function setSize(s){size=s;document.querySelectorAll("#seg button").forEach(b=>b.classList.toggle("on",+b.dataset.size===s));render()}
 function tick(){document.getElementById("clock").textContent=new Date().toLocaleString("ko-KR",{month:"long",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"})}
 function nextThu(){const d=new Date();d.setHours(14,0,0,0);let add=(4-d.getDay()+7)%7;if(add===0&&new Date()>d)add=7;d.setDate(d.getDate()+add);return d}
 function nextMonthly(){const n=new Date();let d=new Date(n.getFullYear(),n.getMonth(),15,14);if(d<=n)d=new Date(n.getFullYear(),n.getMonth()+1,15,14);return d}
