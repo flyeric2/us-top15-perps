@@ -1506,5 +1506,32 @@
   connect();
 })();
 </script>
+<script>
+(function(){
+var modes=[{k:'일일',i:'30m',l:48},{k:'주별',i:'4h',l:42},{k:'월별',i:'1d',l:30}];
+var cur=0,sym='';
+var ov=document.createElement('div');
+ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:9999';
+ov.innerHTML='<div style="background:#111827;color:#fff;padding:16px;border-radius:12px;width:min(92vw,720px)"><div id="ct" style="font-weight:700;margin-bottom:8px"></div><canvas id="cc" width="680" height="320" style="width:100%;cursor:pointer"></canvas><div style="font-size:12px;opacity:.7">그래프를 누르면 일일→주별→월별 · 바깥을 누르면 닫기</div></div>';
+document.body.appendChild(ov);
+function draw(){
+ var m=modes[cur];
+ document.getElementById('ct').textContent=sym+' '+m.k+' 그래프';
+ fetch('https://fapi.binance.com/fapi/v1/klines?symbol='+sym+'&interval='+m.i+'&limit='+m.l).then(function(r){return r.json()}).then(function(d){
+  var c=document.getElementById('cc'),x=c.getContext('2d');x.clearRect(0,0,680,320);
+  var v=d.map(function(k){return +k[4]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
+  x.strokeStyle=v[v.length-1]>=v[0]?'#22c55e':'#ef4444';x.lineWidth=2;x.beginPath();
+  v.forEach(function(p,i){var px=i/(v.length-1)*660+10,py=300-(p-mn)/(mx-mn||1)*280;i?x.lineTo(px,py):x.moveTo(px,py)});
+  x.stroke();
+ });
+}
+document.addEventListener('click',function(e){
+ var row=e.target.closest&&e.target.closest('.row');
+ if(row&&e.target.closest('.name')){e.preventDefault();sym=row.getAttribute('data-sym');cur=0;ov.style.display='flex';draw();}
+});
+document.getElementById('cc').addEventListener('click',function(){cur=(cur+1)%3;draw();});
+ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none';});
+})();
+</script>
 </body>
 </html>
