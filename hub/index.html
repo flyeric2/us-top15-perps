@@ -1,69 +1,48 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<title>허브</title>
+<meta name="color-scheme" content="light dark"><title>허브</title>
 <style>
-:root{
-  --bg:#f2f2f7; --card:rgba(255,255,255,.72); --text:#1c1c1e; --sub:#8e8e93;
-  --border:rgba(0,0,0,.06); --shadow:0 8px 30px rgba(0,0,0,.08);
-  --blob1:#d9d9de; --blob2:#c7c7cc; --blob3:#e5e5ea;
-}
-@media (prefers-color-scheme:dark){
-  :root{ --bg:#000; --card:rgba(28,28,30,.68); --text:#f5f5f7; --sub:#98989f;
-    --border:rgba(255,255,255,.09); --shadow:0 10px 34px rgba(0,0,0,.55);
-    --blob1:#2c2c2e; --blob2:#1c1c1e; --blob3:#3a3a3c; }
-}
+:root{--text:#1d1d1f;--sub:#6e6e73;--win:rgba(246,246,246,.85);--bar:rgba(255,255,255,.55);--border:rgba(0,0,0,.12);--card:rgba(255,255,255,.78);--shadow:0 22px 70px rgba(0,0,0,.35)}
+@media(prefers-color-scheme:dark){:root{--text:#f5f5f7;--sub:#a1a1a6;--win:rgba(40,40,42,.88);--bar:rgba(30,30,32,.55);--border:rgba(255,255,255,.14);--card:rgba(58,58,60,.72);--shadow:0 22px 70px rgba(0,0,0,.6)}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;min-height:100dvh;background:var(--bg);color:var(--text);
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-  padding:max(28px,env(safe-area-inset-top)) 20px max(40px,env(safe-area-inset-bottom));overflow-x:hidden}
-.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;z-index:0}
-.b1{width:340px;height:340px;background:var(--blob1);top:-120px;right:-80px}
-.b2{width:380px;height:380px;background:var(--blob2);top:32%;left:-160px}
-.b3{width:320px;height:320px;background:var(--blob3);bottom:-130px;right:-60px}
-.wrap{position:relative;z-index:1;max-width:680px;margin:0 auto}
-.date{font-size:15px;font-weight:600;color:var(--sub);letter-spacing:-.01em}
-h1{font-size:38px;font-weight:800;letter-spacing:-.03em;margin:2px 0 26px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-a.card{display:block;text-decoration:none;color:var(--text);background:var(--card);
-  -webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);
-  border:1px solid var(--border);border-radius:28px;padding:20px;box-shadow:var(--shadow);
-  transition:transform .18s cubic-bezier(.3,1.4,.5,1)}
-a.card:active{transform:scale(.955)}
-a.wide{grid-column:1/-1}
-.icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
-  font-size:27px;margin-bottom:14px;filter:grayscale(1);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 16px rgba(0,0,0,.18)}
-.t{font-size:19px;font-weight:700;letter-spacing:-.02em}
-.s{font-size:14px;color:var(--sub);margin-top:3px;letter-spacing:-.01em}
-.g-blue{background:linear-gradient(145deg,#3a3a3c,#000000)}
-.g-red{background:linear-gradient(145deg,#636366,#2c2c2e)}
-.g-green{background:linear-gradient(145deg,#8e8e93,#48484a)}
-.g-orange{background:linear-gradient(145deg,#aeaeb2,#636366)}
-.g-purple{background:linear-gradient(145deg,#48484a,#1c1c1e)}
-.g-teal{background:linear-gradient(145deg,#c7c7cc,#8e8e93)}
-.g-pink{background:linear-gradient(145deg,#d1d1d6,#aeaeb2)}
-footer{text-align:center;color:var(--sub);font-size:13px;margin-top:30px}
-@media(max-width:400px){h1{font-size:33px}.t{font-size:17px}}
-</style></head>
-<body>
-<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-<div class="wrap">
-  <div class="date" id="date"></div>
-  <h1>허브</h1>
-  <div class="grid">
-    <a class="card wide" href="../"><div class="icon g-blue">📊</div><div class="t">메인 대시보드</div><div class="s">미국 종목 · 실시간 차트</div></a>
-    <a class="card" href="../heatmap/"><div class="icon g-red">🇺🇸</div><div class="t">미국 히트맵</div><div class="s">TOP 40</div></a>
-    <a class="card" href="http://100.102.175.10:8765/"><div class="icon g-green">🇰🇷</div><div class="t">한국 히트맵</div><div class="s">TOP 40 · Tailscale</div></a>
-    <a class="card" href="../trends/"><div class="icon g-orange">🔥</div><div class="t">트렌드 검색어</div><div class="s">실시간 인기 키워드</div></a>
-    <a class="card" href="../southern-rail-map/"><div class="icon g-purple">🚇</div><div class="t">남부 철도 지도</div><div class="s">예상 노선도</div></a>
-    <a class="card" href="../gangnam-apt/"><div class="icon g-teal">🏠</div><div class="t">고가아파트 급매</div><div class="s">15억 이상</div></a>
-    <a class="card" href="https://flyeric2.github.io/psychology-transfer-2027/"><div class="icon g-pink">🎓</div><div class="t">편입 현황</div><div class="s">9개 대학 일정</div></a>
-  </div>
-  <footer>자주 여는 페이지</footer>
-</div>
-<script>
-var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];
-document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
-</script>
+body{margin:0;min-height:100dvh;color:var(--text);overflow-x:hidden;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo",sans-serif;background:linear-gradient(160deg,#1a3a6b,#3a6ea5 35%,#7fb2d9 60%,#c9a86a);padding:52px 16px 120px}
+.menubar{position:fixed;top:0;left:0;right:0;height:28px;z-index:10;display:flex;align-items:center;gap:18px;padding:0 16px;background:var(--bar);backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);font-size:13px;border-bottom:1px solid var(--border)}
+.menubar b{font-weight:700}.sp{flex:1}
+.window{max-width:680px;margin:24px auto 0;background:var(--win);backdrop-filter:blur(30px) saturate(1.6);-webkit-backdrop-filter:blur(30px) saturate(1.6);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.titlebar{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--border)}
+.dot{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15)}
+.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.name{margin-left:6px;font-size:13px;font-weight:600;color:var(--sub)}
+.content{padding:22px}.date{font-size:13px;color:var(--sub);font-weight:600}
+h1{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:2px 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+a.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a.card:active{transform:scale(.97)}a.wide{grid-column:1/-1}
+.icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 4px 12px rgba(0,0,0,.2)}
+.t{font-size:17px;font-weight:700}.s{font-size:13px;color:var(--sub);margin-top:2px}
+.g-blue{background:linear-gradient(180deg,#4da3ff,#0066d6)}.g-red{background:linear-gradient(180deg,#ff6b61,#d70015)}
+.g-green{background:linear-gradient(180deg,#5ad15f,#1d8a2a)}.g-orange{background:linear-gradient(180deg,#ffb340,#e07700)}
+.g-purple{background:linear-gradient(180deg,#bf7bf0,#7d2ae8)}.g-teal{background:linear-gradient(180deg,#5ac8fa,#007aff)}
+.g-pink{background:linear-gradient(180deg,#ff7ab8,#d6006e)}
+footer{text-align:center;color:rgba(255,255,255,.9);font-size:12px;margin-top:18px;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.dock{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:10px;padding:8px 10px;background:rgba(255,255,255,.35);backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);border:1px solid rgba(255,255,255,.45);border-radius:22px;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.dock a{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;transition:transform .15s;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.dock a:hover{transform:translateY(-6px) scale(1.12)}
+@media(max-width:400px){h1{font-size:26px}.hide{display:none}}
+</style></head><body>
+<div class="menubar"><span>🍎</span><b>허브</b><span class="hide">파일</span><span class="hide">편집</span><span class="hide">보기</span><span class="sp"></span><span id="clock"></span></div>
+<div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">허브</span></div>
+<div class="content"><div class="date" id="date"></div><h1>허브</h1><div class="grid">
+<a class="card wide" href="../"><div class="icon g-blue">📊</div><div class="t">메인 대시보드</div><div class="s">미국 종목 · 실시간 차트</div></a>
+<a class="card" href="../heatmap/"><div class="icon g-red">🇺🇸</div><div class="t">미국 히트맵</div><div class="s">TOP 40</div></a>
+<a class="card" href="http://100.102.175.10:8765/"><div class="icon g-green">🇰🇷</div><div class="t">한국 히트맵</div><div class="s">TOP 40 · Tailscale</div></a>
+<a class="card" href="../trends/"><div class="icon g-orange">🔥</div><div class="t">트렌드 검색어</div><div class="s">실시간 인기 키워드</div></a>
+<a class="card" href="../southern-rail-map/"><div class="icon g-purple">🚇</div><div class="t">남부 철도 지도</div><div class="s">예상 노선도</div></a>
+<a class="card" href="../gangnam-apt/"><div class="icon g-teal">🏠</div><div class="t">고가아파트 급매</div><div class="s">15억 이상</div></a>
+<a class="card" href="https://flyeric2.github.io/psychology-transfer-2027/"><div class="icon g-pink">🎓</div><div class="t">편입 현황</div><div class="s">9개 대학 일정</div></a>
+</div></div></div><footer>자주 여는 페이지</footer>
+<nav class="dock"><a class="g-blue" href="../">📊</a><a class="g-red" href="../heatmap/">🇺🇸</a><a class="g-green" href="http://100.102.175.10:8765/">🇰🇷</a><a class="g-orange" href="../trends/">🔥</a><a class="g-purple" href="../southern-rail-map/">🚇</a><a class="g-teal" href="../gangnam-apt/">🏠</a><a class="g-pink" href="https://flyeric2.github.io/psychology-transfer-2027/">🎓</a></nav>
+<script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
+function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);</script>
 </body></html>
