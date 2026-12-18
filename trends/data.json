@@ -1,187 +1,187 @@
 {
-  "updated_at": "2026-12-18 13:23 KST",
+  "updated_at": "2026-12-18 14:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "조희대 대법원장 탄핵 촉구",
+      "keyword": "이재명 대통령 한미정상회담",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%B4%89%EA%B5%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
     },
     {
       "rank": 2,
-      "keyword": "해든이 친모 징역형 확정",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%93%A0%EC%9D%B4%20%EC%B9%9C%EB%AA%A8%20%EC%A7%95%EC%97%AD%ED%98%95%20%ED%99%95%EC%A0%95"
-    },
-    {
-      "rank": 3,
-      "keyword": "5호선 굽은다리역 이산화탄소",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=5%ED%98%B8%EC%84%A0%20%EA%B5%BD%EC%9D%80%EB%8B%A4%EB%A6%AC%EC%97%AD%20%EC%9D%B4%EC%82%B0%ED%99%94%ED%83%84%EC%86%8C"
-    },
-    {
-      "rank": 4,
       "keyword": "모레노 감독 기자회견",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%A0%88%EB%85%B8%20%EA%B0%90%EB%8F%85%20%EA%B8%B0%EC%9E%90%ED%9A%8C%EA%B2%AC"
     },
     {
-      "rank": 5,
-      "keyword": "임성근 국회 위증 무죄 환송",
+      "rank": 3,
+      "keyword": "조희대 대법원장 탄핵 논의",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%84%B1%EA%B7%BC%20%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%20%EB%AC%B4%EC%A3%84%20%ED%99%98%EC%86%A1"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%85%BC%EC%9D%98"
+    },
+    {
+      "rank": 4,
+      "keyword": "위험물 창고 고립 2명 수색 중",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EA%B3%A0%EB%A6%BD%202%EB%AA%85%20%EC%88%98%EC%83%89%20%EC%A4%91"
+    },
+    {
+      "rank": 5,
+      "keyword": "해든이",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%93%A0%EC%9D%B4"
     },
     {
       "rank": 6,
-      "keyword": "현대 싼타페",
+      "keyword": "용인 반도체 방류수 협약",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%20%EC%8B%BC%ED%83%80%ED%8E%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%A9%EB%A5%98%EC%88%98%20%ED%98%91%EC%95%BD"
     },
     {
       "rank": 7,
+      "keyword": "현대차 새만금 AI 데이터센터",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%83%88%EB%A7%8C%EA%B8%88%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0"
+    },
+    {
+      "rank": 8,
       "keyword": "일본은행 금리 인상",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%EC%9D%80%ED%96%89%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81"
     },
     {
-      "rank": 8,
-      "keyword": "대미투자 텍사스 발전소 송금",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%ED%85%8D%EC%82%AC%EC%8A%A4%20%EB%B0%9C%EC%A0%84%EC%86%8C%20%EC%86%A1%EA%B8%88"
-    },
-    {
       "rank": 9,
-      "keyword": "엔씨 김택진 단독대표 체제 확립",
+      "keyword": "송승환 유튜브 종료",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%94%EC%94%A8%20%EA%B9%80%ED%83%9D%EC%A7%84%20%EB%8B%A8%EB%8F%85%EB%8C%80%ED%91%9C%20%EC%B2%B4%EC%A0%9C%20%ED%99%95%EB%A6%BD"
+      "url": "https://search.naver.com/search.naver?query=%EC%86%A1%EC%8A%B9%ED%99%98%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EC%A2%85%EB%A3%8C"
     },
     {
       "rank": 10,
-      "keyword": "모로코",
+      "keyword": "이삭토스트",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%A1%9C%EC%BD%94"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%82%AD%ED%86%A0%EC%8A%A4%ED%8A%B8"
     },
     {
       "rank": 11,
+      "keyword": "모레노 정식 감독 취임",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%A0%88%EB%85%B8%20%EC%A0%95%EC%8B%9D%20%EA%B0%90%EB%8F%85%20%EC%B7%A8%EC%9E%84"
+    },
+    {
+      "rank": 12,
       "keyword": "평택 창고 붕괴 2명 사망",
       "source": "네이트(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%B0%BD%EA%B3%A0%20%EB%B6%95%EA%B4%B4%202%EB%AA%85%20%EC%82%AC%EB%A7%9D"
     },
     {
-      "rank": 12,
-      "keyword": "조희대 탄핵 촉구 목소리",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%B4%89%EA%B5%AC%20%EB%AA%A9%EC%86%8C%EB%A6%AC"
-    },
-    {
       "rank": 13,
-      "keyword": "남경주 논란 송승환 유튜브 종영",
+      "keyword": "탄소제거 산업 성장",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%A8%EA%B2%BD%EC%A3%BC%20%EB%85%BC%EB%9E%80%20%EC%86%A1%EC%8A%B9%ED%99%98%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EC%A2%85%EC%98%81"
+      "url": "https://search.naver.com/search.naver?query=%ED%83%84%EC%86%8C%EC%A0%9C%EA%B1%B0%20%EC%82%B0%EC%97%85%20%EC%84%B1%EC%9E%A5"
     },
     {
       "rank": 14,
-      "keyword": "임성근 국회 위증 무죄 파기환송",
+      "keyword": "이재명 대통령 페루 방문",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%84%B1%EA%B7%BC%20%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%20%EB%AC%B4%EC%A3%84%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%8E%98%EB%A3%A8%20%EB%B0%A9%EB%AC%B8"
     },
     {
       "rank": 15,
-      "keyword": "대미투자 1호 76억 송금",
+      "keyword": "기준금리 1.5%로 인상",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%201%ED%98%B8%2076%EC%96%B5%20%EC%86%A1%EA%B8%88"
+      "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%201.5%25%EB%A1%9C%20%EC%9D%B8%EC%83%81"
     },
     {
       "rank": 16,
-      "keyword": "해든이 친모 징역 35년",
+      "keyword": "조희대 탄핵 규탄",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%93%A0%EC%9D%B4%20%EC%B9%9C%EB%AA%A8%20%EC%A7%95%EC%97%AD%2035%EB%85%84"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
     },
     {
       "rank": 17,
-      "keyword": "5호선 굽은다리역 무정차 통과",
+      "keyword": "SK하이닉스 용인 클러스터 방류수 관리",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=5%ED%98%B8%EC%84%A0%20%EA%B5%BD%EC%9D%80%EB%8B%A4%EB%A6%AC%EC%97%AD%20%EB%AC%B4%EC%A0%95%EC%B0%A8%20%ED%86%B5%EA%B3%BC"
+      "url": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%9A%A9%EC%9D%B8%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%20%EB%B0%A9%EB%A5%98%EC%88%98%20%EA%B4%80%EB%A6%AC"
     },
     {
       "rank": 18,
-      "keyword": "일본, 기준금리 1.5% 인상",
+      "keyword": "김충재, 3년 결별",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%2C%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%201.5%25%20%EC%9D%B8%EC%83%81"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%B6%A9%EC%9E%AC%2C%203%EB%85%84%20%EA%B2%B0%EB%B3%84"
     },
     {
       "rank": 19,
-      "keyword": "탄소제거업 MOU 체결",
+      "keyword": "전철에서 손도끼 꺼낸 20대",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%83%84%EC%86%8C%EC%A0%9C%EA%B1%B0%EC%97%85%20MOU%20%EC%B2%B4%EA%B2%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%B2%A0%EC%97%90%EC%84%9C%20%EC%86%90%EB%8F%84%EB%81%BC%20%EA%BA%BC%EB%82%B8%2020%EB%8C%80"
     },
     {
       "rank": 20,
+      "keyword": "황보관 단장 사임",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%99%A9%EB%B3%B4%EA%B4%80%20%EB%8B%A8%EC%9E%A5%20%EC%82%AC%EC%9E%84"
+    },
+    {
+      "rank": 21,
+      "keyword": "리노베이션",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+    },
+    {
+      "rank": 22,
+      "keyword": "농협은행",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89"
+    },
+    {
+      "rank": 23,
+      "keyword": "이재명",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+    },
+    {
+      "rank": 24,
+      "keyword": "kbo",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=kbo"
+    },
+    {
+      "rank": 25,
+      "keyword": "차정원",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%B0%A8%EC%A0%95%EC%9B%90"
+    },
+    {
+      "rank": 26,
+      "keyword": "인천광역시",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C"
+    },
+    {
+      "rank": 27,
+      "keyword": "lg전자",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=lg%EC%A0%84%EC%9E%90"
+    },
+    {
+      "rank": 28,
       "keyword": "정은채",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84"
     },
     {
-      "rank": 21,
-      "keyword": "nepal vs namibia",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=nepal%20vs%20namibia"
-    },
-    {
-      "rank": 22,
-      "keyword": "제주특별자치도",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84"
-    },
-    {
-      "rank": 23,
-      "keyword": "이준호",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A4%80%ED%98%B8"
-    },
-    {
-      "rank": 24,
-      "keyword": "홍창기 보상 선수",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EB%B3%B4%EC%83%81%20%EC%84%A0%EC%88%98"
-    },
-    {
-      "rank": 25,
-      "keyword": "한우",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9A%B0"
-    },
-    {
-      "rank": 26,
-      "keyword": "선수",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%A0%EC%88%98"
-    },
-    {
-      "rank": 27,
-      "keyword": "대한민국 대통령",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EB%8C%80%ED%86%B5%EB%A0%B9"
-    },
-    {
-      "rank": 28,
-      "keyword": "평택 위험물 창고 붕괴사고, 고립자 2명 모두 숨진 채 발견",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EB%B6%95%EA%B4%B4%EC%82%AC%EA%B3%A0%2C%20%EA%B3%A0%EB%A6%BD%EC%9E%90%202%EB%AA%85%20%EB%AA%A8%EB%91%90%20%EC%88%A8%EC%A7%84%20%EC%B1%84%20%EB%B0%9C%EA%B2%AC"
-    },
-    {
       "rank": 29,
-      "keyword": "갤럽 \"이 대통령 국정 지지도 31%로 '최저'…민주·국힘 지지율 역전\"",
+      "keyword": "평택 위험물 창고 고립 작업자 2명 숨진 채 발견",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%A4%EB%9F%BD%20%22%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EA%B5%AD%EC%A0%95%20%EC%A7%80%EC%A7%80%EB%8F%84%2031%25%EB%A1%9C%20%27%EC%B5%9C%EC%A0%80%27%E2%80%A6%EB%AF%BC%EC%A3%BC%C2%B7%EA%B5%AD%ED%9E%98%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%EC%97%AD%EC%A0%84%22"
+      "url": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EA%B3%A0%EB%A6%BD%20%EC%9E%91%EC%97%85%EC%9E%90%202%EB%AA%85%20%EC%88%A8%EC%A7%84%20%EC%B1%84%20%EB%B0%9C%EA%B2%AC"
     },
     {
       "rank": 30,
-      "keyword": "장동혁, '당원게시판 사태' 추가 자료 공개…\"한동훈 가족 외 제3자 계정 확인\"",
+      "keyword": "갤럽 \"이 대통령 국정 지지율 31%…취임 후 최저\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%2C%20%27%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90%20%EC%82%AC%ED%83%9C%27%20%EC%B6%94%EA%B0%80%20%EC%9E%90%EB%A3%8C%20%EA%B3%B5%EA%B0%9C%E2%80%A6%22%ED%95%9C%EB%8F%99%ED%9B%88%20%EA%B0%80%EC%A1%B1%20%EC%99%B8%20%EC%A0%9C3%EC%9E%90%20%EA%B3%84%EC%A0%95%20%ED%99%95%EC%9D%B8%22"
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%A4%EB%9F%BD%20%22%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EA%B5%AD%EC%A0%95%20%EC%A7%80%EC%A7%80%EC%9C%A8%2031%25%E2%80%A6%EC%B7%A8%EC%9E%84%20%ED%9B%84%20%EC%B5%9C%EC%A0%80%22"
     }
   ]
 }
