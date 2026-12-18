@@ -824,8 +824,8 @@
   });
 
 
-  var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1d",365,"1년 · 일봉"],["1w",260,"5년 · 주봉"]];
-  chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%4; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
+  var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1w",260,"5년 · 주봉"]];
+  chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
   function fetchChart(asset) {
     var chain = Promise.reject(new Error("start"));
     HOSTS.forEach(function (host) {
