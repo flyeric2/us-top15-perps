@@ -760,13 +760,13 @@
       var gy = pad + (H - pad * 2) * g / 4;
       ctx.beginPath(); ctx.moveTo(pad, gy); ctx.lineTo(W - pad, gy); ctx.stroke();
     }
-    ctx.fillStyle = color;
-    var bw = Math.max(1,(W-pad*2)/points.length*0.7);
+    ctx.beginPath();
     points.forEach(function(p,i){
-      var x=pad+(W-pad*2)*i/points.length;
+      var x=pad+(W-pad*2)*i/(points.length-1);
       var y=pad+(H-pad*2)*(1-(p[1]-lo)/(hi-lo));
-      ctx.fillRect(x,y,bw,H-pad-y);
+      if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
     });
+    ctx.strokeStyle=color;ctx.lineWidth=3;ctx.lineJoin="round";ctx.stroke();
     var chg = (vals[vals.length - 1] / vals[0] - 1) * 100;
     chartTip.querySelector(".ct-sub").textContent =
       chartModes[chartMode][2] + " · " + fmt(vals[vals.length - 1]) +
@@ -824,7 +824,7 @@
   });
 
 
-  var chartMode=0; var chartModes=[["5m",288,"오늘 장중 · 5분봉"],["4h",42,"주별 · 4시간봉"],["1d",30,"월별 · 일봉"]];
+  var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1d",365,"1년 · 일봉"]];
   chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
   function fetchChart(asset) {
     var chain = Promise.reject(new Error("start"));
