@@ -208,6 +208,7 @@
     }
     @media (max-width:640px){.btn{padding:6px 9px;font-size:12px}.traffic{display:none}.btn-group{border-radius:12px}}
     .mid-tone-tiles { filter: brightness(0.86) contrast(1.18) saturate(1.25); }
+    .google-tone-tiles { filter: saturate(0.52) brightness(1.07) contrast(0.92); }
   </style>
 </head>
 <body>
@@ -226,9 +227,10 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
     // Google Maps 타일 레이어 (한국어 라벨)
-    var googleRoad = L.tileLayer("https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png", {
+    var googleRoad = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 20,
-      attribution: "&copy; OpenStreetMap contributors, Tiles style by Humanitarian OpenStreetMap Team hosted by OpenStreetMap France"
+      className: "google-tone-tiles",
+      attribution: "&copy; OpenStreetMap contributors"
     });
     var googleHybrid = L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
