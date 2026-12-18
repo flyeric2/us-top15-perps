@@ -54,8 +54,8 @@ th{color:var(--muted);font-weight:600}
 <div class="toolbar"><div class="dots"><i></i><i></i><i></i></div>
 <div><h1>서울·경기남부 아파트 가격 지도</h1><div class="sub">구별 매매가 · 전주 대비 상승가 · 상승률 — 주식 히트맵 방식</div></div>
 <div class="seg" id="seg">
-<button data-size="59" onclick="setSize(59)">59㎡</button>
-<button data-size="84" class="on" onclick="setSize(84)">84㎡</button>
+<button data-size="59" onclick="setSize(59)">59㎡·25평</button>
+<button data-size="84" class="on" onclick="setSize(84)">84㎡·34평</button>
 <button data-size="120" onclick="setSize(120)">120㎡·36평</button>
 <button data-size="153" onclick="setSize(153)">153㎡·46평</button>
 <button data-size="167" onclick="setSize(167)">167㎡·50평</button>
@@ -88,8 +88,8 @@ const SERIES={"도봉구": [100, 102.83, 108.35, 108.01, 112.96, 122.97, 113.04,
 let size=84, period=1, tipName=null, pinned=false;
 // 공급면적 기준 세그먼트. factor = 84㎡ 중위가 대비 배율(전용면적비 × 대형 ㎡당 단가 할인계수), 84 외 전부 추정
 const SIZES={
- 59:{label:"59㎡",ex:59,factor:0.87,est:true},
- 84:{label:"84㎡",ex:84,factor:1,est:false},
+ 59:{label:"59㎡·25평",ex:59,factor:0.87,est:true},
+ 84:{label:"84㎡·34평",ex:84,factor:1,est:false},
  120:{label:"120㎡·36평",ex:95.14,factor:(95.14/84)*0.98,est:true},
  153:{label:"153㎡·46평",ex:126.48,factor:(126.48/84)*0.95,est:true},
  167:{label:"167㎡·50평",ex:137.9,factor:(137.9/84)*0.94,est:true}
