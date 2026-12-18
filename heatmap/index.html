@@ -830,7 +830,7 @@
     var chain = Promise.reject(new Error("start"));
     HOSTS.forEach(function (host) {
       chain = chain.catch(function () {
-        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval="+chartModes[chartMode][0]+"&limit="+chartModes[chartMode][1], 10000);
+        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval="+chartModes[chartMode][0]+"&limit="+(chartMode===1?Math.ceil((Date.now()-new Date(new Date().getFullYear(),0,1))/86400000):chartModes[chartMode][1]), 10000);
       });
     });
     return chain.then(function (rows) {
