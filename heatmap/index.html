@@ -738,7 +738,7 @@
   // ---------- 회사명 호버: 일일 주가변화 그래프 ----------
   var chartTip = document.getElementById("chartTip");
   var chartCache = {};
-  var hoverSym = null;
+  var hoverSym = null; var chartPinned=false;
   function assetBySym(sym) {
     for (var i = 0; i < ASSETS.length; i++) if (ASSETS[i].sym === sym) return ASSETS[i];
     return null;
@@ -808,12 +808,12 @@
   mapEl.addEventListener("mouseover", function (e) {
     var tile = e.target.closest ? e.target.closest(".tile") : null;
     if (!tile || !tile.dataset.sym) return;
-    if (hoverSym === tile.dataset.sym) return;
+    if (chartPinned || hoverSym === tile.dataset.sym) return;
     var asset = assetBySym(tile.dataset.sym);
     if (asset) showChart(asset, e.clientX, e.clientY);
   });
   mapEl.addEventListener("mousemove", function (e) {
-    if (hoverSym) moveChart(e.clientX, e.clientY);
+    if (hoverSym && !chartPinned) moveChart(e.clientX, e.clientY);
   });
   
   mapEl.addEventListener("click", function (e) {
