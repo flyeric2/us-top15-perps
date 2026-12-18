@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>서울·경기남부 아파트 가격 지도</title>
+<style>
+:root{--bg:#e8ecf3;--win:rgba(255,255,255,.82);--text:#1d1d1f;--muted:#6e6e73;--border:rgba(0,0,0,.1);--accent:#007aff;--up:#e03131;--down:#1971c2}
+@media(prefers-color-scheme:dark){:root{--bg:#16181d;--win:rgba(38,40,46,.88);--text:#f5f5f7;--muted:#a1a1a6;--border:rgba(255,255,255,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo",sans-serif;background:linear-gradient(160deg,#c7d7f5,#e8ecf3 45%,#f3e2d8);color:var(--text);min-height:100vh;padding:18px 12px 40px}
+@media(prefers-color-scheme:dark){body{background:linear-gradient(160deg,#1b2340,#16181d 55%,#2a1e2e)}}
+.menubar{max-width:1180px;margin:0 auto 14px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;padding:8px 14px;background:var(--win);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:12px}
+.window{max-width:1180px;margin:0 auto;background:var(--win);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.18);overflow:hidden}
+.toolbar{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.dots{display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;display:block}
+.dots i:nth-child(1){background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
+h1{font-size:19px;letter-spacing:-.02em}
+.sub{font-size:12px;color:var(--muted);margin-top:2px}
+.seg{margin-left:auto;display:flex;background:rgba(120,120,128,.16);border-radius:10px;padding:2px}
+.seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:14px;font-weight:600;padding:6px 18px;border-radius:8px;cursor:pointer}
+.seg button.on{background:var(--win);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.legend{display:flex;gap:16px;padding:10px 18px;font-size:12px;color:var(--muted);flex-wrap:wrap;border-bottom:1px solid var(--border)}
+.legend b{color:var(--up)}.legend b.d{color:var(--down)}
+.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;padding:16px}
+.tile{border-radius:12px;padding:9px 8px;min-height:86px;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:1px;transition:transform .15s}
+.tile:hover{transform:scale(1.04);z-index:2}
+.tile .n{font-size:13px;font-weight:700;letter-spacing:-.02em}
+.tile .p{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.tile .c{font-size:11px;font-weight:600;opacity:.95}
+.empty{visibility:hidden}
+section{padding:6px 18px 18px}
+h2{font-size:15px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+.up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
+.note{font-size:12px;color:var(--muted);line-height:1.7;padding:0 18px 20px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(9,minmax(64px,1fr));overflow-x:auto}.tile{min-height:76px}.tile .p{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="menubar"><span>아파트 가격 지도</span><span id="clock"></span></div>
+<div class="window">
+<div class="toolbar"><div class="dots"><i></i><i></i><i></i></div>
+<div><h1>서울·경기남부 아파트 가격 지도</h1><div class="sub">구별 매매가 · 전주 대비 상승가 · 상승률 — 주식 히트맵 방식</div></div>
+<div class="seg"><button id="b84" class="on" onclick="setSize(84)">84㎡</button><button id="b59" onclick="setSize(59)">59㎡</button></div>
+</div>
+<div class="legend"><span><b>▲ 상승</b></span><span><b class="d">▼ 하락</b></span><span>타일 색 진하기 = 상승률 크기</span><span>가격 = 전용 84㎡ 중위 매매가(억)</span></div>
+<div class="grid" id="grid"></div>
+<section><h2 id="rankTitle">상승가 순위</h2><div id="table"></div></section>
+<p class="note" id="note"></p>
+</div>
+<script>
+// name, x, y, 84중위(억), 84변동(만), 59변동(만)
+const D=[
+["도봉구",4,0,6.0,25,-41],["강북구",4,1,7.5,75,27],["노원구",5,1,8.5,28,52],
+["은평구",3,2,9.2,-72,-84],["성북구",4,2,9.7,262,269],["중랑구",6,2,7.5,14,61],["구리시",7,2,7.3,0,57],
+["종로구",4,3,11.9,178,-13],["서대문구",3,3,11.0,34,65],["동대문구",5,3,10.0,-23,141],
+["강서구",0,4,10.2,142,99],["마포구",2,4,16.1,-17,61],["중구",4,4,15.7,-99,-63],["성동구",5,4,18.1,13,29],["광진구",6,4,18.0,119,187],["강동구",7,4,14.9,-24,56],
+["양천구",1,5,10.3,-29,-34],["영등포구",2,5,13.0,48,-16],["용산구",4,5,20.4,-82,-63],["강남구",5,5,32.3,-199,-66],["송파구",6,5,28.0,3,-8],["하남시",8,5,11.5,52,-23],
+["구로구",1,6,7.8,-25,-13],["동작구",3,6,15.4,69,-3],["서초구",5,6,31.4,-117,-8],
+["금천구",2,7,7.0,-2,-28],["관악구",3,7,10.1,8,-3],["광명시",1,7,8.4,-80,96],["과천시",4,7,23.9,-23,375],["수정구",6,7,12.4,305,29],["중원구",7,7,8.5,-17,53],
+["동안구",3,8,8.8,122,27],["분당구",6,8,17.9,143,137],
+["의왕시",3,9,8.2,23,9],["수지구",5,9,9.6,127,396],
+["장안구",3,10,6.4,44,54],["팔달구",4,10,6.6,87,78],["영통구",5,10,7.4,336,167],["기흥구",6,10,5.9,139,1],
+["동탄구",6,11,6.5,343,454]
+];
+let size=84;
+function price(d){return size===84?d[3]:d[3]*0.87} // 59㎡는 추정
+function chg(d){return size===84?d[4]:d[5]}
+function rate(d){const p=price(d)*10000,c=chg(d);return c/(p-c)*100}
+function color(r){
+ if(Math.abs(r)<0.005)return"#8e8e93";
+ const a=Math.min(.92,.38+Math.abs(r)*1.5);
+ return r>0?`rgba(224,49,49,${a})`:`rgba(25,113,194,${a})`;
+}
+function fmtC(c){return (c>0?"+":c<0?"−":"")+Math.abs(c).toLocaleString()+"만"}
+function render(){
+ const maxX=9,maxY=12,cells={};
+ D.forEach(d=>cells[d[2]*maxX+d[1]]=d);
+ let h="";
+ for(let y=0;y<maxY;y++)for(let x=0;x<maxX;x++){
+  const d=cells[y*maxX+x];
+  if(!d){h+='<div class="empty"></div>';continue}
+  const r=rate(d),c=chg(d);
+  h+=`<div class="tile" style="background:${color(r)}" title="${d[0]} ${size}㎡"><div class="n">${d[0]}</div><div class="p">${price(d).toFixed(1)}억${size===59?"*":""}</div><div class="c">${c>0?"▲":c<0?"▼":"−"} ${fmtC(c)} (${r>0?"+":""}${r.toFixed(2)}%)</div></div>`;
+ }
+ document.getElementById("grid").innerHTML=h;
+ const sorted=[...D].sort((a,b)=>chg(b)-chg(a));
+ document.getElementById("rankTitle").textContent=`${size}㎡ 전주 대비 상승가 순위`;
+ let t="<table><tr><th>지역</th><th>매매가</th><th>상승가</th><th>상승률</th></tr>";
+ sorted.forEach(d=>{const c=chg(d),r=rate(d),cls=c>0?"up":c<0?"down":"";
+  t+=`<tr><td>${d[0]}</td><td>${price(d).toFixed(1)}억${size===59?"*":""}</td><td class="${cls}">${fmtC(c)}</td><td class="${cls}">${r>0?"+":""}${r.toFixed(2)}%</td></tr>`});
+ document.getElementById("table").innerHTML=t+"</table>";
+ document.getElementById("note").innerHTML=
+ "출처·기준: 상승가(전주 대비)는 부동산114, 2026-11-06 기준(전주 2026-10-30 대비), 전용 84㎡/59㎡ 구별 변동액. "+
+ "매매가는 국토교통부 아파트 매매 실거래 전용 82~86㎡ 중위값, 2026년 3~5월 신고분 누적(동탄구는 화성시 값으로 대체, 미확인). "+
+ "상승률은 상승가÷(매매가−상승가)로 계산한 근사치입니다. "+
+ "*59㎡ 매매가는 구별 실측값 미확인이라 84㎡ 중위가×0.87(서울 59/84 평균가 비율, 2026년 9월 실거래)로 추정한 값이며, 59㎡ 상승률도 그 추정 기준입니다. "+
+ "투자 판단 전 해당 단지 실거래·호가를 직접 확인하세요.";
+}
+function setSize(s){size=s;document.getElementById("b84").classList.toggle("on",s===84);document.getElementById("b59").classList.toggle("on",s===59);render()}
+function tick(){document.getElementById("clock").textContent=new Date().toLocaleString("ko-KR",{month:"long",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"})}
+tick();setInterval(tick,30000);render();
+</script>
+</body>
+</html>
