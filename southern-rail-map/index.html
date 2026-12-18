@@ -239,7 +239,7 @@
     });
 
     var map = L.map("map", {
-      center: [37.402346, 127.106375],
+      center: [37.401685, 127.107791],
       zoom: 13,
       layers: [googleRoad],
       zoomControl: false
@@ -455,10 +455,10 @@
     L.polyline(line8ext, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
 
 
-    // 유스페이스 건물 강조 (지도 중심)
-    var uspace = [37.402346, 127.106375];
-    L.circle(uspace, { radius: 130, color: "#ff9500", weight: 3, fillColor: "#ff9500", fillOpacity: 0.35 }).addTo(map).bindTooltip("유스페이스");
-    L.circleMarker(uspace, { radius: 7, color: "#ffffff", weight: 2.5, fillColor: "#ff3b30", fillOpacity: 1 }).addTo(map).bindTooltip("유스페이스");
+    // 유스페이스 광장 강조 (지도 중심)
+    var uspace = [37.401685, 127.107791];
+    L.circle(uspace, { radius: 130, color: "#ff9500", weight: 3, fillColor: "#ff9500", fillOpacity: 0.35 }).addTo(map).bindTooltip("유스페이스 광장");
+    L.circleMarker(uspace, { radius: 7, color: "#ffffff", weight: 2.5, fillColor: "#ff3b30", fillOpacity: 1 }).addTo(map).bindTooltip("유스페이스 광장");
 
 
     // 성복 힐스테이트3차 레드 스타
@@ -521,7 +521,7 @@
       map.setView([37.2600, 127.0200], 12);
     }
 
-    // 초기 뷰: 유스페이스 중심
+    // 초기 뷰: 유스페이스 광장 중심
     map.setView(uspace, 13);
   </script>
 </body>
