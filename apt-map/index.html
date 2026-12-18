@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>서울·경기남부 아파트 가격 지도</title>
 <style>
-:root{--bg:#e8ecf3;--win:rgba(255,255,255,.82);--text:#1d1d1f;--muted:#6e6e73;--border:rgba(0,0,0,.1);--accent:#007aff;--up:#e03131;--down:#1971c2}
-@media(prefers-color-scheme:dark){:root{--bg:#16181d;--win:rgba(38,40,46,.88);--text:#f5f5f7;--muted:#a1a1a6;--border:rgba(255,255,255,.12)}}
+:root{--bg:#0b0e14;--win:rgba(19,25,38,.92);--text:#e9eef6;--muted:#9fb0c6;--border:#22304a;--accent:#2f7bff;--up:#ff4d55;--down:#4d9fff}
+
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo",sans-serif;background:linear-gradient(160deg,#c7d7f5,#e8ecf3 45%,#f3e2d8);color:var(--text);min-height:100vh;padding:18px 12px 40px}
-@media(prefers-color-scheme:dark){body{background:linear-gradient(160deg,#1b2340,#16181d 55%,#2a1e2e)}}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo",sans-serif;background:#0b0e14;color:var(--text);min-height:100vh;padding:18px 12px 40px}
+
 .menubar{max-width:1180px;margin:0 auto 14px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;padding:8px 14px;background:var(--win);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:12px}
 .window{max-width:1180px;margin:0 auto;background:var(--win);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.18);overflow:hidden}
 .toolbar{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border);flex-wrap:wrap}
@@ -17,13 +17,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Got
 .dots i:nth-child(1){background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
 h1{font-size:19px;letter-spacing:-.02em}
 .sub{font-size:12px;color:var(--muted);margin-top:2px}
-.seg{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;background:rgba(120,120,128,.16);border-radius:10px;padding:2px;max-width:100%}
+.seg{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;background:#1a2130;border-radius:10px;padding:2px;max-width:100%}
 .seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
-.seg button.on{background:var(--win);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.seg button.on{background:#2a3448;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .legend{display:flex;gap:16px;padding:10px 18px;font-size:12px;color:var(--muted);flex-wrap:wrap;border-bottom:1px solid var(--border)}
 .legend b{color:var(--up)}.legend b.d{color:var(--down)}
-.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;padding:16px}
-.tile{border-radius:12px;padding:9px 8px;min-height:86px;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:1px;transition:transform .15s}
+.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;padding:12px;background:#0b0e14}
+.tile{border-radius:4px;padding:9px 8px;min-height:86px;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:1px;transition:transform .15s}
 .tile:hover{transform:scale(1.04);z-index:2}
 .tile .n{font-size:13px;font-weight:700;letter-spacing:-.02em}
 .tile .p{font-size:16px;font-weight:800;letter-spacing:-.02em}
@@ -97,10 +97,24 @@ const SIZES={
 function price(d){return d[3]*SIZES[size].factor}
 function chg(d){return size===84?d[4]:size===59?d[5]:Math.round(d[4]*SIZES[size].factor)} // 대형 상승가는 추정
 function rate(d){const p=price(d)*10000,c=chg(d);return c/(p-c)*100}
+// 주식 히트맵 COLOR_STOPS 방식: 불투명 색 보간, 상승 빨강/하락 파랑 (주간 상승률 스케일)
+const COLOR_STOPS=[
+ [-0.50,[0,62,165]],[-0.35,[0,84,199]],[-0.20,[10,110,230]],[-0.10,[43,140,255]],
+ [-0.05,[90,168,255]],[-0.02,[74,96,128]],[0,[52,60,74]],[0.02,[128,84,84]],
+ [0.05,[252,120,100]],[0.10,[251,80,70]],[0.20,[239,45,45]],[0.35,[214,22,32]],[0.50,[178,10,24]]
+];
 function color(r){
- if(Math.abs(r)<0.005)return"#8e8e93";
- const a=Math.min(.92,.38+Math.abs(r)*1.5);
- return r>0?`rgba(224,49,49,${a})`:`rgba(25,113,194,${a})`;
+ if(r===null||r===undefined||isNaN(r))return"#232a38";
+ const c=Math.max(-0.5,Math.min(0.5,r));
+ for(let i=1;i<COLOR_STOPS.length;i++){
+  if(c<=COLOR_STOPS[i][0]){
+   const a=COLOR_STOPS[i-1],b=COLOR_STOPS[i],t=(c-a[0])/(b[0]-a[0]);
+   const rgb=a[1].map((v,j)=>Math.round(v+(b[1][j]-v)*t));
+   return `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`;
+  }
+ }
+ const last=COLOR_STOPS[COLOR_STOPS.length-1][1];
+ return `rgb(${last[0]},${last[1]},${last[2]})`;
 }
 function fmtC(c){return (c>0?"+":c<0?"−":"")+Math.abs(c).toLocaleString()+"만"}
 function render(){
@@ -163,11 +177,11 @@ function drawChart(data,yrs,up){
  const W=cv.width,H=cv.height,pad=28;ctx.clearRect(0,0,W,H);
  const mn=Math.min(...data),mx=Math.max(...data),rg=(mx-mn)||1;
  const X=i=>pad+i*(W-pad*2)/(data.length-1),Y=v=>H-36-((v-mn)/rg)*(H-70);
- const col=up?"#e03131":"#1971c2";
+ const col=up?"#ff4d55":"#4d9fff";
  ctx.beginPath();data.forEach((v,i)=>i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)));
  ctx.strokeStyle=col;ctx.lineWidth=4;ctx.lineJoin="round";ctx.stroke();
  ctx.lineTo(X(data.length-1),H-36);ctx.lineTo(X(0),H-36);ctx.closePath();
- ctx.fillStyle=up?"rgba(224,49,49,.14)":"rgba(25,113,194,.14)";ctx.fill();
+ ctx.fillStyle=up?"rgba(255,77,85,.18)":"rgba(77,159,255,.18)";ctx.fill();
  ctx.fillStyle=col;data.forEach((v,i)=>{ctx.beginPath();ctx.arc(X(i),Y(v),5,0,7);ctx.fill()});
  ctx.fillStyle="#8e8e93";ctx.font="22px -apple-system,sans-serif";ctx.textAlign="center";
  yrs.forEach((y,i)=>{if(data.length<=6||i%2===0||i===data.length-1)ctx.fillText("'"+String(y).slice(2),X(i),H-8)});
