@@ -7,12 +7,12 @@
 :root{
   --bg:#f2f2f7; --card:rgba(255,255,255,.72); --text:#1c1c1e; --sub:#8e8e93;
   --border:rgba(0,0,0,.06); --shadow:0 8px 30px rgba(0,0,0,.08);
-  --blob1:#ffd60a; --blob2:#64d2ff; --blob3:#bf5af2;
+  --blob1:#d9d9de; --blob2:#c7c7cc; --blob3:#e5e5ea;
 }
 @media (prefers-color-scheme:dark){
   :root{ --bg:#000; --card:rgba(28,28,30,.68); --text:#f5f5f7; --sub:#98989f;
     --border:rgba(255,255,255,.09); --shadow:0 10px 34px rgba(0,0,0,.55);
-    --blob1:#3a2d00; --blob2:#00344d; --blob3:#2e0a44; }
+    --blob1:#2c2c2e; --blob2:#1c1c1e; --blob3:#3a3a3c; }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;min-height:100dvh;background:var(--bg);color:var(--text);
@@ -33,16 +33,16 @@ a.card{display:block;text-decoration:none;color:var(--text);background:var(--car
 a.card:active{transform:scale(.955)}
 a.wide{grid-column:1/-1}
 .icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
-  font-size:27px;margin-bottom:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 16px rgba(0,0,0,.18)}
+  font-size:27px;margin-bottom:14px;filter:grayscale(1);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 16px rgba(0,0,0,.18)}
 .t{font-size:19px;font-weight:700;letter-spacing:-.02em}
 .s{font-size:14px;color:var(--sub);margin-top:3px;letter-spacing:-.01em}
-.g-blue{background:linear-gradient(145deg,#5e9bff,#0a5cff)}
-.g-red{background:linear-gradient(145deg,#ff7a6b,#e8262d)}
-.g-green{background:linear-gradient(145deg,#5ee08a,#12a150)}
-.g-orange{background:linear-gradient(145deg,#ffb340,#ff6a00)}
-.g-purple{background:linear-gradient(145deg,#c86bff,#7d2ae8)}
-.g-teal{background:linear-gradient(145deg,#4fe3c1,#0a9e8c)}
-.g-pink{background:linear-gradient(145deg,#ff8ac2,#e83e8c)}
+.g-blue{background:linear-gradient(145deg,#3a3a3c,#000000)}
+.g-red{background:linear-gradient(145deg,#636366,#2c2c2e)}
+.g-green{background:linear-gradient(145deg,#8e8e93,#48484a)}
+.g-orange{background:linear-gradient(145deg,#aeaeb2,#636366)}
+.g-purple{background:linear-gradient(145deg,#48484a,#1c1c1e)}
+.g-teal{background:linear-gradient(145deg,#c7c7cc,#8e8e93)}
+.g-pink{background:linear-gradient(145deg,#d1d1d6,#aeaeb2)}
 footer{text-align:center;color:var(--sub);font-size:13px;margin-top:30px}
 @media(max-width:400px){h1{font-size:33px}.t{font-size:17px}}
 </style></head>
