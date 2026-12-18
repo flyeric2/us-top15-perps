@@ -120,7 +120,7 @@
   }
 
   #chartTip {
-    position: absolute; width: 304px; z-index: 30; pointer-events: none;
+    position: absolute; width: 304px; z-index: 30; pointer-events: auto; cursor:pointer;
     background: rgba(13,18,28,.97); border: 1px solid #2c3a52; border-radius: 12px;
     padding: 12px 14px; display: none; box-shadow: 0 12px 32px rgba(0,0,0,.55);
   }
@@ -769,7 +769,7 @@
     });
     var chg = (vals[vals.length - 1] / vals[0] - 1) * 100;
     chartTip.querySelector(".ct-sub").textContent =
-      "최근 24시간 · 5분봉 · " + fmt(vals[vals.length - 1]) +
+      chartModes[chartMode][2] + " · " + fmt(vals[vals.length - 1]) +
       " (" + (chg >= 0 ? "+" : "") + chg.toFixed(1) + "%)";
     chartTip.querySelector(".ct-lo").textContent = "저 " + fmt(lo);
     chartTip.querySelector(".ct-hi").textContent = "고 " + fmt(hi);
