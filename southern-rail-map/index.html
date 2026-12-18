@@ -501,7 +501,7 @@
       var k = c[0].toFixed(4) + "," + c[1].toFixed(4);
       if (seenStation[k]) return;
       seenStation[k] = true;
-      L.circleMarker(c, { radius: 2.5, color: "#9ca3af", weight: 1, fillColor: "#d1d5db", fillOpacity: 1 }).addTo(map);
+      L.circleMarker(c, { radius: 3, color: "#374151", weight: 1.5, fillColor: "#ffffff", fillOpacity: 1 }).addTo(map);
     });
 
     function fitAll() {
