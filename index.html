@@ -1517,9 +1517,9 @@ document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
  document.getElementById('ct').textContent=sym+' '+m.k+' 그래프';
- fetch('https://fapi.binance.com/fapi/v1/klines?symbol='+sym+'&interval='+m.i+'&limit='+m.l).then(function(r){return r.json()}).then(function(d){
+ fetch("heatmap/history.json").then(function(r){return r.json()}).then(function(h){var d=(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
   var c=document.getElementById('cc'),x=c.getContext('2d');x.clearRect(0,0,680,320);
-  var v=d.map(function(k){return +k[4]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
+  var v=d.map(function(k){return +k[1]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
   x.strokeStyle=v[v.length-1]>=v[0]?'#22c55e':'#ef4444';x.lineWidth=2;x.beginPath();
   v.forEach(function(p,i){var px=i/(v.length-1)*660+10,py=300-(p-mn)/(mx-mn||1)*280;i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
  });
