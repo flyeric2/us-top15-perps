@@ -815,7 +815,7 @@
   mapEl.addEventListener("mousemove", function (e) {
     if (hoverSym) moveChart(e.clientX, e.clientY);
   });
-  mapEl.addEventListener("mouseleave", hideChart);
+  
   mapEl.addEventListener("click", function (e) {
     var tile = e.target.closest ? e.target.closest(".tile") : null;
     if (!tile || !tile.dataset.sym) { hideChart(); return; }
