@@ -827,20 +827,9 @@
   var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1w",260,"5년 · 주봉"]];
   chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
   function fetchChart(asset) {
-    if(chartMode===2){ return fetchJSON("history5y.json",10000).then(function(d){return d[asset.tick]||[];}); }
-    var chain = Promise.reject(new Error("start"));
-    HOSTS.forEach(function (host) {
-      chain = chain.catch(function () {
-        return fetchJSON(host + "/fapi/v1/klines?symbol=" + asset.sym + "&interval="+chartModes[chartMode][0]+"&limit="+(chartMode===1?Math.ceil((Date.now()-new Date(new Date().getFullYear(),0,1))/86400000):chartModes[chartMode][1]), 10000);
-      });
-    });
-    return chain.then(function (rows) {
-      return (Array.isArray(rows) ? rows : []).map(function (k) {
-        return [k[0], parseFloat(k[4])];
-      }).filter(function (p) { return !isNaN(p[1]); });
-    });
+    var keys=["1d","ytd","5y"];
+    return fetchJSON("history.json",10000).then(function(d){return (d[asset.tick]||{})[keys[chartMode]]||[];});
   }
-
   function chartFmt(v) { return "$" + fmtPrice(v); }
 
   // ---------- 시계 / 전체화면 / 유휴 숨김 ----------
