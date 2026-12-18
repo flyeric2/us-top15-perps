@@ -754,12 +754,6 @@
     if (hi === lo) { hi += 1; lo -= 1; }
     var up = vals[vals.length - 1] >= vals[0];
     var color = up ? "#2ee6a8" : "#ff8d94";
-    ctx.strokeStyle = "rgba(143,162,187,.25)";
-    ctx.lineWidth = 1;
-    for (var g = 1; g < 4; g++) {
-      var gy = pad + (H - pad * 2) * g / 4;
-      ctx.beginPath(); ctx.moveTo(pad, gy); ctx.lineTo(W - pad, gy); ctx.stroke();
-    }
     ctx.beginPath();
     points.forEach(function(p,i){
       var x=pad+(W-pad*2)*i/(points.length-1);
