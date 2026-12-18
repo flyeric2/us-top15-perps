@@ -34,6 +34,10 @@
     padding: 0 22px; font-size: 17px; color: #9fb0c6; font-weight: 700;
   }
   #ticker .item .val { color: #f2f6fc; font-variant-numeric: tabular-nums; }
+  /* BTC 값이 바뀔 때 트랙 너비가 변해 환율 글자가 튀지 않도록 고정폭 */
+  #ticker [data-btc="price"] { display: inline-block; min-width: 8ch; }
+  #ticker [data-btc="chg"] { display: inline-block; min-width: 7.5ch; }
+  #ticker [data-btc="krw"] { display: inline-block; min-width: 10ch; }
   #ticker .item .chg { font-size: 15px; font-variant-numeric: tabular-nums; }
   #ticker .item .chg.up { color: #2ee6a8; }
   #ticker .item .chg.down { color: #ff8d94; }
@@ -614,6 +618,15 @@
     });
   }
 
+  // 틱마다 전체 타일을 다시 그리면 메인 스레드가 막혀 상단 환율 티커가 깜박인다.
+  // 0.2초에 한 번으로 합쳐서 그린다 (시세 표시는 그대로 실시간에 가깝다).
+  var renderQueued = false;
+  function scheduleRender() {
+    if (renderQueued) return;
+    renderQueued = true;
+    setTimeout(function () { renderQueued = false; render(); }, 200);
+  }
+
   function applyTick(sym, price, chg) {
     if (sym === "BTCUSDT") {
       btcState = { price: price, chg: chg };
@@ -623,7 +636,7 @@
     var prev = state[sym];
     state[sym] = { price: price, chg: chg };
     lastUpdate = Date.now();
-    render();
+    scheduleRender();
     // 체결 방향으로 타일이 잠깐 밝아졌다 돌아오는 플래시
     var t = tiles[sym];
     if (t && prev && !isNaN(prev.price) && !isNaN(price) && price !== prev.price) {
