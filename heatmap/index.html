@@ -760,16 +760,13 @@
       var gy = pad + (H - pad * 2) * g / 4;
       ctx.beginPath(); ctx.moveTo(pad, gy); ctx.lineTo(W - pad, gy); ctx.stroke();
     }
-    ctx.beginPath();
-    points.forEach(function (p, i) {
-      var x = pad + (W - pad * 2) * i / (points.length - 1);
-      var y = pad + (H - pad * 2) * (1 - (p[1] - lo) / (hi - lo));
-      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    ctx.fillStyle = color;
+    var bw = Math.max(1,(W-pad*2)/points.length*0.7);
+    points.forEach(function(p,i){
+      var x=pad+(W-pad*2)*i/points.length;
+      var y=pad+(H-pad*2)*(1-(p[1]-lo)/(hi-lo));
+      ctx.fillRect(x,y,bw,H-pad-y);
     });
-    ctx.strokeStyle = color; ctx.lineWidth = 3; ctx.lineJoin = "round"; ctx.stroke();
-    ctx.lineTo(W - pad, H - pad); ctx.lineTo(pad, H - pad); ctx.closePath();
-    ctx.fillStyle = up ? "rgba(46,230,168,.14)" : "rgba(255,141,148,.14)";
-    ctx.fill();
     var chg = (vals[vals.length - 1] / vals[0] - 1) * 100;
     chartTip.querySelector(".ct-sub").textContent =
       "최근 24시간 · 5분봉 · " + fmt(vals[vals.length - 1]) +

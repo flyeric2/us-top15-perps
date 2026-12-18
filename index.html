@@ -1521,8 +1521,7 @@ function draw(){
   var c=document.getElementById('cc'),x=c.getContext('2d');x.clearRect(0,0,680,320);
   var v=d.map(function(k){return +k[4]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
   x.strokeStyle=v[v.length-1]>=v[0]?'#22c55e':'#ef4444';x.lineWidth=2;x.beginPath();
-  v.forEach(function(p,i){var px=i/(v.length-1)*660+10,py=300-(p-mn)/(mx-mn||1)*280;i?x.lineTo(px,py):x.moveTo(px,py)});
-  x.stroke();
+  v.forEach(function(p,i){var px=i/v.length*660+10,py=300-(p-mn)/(mx-mn||1)*280;x.fillRect(px,py,Math.max(1,660/v.length*0.7),300-py)});
  });
 }
 document.addEventListener('click',function(e){
