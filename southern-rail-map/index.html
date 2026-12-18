@@ -83,9 +83,9 @@
     .btn.tunnel {
       background: #7c3aed;
       color: #fff;
-      border-color: #6aab2e;
+      border-color: #56AD2D;
     }
-    .btn.tunnel:hover { background: #6aab2e; }
+    .btn.tunnel:hover { background: #56AD2D; }
 
     .legend {
       position: fixed;
@@ -382,7 +382,7 @@
       [37.275,127.155],
       [37.2691,127.15269]
     ];  L.polyline(dongbaek, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map); // casing dongbaek
-    L.polyline(dongbaek, { color: "#ec4899", weight: 4, opacity: 0.9 }).addTo(map);
+    L.polyline(dongbaek, { color: "#56AD2D", weight: 4, opacity: 0.9 }).addTo(map);
 
     // 역 표시 (서판교·신봉 예상·성복 예상·광교중앙)
     [
@@ -496,7 +496,7 @@
       [37.259028,127.218465],[37.267155,127.213625],[37.285064,127.219125]
     ];
     L.polyline(everline, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    L.polyline(everline, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
+    L.polyline(everline, { color: "#56AD2D", weight: 4, opacity: 0.9 }).addTo(map);
 
 
     // 기흥~광교 노선
@@ -512,7 +512,7 @@
       [37.286500,127.053500],
       [37.288412,127.051658]
     ]; L.polyline(giheungGwanggyo, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    L.polyline(giheungGwanggyo, { color: "#6aab2e", weight: 4, opacity: 0.9 }).addTo(map);
+    L.polyline(giheungGwanggyo, { color: "#56AD2D", weight: 4, opacity: 0.9 }).addTo(map);
 
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
