@@ -317,8 +317,11 @@
       opacity: 0.9
     }).addTo(map);
 
+    
+    var shinbundang=[[37.4979,127.0276],[37.4939,127.0146],[37.4812,127.0116],[37.4631,127.0365],[37.4028,127.1105],[37.3948,127.1111],[37.3839,127.1006],[37.3669,127.0819],[37.3508,127.0825],[37.3389,127.0955],[37.3245,127.0945],[37.3132,127.0802],[37.3055,127.0689],[37.2884,127.0517],[37.2739,127.0435]];
+    L.polyline(shinbundang,{color:"#dc2626",weight:4,opacity:0.9}).addTo(map);
     var mainLine = L.polyline(smoothLatLngs, {
-      color: "#dc2626",
+      color: "#9333ea",
       weight: 4,
       opacity: 0.95
     }).addTo(map);
@@ -326,7 +329,7 @@
     // 수지중앙터널 통과 구간 하이라이트 (신봉1로138번길~터널~성복교~성복1로164번길~성복도서관 사거리~성복1로163번길)
     var tunnelSlice = smoothLatLngs.slice(13, 24);
     L.polyline(tunnelSlice, {
-      color: "#dc2626",
+      color: "#9333ea",
       weight: 4,
       opacity: 0.85,
     }).addTo(map);
