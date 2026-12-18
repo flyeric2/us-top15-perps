@@ -1528,7 +1528,7 @@ document.addEventListener('click',function(e){
  var row=e.target.closest&&e.target.closest('.row');
  if(row&&e.target.closest('.name')){e.preventDefault();sym=row.getAttribute('data-sym');cur=0;ov.style.display='flex';draw();}
 });
-document.getElementById('cc').addEventListener('click',function(){cur=(cur+1)%3;draw();});
+document.getElementById('cc').addEventListener('click',function(){cur=(cur+1)%4;draw();});
 ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none';});
 })();
 </script>
