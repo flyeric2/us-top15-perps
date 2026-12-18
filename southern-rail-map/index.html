@@ -168,13 +168,40 @@
       .legend { bottom: 10px; left: 8px; max-width: 250px; font-size: 10.5px; }
       .leaflet-top.leaflet-right { top: 108px; }
     }
+
+    /* iOS glass UI */
+    .top-bar{top:calc(12px + env(safe-area-inset-top));left:12px;right:12px;justify-content:center}
+    .btn-group{background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.65);border-radius:999px;padding:5px;box-shadow:0 10px 34px rgba(15,23,42,.22),inset 0 1px 0 rgba(255,255,255,.8);gap:4px;justify-content:center}
+    .btn{border:none;background:transparent;color:#1c1c1e;font-size:13px;font-weight:600;letter-spacing:-.02em;padding:9px 15px;border-radius:999px;box-shadow:none;transition:all .18s ease;-webkit-tap-highlight-color:transparent}
+    .btn:hover{background:rgba(0,0,0,.06)}
+    .btn:active{transform:scale(.94)}
+    .btn.primary{background:linear-gradient(180deg,#3b82f6,#2563eb);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.4)}
+    .btn.primary:hover{background:linear-gradient(180deg,#3b82f6,#1d4ed8)}
+    .btn.tunnel{background:linear-gradient(180deg,#a855f7,#9333ea);color:#fff;box-shadow:0 4px 14px rgba(147,51,234,.4)}
+    .btn.tunnel:hover{background:linear-gradient(180deg,#a855f7,#7e22ce)}
+    .leaflet-bar{border:none!important;border-radius:14px!important;overflow:hidden;box-shadow:0 8px 26px rgba(15,23,42,.22)!important}
+    .leaflet-bar a{background:rgba(255,255,255,.82)!important;backdrop-filter:blur(16px);color:#1c1c1e!important;border:none!important;width:38px!important;height:38px!important;line-height:38px!important;font-size:17px}
+    .leaflet-bar a:hover{background:rgba(255,255,255,.95)!important}
+    .leaflet-control-layers{border:none!important;border-radius:16px!important;background:rgba(255,255,255,.82)!important;backdrop-filter:blur(20px) saturate(180%);box-shadow:0 10px 30px rgba(15,23,42,.22)!important;font-size:13px;color:#1c1c1e;padding:6px}
+    .leaflet-control-attribution{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(10px);color:#8e8e93!important;font-size:10px;border-radius:8px 0 0 0}
+    .leaflet-control-attribution a{color:#8e8e93!important}
+    .leaflet-popup-content-wrapper{border-radius:18px;box-shadow:0 14px 40px rgba(15,23,42,.28);font-family:inherit}
+    .leaflet-popup-content{font-size:13px;color:#1c1c1e;line-height:1.55}
+    @media (prefers-color-scheme:dark){
+      .btn-group{background:rgba(28,28,30,.72);border-color:rgba(255,255,255,.14);box-shadow:0 10px 34px rgba(0,0,0,.5)}
+      .btn{color:#f2f2f7}.btn:hover{background:rgba(255,255,255,.1)}
+      .leaflet-bar a{background:rgba(28,28,30,.82)!important;color:#f2f2f7!important}
+      .leaflet-control-layers{background:rgba(28,28,30,.85)!important;color:#f2f2f7}
+      .leaflet-control-attribution{background:rgba(28,28,30,.55)!important}
+    }
+    @media (max-width:640px){.btn{padding:8px 11px;font-size:12px}.btn-group{border-radius:24px}}
   </style>
 </head>
 <body>
   <div class="top-bar">
     <div class="btn-group">
-      <button class="btn primary" onclick="fitAll()">🗺️ 전체 노선</button>
-      <button class="btn tunnel" onclick="focusSuji()">🔍 수지중앙터널·성복 확대</button>
+      <button class="btn primary" onclick="fitAll()">전체 노선</button>
+      <button class="btn tunnel" onclick="focusSuji()">수지·성복 확대</button>
       <button class="btn" onclick="focusPangyo()">서판교·대장</button>
       <button class="btn" onclick="focusSuwon()">광교·봉담</button>
     </div>
