@@ -169,37 +169,49 @@
       .leaflet-top.leaflet-right { top: 108px; }
     }
 
-    /* iOS glass UI */
-    .top-bar{top:calc(12px + env(safe-area-inset-top));left:12px;right:12px;justify-content:center}
-    .btn-group{background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.65);border-radius:999px;padding:5px;box-shadow:0 10px 34px rgba(15,23,42,.22),inset 0 1px 0 rgba(255,255,255,.8);gap:4px;justify-content:center}
-    .btn{border:none;background:transparent;color:#1c1c1e;font-size:13px;font-weight:600;letter-spacing:-.02em;padding:9px 15px;border-radius:999px;box-shadow:none;transition:all .18s ease;-webkit-tap-highlight-color:transparent}
+    /* macOS (latest) UI */
+    :root{--mac-accent:#007aff;--mac-text:#1d1d1f;--mac-secondary:rgba(60,60,67,.6);--mac-material:rgba(246,246,246,.72);--mac-border:rgba(0,0,0,.1);--mac-shadow:0 12px 40px rgba(0,0,0,.22),0 2px 10px rgba(0,0,0,.12)}
+    html,body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Helvetica Neue",sans-serif;color:var(--mac-text);-webkit-font-smoothing:antialiased}
+    .top-bar{top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;justify-content:center}
+    .btn-group{align-items:center;background:var(--mac-material);backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);border:.5px solid var(--mac-border);border-radius:14px;padding:5px 8px;box-shadow:var(--mac-shadow),inset 0 .5px 0 rgba(255,255,255,.9);gap:2px;justify-content:center}
+    .traffic{display:flex;gap:8px;padding:0 8px 0 4px;align-items:center}
+    .traffic i{width:12px;height:12px;border-radius:50%;display:block;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.12)}
+    .traffic i:nth-child(1){background:#ff5f57}.traffic i:nth-child(2){background:#febc2e}.traffic i:nth-child(3){background:#28c840}
+    .btn{border:none;background:transparent;color:var(--mac-text);font-family:inherit;font-size:13px;font-weight:500;letter-spacing:-.01em;padding:6px 12px;border-radius:8px;box-shadow:none;transition:background .15s ease,color .15s ease,transform .1s ease;-webkit-tap-highlight-color:transparent;cursor:pointer}
     .btn:hover{background:rgba(0,0,0,.06)}
-    .btn:active{transform:scale(.94)}
-    .btn.primary{background:linear-gradient(180deg,#3b82f6,#2563eb);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.4)}
-    .btn.primary:hover{background:linear-gradient(180deg,#3b82f6,#1d4ed8)}
-    .btn.tunnel{background:linear-gradient(180deg,#a855f7,#9333ea);color:#fff;box-shadow:0 4px 14px rgba(147,51,234,.4)}
-    .btn.tunnel:hover{background:linear-gradient(180deg,#a855f7,#7e22ce)}
-    .leaflet-bar{border:none!important;border-radius:14px!important;overflow:hidden;box-shadow:0 8px 26px rgba(15,23,42,.22)!important}
-    .leaflet-bar a{background:rgba(255,255,255,.82)!important;backdrop-filter:blur(16px);color:#1c1c1e!important;border:none!important;width:38px!important;height:38px!important;line-height:38px!important;font-size:17px}
-    .leaflet-bar a:hover{background:rgba(255,255,255,.95)!important}
-    .leaflet-control-layers{border:none!important;border-radius:16px!important;background:rgba(255,255,255,.82)!important;backdrop-filter:blur(20px) saturate(180%);box-shadow:0 10px 30px rgba(15,23,42,.22)!important;font-size:13px;color:#1c1c1e;padding:6px}
-    .leaflet-control-attribution{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(10px);color:#8e8e93!important;font-size:10px;border-radius:8px 0 0 0}
-    .leaflet-control-attribution a{color:#8e8e93!important}
-    .leaflet-popup-content-wrapper{border-radius:18px;box-shadow:0 14px 40px rgba(15,23,42,.28);font-family:inherit}
-    .leaflet-popup-content{font-size:13px;color:#1c1c1e;line-height:1.55}
+    .btn:active{background:rgba(0,0,0,.1);transform:scale(.97)}
+    .btn.primary{background:var(--mac-accent);color:#fff;font-weight:600;box-shadow:0 1px 4px rgba(0,122,255,.35)}
+    .btn.primary:hover{background:#0066d6}
+    .btn.tunnel{background:rgba(175,82,222,.14);color:#8944ab;font-weight:600}
+    .btn.tunnel:hover{background:rgba(175,82,222,.22)}
+    .leaflet-bar{border:.5px solid var(--mac-border)!important;border-radius:10px!important;overflow:hidden;box-shadow:var(--mac-shadow)!important}
+    .leaflet-bar a{background:var(--mac-material)!important;backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);color:var(--mac-text)!important;border:none!important;width:34px!important;height:34px!important;line-height:34px!important;font-size:16px;font-weight:400}
+    .leaflet-bar a:hover{background:rgba(255,255,255,.92)!important}
+    .leaflet-bar a.leaflet-disabled{color:rgba(60,60,67,.3)!important}
+    .leaflet-control-layers{border:.5px solid var(--mac-border)!important;border-radius:12px!important;background:var(--mac-material)!important;backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);box-shadow:var(--mac-shadow)!important;font-family:inherit;font-size:13px;color:var(--mac-text);padding:8px 10px}
+    .leaflet-control-layers label{padding:2px 0;cursor:pointer}
+    .leaflet-control-attribution{background:rgba(246,246,246,.6)!important;backdrop-filter:blur(16px);color:var(--mac-secondary)!important;font-size:10px;border-radius:8px 0 0 0;padding:2px 6px}
+    .leaflet-control-attribution a{color:var(--mac-secondary)!important}
+    .leaflet-popup-content-wrapper{border-radius:12px;box-shadow:0 16px 48px rgba(0,0,0,.28);font-family:inherit;background:rgba(255,255,255,.94);backdrop-filter:blur(24px)}
+    .leaflet-popup-content{font-size:13px;color:var(--mac-text);line-height:1.55}
+    .leaflet-popup-tip{background:rgba(255,255,255,.94)}
     @media (prefers-color-scheme:dark){
-      .btn-group{background:rgba(28,28,30,.72);border-color:rgba(255,255,255,.14);box-shadow:0 10px 34px rgba(0,0,0,.5)}
-      .btn{color:#f2f2f7}.btn:hover{background:rgba(255,255,255,.1)}
-      .leaflet-bar a{background:rgba(28,28,30,.82)!important;color:#f2f2f7!important}
-      .leaflet-control-layers{background:rgba(28,28,30,.85)!important;color:#f2f2f7}
-      .leaflet-control-attribution{background:rgba(28,28,30,.55)!important}
+      :root{--mac-text:#f5f5f7;--mac-secondary:rgba(235,235,245,.6);--mac-material:rgba(40,40,42,.72);--mac-border:rgba(255,255,255,.14);--mac-shadow:0 12px 40px rgba(0,0,0,.55),0 2px 10px rgba(0,0,0,.4)}
+      .btn:hover{background:rgba(255,255,255,.1)}
+      .btn:active{background:rgba(255,255,255,.16)}
+      .btn.tunnel{background:rgba(191,90,242,.2);color:#da8fff}
+      .btn.tunnel:hover{background:rgba(191,90,242,.3)}
+      .leaflet-bar a:hover{background:rgba(58,58,60,.92)!important}
+      .leaflet-control-attribution{background:rgba(40,40,42,.6)!important}
+      .leaflet-popup-content-wrapper{background:rgba(44,44,46,.94)}
+      .leaflet-popup-tip{background:rgba(44,44,46,.94)}
     }
-    @media (max-width:640px){.btn{padding:8px 11px;font-size:12px}.btn-group{border-radius:24px}}
+    @media (max-width:640px){.btn{padding:6px 9px;font-size:12px}.traffic{display:none}.btn-group{border-radius:12px}}
   </style>
 </head>
 <body>
   <div class="top-bar">
-    <div class="btn-group">
+    <div class="btn-group"><span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
       <button class="btn primary" onclick="fitAll()">전체 노선</button>
       <button class="btn tunnel" onclick="focusSuji()">수지·성복 확대</button>
       <button class="btn" onclick="focusPangyo()">서판교·대장</button>
