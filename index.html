@@ -1489,7 +1489,7 @@ document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
  document.getElementById('ct').textContent=sym+' '+m.k+' 그래프';
- fetch("heatmap/history.json").then(function(r){return r.json()}).then(function(h){var d=(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
+ (cur===0?fetch("https://fapi.binance.com/fapi/v1/klines?symbol="+sym+"&interval=5m&limit=288").then(function(r){return r.json()}).then(function(rows){return {binance:rows}}):fetch("heatmap/history.json")).then(function(r){return r.json()}).then(function(h){var d=h.binance?h.binance.map(function(k){return [k[0],+k[4]]}):(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
   var c=document.getElementById('cc'),x=c.getContext('2d');x.clearRect(0,0,680,320);
   var v=d.map(function(k){return +k[1]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
   x.strokeStyle=v[v.length-1]>=v[0]?'#22c55e':'#ef4444';x.lineWidth=2;x.beginPath();

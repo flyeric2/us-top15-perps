@@ -821,6 +821,11 @@
   var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1w",260,"5년 · 주봉"]];
   chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
   function fetchChart(asset) {
+    if(chartMode===0){
+      var chain=Promise.reject(new Error("start"));
+      HOSTS.forEach(function(host){chain=chain.catch(function(){return fetchJSON(host+"/fapi/v1/klines?symbol="+asset.sym+"&interval=5m&limit=288",10000);});});
+      return chain.then(function(rows){return rows.map(function(k){return [k[0],parseFloat(k[4])];});});
+    }
     var keys=["1d","ytd","5y"];
     return fetchJSON("history.json",10000).then(function(d){return (d[asset.tick]||{})[keys[chartMode]]||[];});
   }
