@@ -414,8 +414,8 @@
       [37.391815, 127.075831], // 서판교 중산운사거리
       [37.394761, 127.111136]  // 판교 판교역로 지하160
     ];
-    L.polyline(wolpan, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map); // casing wolpan
-    L.polyline(wolpan, { color: "#2563eb", weight: 4, opacity: 0.9 }).addTo(map);
+    L.polyline(smoothCurve(wolpan), { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map); // casing wolpan
+    L.polyline(smoothCurve(wolpan), { color: "#2563eb", weight: 4, opacity: 0.9 }).addTo(map);
 
 
 
@@ -461,8 +461,8 @@
       [37.403207,127.112921],
       [37.398000,127.112000],
       [37.394761,127.111136]
-    ];    L.polyline(line8ext, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    L.polyline(line8ext, { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
+    ];    L.polyline(smoothCurve(line8ext), { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(smoothCurve(line8ext), { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
 
 
     // 유스페이스 광장 강조 (지도 중심)
@@ -487,8 +487,8 @@
       [37.237851,127.191044],[37.237303,127.198656],[37.237899,127.209066],[37.244694,127.214222],
       [37.259028,127.218465],[37.267155,127.213625],[37.285064,127.219125]
     ];
-    L.polyline(everline, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    L.polyline(everline, { color: "#56AD2D", weight: 4, opacity: 0.9 }).addTo(map);
+    L.polyline(smoothCurve(everline), { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(smoothCurve(everline), { color: "#56AD2D", weight: 4, opacity: 0.9 }).addTo(map);
 
 
     // 기흥~광교 노선
