@@ -321,8 +321,10 @@
     var shinbundang=[[37.4979,127.0276],[37.4939,127.0146],[37.4812,127.0116],[37.4631,127.0365],[37.4028,127.1105],[37.3948,127.1111],[37.3839,127.1006],[37.3669,127.0819],[37.3508,127.0825],[37.3389,127.0955],[37.3245,127.0945],[37.3132,127.0802],[37.3055,127.0689],[37.2884,127.0517],[37.2739,127.0435]];
     L.polyline(shinbundang,{color:"#dc2626",weight:4,opacity:0.9}).addTo(map);
     
+    
+    function smoothCurve(pts){var out=[];for(var i=0;i<pts.length-1;i++){var p0=pts[Math.max(0,i-1)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(pts.length-1,i+2)];for(var t=0;t<1;t+=0.1){var t2=t*t,t3=t2*t;out.push([0.5*((2*p1[0])+(-p0[0]+p2[0])*t+(2*p0[0]-5*p1[0]+4*p2[0]-p3[0])*t2+(-p0[0]+3*p1[0]-3*p2[0]+p3[0])*t3),0.5*((2*p1[1])+(-p0[1]+p2[1])*t+(2*p0[1]-5*p1[1]+4*p2[1]-p3[1])*t2+(-p0[1]+3*p1[1]-3*p2[1]+p3[1])*t3)]);}}out.push(pts[pts.length-1]);return out;}
     var gyeonggang=[[37.394761, 127.111136], [37.39469, 127.11941], [37.395731, 127.128367], [37.408654, 127.203279], [37.399198, 127.252651], [37.373487, 127.299907], [37.350518, 127.346193], [37.315493, 127.405249], [37.26419, 127.442045], [37.260411, 127.490308], [37.293653, 127.570796], [37.28288, 127.62857]];
-    L.polyline(gyeonggang,{color:"#2563eb",weight:4,opacity:0.9}).addTo(map);
+    L.polyline(smoothCurve(gyeonggang),{color:"#2563eb",weight:4,opacity:0.9}).addTo(map);
     gyeonggang.forEach(function(c){L.circleMarker(c,{radius:3,color:"#fff",weight:2.5,fillColor:"#2563eb",fillOpacity:1}).addTo(map);});
     var mainLine = L.polyline(smoothLatLngs, {
       color: "#9333ea",
