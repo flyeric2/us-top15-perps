@@ -262,7 +262,7 @@
     for (var i = 0; i < els.length; i++) if(els[i].textContent!==text) els[i].textContent = text;
   }
 
-  function updateBtcTicker() {
+  var lastBtcUpd=0; function updateBtcTicker() { if(Date.now()-lastBtcUpd<5000) return; lastBtcUpd=Date.now();
     if (!btcState || isNaN(btcState.price)) return;
     setTickerText('[data-btc="price"]',
       "$" + Math.round(btcState.price).toLocaleString("en-US"));
