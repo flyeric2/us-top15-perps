@@ -46,11 +46,12 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 #pw:focus{border-color:#007aff;box-shadow:0 0 0 3px rgba(0,122,255,.25)}
 #gateForm button{padding:12px;font-size:16px;font-weight:700;color:#fff;background:#007aff;border:none;border-radius:10px;cursor:pointer;font-family:inherit}
 #gateForm button:active{transform:scale(.98)}
+.gate-note{font-size:12px;color:var(--sub);margin:-8px 0 14px}
 .gate-err{min-height:20px;font-size:13px;color:#ff3b30;margin-top:10px;font-weight:600}
 .shake{animation:shake .35s}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 </style></head><body>
-<div id="gate"><div class="gate-card" id="gateCard"><div class="gate-icon">🔒</div><div class="gate-title">허브</div><div class="gate-sub">비밀번호를 입력하세요</div><form id="gateForm"><input id="pw" type="password" autocomplete="current-password" placeholder="비밀번호" autofocus><button type="submit">열기</button></form><div class="gate-err" id="gateErr"></div></div></div>
+<div id="gate"><div class="gate-card" id="gateCard"><div class="gate-icon">🔒</div><div class="gate-title">허브</div><div class="gate-sub">비밀번호를 입력하세요</div><div class="gate-note">접속 기록(IP·대략적 위치·기기)이 저장됩니다.</div><form id="gateForm"><input id="pw" type="password" autocomplete="current-password" placeholder="비밀번호" autofocus><button type="submit">열기</button></form><div class="gate-err" id="gateErr"></div></div></div>
 <div class="menubar"><span>🍎</span><b>허브</b><span class="hide">파일</span><span class="hide">편집</span><span class="hide">보기</span><span class="sp"></span><span id="clock"></span></div>
 <div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">허브</span></div>
 <div class="content"><div class="date" id="date"></div><h1>허브</h1><div class="grid">
@@ -67,7 +68,7 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 <a class="card" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver">N</div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
 <a class="card" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube">▶</div><div class="t">유튜브</div><div class="s">동영상</div></a>
 <a class="card" href="https://x.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-x">𝕏</div><div class="t">X</div><div class="s">실시간 소식</div></a>
-</div></div></div><footer>자주 여는 페이지</footer>
+</div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);</script>
 
@@ -83,5 +84,8 @@ if(hex===HASH){try{sessionStorage.setItem("hub-unlocked","1");}catch(e){}gate.cl
 else{err.textContent="비밀번호가 맞지 않습니다.";pw.value="";pw.focus();card.classList.remove("shake");void card.offsetWidth;card.classList.add("shake");}
 });});
 })();
+</script>
+<script>
+(function(){try{var data=JSON.stringify({path:location.pathname,ref:document.referrer||"",lang:navigator.language||"",screen:screen.width+"x"+screen.height,tz:(Intl.DateTimeFormat().resolvedOptions().timeZone||""),platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||""});var url="https://macmini.taild5b271.ts.net:8443/log";if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([data],{type:"text/plain"}));}else{fetch(url,{method:"POST",body:data,headers:{"Content-Type":"text/plain"},keepalive:true,mode:"cors"}).catch(function(){});}}catch(e){}})();
 </script>
 </body></html>
