@@ -1,104 +1,176 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<title>테슬라 로보택시 대시보드</title>
+<title>Tesla Robotaxi Registrations in Texas &amp; Florida</title>
 <style>
-:root{--text:#1d1d1f;--sub:#6e6e73;--win:rgba(246,246,246,.88);--bar:rgba(255,255,255,.55);--border:rgba(0,0,0,.12);--card:#fff;--shadow:0 22px 70px rgba(0,0,0,.28);--blue:#007aff;--orange:#ff9f0a;--grid:#e5e5ea}
-@media(prefers-color-scheme:dark){:root{--text:#f5f5f7;--sub:#a1a1a6;--win:rgba(40,40,42,.92);--bar:rgba(30,30,32,.55);--border:rgba(255,255,255,.14);--card:rgba(58,58,60,.72);--shadow:0 22px 70px rgba(0,0,0,.6);--grid:rgba(255,255,255,.14)}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo",sans-serif;background:linear-gradient(160deg,#1a3a6b,#3a6ea5 35%,#7fb2d9 60%,#c9a86a);padding:44px 12px 24px;min-height:100dvh}
-.menubar{position:fixed;top:0;left:0;right:0;height:28px;z-index:10;display:flex;align-items:center;gap:14px;padding:0 16px;background:var(--bar);backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);font-size:14px;border-bottom:1px solid var(--border)}
-.menubar b{font-weight:700}.sp{flex:1}
-.hub-back{text-decoration:none;color:var(--text);font-weight:600;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2px 10px;font-size:13px}
-.window{width:100%;max-width:1080px;margin:0 auto;background:var(--win);backdrop-filter:blur(30px) saturate(1.6);-webkit-backdrop-filter:blur(30px) saturate(1.6);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
-.titlebar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--border)}
-.dot{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15)}
-.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
-.name{margin-left:6px;font-size:14px;font-weight:600;color:var(--sub)}
-.content{padding:20px 22px 22px}
-h1{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
-.sub{color:var(--sub);line-height:1.55;margin-bottom:6px}
-.stamp{color:var(--sub);font-size:13px;margin-bottom:14px}
-.stamp button{font:inherit;font-size:13px;font-weight:600;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:3px 10px;cursor:pointer;margin-left:8px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px}
-.card b{font-size:30px;letter-spacing:-.02em}
-.label{color:var(--sub);font-size:13px;line-height:1.45}
-.delta{font-size:13px;font-weight:700;color:#248a3d;margin-top:2px}
-@media(prefers-color-scheme:dark){.delta{color:#30d158}}
-.share{height:12px;border-radius:6px;overflow:hidden;display:flex;margin:8px 0 4px;background:var(--grid)}
-.share i{display:block;height:100%}
-.legend{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 10px;font-size:14px}
-.swatch{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
-svg{width:100%;height:auto;background:var(--card);border:1px solid var(--border);border-radius:16px}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-top:18px;font-size:14px}
-th,td{padding:10px 12px;border-bottom:1px solid var(--grid);text-align:right}
-th:first-child,td:first-child,th:last-child,td:last-child{text-align:left}
-th{background:rgba(127,127,127,.08);color:var(--sub);font-weight:600}
-.note{color:var(--sub);font-size:13px;line-height:1.65;margin-top:16px}
-.note a{color:var(--blue);text-decoration:none}
-.err{color:#ff3b30;font-weight:600;padding:18px 0}
-@media(max-width:760px){.cards{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}.content{padding:16px}}
-@media(max-width:440px){.cards{grid-template-columns:1fr}.card b{font-size:26px}th,td{padding:8px 6px;font-size:12px}}
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","Apple SD Gothic Neo",Arial,sans-serif}
+.page{max-width:1420px;margin:0 auto;padding:18px 28px 26px}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.hub-back{text-decoration:none;color:#111;font-weight:600;font-size:14px;background:#f2f4f7;border:1px solid #e2e6ec;border-radius:9px;padding:5px 12px}
+.topbar .sp{flex:1}
+.topbar button{font:inherit;font-size:13px;font-weight:600;background:#f2f4f7;border:1px solid #e2e6ec;border-radius:9px;padding:5px 12px;cursor:pointer}
+.stamp{color:#8a8f98;font-size:12px}
+h1{font-size:clamp(30px,4.4vw,54px);font-weight:800;letter-spacing:-.02em;margin:0 0 8px;line-height:1.08}
+.subtitle{color:#6b7078;font-size:clamp(16px,2vw,25px);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:minmax(340px,5fr) 7fr;gap:34px;align-items:start}
+.total-box{background:#f6f8fb;border-radius:10px;padding:18px 20px;display:flex;align-items:center;gap:18px}
+.total-box .cap{font-size:21px;font-weight:700;line-height:1.25}
+.total-box .big{font-size:clamp(64px,7vw,96px);font-weight:800;letter-spacing:-.03em;line-height:1.02}
+.split{margin-left:auto;display:grid;gap:16px;font-size:19px;white-space:nowrap}
+.split b{font-size:21px}
+.dot{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:9px}
+.red{background:#df2b1d}.blue{background:#1b6cd4}
+table{border-collapse:collapse;width:100%}
+.state{margin-top:26px;font-size:20px}
+.state th,.state td{padding:13px 14px;text-align:right;border-bottom:1px solid #e6e9ee}
+.state th:first-child,.state td:first-child{text-align:left}
+.state th{font-weight:700}
+.state td:first-child{font-weight:700}
+.state .sub{display:block;font-size:14px;color:#555;font-weight:400}
+.state tr.sum td{background:#e8f0fa;border-bottom:none;font-weight:800}
+.state tr.sum td:first-child{border-radius:8px 0 0 8px}
+.state tr.sum td:last-child{border-radius:0 8px 8px 0}
+.key{background:#f6f8fb;border-radius:10px;margin-top:26px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center}
+.key h2{font-size:22px;margin:0;line-height:1.25}
+.key .rows{display:grid;gap:10px;font-size:18px}
+.key .row{display:flex;gap:14px;flex-wrap:wrap}
+.key .lab{font-weight:600;min-width:118px}
+.key .chg{color:#333}
+.legend{display:flex;justify-content:flex-end;gap:26px;font-size:17px;margin:2px 0 8px;flex-wrap:wrap}
+.legend .line{display:inline-block;width:30px;border-top:3px solid;vertical-align:middle;margin-right:8px;position:relative}
+.legend .line::after{content:"";position:absolute;left:50%;top:-6px;width:7px;height:7px;border-radius:50%;background:#fff;border:2.5px solid currentColor;transform:translateX(-50%)}
+.chart-title{font-size:24px;font-weight:800;margin:0 0 4px}
+svg{width:100%;height:auto;display:block}
+.hist-wrap{overflow-x:auto;margin-top:8px}
+.hist{font-size:15px;min-width:640px}
+.hist th,.hist td{padding:7px 8px;text-align:right;border-bottom:1px solid #e6e9ee;white-space:nowrap}
+.hist th:first-child,.hist td:first-child{text-align:left;font-weight:700}
+.hist .tag{color:#fff;border-radius:5px;padding:2px 8px;display:inline-block}
+.hist .tag.r{background:#df2b1d}.hist .tag.b{background:#1b6cd4}
+.footer{margin-top:26px;display:flex;gap:20px;align-items:flex-end;color:#555;font-size:15px;line-height:1.55}
+.footer .who{margin-left:auto;font-size:26px;font-weight:800;color:#111;white-space:nowrap}
+.notes{margin-top:22px;border-top:1px solid #e6e9ee;padding-top:16px;color:#6b7078;font-size:13.5px;line-height:1.7}
+.notes a{color:#1b6cd4;text-decoration:none}
+.err{color:#df2b1d;font-weight:700;padding:30px 0;font-size:18px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.page{padding:14px 16px 22px}.split{font-size:16px}.state{font-size:17px}.key .rows{font-size:16px}}
 </style></head><body>
-<div class="menubar"><a class="hub-back" href="../hub/">← 허브</a><b>테슬라 로보택시</b><span class="sp"></span><span id="clock"></span></div>
-<div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">테슬라 로보택시 대시보드</span></div>
-<div class="content">
-<h1>🚕 테슬라 로보택시</h1>
-<div class="sub" id="summary">불러오는 중…</div>
-<div class="stamp"><span id="stamp"></span><button id="reload" type="button">↻ 최신 스냅샷</button></div>
-<div id="app"></div>
-</div></div>
+<div class="page">
+<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><button id="reload" type="button">↻ 최신 스냅샷</button></div>
+<h1>Tesla Robotaxi Registrations in Texas &amp; Florida</h1>
+<div class="subtitle" id="subtitle">Tesla Robotaxi, LLC</div>
+<div id="app"><div class="err" style="color:#8a8f98">불러오는 중…</div></div>
+</div>
 <script>
-var fmt=function(n){return n.toLocaleString("ko-KR")};
-function tick(){var n=new Date(),w=["일","월","화","수","목","금","토"][n.getDay()],h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}
-tick();setInterval(tick,30000);
-function chart(data){
- var W=1000,H=520,L=70,R=30,T=34,B=74,NS="http://www.w3.org/2000/svg";
- var maxT=Math.max.apply(null,data.map(function(d){return d.modely+d.cybercab}));
- var max=Math.ceil(maxT*1.12/500)*500;
- var x=function(i){return L+i*(W-L-R)/(data.length-1)},y=function(v){return H-B-v/max*(H-T-B)};
- var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="모델Y와 사이버캡 누적 대수 그래프">';
- for(var v=0;v<=max;v+=500){s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--grid)"/><text x="'+(L-10)+'" y="'+(y(v)+4)+'" text-anchor="end" font-size="13" fill="var(--sub)">'+fmt(v)+'</text>';}
- var bw=Math.min(38,(W-L-R)/data.length*0.62);
- data.forEach(function(d,i){
-  s+='<rect x="'+(x(i)-bw/2)+'" y="'+y(d.modely)+'" width="'+bw+'" height="'+(y(0)-y(d.modely))+'" rx="5" fill="#007aff"><title>'+d.date+' 모델Y '+fmt(d.modely)+'대</title></rect>';
-  if(d.cybercab)s+='<rect x="'+(x(i)-bw/2)+'" y="'+y(d.modely+d.cybercab)+'" width="'+bw+'" height="'+(y(d.modely)-y(d.modely+d.cybercab))+'" rx="5" fill="#ff9f0a"><title>'+d.date+' 사이버캡 '+fmt(d.cybercab)+'대</title></rect>';
-  s+='<text x="'+x(i)+'" y="'+(y(d.modely+d.cybercab)-8)+'" text-anchor="middle" font-size="12" font-weight="600" fill="var(--text)">'+fmt(d.modely+d.cybercab)+'</text>';
-  var lab=d.date.slice(2).replace(/-/g,"/");
-  s+='<text x="'+x(i)+'" y="'+(H-B+22)+'" text-anchor="end" font-size="11" fill="var(--sub)" transform="rotate(-38 '+x(i)+' '+(H-B+22)+')">'+lab+'</text>';
+var fmt=function(n){return Number(n).toLocaleString("en-US")};
+var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function shortDate(iso){var p=iso.split("-");return MON[+p[1]-1]+" "+(+p[2]);}
+function longDate(iso){var p=iso.split("-");return MON[+p[1]-1]+" "+(+p[2])+", "+p[0];}
+
+function chart(series,floridaFrom){
+ var W=860,H=470,L=58,R=86,T=44,B=64;
+ var totals=series.map(function(d){return d.cybercab+d.modely});
+ var maxT=Math.max.apply(null,totals);
+ var step=maxT>2400?300:200, max=Math.ceil(maxT*1.08/step)*step;
+ var x=function(i){return L+i*(W-L-R)/(series.length-1)};
+ var y=function(v){return H-B-v/max*(H-T-B)};
+ var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Registration history line chart">';
+ /* zone labels + divider where Florida joins */
+ var fi=series.findIndex(function(d){return d.date>=floridaFrom});
+ if(fi>0){
+  var dx=(x(fi-1)+x(fi))/2;
+  s+='<text x="'+((L+dx)/2)+'" y="20" text-anchor="middle" font-size="14" letter-spacing="2" fill="#9aa0a8" font-weight="700">TEXAS ONLY</text>';
+  s+='<text x="'+((dx+W-R)/2)+'" y="20" text-anchor="middle" font-size="14" letter-spacing="2" fill="#9aa0a8" font-weight="700">TEXAS + FLORIDA</text>';
+  s+='<line x1="'+dx+'" x2="'+dx+'" y1="'+(T-8)+'" y2="'+(H-B)+'" stroke="#dfe3e9"/>';
+ }
+ for(var v=0;v<=max;v+=step){
+  s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#eceef2"/>';
+  s+='<text x="'+(L-9)+'" y="'+(y(v)+5)+'" text-anchor="end" font-size="14" fill="#555">'+fmt(v)+'</text>';
+ }
+ function line(key,color,width){
+  var pts=series.map(function(d,i){return x(i)+","+y(key==="total"?d.cybercab+d.modely:d[key])}).join(" ");
+  var out='<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-linecap="round"/>';
+  series.forEach(function(d,i){
+   var val=key==="total"?d.cybercab+d.modely:d[key];
+   out+='<circle cx="'+x(i)+'" cy="'+y(val)+'" r="4.5" fill="#fff" stroke="'+color+'" stroke-width="2.5"><title>'+d.date+' '+fmt(val)+'</title></circle>';
+  });
+  return out;
+ }
+ s+=line("modely","#1b6cd4",3);
+ s+=line("cybercab","#df2b1d",3);
+ s+=line("total","#4a4a4a",3);
+ /* total labels */
+ series.forEach(function(d,i){
+  if(i===series.length-1)return;
+  s+='<text x="'+x(i)+'" y="'+(y(d.cybercab+d.modely)-13)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#333">'+fmt(d.cybercab+d.modely)+'</text>';
  });
- var firstReg=data.findIndex(function(d){return d.basis.indexOf("등록")>=0});
- if(firstReg>0){var dx=(x(firstReg-1)+x(firstReg))/2;s+='<line x1="'+dx+'" x2="'+dx+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#ff3b30" stroke-dasharray="5 5"/><text x="'+(dx+6)+'" y="'+(T+14)+'" font-size="12" fill="#ff3b30">등록 기준 시작</text>';}
+ /* end pills */
+ var last=series[series.length-1],lx=x(series.length-1);
+ function pill(val,color,dy){
+  return '<g><rect x="'+(lx-6)+'" y="'+(y(val)+dy-17)+'" width="76" height="34" rx="7" fill="'+color+'"/>'
+   +'<text x="'+(lx+32)+'" y="'+(y(val)+dy+7)+'" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">'+fmt(val)+'</text></g>';
+ }
+ s+=pill(last.cybercab+last.modely,"#4a4a4a",-26);
+ s+=pill(last.cybercab,"#df2b1d",-6);
+ s+=pill(last.modely,"#1b6cd4",4);
+ /* x labels */
+ series.forEach(function(d,i){
+  s+='<text x="'+x(i)+'" y="'+(H-B+24)+'" text-anchor="middle" font-size="14" fill="#333">'+shortDate(d.date)+'</text>';
+  s+='<text x="'+x(i)+'" y="'+(H-B+44)+'" text-anchor="middle" font-size="13" fill="#777">'+d.date.slice(0,4)+'</text>';
+ });
  return s+"</svg>";
 }
+
 function render(d){
- var L=d.latest,series=d.series_texas,last=series[series.length-1],prev=series[series.length-2];
- var dTx=last.modely+last.cybercab-(prev.modely+prev.cybercab);
- var ccPct=(L.total.cybercab/L.total.total*100),myPct=100-ccPct;
- document.getElementById("summary").innerHTML="첫 출시 2025년 6월 22일 오스틴 모델Y 약 10대 → 최신 텍사스+플로리다 등록 합계 <b>"+fmt(L.total.total)+"대</b> ("+d.latest_label+", 테슬라 공식 발표 아님). 사이버캡이 2026년 10월 말 모델Y를 추월했고, 이후 증가분은 거의 전부 사이버캡입니다.";
+ var L=d.latest;
+ var series=(d.series_combined&&d.series_combined.length>1)?d.series_combined:d.series_texas;
+ var floridaFrom=d.florida_from||"9999-12-31";
+ document.getElementById("subtitle").textContent=
+  "Tesla Robotaxi, LLC  /  Texas: "+longDate(d.texas_as_of||series[series.length-1].date)
+  +"  •  Florida: "+longDate(d.florida_as_of||series[series.length-1].date);
  var upd=new Date(d.updated_at);
- document.getElementById("stamp").textContent="데이터 갱신 "+upd.toLocaleString("ko-KR",{year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})+" · 매일 오전 자동 점검";
- var html='<div class="cards">'
- +'<div class="card"><div class="label">최신 합계 · 텍사스+플로리다</div><b>'+fmt(L.total.total)+'대</b><div class="label">텍사스 '+fmt(L.texas.total)+'대 · 플로리다 '+fmt(L.florida.total)+'대</div><div class="delta">텍사스 직전 대비 +'+fmt(dTx)+'대</div></div>'
- +'<div class="card"><div class="label">사이버캡</div><b style="color:var(--orange)">'+fmt(L.total.cybercab)+'대</b><div class="label">'+ccPct.toFixed(1)+'% · 텍사스 '+fmt(L.texas.cybercab)+' + 플로리다 '+fmt(L.florida.cybercab)+'</div></div>'
- +'<div class="card"><div class="label">모델Y</div><b style="color:var(--blue)">'+fmt(L.total.modely)+'대</b><div class="label">'+myPct.toFixed(1)+'% · 텍사스 '+fmt(L.texas.modely)+' + 플로리다 '+fmt(L.florida.modely)+'</div></div>'
- +'<div class="card"><div class="label">차종 비중</div><div class="share"><i style="width:'+ccPct+'%;background:#ff9f0a"></i><i style="width:'+myPct+'%;background:#007aff"></i></div><div class="label">사이버캡 '+ccPct.toFixed(1)+'% · 모델Y '+myPct.toFixed(1)+'%</div><div class="label">텍사스 모델Y '+fmt(L.texas.modely)+'대 정체 중</div></div>'
- +'</div>'
- +'<div class="legend"><span><span class="swatch" style="background:#ff9f0a"></span>사이버캡</span><span><span class="swatch" style="background:#007aff"></span>모델Y</span><span style="color:var(--sub)">막대 = 텍사스 누적 등록/추적 대수 · 점선 = 기준 변경</span></div>'
- +chart(series)
- +'<table><thead><tr><th>날짜</th><th>모델Y</th><th>사이버캡</th><th>합계</th><th>기준</th></tr></thead><tbody>'
- +series.slice().reverse().map(function(r){return "<tr><td>"+r.date+"</td><td>"+fmt(r.modely)+"</td><td>"+fmt(r.cybercab)+"</td><td><b>"+fmt(r.modely+r.cybercab)+"</b></td><td>"+r.basis+"</td></tr>"}).join("")
+ document.getElementById("stamp").textContent="갱신 "+upd.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})+" · 매일 자동 점검";
+ var ccPct=(L.total.cybercab/L.total.total*100),myPct=100-ccPct;
+ var keyRows=(d.key_changes||[]).map(function(k){
+  var diff=k.to-k.from,pct=(diff/k.from*100);
+  return '<div class="row"><span class="lab">'+k.label+'</span><span><b>'+fmt(k.from)+' → '+fmt(k.to)+'</b></span>'
+   +'<span class="chg">('+(diff>=0?"+":"")+fmt(diff)+', '+(pct>=0?"+":"")+pct.toFixed(1)+'%)</span></div>';
+ }).join("");
+ var histHead=series.map(function(r){return "<th>"+shortDate(r.date)+"</th>"}).join("");
+ function histRow(label,cls,key){
+  return "<tr><td>"+(cls?'<span class="tag '+cls+'">'+label+"</span>":label)+"</td>"
+   +series.map(function(r){return "<td>"+fmt(key==="total"?r.cybercab+r.modely:r[key])+"</td>"}).join("")+"</tr>";
+ }
+ document.getElementById("app").innerHTML=
+ '<div class="grid"><div>'
+ +'<div class="total-box"><div><div class="cap">Total Registrations<br>(TX + FL)</div><div class="big">'+fmt(L.total.total)+'</div></div>'
+ +'<div class="split"><span><span class="dot red"></span>Cybercab&nbsp; <b>'+fmt(L.total.cybercab)+'</b> ('+ccPct.toFixed(1)+'%)</span>'
+ +'<span><span class="dot blue"></span>Model Y&nbsp; <b>'+fmt(L.total.modely)+'</b> ('+myPct.toFixed(1)+'%)</span></div></div>'
+ +'<table class="state"><thead><tr><th>State</th><th>Cybercab</th><th>Model Y</th><th>Total</th></tr></thead><tbody>'
+ +'<tr><td>Texas</td><td>'+fmt(L.texas.cybercab)+'</td><td>'+fmt(L.texas.modely)+'</td><td><b>'+fmt(L.texas.total)+'</b></td></tr>'
+ +'<tr><td>Florida<span class="sub">(incl. Miami)</span></td><td>'+fmt(L.florida.cybercab)+'</td><td>'+fmt(L.florida.modely)+'</td><td><b>'+fmt(L.florida.total)+'</b></td></tr>'
+ +'<tr class="sum"><td>Total</td><td>'+fmt(L.total.cybercab)+'</td><td>'+fmt(L.total.modely)+'</td><td>'+fmt(L.total.total)+'</td></tr>'
  +'</tbody></table>'
- +'<div class="note"><b>읽는 법·주의</b><br>'+d.notes.map(function(n){return "• "+n}).join("<br>")
- +'<br><br><b>출처</b><br>'+d.sources.map(function(s){return '<a href="'+s.url+'" target="_blank" rel="noopener noreferrer">'+s.label+"</a>"}).join("<br>")
+ +(keyRows?'<div class="key"><h2>Key<br>Changes</h2><div class="rows">'+keyRows+"</div></div>":"")
+ +'</div><div>'
+ +'<div class="legend"><span style="color:#df2b1d"><span class="line"></span><span style="color:#111">Cybercab</span></span>'
+ +'<span style="color:#1b6cd4"><span class="line"></span><span style="color:#111">Model Y</span></span>'
+ +'<span style="color:#4a4a4a"><span class="line"></span><span style="color:#111">Total</span></span></div>'
+ +'<p class="chart-title">Registration History</p>'
+ +chart(series,floridaFrom)
+ +'<div class="hist-wrap"><table class="hist"><thead><tr><th></th>'+histHead+'</tr></thead><tbody>'
+ +histRow("Total","","total")+histRow("Cybercab","r","cybercab")+histRow("Model Y","b","modely")
+ +'</tbody></table></div>'
+ +'</div></div>'
+ +'<div class="footer"><div>Sources: FSD Database (TxDMV) and ChartsView. Chart includes Florida from Nov 3. Dates are equally spaced.<br>'
+ +'Registrations differ from active fleet counts. Cross-state VIN overlap is unverified.</div>'
+ +'<div class="who">@TeslaZoa</div></div>'
+ +'<div class="notes"><b>읽는 법·주의</b><br>'+(d.notes||[]).map(function(n){return "• "+n}).join("<br>")
+ +'<br><br><b>출처</b><br>'+(d.sources||[]).map(function(s){return '<a href="'+s.url+'" target="_blank" rel="noopener noreferrer">'+s.label+"</a>"}).join("<br>")
  +"</div>";
- document.getElementById("app").innerHTML=html;
 }
 function load(){
  fetch("data.json?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(function(e){
-  document.getElementById("summary").textContent="";
   document.getElementById("app").innerHTML='<div class="err">데이터를 불러오지 못했습니다. 잠시 후 ↻ 버튼을 눌러 주세요.</div>';
  });
 }
