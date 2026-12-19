@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>실시간 인기 검색어 30 워드클라우드</title>
+  <title>실시간 인기 검색어 30 히트맵</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=JetBrains+Mono:wght@600;700&display=swap" />
   <style>
@@ -254,6 +254,26 @@
     #briefTip .bt-src { font-size: 12px; color: #8fa2bb; margin-top: 2px; }
     #briefTip .bt-summary { font-size: 13.5px; line-height: 1.6; color: #d7e3f2; padding-bottom: 4px; }
     #briefTip .bt-loading { font-size: 13.5px; color: #aebfd4; padding: 6px 0 2px; }
+
+    .heat-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13px;font-weight:800}
+    .legend-bar{flex:1;min-width:140px;height:12px;border-radius:999px;background:linear-gradient(90deg,#ff1744,#ff5722,#ff9100,#ffc400,#00c853,#00bfa5,#2979ff,#651fff)}
+    .legend-tiers{display:flex;align-items:center;gap:6px;color:var(--muted);font-weight:700}
+    .legend-tiers i{width:12px;height:12px;border-radius:3px;display:inline-block;margin-left:8px}
+    .legend-tiers i:first-child{margin-left:0}
+    .heat-tile{position:absolute;display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:10px 12px;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:filter .15s ease,transform .15s ease;cursor:pointer}
+    .heat-tile:hover{filter:brightness(1.18);z-index:60;outline:2px solid #fff;outline-offset:-2px}
+    .heat-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+    .heat-rank{font-family:'JetBrains Mono',monospace;font-weight:800;background:rgba(0,0,0,.34);border-radius:999px;padding:2px 8px;line-height:1.35}
+    .heat-score{font-family:'JetBrains Mono',monospace;font-weight:800;opacity:.92}
+    .heat-kw{font-weight:900;line-height:1.18;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+    .heat-src{font-size:11.5px;font-weight:700;opacity:.88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .heat-bar{height:5px;border-radius:999px;background:rgba(0,0,0,.32);overflow:hidden}
+    .heat-bar i{display:block;height:100%;background:rgba(255,255,255,.92);border-radius:999px}
+    .heat-tile.small{padding:7px 8px}
+    .heat-tile.small .heat-src,.heat-tile.small .heat-bar{display:none}
+    .heat-tile.tiny{padding:5px 6px}
+    .heat-tile.tiny .heat-score{display:none}
+    @media (max-width:640px){.cloud-stage{height:88vh;min-height:560px}.legend-tiers{display:none}.heat-tile{padding:6px 7px}}
   </style>
 </head>
 <body>
@@ -261,7 +281,7 @@
     <div class="header">
       <div class="title-group">
         <span class="badge">TOP 30</span>
-        <h1>실시간 인기 검색어 워드클라우드</h1>
+        <h1>실시간 인기 검색어 히트맵</h1>
       </div>
       <div class="controls">
         <select class="select-theme" id="themeSelect" aria-label="색감 테마">
@@ -270,9 +290,6 @@
           <option value="sunset">🌅 선셋·코랄</option>
           <option value="daylight">☀️ 데이라이트 (라이트)</option>
         </select>
-        <button class="btn active" id="floatBtn" type="button">✨ 플로팅 ON</button>
-        <button class="btn" id="rotateBtn" type="button">↻ 회전</button>
-        <button class="btn" id="shuffleBtn" type="button">🔀 배치 섞기</button>
         <button class="btn primary" id="fsBtn" type="button">⛶ 전체화면</button>
       </div>
     </div>
@@ -282,12 +299,16 @@
       <span id="updatedAt" style="font-weight:700;"></span>
     </div>
 
+    <div class="heat-legend" aria-label="인기도 색상 범례">
+      <span class="legend-label hot">🔥 1위 · 가장 뜨거움</span>
+      <span class="legend-bar"></span>
+      <span class="legend-label cold">30위 · 상대적으로 낮음</span>
+      <span class="legend-tiers"><i style="background:#ff1744"></i>1~3위 <i style="background:#ff9100"></i>4~10위 <i style="background:#00bfa5"></i>11~20위 <i style="background:#3d5afe"></i>21~30위</span>
+    </div>
     <div class="cloud-card" id="cloudCard">
-      <div class="fs-overlay-title" id="fsTitle">실시간 인기 검색어 TOP 30</div>
+      <div class="fs-overlay-title" id="fsTitle">실시간 인기 검색어 히트맵 TOP 30</div>
       <div class="fs-overlay-bar">
         <button class="btn" id="fsThemeBtn" type="button">🎨 색감 변경</button>
-        <button class="btn" id="fsFloatBtn" type="button">✨ 플로팅</button>
-        <button class="btn" id="fsShuffleBtn" type="button">🔀 섞기</button>
         <button class="btn primary" id="fsExitBtn" type="button">✕ 전체화면 닫기</button>
       </div>
       <div class="cloud-stage" id="cloudStage"></div>
@@ -340,9 +361,7 @@
     const THEME_KEYS = Object.keys(THEMES);
     let currentTheme = "vivid";
     let keywords = [];
-    let allowRotate = false;
-    let floatingOn = true;
-
+        
     function esc(s) {
       return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
     }
@@ -359,148 +378,74 @@
       layoutCloud();
     }
 
-    function layoutCloud() {
-      const stage = document.getElementById("cloudStage");
-      const W = stage.clientWidth;
-      const H = stage.clientHeight;
-      if (!W || !H || !keywords.length) return;
 
-      const isMobile = W < 640;
-      const scales = [1.0, 0.88, 0.78, 0.68, 0.58];
-
-      for (let sIdx = 0; sIdx < scales.length; sIdx++) {
-        const scale = scales[sIdx];
-        stage.innerHTML = "";
-        const cx = W / 2;
-        const cy = H / 2;
-        const placed = [];
-        let unplacedCount = 0;
-        const palette = THEMES[currentTheme].colors;
-
-        const maxFont = (isMobile ? 27 : Math.min(74, Math.max(42, Math.round(W * 0.042)))) * scale;
-        const minFont = (isMobile ? 13 : Math.min(23, Math.max(16, Math.round(W * 0.0135)))) * scale;
-        const aspect = Math.min(1.85, Math.max(0.85, (W / Math.max(1, H)) * 0.85));
-
-        keywords.forEach((item, idx) => {
-          const ratio = 1 - (item.rank - 1) / Math.max(1, keywords.length - 1);
-          let fontSize = Math.round(minFont + Math.pow(ratio, 1.15) * (maxFont - minFont));
-          const len = item.keyword.replace(/\s/g, "").length;
-          if (len > 12) fontSize = Math.min(fontSize, Math.round(maxFont * 0.62));
-          else if (len > 9) fontSize = Math.min(fontSize, Math.round(maxFont * 0.78));
-          fontSize = Math.max(isMobile ? 12 : 15, fontSize);
-          const el = document.createElement("a");
-          el.className = "word-item" + (floatingOn ? " floating" : "");
-          el.href = item.url;
-          el.target = "_blank";
-          el.rel = "noopener";
-          el.textContent = item.keyword;
-          el.dataset.kw = item.keyword;
-          el.dataset.rank = item.rank;
-          el.dataset.src = item.source;
-          el.style.fontSize = fontSize + "px";
-
-          const topColors = THEMES[currentTheme].light
-            ? ["#d90429", "#1668e3", "#03a34a"]
-            : ["#ffffff", "#ffe600", "#00e5ff"];
-          const color = item.rank <= 3 ? topColors[item.rank - 1]
-            : palette[(item.rank * 5 + 2) % palette.length];
-          el.style.color = color;
-          if (!THEMES[currentTheme].light) {
-            el.style.textShadow = item.rank <= 3
-              ? `0 0 22px ${color}66, 0 2px 3px rgba(0,0,0,.85)`
-              : `0 1px 2px rgba(0,0,0,.9), 0 0 10px ${color}33`;
-          } else {
-            el.style.textShadow = "0 1px 1px rgba(255,255,255,.7)";
-          }
-          if (item.rank <= 4) {
-            el.style.fontFamily = "'Black Han Sans', 'Pretendard', sans-serif";
-            el.style.fontWeight = "400";
-          } else if (item.rank % 4 === 0) {
-            el.style.fontFamily = "'Jua', 'Pretendard', sans-serif";
-          }
-
-          const fx = ((idx % 2 === 0 ? 1 : -1) * (2.5 + (idx % 5))).toFixed(1) + "px";
-          const fy = (((idx % 3 === 0) ? -1 : 1) * (2.5 + ((idx * 2) % 5))).toFixed(1) + "px";
-          const dur = (5.2 + (idx % 6) * 0.85).toFixed(1) + "s";
-          const delay = (-1 * (idx * 0.65)).toFixed(2) + "s";
-          el.style.setProperty("--fx", fx);
-          el.style.setProperty("--fy", fy);
-          el.style.setProperty("--dur", dur);
-          el.style.setProperty("--delay", delay);
-
-          el.style.visibility = "hidden";
-          stage.appendChild(el);
-
-          const rect = el.getBoundingClientRect();
-          const rotate = allowRotate && idx > 3 && idx % 6 === 0;
-          const padX = isMobile ? 10 : 22;
-          const padY = isMobile ? 7 : 15;
-          const bw = (rotate ? rect.height : rect.width) + padX;
-          const bh = (rotate ? rect.width : rect.height) + padY;
-
-          let placedBox = null;
-          const startAngle = (idx * 2.39996) % (Math.PI * 2);
-          const maxSteps = 3200;
-          const stepRad = isMobile ? 0.35 : 0.45;
-
-          for (let step = 0; step < maxSteps; step++) {
-            const r = step === 0 ? 0 : step * stepRad;
-            const angle = startAngle + step * 0.22;
-            const x = cx + r * Math.cos(angle) * aspect - bw / 2;
-            const y = cy + r * Math.sin(angle) * 0.82 - bh / 2;
-
-            if (x < 10 || y < 10 || x + bw > W - 10 || y + bh > H - 10) continue;
-            const box = { left: x, top: y, right: x + bw, bottom: y + bh };
-            if (!placed.some(p => intersects(box, p))) {
-              placedBox = box;
-              break;
-            }
-          }
-
-          if (placedBox) {
-            placed.push(placedBox);
-            if (rotate) {
-              el.style.left = (placedBox.left + bw / 2 - rect.width / 2) + "px";
-              el.style.top = (placedBox.top + bh / 2 - rect.height / 2) + "px";
-              el.style.transform = "rotate(-90deg)";
-            } else {
-              el.style.left = (placedBox.left + padX / 2) + "px";
-              el.style.top = (placedBox.top + padY / 2) + "px";
-            }
-            el.style.visibility = "visible";
-          } else {
-            unplacedCount++;
-          }
-        });
-
-        if (unplacedCount === 0 || sIdx === scales.length - 1) {
-          // Make any remaining fallback visible cleanly near outer ring
-          stage.querySelectorAll(".word-item").forEach((el, i) => {
-            if (el.style.visibility === "hidden") {
-              el.style.left = Math.max(12, Math.min(W - el.offsetWidth - 12, cx - el.offsetWidth / 2)) + "px";
-              el.style.top = Math.max(12, Math.min(H - el.offsetHeight - 12, 16 + (i * 22) % Math.max(40, H - 40))) + "px";
-              el.style.visibility = "visible";
-            }
-          });
-          break;
+    function hexRgb(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+    function heatColor(rank,total){
+      const stops=[[0,"#ff1744"],[0.12,"#ff3d00"],[0.28,"#ff9100"],[0.42,"#ffc400"],[0.58,"#00c853"],[0.72,"#00bfa5"],[0.86,"#2979ff"],[1,"#651fff"]];
+      const t=total<=1?0:(rank-1)/(total-1);
+      for(let i=1;i<stops.length;i++){
+        if(t<=stops[i][0]){
+          const [t0,c0]=stops[i-1],[t1,c1]=stops[i],f=(t-t0)/Math.max(0.0001,t1-t0);
+          const a=hexRgb(c0),b=hexRgb(c1);
+          return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*f)).join(",")})`;
         }
       }
+      return stops[stops.length-1][1];
+    }
+    function squarify(items,x,y,w,h,out){
+      if(!items.length)return;
+      if(items.length===1){out.push({...items[0],x,y,w,h});return;}
+      const total=items.reduce((a,i)=>a+i.weight,0);
+      let best=1,bestDiff=Infinity,acc=0;
+      for(let i=0;i<items.length-1;i++){
+        acc+=items[i].weight;
+        const diff=Math.abs(acc/total-0.5);
+        if(diff<bestDiff){bestDiff=diff;best=i+1;}
+      }
+      const first=items.slice(0,best),rest=items.slice(best);
+      const frac=first.reduce((a,i)=>a+i.weight,0)/total;
+      if(w>=h){
+        squarify(first,x,y,w*frac,h,out);
+        squarify(rest,x+w*frac,y,w*(1-frac),h,out);
+      }else{
+        squarify(first,x,y,w,h*frac,out);
+        squarify(rest,x,y+h*frac,w,h*(1-frac),out);
+      }
+    }
+    function layoutCloud(){
+      const stage=document.getElementById("cloudStage");
+      const W=stage.clientWidth,H=stage.clientHeight;
+      if(!W||!H||!keywords.length)return;
+      stage.innerHTML="";
+      const sorted=[...keywords].sort((a,b)=>a.rank-b.rank);
+      const items=sorted.map(item=>({...item,weight:6+Math.pow(Math.max(1,sorted.length+1-item.rank),1.15)}));
+      const boxes=[]; squarify(items,0,0,W,H,boxes);
+      const gap=3;
+      boxes.forEach(box=>{
+        const ratio=1-(box.rank-1)/Math.max(1,sorted.length-1);
+        const score=Math.max(4,Math.round(100*Math.pow(ratio,1.35)));
+        const el=document.createElement("a");
+        const area=box.w*box.h;
+        el.className="heat-tile"+(box.w<118||box.h<86?" small":"")+(box.w<82||box.h<58?" tiny":"");
+        el.href=box.url; el.target="_blank"; el.rel="noopener";
+        el.dataset.kw=box.keyword; el.dataset.rank=box.rank; el.dataset.src=box.source;
+        el.title=`${box.rank}위 · 인기도 ${score} · ${box.keyword}`;
+        el.style.left=(box.x+gap/2)+"px"; el.style.top=(box.y+gap/2)+"px";
+        el.style.width=Math.max(0,box.w-gap)+"px"; el.style.height=Math.max(0,box.h-gap)+"px";
+        el.style.background=heatColor(box.rank,sorted.length);
+        if(box.rank>=11&&box.rank<=15) el.style.color="#102018";
+        const len=box.keyword.replace(/\s/g,"").length;
+        let fs=Math.sqrt(area)/Math.max(4.2,len*0.62);
+        fs=Math.max(12,Math.min(box.rank<=3?42:34,fs));
+        if(box.w<90) fs=Math.min(fs,15);
+        el.innerHTML=`<span class="heat-top"><span class="heat-rank" style="font-size:${Math.max(11,Math.min(17,fs*0.52))}px">${box.rank}위</span><span class="heat-score" style="font-size:${Math.max(11,Math.min(16,fs*0.5))}px">🔥 ${score}</span></span>`+
+          `<span class="heat-kw" style="font-size:${fs}px">${esc(box.keyword)}</span>`+
+          `<span><span class="heat-src">${esc(box.source)} · 인기도 ${score}</span><span class="heat-bar" style="display:block;margin-top:5px"><i style="width:${score}%"></i></span></span>`;
+        stage.appendChild(el);
+      });
     }
 
 
-    function shuffleWords() {
-      const top3 = keywords.slice(0, 3);
-      const rest = keywords.slice(3).sort(() => Math.random() - 0.5);
-      keywords = top3.concat(rest);
-      layoutCloud();
-    }
-
-    function toggleFloat() {
-      floatingOn = !floatingOn;
-      document.getElementById("floatBtn").textContent = floatingOn ? "✨ 플로팅 ON" : "✨ 플로팅 OFF";
-      document.getElementById("floatBtn").classList.toggle("active", floatingOn);
-      document.querySelectorAll(".word-item").forEach(el => el.classList.toggle("floating", floatingOn));
-    }
 
     function toggleFullscreen() {
       const card = document.getElementById("cloudCard");
@@ -515,15 +460,6 @@
     document.getElementById("fsThemeBtn").onclick = () => {
       const next = THEME_KEYS[(THEME_KEYS.indexOf(currentTheme) + 1) % THEME_KEYS.length];
       applyTheme(next);
-    };
-    document.getElementById("floatBtn").onclick = toggleFloat;
-    document.getElementById("fsFloatBtn").onclick = toggleFloat;
-    document.getElementById("shuffleBtn").onclick = shuffleWords;
-    document.getElementById("fsShuffleBtn").onclick = shuffleWords;
-    document.getElementById("rotateBtn").onclick = () => {
-      allowRotate = !allowRotate;
-      document.getElementById("rotateBtn").classList.toggle("active", allowRotate);
-      layoutCloud();
     };
     document.getElementById("fsBtn").onclick = toggleFullscreen;
     document.getElementById("fsExitBtn").onclick = toggleFullscreen;
@@ -654,7 +590,7 @@
       .then(d => {
         keywords = d.keywords || [];
         document.getElementById("updatedAt").textContent = d.updated_at ? `기준: ${d.updated_at}` : "";
-        document.getElementById("fsTitle").textContent = `실시간 인기 검색어 TOP 30 (${d.updated_at || ""})`;
+        document.getElementById("fsTitle").textContent = `실시간 인기 검색어 히트맵 TOP 30 (${d.updated_at || ""})`;
         if (d.note) document.getElementById("noteText").textContent = d.note + " (단어 클릭 시 네이버 검색 · 전체화면 단축키 F)";
         layoutCloud();
       });
