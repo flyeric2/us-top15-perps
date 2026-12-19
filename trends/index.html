@@ -82,6 +82,8 @@
       cursor: pointer;
       font-family: inherit;
     }
+    .hub-back { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .hub-back:hover { border-color: var(--accent); color: var(--accent); }
     .btn.active {
       border-color: var(--accent);
       color: var(--accent);
@@ -276,6 +278,7 @@
   <div class="wrap">
     <div class="header">
       <div class="title-group">
+        <a class="btn hub-back" href="../hub/" aria-label="허브로 돌아가기">← 허브</a>
         <span class="badge">TOP 30</span>
         <h1>실시간 인기 검색어 히트맵</h1>
       </div>
