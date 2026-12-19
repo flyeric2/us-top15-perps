@@ -18,7 +18,7 @@ body{margin:0;height:100dvh;color:var(--text);overflow:hidden;font-family:-apple
 .content{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1;min-height:0}
 .date{font-size:13px;color:var(--sub);font-weight:600}
 h1{font-size:29px;font-weight:800;letter-spacing:-.02em;margin:2px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,1fr);gap:12px;flex:1;min-height:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(5,1fr);gap:12px;flex:1;min-height:0}
 a.card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 6px;transition:transform .15s,box-shadow .15s;min-height:0}
 a.card.wide{grid-column:1/-1;flex-direction:row;gap:12px}a.card.wide .icon{margin-bottom:0}
 a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a.card:active{transform:scale(.97)}
@@ -32,6 +32,7 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a
 .g-youtube{background:linear-gradient(180deg,#ff4e45,#cc0000);color:#fff}
 .g-x{background:linear-gradient(180deg,#3a3a3c,#000);color:#fff;font-weight:900}
 footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;margin-top:8px;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+@media(max-width:640px){.grid{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(6,1fr)}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:14px}.s{font-size:11px}}
 @media(max-width:400px){.hide{display:none}.t{font-size:15px}.s{font-size:11px}.icon{width:54px;height:54px;font-size:29px}}
 @media(max-height:620px){h1{font-size:23px;margin-bottom:8px}.content{padding:10px 12px 12px}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:15px}.s{font-size:11px}.grid{gap:8px}footer{display:none}body{padding-top:36px}}
 
@@ -58,6 +59,7 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 <a class="card wide" href="../" target="_blank" rel="noopener noreferrer"><div class="icon g-blue">📊</div><div class="t">미국 종목 실시간 차트</div></a>
 <a class="card" href="../heatmap/" target="_blank" rel="noopener noreferrer"><div class="icon g-red">🇺🇸</div><div class="t">미국 히트맵</div><div class="s">TOP 40</div></a>
 <a class="card" href="http://100.102.175.10:8765/" target="_blank" rel="noopener noreferrer"><div class="icon g-green">🇰🇷</div><div class="t">한국 히트맵</div><div class="s">TOP 40 · Tailscale</div></a>
+<a class="card" href="../robotaxi/" target="_blank" rel="noopener noreferrer"><div class="icon g-red">🚕</div><div class="t">테슬라 로보택시</div><div class="s">등록 대수 · 매일 갱신</div></a>
 <a class="card" href="../trends/" target="_blank" rel="noopener noreferrer"><div class="icon g-orange">🔥</div><div class="t">트렌드 검색어</div><div class="s">실시간 인기 키워드</div></a>
 <a class="card" href="../southern-rail-map/" target="_blank" rel="noopener noreferrer"><div class="icon g-purple">🚇</div><div class="t">남부 철도 지도</div><div class="s">예상 노선도</div></a>
 <a class="card" href="../gangnam-apt/" target="_blank" rel="noopener noreferrer"><div class="icon g-teal">🏠</div><div class="t">고가아파트 급매</div><div class="s">15억 이상</div></a>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>테슬라 로보택시 대시보드</title>
+<style>
+:root{--text:#1d1d1f;--sub:#6e6e73;--win:rgba(246,246,246,.88);--bar:rgba(255,255,255,.55);--border:rgba(0,0,0,.12);--card:#fff;--shadow:0 22px 70px rgba(0,0,0,.28);--blue:#007aff;--orange:#ff9f0a;--grid:#e5e5ea}
+@media(prefers-color-scheme:dark){:root{--text:#f5f5f7;--sub:#a1a1a6;--win:rgba(40,40,42,.92);--bar:rgba(30,30,32,.55);--border:rgba(255,255,255,.14);--card:rgba(58,58,60,.72);--shadow:0 22px 70px rgba(0,0,0,.6);--grid:rgba(255,255,255,.14)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo",sans-serif;background:linear-gradient(160deg,#1a3a6b,#3a6ea5 35%,#7fb2d9 60%,#c9a86a);padding:44px 12px 24px;min-height:100dvh}
+.menubar{position:fixed;top:0;left:0;right:0;height:28px;z-index:10;display:flex;align-items:center;gap:14px;padding:0 16px;background:var(--bar);backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);font-size:14px;border-bottom:1px solid var(--border)}
+.menubar b{font-weight:700}.sp{flex:1}
+.hub-back{text-decoration:none;color:var(--text);font-weight:600;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2px 10px;font-size:13px}
+.window{width:100%;max-width:1080px;margin:0 auto;background:var(--win);backdrop-filter:blur(30px) saturate(1.6);-webkit-backdrop-filter:blur(30px) saturate(1.6);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.titlebar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--border)}
+.dot{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15)}
+.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.name{margin-left:6px;font-size:14px;font-weight:600;color:var(--sub)}
+.content{padding:20px 22px 22px}
+h1{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--sub);line-height:1.55;margin-bottom:6px}
+.stamp{color:var(--sub);font-size:13px;margin-bottom:14px}
+.stamp button{font:inherit;font-size:13px;font-weight:600;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:3px 10px;cursor:pointer;margin-left:8px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px}
+.card b{font-size:30px;letter-spacing:-.02em}
+.label{color:var(--sub);font-size:13px;line-height:1.45}
+.delta{font-size:13px;font-weight:700;color:#248a3d;margin-top:2px}
+@media(prefers-color-scheme:dark){.delta{color:#30d158}}
+.share{height:12px;border-radius:6px;overflow:hidden;display:flex;margin:8px 0 4px;background:var(--grid)}
+.share i{display:block;height:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 10px;font-size:14px}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+svg{width:100%;height:auto;background:var(--card);border:1px solid var(--border);border-radius:16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-top:18px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--grid);text-align:right}
+th:first-child,td:first-child,th:last-child,td:last-child{text-align:left}
+th{background:rgba(127,127,127,.08);color:var(--sub);font-weight:600}
+.note{color:var(--sub);font-size:13px;line-height:1.65;margin-top:16px}
+.note a{color:var(--blue);text-decoration:none}
+.err{color:#ff3b30;font-weight:600;padding:18px 0}
+@media(max-width:760px){.cards{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}.content{padding:16px}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}.card b{font-size:26px}th,td{padding:8px 6px;font-size:12px}}
+</style></head><body>
+<div class="menubar"><a class="hub-back" href="../hub/">← 허브</a><b>테슬라 로보택시</b><span class="sp"></span><span id="clock"></span></div>
+<div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">테슬라 로보택시 대시보드</span></div>
+<div class="content">
+<h1>🚕 테슬라 로보택시</h1>
+<div class="sub" id="summary">불러오는 중…</div>
+<div class="stamp"><span id="stamp"></span><button id="reload" type="button">↻ 최신 스냅샷</button></div>
+<div id="app"></div>
+</div></div>
+<script>
+var fmt=function(n){return n.toLocaleString("ko-KR")};
+function tick(){var n=new Date(),w=["일","월","화","수","목","금","토"][n.getDay()],h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}
+tick();setInterval(tick,30000);
+function chart(data){
+ var W=1000,H=520,L=70,R=30,T=34,B=74,NS="http://www.w3.org/2000/svg";
+ var maxT=Math.max.apply(null,data.map(function(d){return d.modely+d.cybercab}));
+ var max=Math.ceil(maxT*1.12/500)*500;
+ var x=function(i){return L+i*(W-L-R)/(data.length-1)},y=function(v){return H-B-v/max*(H-T-B)};
+ var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="모델Y와 사이버캡 누적 대수 그래프">';
+ for(var v=0;v<=max;v+=500){s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--grid)"/><text x="'+(L-10)+'" y="'+(y(v)+4)+'" text-anchor="end" font-size="13" fill="var(--sub)">'+fmt(v)+'</text>';}
+ var bw=Math.min(38,(W-L-R)/data.length*0.62);
+ data.forEach(function(d,i){
+  s+='<rect x="'+(x(i)-bw/2)+'" y="'+y(d.modely)+'" width="'+bw+'" height="'+(y(0)-y(d.modely))+'" rx="5" fill="#007aff"><title>'+d.date+' 모델Y '+fmt(d.modely)+'대</title></rect>';
+  if(d.cybercab)s+='<rect x="'+(x(i)-bw/2)+'" y="'+y(d.modely+d.cybercab)+'" width="'+bw+'" height="'+(y(d.modely)-y(d.modely+d.cybercab))+'" rx="5" fill="#ff9f0a"><title>'+d.date+' 사이버캡 '+fmt(d.cybercab)+'대</title></rect>';
+  s+='<text x="'+x(i)+'" y="'+(y(d.modely+d.cybercab)-8)+'" text-anchor="middle" font-size="12" font-weight="600" fill="var(--text)">'+fmt(d.modely+d.cybercab)+'</text>';
+  var lab=d.date.slice(2).replace(/-/g,"/");
+  s+='<text x="'+x(i)+'" y="'+(H-B+22)+'" text-anchor="end" font-size="11" fill="var(--sub)" transform="rotate(-38 '+x(i)+' '+(H-B+22)+')">'+lab+'</text>';
+ });
+ var firstReg=data.findIndex(function(d){return d.basis.indexOf("등록")>=0});
+ if(firstReg>0){var dx=(x(firstReg-1)+x(firstReg))/2;s+='<line x1="'+dx+'" x2="'+dx+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#ff3b30" stroke-dasharray="5 5"/><text x="'+(dx+6)+'" y="'+(T+14)+'" font-size="12" fill="#ff3b30">등록 기준 시작</text>';}
+ return s+"</svg>";
+}
+function render(d){
+ var L=d.latest,series=d.series_texas,last=series[series.length-1],prev=series[series.length-2];
+ var dTx=last.modely+last.cybercab-(prev.modely+prev.cybercab);
+ var ccPct=(L.total.cybercab/L.total.total*100),myPct=100-ccPct;
+ document.getElementById("summary").innerHTML="첫 출시 2025년 6월 22일 오스틴 모델Y 약 10대 → 최신 텍사스+플로리다 등록 합계 <b>"+fmt(L.total.total)+"대</b> ("+d.latest_label+", 테슬라 공식 발표 아님). 사이버캡이 2026년 10월 말 모델Y를 추월했고, 이후 증가분은 거의 전부 사이버캡입니다.";
+ var upd=new Date(d.updated_at);
+ document.getElementById("stamp").textContent="데이터 갱신 "+upd.toLocaleString("ko-KR",{year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})+" · 매일 오전 자동 점검";
+ var html='<div class="cards">'
+ +'<div class="card"><div class="label">최신 합계 · 텍사스+플로리다</div><b>'+fmt(L.total.total)+'대</b><div class="label">텍사스 '+fmt(L.texas.total)+'대 · 플로리다 '+fmt(L.florida.total)+'대</div><div class="delta">텍사스 직전 대비 +'+fmt(dTx)+'대</div></div>'
+ +'<div class="card"><div class="label">사이버캡</div><b style="color:var(--orange)">'+fmt(L.total.cybercab)+'대</b><div class="label">'+ccPct.toFixed(1)+'% · 텍사스 '+fmt(L.texas.cybercab)+' + 플로리다 '+fmt(L.florida.cybercab)+'</div></div>'
+ +'<div class="card"><div class="label">모델Y</div><b style="color:var(--blue)">'+fmt(L.total.modely)+'대</b><div class="label">'+myPct.toFixed(1)+'% · 텍사스 '+fmt(L.texas.modely)+' + 플로리다 '+fmt(L.florida.modely)+'</div></div>'
+ +'<div class="card"><div class="label">차종 비중</div><div class="share"><i style="width:'+ccPct+'%;background:#ff9f0a"></i><i style="width:'+myPct+'%;background:#007aff"></i></div><div class="label">사이버캡 '+ccPct.toFixed(1)+'% · 모델Y '+myPct.toFixed(1)+'%</div><div class="label">텍사스 모델Y '+fmt(L.texas.modely)+'대 정체 중</div></div>'
+ +'</div>'
+ +'<div class="legend"><span><span class="swatch" style="background:#ff9f0a"></span>사이버캡</span><span><span class="swatch" style="background:#007aff"></span>모델Y</span><span style="color:var(--sub)">막대 = 텍사스 누적 등록/추적 대수 · 점선 = 기준 변경</span></div>'
+ +chart(series)
+ +'<table><thead><tr><th>날짜</th><th>모델Y</th><th>사이버캡</th><th>합계</th><th>기준</th></tr></thead><tbody>'
+ +series.slice().reverse().map(function(r){return "<tr><td>"+r.date+"</td><td>"+fmt(r.modely)+"</td><td>"+fmt(r.cybercab)+"</td><td><b>"+fmt(r.modely+r.cybercab)+"</b></td><td>"+r.basis+"</td></tr>"}).join("")
+ +'</tbody></table>'
+ +'<div class="note"><b>읽는 법·주의</b><br>'+d.notes.map(function(n){return "• "+n}).join("<br>")
+ +'<br><br><b>출처</b><br>'+d.sources.map(function(s){return '<a href="'+s.url+'" target="_blank" rel="noopener noreferrer">'+s.label+"</a>"}).join("<br>")
+ +"</div>";
+ document.getElementById("app").innerHTML=html;
+}
+function load(){
+ fetch("data.json?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(function(e){
+  document.getElementById("summary").textContent="";
+  document.getElementById("app").innerHTML='<div class="err">데이터를 불러오지 못했습니다. 잠시 후 ↻ 버튼을 눌러 주세요.</div>';
+ });
+}
+document.getElementById("reload").addEventListener("click",load);
+load();setInterval(load,3600000);
+</script></body></html>
