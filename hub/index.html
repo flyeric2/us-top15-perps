@@ -35,24 +35,7 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 @media(max-width:640px){.grid{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(6,1fr)}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:14px}.s{font-size:11px}}
 @media(max-width:400px){.hide{display:none}.t{font-size:15px}.s{font-size:11px}.icon{width:54px;height:54px;font-size:29px}}
 @media(max-height:620px){h1{font-size:23px;margin-bottom:8px}.content{padding:10px 12px 12px}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:15px}.s{font-size:11px}.grid{gap:8px}footer{display:none}body{padding-top:36px}}
-
-#gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#1a3a6b,#3a6ea5 35%,#7fb2d9 60%,#c9a86a);padding:20px}
-#gate.hide{display:none}
-.gate-card{width:100%;max-width:340px;background:var(--win);backdrop-filter:blur(30px) saturate(1.6);-webkit-backdrop-filter:blur(30px) saturate(1.6);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:30px 26px 24px;text-align:center}
-.gate-icon{font-size:44px;margin-bottom:10px}
-.gate-title{font-size:21px;font-weight:800;margin-bottom:6px}
-.gate-sub{font-size:14px;color:var(--sub);margin-bottom:18px}
-#gateForm{display:flex;flex-direction:column;gap:10px}
-#pw{padding:12px 14px;font-size:17px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text);text-align:center;outline:none;font-family:inherit}
-#pw:focus{border-color:#007aff;box-shadow:0 0 0 3px rgba(0,122,255,.25)}
-#gateForm button{padding:12px;font-size:16px;font-weight:700;color:#fff;background:#007aff;border:none;border-radius:10px;cursor:pointer;font-family:inherit}
-#gateForm button:active{transform:scale(.98)}
-.gate-note{font-size:12px;color:var(--sub);margin:-8px 0 14px}
-.gate-err{min-height:20px;font-size:13px;color:#ff3b30;margin-top:10px;font-weight:600}
-.shake{animation:shake .35s}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 </style></head><body>
-<div id="gate"><div class="gate-card" id="gateCard"><div class="gate-icon">🔒</div><div class="gate-title">허브</div><div class="gate-sub">비밀번호를 입력하세요</div><div class="gate-note">접속 기록(IP·대략적 위치·기기)이 저장됩니다.</div><form id="gateForm"><input id="pw" type="password" autocomplete="current-password" placeholder="비밀번호" autofocus><button type="submit">열기</button></form><div class="gate-err" id="gateErr"></div></div></div>
 <div class="menubar"><span>🍎</span><b>허브</b><span class="hide">파일</span><span class="hide">편집</span><span class="hide">보기</span><span class="sp"></span><span id="clock"></span></div>
 <div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">허브</span></div>
 <div class="content"><div class="date" id="date"></div><h1>허브</h1><div class="grid">
@@ -74,19 +57,6 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);</script>
 
-<script>
-(function(){var HASH="2e355fa8b5acf07f4608835401e5a6144f25c505ed9d2689f93df6382890a79c";var gate=document.getElementById("gate");
-try{if(sessionStorage.getItem("hub-unlocked")==="1"){gate.classList.add("hide");return;}}catch(e){}
-var pw=document.getElementById("pw"),err=document.getElementById("gateErr"),card=document.getElementById("gateCard");
-setTimeout(function(){pw.focus();},50);
-document.getElementById("gateForm").addEventListener("submit",function(ev){ev.preventDefault();
-crypto.subtle.digest("SHA-256",new TextEncoder().encode(pw.value)).then(function(buf){
-var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0");}).join("");
-if(hex===HASH){try{sessionStorage.setItem("hub-unlocked","1");}catch(e){}gate.classList.add("hide");}
-else{err.textContent="비밀번호가 맞지 않습니다.";pw.value="";pw.focus();card.classList.remove("shake");void card.offsetWidth;card.classList.add("shake");}
-});});
-})();
-</script>
 <script>
 (function(){try{var data=JSON.stringify({path:location.pathname,ref:document.referrer||"",lang:navigator.language||"",screen:screen.width+"x"+screen.height,tz:(Intl.DateTimeFormat().resolvedOptions().timeZone||""),platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||""});var url="https://macmini.taild5b271.ts.net:8443/log";if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([data],{type:"text/plain"}));}else{fetch(url,{method:"POST",body:data,headers:{"Content-Type":"text/plain"},keepalive:true,mode:"cors"}).catch(function(){});}}catch(e){}})();
 </script>
