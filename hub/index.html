@@ -18,7 +18,7 @@ body{margin:0;height:100dvh;color:var(--text);overflow:hidden;font-family:-apple
 .content{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1;min-height:0}
 .date{font-size:13px;color:var(--sub);font-weight:600}
 h1{font-size:29px;font-weight:800;letter-spacing:-.02em;margin:2px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:12px;flex:1;min-height:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,1fr);gap:12px;flex:1;min-height:0}
 a.card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 6px;transition:transform .15s,box-shadow .15s;min-height:0}
 a.card.wide{grid-column:1/-1;flex-direction:row;gap:12px}a.card.wide .icon{margin-bottom:0}
 a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a.card:active{transform:scale(.97)}
@@ -28,6 +28,9 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a
 .g-green{background:linear-gradient(180deg,#5ad15f,#1d8a2a)}.g-orange{background:linear-gradient(180deg,#ffb340,#e07700)}
 .g-purple{background:linear-gradient(180deg,#bf7bf0,#7d2ae8)}.g-teal{background:linear-gradient(180deg,#5ac8fa,#007aff)}
 .g-pink{background:linear-gradient(180deg,#ff7ab8,#d6006e)}
+.g-naver{background:linear-gradient(180deg,#05d665,#03a94e);color:#fff;font-weight:900}
+.g-youtube{background:linear-gradient(180deg,#ff4e45,#cc0000);color:#fff}
+.g-x{background:linear-gradient(180deg,#3a3a3c,#000);color:#fff;font-weight:900}
 footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;margin-top:8px;text-shadow:0 1px 4px rgba(0,0,0,.4)}
 @media(max-width:400px){.hide{display:none}.t{font-size:15px}.s{font-size:11px}.icon{width:54px;height:54px;font-size:29px}}
 @media(max-height:620px){h1{font-size:23px;margin-bottom:8px}.content{padding:10px 12px 12px}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:15px}.s{font-size:11px}.grid{gap:8px}footer{display:none}body{padding-top:36px}}
@@ -45,6 +48,9 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 <a class="card" href="https://flyeric2.github.io/psychology-transfer-2027/" target="_blank" rel="noopener noreferrer"><div class="icon g-pink">🎓</div><div class="t">편입 현황</div><div class="s">9개 대학 일정</div></a>
 <a class="card" href="https://macmini.taild5b271.ts.net:7443/" target="_blank" rel="noopener noreferrer"><div class="icon g-teal">🖥️</div><div class="t">맥미니 화면</div><div class="s">원격 화면 · Tailscale</div></a>
 <a class="card" href="https://macmini.taild5b271.ts.net:5173/" target="_blank" rel="noopener noreferrer"><div class="icon g-blue">✈️</div><div class="t">Tailfin</div><div class="s">비행 시뮬레이터 · Tailscale</div></a>
+<a class="card" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver">N</div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
+<a class="card" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube">▶</div><div class="t">유튜브</div><div class="s">동영상</div></a>
+<a class="card" href="https://x.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-x">𝕏</div><div class="t">X</div><div class="s">실시간 소식</div></a>
 </div></div></div><footer>자주 여는 페이지</footer>
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);</script>
