@@ -25,13 +25,26 @@ body{margin:0;height:100dvh;color:var(--text);overflow:hidden;font-family:var(--
 .dot{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.1)}
 .r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
 .name{margin-left:6px;font-size:13.5px;font-weight:600;color:var(--sub)}
-.content{padding:28px 32px 32px;display:flex;flex-direction:column;flex:1;min-height:0}
+.content{padding:22px 28px 24px;display:flex;flex-direction:column;flex:1;min-height:0}
 .date{font-size:13px;color:var(--sub);font-weight:600;letter-spacing:.01em}
-h1{font-size:32px;font-weight:700;letter-spacing:-.022em;line-height:1.1;margin:4px 0 20px}
+h1{font-size:30px;font-weight:700;letter-spacing:-.022em;line-height:1.1;margin:4px 0 16px}
 .head{display:flex;align-items:flex-end;gap:16px}.head>div{flex:1;min-width:0}
-.search{flex:none;display:flex;align-items:center;gap:7px;background:#f5f5f7;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--sub);margin-bottom:20px;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+.search{flex:none;display:flex;align-items:center;gap:7px;background:#f5f5f7;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--sub);margin-bottom:16px;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
 .search input{border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:14px;width:130px}
 .search:focus-within{background:#fff;border-color:var(--line-strong);outline:3px solid rgba(0,122,255,.18);outline-offset:1px}
+
+.widgets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px;flex:none}
+.widget{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;min-width:0;animation:rise .5s var(--ease) both}
+.widget:nth-child(2){animation-delay:40ms}.widget:nth-child(3){animation-delay:80ms}
+.wlabel{font-size:12px;font-weight:600;color:var(--sub);letter-spacing:.04em;display:flex;justify-content:space-between;gap:8px}
+.wlabel .src{font-weight:500;letter-spacing:0;white-space:nowrap}
+.wbig{font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wbig .unit{font-size:17px;font-weight:600;color:var(--sub)}
+.wsub{font-size:13px;color:var(--sub);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fxgrid{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin-top:8px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.fxgrid div{display:flex;justify-content:space-between;gap:8px;white-space:nowrap}
+.fxgrid span{color:var(--sub);font-weight:600}
+.fxgrid b{font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:16px;flex:1;min-height:0}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 a.card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 8px;min-height:0;min-width:0;
@@ -41,7 +54,7 @@ a.card:hover{transform:translateY(-2px);background:var(--card-hover);border-colo
 a.card:active{transform:scale(.97);transition-duration:.1s}
 a.card:focus-visible{outline:3px solid rgba(0,122,255,.35);outline-offset:2px}
 a.card.wide .chev{display:none}
-.icon{width:56px;height:56px;flex:none;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;
+.icon{width:50px;height:50px;flex:none;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;
   transition:transform .25s var(--ease)}
 a.card:hover .icon{transform:scale(1.05)}
 .icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -58,14 +71,18 @@ a.card:hover .icon{transform:scale(1.05)}
 .g-youtube{background:#ffecea;color:#cc0000}
 .g-x{background:#f0f0f2;color:#1d1d1f}
 footer{flex:none;text-align:center;color:var(--sub);font-size:12px;margin-top:12px}
-@media(max-width:640px){body{padding:40px 10px 10px}.content{padding:20px 16px 18px}h1{font-size:26px;margin-bottom:14px}.search{margin-bottom:14px}.search input{width:84px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:10px}.icon{width:44px;height:44px;border-radius:13px;margin-bottom:6px}.icon svg{width:23px;height:23px}.icon .glyph{font-size:21px}.t{font-size:13.5px}.s{font-size:11px}}
+@media(max-width:640px){body{padding:40px 10px 10px}.content{padding:16px 14px 14px}.widgets{gap:10px;margin-bottom:10px}.widget{padding:12px 12px;border-radius:16px}.wbig{font-size:21px}.wbig .unit{font-size:13px}.wsub{font-size:11.5px}.fxgrid{font-size:11.5px;gap:1px 8px}.wlabel{font-size:11px}h1{font-size:26px;margin-bottom:14px}.search{margin-bottom:14px}.search input{width:84px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:10px}.icon{width:44px;height:44px;border-radius:13px;margin-bottom:6px}.icon svg{width:23px;height:23px}.icon .glyph{font-size:21px}.t{font-size:13.5px}.s{font-size:11px}}
 @media(max-width:400px){.hide{display:none}}
-@media(max-height:620px){h1{font-size:23px;margin-bottom:10px}.content{padding:14px 16px 16px}.search{margin-bottom:10px}.icon{width:44px;height:44px;margin-bottom:6px}.icon svg{width:23px;height:23px}.t{font-size:14px}.s{font-size:11px}.grid{gap:10px}footer{display:none}body{padding-top:38px}}
-@media(prefers-reduced-motion:reduce){a.card{animation:none;transition:none}a.card:hover{transform:none}a.card:hover .icon{transform:none}.icon{transition:none}}
+@media(max-height:620px){h1{font-size:23px;margin-bottom:10px}.content{padding:14px 16px 16px}.search{margin-bottom:10px}.widgets{margin-bottom:10px;gap:10px}.widget{padding:10px 14px}.wbig{font-size:23px;margin-top:2px}.wsub{display:none}.fxgrid{margin-top:4px}.icon{width:44px;height:44px;margin-bottom:6px}.icon svg{width:23px;height:23px}.t{font-size:14px}.s{font-size:11px}.grid{gap:10px}footer{display:none}body{padding-top:38px}}
+@media(prefers-reduced-motion:reduce){.widget{animation:none}a.card{animation:none;transition:none}a.card:hover{transform:none}a.card:hover .icon{transform:none}.icon{transition:none}}
 </style></head><body>
 <div class="menubar"><b>허브</b><span class="hide">파일</span><span class="hide">편집</span><span class="hide">보기</span><span class="sp"></span><span id="clock"></span></div>
 <div class="window"><div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="name">허브</span></div>
-<div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="grid" id="grid">
+<div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
+<div class="widget"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--</div><div class="wsub" id="wday"></div></div>
+<div class="widget"><div class="wlabel"><span>날씨 · 용인</span><span class="src">Open-Meteo</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div></div>
+<div class="widget"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div><span>CNY</span><b>--</b></div></div></div>
+</div><div class="grid" id="grid">
 <a class="card wide" style="--i:0" href="../" target="_blank" rel="noopener noreferrer"><div class="icon g-blue"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><div><div class="t">미국 종목 실시간 차트</div><div class="s">메인 대시보드</div></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
 <a class="card" style="--i:1" href="../heatmap/" target="_blank" rel="noopener noreferrer"><div class="icon g-red"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></div><div class="t">미국 히트맵</div><div class="s">TOP 40</div></a>
 <a class="card" style="--i:2" href="http://100.102.175.10:8765/" target="_blank" rel="noopener noreferrer"><div class="icon g-green"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></div><div class="t">한국 히트맵</div><div class="s">TOP 40 · Tailscale</div></a>
@@ -83,7 +100,10 @@ footer{flex:none;text-align:center;color:var(--sub);font-size:12px;margin-top:12
 <a class="card" style="--i:14" href="https://companiesmarketcap.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-purple"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.6 5.6 3.6 9S14.4 18.5 12 21c-2.4-2.5-3.6-5.6-3.6-9S9.6 5.5 12 3z"/></svg></div><div class="t long">CompaniesMarketCap</div><div class="s">글로벌 시가총액 순위</div></a>
 </div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
-function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);
+function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후",hh=h%12||12,mm=String(n.getMinutes()).padStart(2,"0");document.getElementById("clock").textContent=w+"요일 "+ap+" "+hh+":"+mm;document.getElementById("wclock").textContent=ap+" "+hh+":"+mm;document.getElementById("wdate").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일";document.getElementById("wday").textContent=w+"요일";}tick();setInterval(tick,20000);
+(function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};
+fetch("https://api.open-meteo.com/v1/forecast?latitude=37.241&longitude=127.177&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML=Math.round(c.temperature_2m)+'<span class="unit">°C</span>';document.getElementById("wcond").textContent=(codes[c.weather_code]||"")+" · 최고 "+Math.round(dy.temperature_2m_max[0])+"° 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";});})();
+(function(){fetch("../heatmap/fx.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){function f(v){return v==null?"--":Number(v).toLocaleString("ko-KR",{minimumFractionDigits:2,maximumFractionDigits:2});}document.getElementById("fxgrid").innerHTML="<div><span>USD</span><b>"+f(j.usd)+"</b></div><div><span>JPY 100</span><b>"+f(j.jpy)+"</b></div><div><span>EUR</span><b>"+f(j.eur)+"</b></div><div><span>CNY</span><b>"+f(j.cny)+"</b></div>";if(j.updated)document.getElementById("fxupd").textContent=j.updated+" 기준";}).catch(function(){document.getElementById("fxupd").textContent="환율 미확인";});})();
 document.getElementById("grid").addEventListener("pointermove",function(e){var c=e.target.closest(".card");if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");c.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%");});var q=document.getElementById("q");q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();document.querySelectorAll(".card").forEach(function(c){c.style.visibility=!v||c.textContent.toLowerCase().includes(v)?"":"hidden";});});document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeElement!==q){e.preventDefault();q.focus();}if(e.key==="Escape"){q.value="";q.dispatchEvent(new Event("input"));q.blur();}});</script>
 
 <script>
