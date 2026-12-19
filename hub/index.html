@@ -31,6 +31,7 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}a
 .g-naver{background:linear-gradient(180deg,#05d665,#03a94e);color:#fff;font-weight:900}
 .g-youtube{background:linear-gradient(180deg,#ff4e45,#cc0000);color:#fff}
 .g-x{background:linear-gradient(180deg,#3a3a3c,#000);color:#fff;font-weight:900}
+.t.long{font-size:15px;overflow-wrap:anywhere}
 footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;margin-top:8px;text-shadow:0 1px 4px rgba(0,0,0,.4)}
 @media(max-width:640px){.grid{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(6,1fr)}.icon{width:48px;height:48px;font-size:26px;margin-bottom:5px}.t{font-size:14px}.s{font-size:11px}}
 @media(max-width:400px){.hide{display:none}.t{font-size:15px}.s{font-size:11px}.icon{width:54px;height:54px;font-size:29px}}
@@ -53,6 +54,7 @@ footer{flex:none;text-align:center;color:rgba(255,255,255,.9);font-size:12px;mar
 <a class="card" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver">N</div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
 <a class="card" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube">▶</div><div class="t">유튜브</div><div class="s">동영상</div></a>
 <a class="card" href="https://x.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-x">𝕏</div><div class="t">X</div><div class="s">실시간 소식</div></a>
+<a class="card" href="https://companiesmarketcap.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-purple">💰</div><div class="t long">CompaniesMarketCap</div><div class="s">글로벌 시가총액 순위</div></a>
 </div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후";h=h%12||12;document.getElementById("clock").textContent=w+"요일 "+ap+" "+h+":"+String(n.getMinutes()).padStart(2,"0");}tick();setInterval(tick,30000);</script>
