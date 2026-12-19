@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20 03:23 KST",
+  "updated_at": "2026-12-20 04:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "종로 금은방서 50대 귀금속 절도 체포",
+      "keyword": "종로 금은방 50대 체포",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%EC%84%9C%2050%EB%8C%80%20%EA%B7%80%EA%B8%88%EC%86%8D%20%EC%A0%88%EB%8F%84%20%EC%B2%B4%ED%8F%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%2050%EB%8C%80%20%EC%B2%B4%ED%8F%AC"
     },
     {
       "rank": 2,
-      "keyword": "KB, 신한은행 꺾고 공동 선두",
+      "keyword": "굿파트너 2",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=KB%2C%20%EC%8B%A0%ED%95%9C%EC%9D%80%ED%96%89%20%EA%BA%BE%EA%B3%A0%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EB%91%90"
+      "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%202"
     },
     {
       "rank": 3,
@@ -23,153 +23,153 @@
     },
     {
       "rank": 4,
-      "keyword": "굿파트너 2",
+      "keyword": "헤그세스 보수행사 연설",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%202"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%A4%EA%B7%B8%EC%84%B8%EC%8A%A4%20%EB%B3%B4%EC%88%98%ED%96%89%EC%82%AC%20%EC%97%B0%EC%84%A4"
     },
     {
       "rank": 5,
+      "keyword": "솔비♥이규한 진심 사랑 이야기",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%86%94%EB%B9%84%E2%99%A5%EC%9D%B4%EA%B7%9C%ED%95%9C%20%EC%A7%84%EC%8B%AC%20%EC%82%AC%EB%9E%91%20%EC%9D%B4%EC%95%BC%EA%B8%B0"
+    },
+    {
+      "rank": 6,
       "keyword": "트럼프 주한미군 철수",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98"
     },
     {
-      "rank": 6,
-      "keyword": "솔비, 이규한 사랑 이야기",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%94%EB%B9%84%2C%20%EC%9D%B4%EA%B7%9C%ED%95%9C%20%EC%82%AC%EB%9E%91%20%EC%9D%B4%EC%95%BC%EA%B8%B0"
-    },
-    {
       "rank": 7,
-      "keyword": "정형돈 지드래곤 번호 삭제",
+      "keyword": "송혜교, 강렬한 문동은",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%ED%98%95%EB%8F%88%20%EC%A7%80%EB%93%9C%EB%9E%98%EA%B3%A4%20%EB%B2%88%ED%98%B8%20%EC%82%AD%EC%A0%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%98%9C%EA%B5%90%2C%20%EA%B0%95%EB%A0%AC%ED%95%9C%20%EB%AC%B8%EB%8F%99%EC%9D%80"
     },
     {
       "rank": 8,
-      "keyword": "중국 메르스 확진",
+      "keyword": "선두로 복귀",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%A9%94%EB%A5%B4%EC%8A%A4%20%ED%99%95%EC%A7%84"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%A0%EB%91%90%EB%A1%9C%20%EB%B3%B5%EA%B7%80"
     },
     {
       "rank": 9,
-      "keyword": "남현희",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%A8%ED%98%84%ED%9D%AC"
-    },
-    {
-      "rank": 10,
-      "keyword": "스페이스X 더블 캐치 재도전",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%EB%8D%94%EB%B8%94%20%EC%BA%90%EC%B9%98%20%EC%9E%AC%EB%8F%84%EC%A0%84"
-    },
-    {
-      "rank": 11,
-      "keyword": "솔비와 이규한, 사랑의 변화",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%94%EB%B9%84%EC%99%80%20%EC%9D%B4%EA%B7%9C%ED%95%9C%2C%20%EC%82%AC%EB%9E%91%EC%9D%98%20%EB%B3%80%ED%99%94"
-    },
-    {
-      "rank": 12,
-      "keyword": "모마 38점으로 선두 탈환",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%A7%88%2038%EC%A0%90%EC%9C%BC%EB%A1%9C%20%EC%84%A0%EB%91%90%20%ED%83%88%ED%99%98"
-    },
-    {
-      "rank": 13,
-      "keyword": "로또 1등 14명 20억씩 당첨",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201%EB%93%B1%2014%EB%AA%85%2020%EC%96%B5%EC%94%A9%20%EB%8B%B9%EC%B2%A8"
-    },
-    {
-      "rank": 14,
-      "keyword": "종로 금은방서 50대 귀금속 훔침",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%EC%84%9C%2050%EB%8C%80%20%EA%B7%80%EA%B8%88%EC%86%8D%20%ED%9B%94%EC%B9%A8"
-    },
-    {
-      "rank": 15,
-      "keyword": "사랑이 온다 OST 발매",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4%20OST%20%EB%B0%9C%EB%A7%A4"
-    },
-    {
-      "rank": 16,
-      "keyword": "정형돈, 지드래곤 번호 지웠다",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%ED%98%95%EB%8F%88%2C%20%EC%A7%80%EB%93%9C%EB%9E%98%EA%B3%A4%20%EB%B2%88%ED%98%B8%20%EC%A7%80%EC%9B%A0%EB%8B%A4"
-    },
-    {
-      "rank": 17,
-      "keyword": "조희대 탄핵 총회 개최",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%B4%9D%ED%9A%8C%20%EA%B0%9C%EC%B5%9C"
-    },
-    {
-      "rank": 18,
-      "keyword": "쌈디, 콘서트 인기 거품인가",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8C%88%EB%94%94%2C%20%EC%BD%98%EC%84%9C%ED%8A%B8%20%EC%9D%B8%EA%B8%B0%20%EA%B1%B0%ED%92%88%EC%9D%B8%EA%B0%80"
-    },
-    {
-      "rank": 19,
-      "keyword": "신도림동 오피스텔 화재 50명 대피",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%8F%84%EB%A6%BC%EB%8F%99%20%EC%98%A4%ED%94%BC%EC%8A%A4%ED%85%94%20%ED%99%94%EC%9E%AC%2050%EB%AA%85%20%EB%8C%80%ED%94%BC"
-    },
-    {
-      "rank": 20,
       "keyword": "티비",
-      "source": "구글트렌드",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%8B%B0%EB%B9%84"
     },
     {
+      "rank": 10,
+      "keyword": "로또 1등 14명 20억 당첨",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201%EB%93%B1%2014%EB%AA%85%2020%EC%96%B5%20%EB%8B%B9%EC%B2%A8"
+    },
+    {
+      "rank": 11,
+      "keyword": "장재인, 사랑이 온다 OST 발매",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EC%9E%AC%EC%9D%B8%2C%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4%20OST%20%EB%B0%9C%EB%A7%A4"
+    },
+    {
+      "rank": 12,
+      "keyword": "솔비♥이규한 사랑의 기록",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%86%94%EB%B9%84%E2%99%A5%EC%9D%B4%EA%B7%9C%ED%95%9C%20%EC%82%AC%EB%9E%91%EC%9D%98%20%EA%B8%B0%EB%A1%9D"
+    },
+    {
+      "rank": 13,
+      "keyword": "종로 금은방서 도주 50대 체포",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%EC%84%9C%20%EB%8F%84%EC%A3%BC%2050%EB%8C%80%20%EC%B2%B4%ED%8F%AC"
+    },
+    {
+      "rank": 14,
+      "keyword": "외치는 장동혁 대표",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%99%B8%EC%B9%98%EB%8A%94%20%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8C%80%ED%91%9C"
+    },
+    {
+      "rank": 15,
+      "keyword": "송혜교, 왜 문동은일까?",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%98%9C%EA%B5%90%2C%20%EC%99%9C%20%EB%AC%B8%EB%8F%99%EC%9D%80%EC%9D%BC%EA%B9%8C%3F"
+    },
+    {
+      "rank": 16,
+      "keyword": "정숙, 영호 뽀뽀 장면 소환 분노",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%88%99%2C%20%EC%98%81%ED%98%B8%20%EB%BD%80%EB%BD%80%20%EC%9E%A5%EB%A9%B4%20%EC%86%8C%ED%99%98%20%EB%B6%84%EB%85%B8"
+    },
+    {
+      "rank": 17,
+      "keyword": "야구부 기프트 위기 맞다",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%95%BC%EA%B5%AC%EB%B6%80%20%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%9C%84%EA%B8%B0%20%EB%A7%9E%EB%8B%A4"
+    },
+    {
+      "rank": 18,
+      "keyword": "강등 맨체스터 유나이티드",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EB%93%B1%20%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
+    },
+    {
+      "rank": 19,
+      "keyword": "놀면 뭐하니",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%86%80%EB%A9%B4%20%EB%AD%90%ED%95%98%EB%8B%88"
+    },
+    {
+      "rank": 20,
+      "keyword": "토트넘",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%ED%86%A0%ED%8A%B8%EB%84%98"
+    },
+    {
       "rank": 21,
+      "keyword": "ลิเวอร์พูล พบ สเปอร์ส",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%B9%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA"
+    },
+    {
+      "rank": 22,
+      "keyword": "liverpool vs spurs",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=liverpool%20vs%20spurs"
+    },
+    {
+      "rank": 23,
       "keyword": "리버풀 대 토트넘",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
     },
     {
-      "rank": 22,
+      "rank": 24,
       "keyword": "레버쿠젠 대 아인트라흐트",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%A0%88%EB%B2%84%EC%BF%A0%EC%A0%A0%20%EB%8C%80%20%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8"
     },
     {
-      "rank": 23,
+      "rank": 25,
+      "keyword": "남현희",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%82%A8%ED%98%84%ED%9D%AC"
+    },
+    {
+      "rank": 26,
       "keyword": "엄지성",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1"
     },
     {
-      "rank": 24,
+      "rank": 27,
       "keyword": "리즈 유나이티드 대 풀럼",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20%EB%8C%80%20%ED%92%80%EB%9F%BC"
     },
     {
-      "rank": 25,
-      "keyword": "노리치 시티 대 울브스",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9A%B8%EB%B8%8C%EC%8A%A4"
-    },
-    {
-      "rank": 26,
+      "rank": 28,
       "keyword": "이영애",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%98%81%EC%95%A0"
-    },
-    {
-      "rank": 27,
-      "keyword": "듄: 파트 3",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
-    },
-    {
-      "rank": 28,
-      "keyword": "맨 시티 대 헐 시티",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0"
     },
     {
       "rank": 29,
