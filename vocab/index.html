@@ -24,11 +24,38 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
 .meaning.hidden{color:#c7c7cc} .state{margin-top:8px;font-size:12px;color:#86868b}
 footer{text-align:center;color:#86868b;font-size:13px;padding:0 16px 28px}
 @media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))} .word{font-size:19px} h1{font-size:24px}}
+
+/* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
+:root{--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--line:#e3e3e2;--sub:#716c64}
+::selection{background:var(--lilac);color:var(--ink)}
+body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Pretendard",sans-serif;background:var(--parchment);color:var(--ink)}
+header{background:rgba(242,240,235,.88);border-bottom:1px solid var(--line)}
+h1{font-weight:500;letter-spacing:-.028em}
+.sub{color:var(--sub)}
+input[type=search]{border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);font-family:inherit}
+input[type=search]:focus{border-color:rgba(113,76,182,.45);outline:3px solid rgba(113,76,182,.16)}
+button{border-radius:16px;background:var(--wine);font-family:inherit;font-weight:600;box-shadow:none}
+button:hover{filter:brightness(1.18)}
+button.secondary{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+button.secondary:hover{background:var(--lilac);filter:none}
+button:focus-visible,input[type=search]:focus-visible{outline:3px solid rgba(113,76,182,.4);outline-offset:2px}
+.hint{background:var(--wine);border-radius:16px;font-weight:500;letter-spacing:-.01em;box-shadow:none}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:none}
+.card:hover{border-color:rgba(113,76,182,.45);box-shadow:0 10px 26px rgba(66,29,36,.10)}
+.card.hl{border-color:var(--violet);background:#efeaff}
+.card.playing{border-color:var(--violet);box-shadow:0 0 0 3px rgba(113,76,182,.28)}
+.word{font-weight:600;letter-spacing:-.02em}
+.badge{color:var(--wine);background:var(--lilac);border-radius:16px}
+.num{color:#a39d93}
+.meaning{color:#4a4642}
+.meaning.hidden{color:#c4beb2}
+.state{color:var(--sub)}
+footer{color:var(--sub)}
 </style></head><body>
-<header><h1>영어 단어</h1><div class="sub">LOGIC TREE V601 · smirch ~ tenebrous · 총 204개 · 파란 표시 = 사진에서 하이라이트된 단어</div>
+<header><h1>영어 단어</h1><div class="sub">LOGIC TREE V601 · smirch ~ tenebrous · 총 204개 · 보라 표시 = 사진에서 하이라이트된 단어</div>
 <div class="controls"><input type="search" id="q" placeholder="단어 또는 뜻 검색">
 <button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>
-<a href="../hub/" style="align-self:center;color:#0071e3;text-decoration:none;font-weight:600">← 허브</a></div></header>
+<a href="../hub/" style="align-self:center;color:#714cb6;text-decoration:none;font-weight:600">← 허브</a></div></header>
 <main><div class="hint">단어를 누르면 발음이 나오고, 한 번 더 누르면 뜻이 나옵니다. 다시 누르면 뜻이 숨겨집니다.</div>
 <div class="grid" id="grid"></div></main>
 <footer>발음: 신경망 음성(en-US-MichelleNeural) · 단어와 뜻은 사진에서 추출</footer>

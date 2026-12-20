@@ -209,7 +209,42 @@
     @media (max-width:640px){.btn{padding:6px 9px;font-size:12px}.traffic{display:none}.btn-group{border-radius:12px}}
     .mid-tone-tiles { filter: brightness(0.86) contrast(1.18) saturate(1.25); }
     .google-tone-tiles { filter: saturate(0.52) brightness(1.07) contrast(0.92); }
-  </style>
+  
+    /* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
+    /* UI chrome only: line colours, station/tunnel labels and map tiles unchanged */
+    :root{--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--line:#e3e3e2;--sub:#716c64}
+    ::selection{background:var(--lilac);color:var(--ink)}
+    html,body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Pretendard",sans-serif;background:var(--parchment);color:var(--ink)}
+    .panel{background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 26px rgba(66,29,36,.10)}
+    .title-box h1{font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+    .title-box p{color:var(--sub)}
+    .badge-warn{background:#efeaff;color:var(--wine);border-radius:16px}
+    .btn-group{background:rgba(255,255,255,.94);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 26px rgba(66,29,36,.10)}
+    .traffic i{box-shadow:none}
+    .traffic i:nth-child(1){background:var(--wine)}
+    .traffic i:nth-child(2){background:var(--lilac)}
+    .traffic i:nth-child(3){background:var(--lagoon)}
+    .btn{background:transparent;color:var(--ink);font-family:inherit;font-weight:600;border-radius:16px;box-shadow:none}
+    .btn:hover{background:var(--parchment)}
+    .btn:active{background:#efeaff}
+    .btn.primary{background:var(--wine);color:#fff;box-shadow:none}
+    .btn.primary:hover{background:#5a2833}
+    .btn.tunnel{background:#efeaff;color:var(--violet)}
+    .btn.tunnel:hover{background:var(--lilac)}
+    .btn:focus-visible{outline:3px solid rgba(113,76,182,.4);outline-offset:2px}
+    .legend{color:var(--ink)}
+    .leaflet-bar{border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 10px 26px rgba(66,29,36,.10)!important}
+    .leaflet-bar a{background:rgba(255,255,255,.96)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink)!important;font-family:inherit}
+    .leaflet-bar a:hover{background:var(--parchment)!important}
+    .leaflet-bar a.leaflet-disabled{color:#b8b2a8!important}
+    .leaflet-control-layers{border:1px solid var(--line)!important;border-radius:16px!important;background:rgba(255,255,255,.96)!important;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 10px 26px rgba(66,29,36,.10)!important;font-family:inherit;color:var(--ink)}
+    .leaflet-control-attribution{background:rgba(242,240,235,.82)!important;backdrop-filter:blur(10px);color:var(--sub)!important;border-radius:16px 0 0 0;font-family:inherit}
+    .leaflet-control-attribution a{color:var(--sub)!important}
+    .leaflet-popup-content-wrapper{border-radius:16px;box-shadow:0 18px 44px rgba(66,29,36,.16);font-family:inherit;background:var(--paper);border:1px solid var(--line)}
+    .leaflet-popup-content{color:var(--ink)}
+    .leaflet-popup-tip{background:var(--paper)}
+    @media (max-width:640px){.btn-group{border-radius:16px}}
+</style>
 </head>
 <body>
   <div class="top-bar">
