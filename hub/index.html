@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light"><title>허브</title>
+<meta name="color-scheme" content="dark"><title>허브</title>
 <style>
 /* hallmark · tokens first · impeccable v4: iPad widget style, vivid gradients, macOS/iPadOS */
 :root{
@@ -190,6 +190,46 @@ a.card:hover .icon,a.card:focus-visible .icon,a.card.zoom .icon{box-shadow:0 12p
 @media(max-height:620px){.newsbar{margin-bottom:10px;padding:4px 10px}.newsbar a{font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){.newsbar .ntrack{animation:none}}
 footer{color:var(--sub)}
+
+/* Dark style */
+:root{--bg:#0b0d12;--card:#171a21;--card-hover:#1e222b;--text:#f4f4f6;--sub:#a7adb8;--accent:#a78bfa;--line:#2a2f3a;--line-strong:rgba(167,139,250,.55);--wine:#7f1d2d;--violet:#8b5cf6;--lilac:#3b2f5e;--lagoon:#0f766e;--parchment:#12151c}
+body{background:radial-gradient(120% 90% at 50% -10%,#1c2130 0%,var(--bg) 58%)}
+::selection{background:#4c1d95;color:#fff}
+.date{color:#c4b5fd}
+.search{background:#171a21;border-color:var(--line);color:var(--sub)}
+.search input{color:var(--text)}
+.search input::placeholder{color:#7d8593}
+.search:focus-within{background:#1e222b;border-color:var(--line-strong);outline-color:rgba(167,139,250,.22)}
+.radio button{background:#7f1d2d;color:#fff}
+.radio .rstop{background:#134e4a}
+.widget{border:1px solid rgba(255,255,255,.08);box-shadow:0 14px 34px rgba(0,0,0,.38)}
+.widget:nth-child(1){background:linear-gradient(135deg,#4c0519,#881337)}
+.widget:nth-child(2){background:linear-gradient(135deg,#042f2e,#0f766e)}
+.widget:nth-child(3){background:linear-gradient(135deg,#2e1065,#6d28d9)}
+.wpop{background:#1b1f28;color:var(--text);border-color:#333947;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.wpop h3 span,.wnow span,.whours span{color:var(--sub)}
+.wnow div{background:#242936}
+.whours div{background:#222733}
+.whours .rain,.wdays .r{color:#93c5fd}
+.wdays div{border-top-color:#2c323f}
+.wdays .c{color:#d6dae2}
+.quote{background:#171a21;color:var(--text);border-color:var(--line);border-left-color:#e11d48}
+.quote .qlabel{color:#c4b5fd}
+.quote .qen{color:#c9ced8}
+.quote .qauthor{color:#fda4af}
+.quote .qplay,.quote .qnav,.quote .qtoday{color:#f4f4f6;background:#242936;border-color:#343b4a}
+.quote .qplay:hover,.quote .qnav:hover,.quote .qtoday:hover{background:#342b52}
+.quote.playing .qplay{background:#881337;color:#fff}
+.newsbar{background:#171a21;border-color:var(--line)}
+.newsbar .nlabel{background:#be123c}
+.newsbar a{color:var(--text)}
+.newsbar a:hover{color:#c4b5fd}
+a.card{background:var(--card);border-color:var(--line);box-shadow:0 10px 26px rgba(0,0,0,.24)}
+a.card:hover{background:var(--card-hover);border-color:rgba(167,139,250,.5);box-shadow:0 16px 36px rgba(0,0,0,.42)}
+.icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 22px rgba(0,0,0,.35)}
+a.card:hover .icon,a.card:focus-visible .icon,a.card.zoom .icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 16px 30px rgba(0,0,0,.5)}
+.g-blue{background:#2563eb}.g-red{background:#dc2626}.g-green{background:#16a34a}.g-orange{background:#d97706}.g-purple{background:#7c3aed}.g-teal{background:#0891b2}.g-pink{background:#db2777}.g-naver{background:#03c75a}.g-youtube{background:#e60012}.g-x{background:#000;border:1px solid #3f4654}
+footer{color:#8b93a3}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
