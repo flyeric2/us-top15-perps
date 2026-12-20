@@ -390,9 +390,18 @@ document.querySelectorAll("a.card").forEach(function(c){
 </script>
 <script>
 (function(){var feeds=["https://www.yna.co.kr/rss/news.xml","https://rss.donga.com/total.xml"];
+var track=document.getElementById("ntrack"),offset=0,paused=false,half=0,last=0;
+track.style.animation="none";
+var bar=track.closest(".newsbar");
+if(bar){bar.addEventListener("mouseenter",function(){paused=true;});bar.addEventListener("mouseleave",function(){paused=false;});}
+function step(ts){if(!last)last=ts;var dt=Math.min(50,ts-last);last=ts;
+if(!paused&&half>0){offset-=dt*0.055;if(-offset>=half)offset+=half;track.style.transform="translateX("+offset+"px)";}
+requestAnimationFrame(step);}
+requestAnimationFrame(step);
 function load(i){if(i>=feeds.length)return;fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(feeds[i])).then(function(r){return r.json();}).then(function(j){var items=(j&&j.items)||[];if(!items.length){load(i+1);return;}
-var track=document.getElementById("ntrack");track.innerHTML="";
+track.innerHTML="";offset=0;track.style.transform="translateX(0)";
 for(var k=0;k<2;k++){items.slice(0,10).forEach(function(it){var a=document.createElement("a");a.href=it.link;a.target="_blank";a.rel="noopener noreferrer";a.textContent=it.title;track.appendChild(a);});}
+requestAnimationFrame(function(){half=track.scrollWidth/2;});
 }).catch(function(){load(i+1);});}
 load(0);setInterval(function(){load(0);},300000);})();
 </script></body></html>
