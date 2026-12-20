@@ -227,7 +227,7 @@
   "source_label": "Tesla Investor Relations 분기 Production, Deliveries and Deployments 발표 수치 (공식 발표 정리본 대조)",
   "source_url": "https://fsd-news.com/en/deliveries",
   "next_release": "2027년 1월 초 Q4 2026 발표 예정",
-  "note": "월별 막대는 분기 공식 인도량 ÷ 3 균등 배분한 월평균 추정입니다. 테슬라는 글로벌 월별 인도량을 발표하지 않으며, 중국 CPCA 월별 수치는 중국 도매·소매만이라 합산하지 않았습니다. 새 분기 발표 시 이 표에 한 줄 추가하면 월별 추정·누적이 자동 계산됩니다.",
+  "note": "분기별 인도량은 Tesla 공식 분기 발표 수치입니다. 새 분기 발표 시 이 표에 한 줄 추가하면 그래프·누적·위젯이 자동 계산됩니다.",
   "quarters": [
    {
     "quarter": "2024 Q1",
