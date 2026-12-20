@@ -14,7 +14,7 @@
   --bg:#f2f5f9; --card:#ffffff; --soft:#f6f8fc;
   --ink:#0f1d33; --sub:#55677f; --muted:#7d8ca1;
   --line:#e2e8f1;
-  --navy:#0d2b52; --navy2:#173f73; --blue:#2563eb; --sky:#e9f0fb;
+  --navy:#0d2b52; --navy2:#173f73; --blue:#714cb6; --sky:#e9f0fb;
   --good:#0b7a55; --good-bg:#eef9f4; --good-line:#cbe7d9;
   --warn:#b54708; --warn-bg:#fff8ec; --warn-line:#f3ddb9;
   --red:#c0392b;
@@ -106,8 +106,8 @@ tbody tr.hl td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
 .ask-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:8px;padding-top:12px;border-top:1px solid #eef2f7;font-size:12.5px;color:var(--sub)}
 .ask-legend span{display:inline-flex;align-items:center;gap:6px}
 .sw{width:14px;height:10px;border-radius:3px;display:inline-block;flex:none}
-.sw-lower{background:#1d4477}
-.sw-upper{background:#bcd0e8}
+.sw-lower{background:#714cb6}
+.sw-upper{background:#d4c7ff}
 .sw-single{background:#0d2b52}
 .ask-legend .ask-note{margin-left:auto;color:var(--muted)}
 
@@ -275,6 +275,34 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
   .lease-rent{font-size:11px}
   .risk-card h3{font-size:13px}
 }
+
+/* Superhuman Refero override */
+:root{--bg:#f2f0eb;--card:#ffffff;--soft:#f2f0eb;--ink:#292827;--sub:#5c5852;--muted:#8a857d;--line:#e3e3e2;--navy:#421d24;--navy2:#5a2731;--blue:#714cb6;--sky:#efeaff;--radius:16px;--shadow:none;--font:Inter,"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{background:#f2f0eb;color:#292827}
+.topbar{background:rgba(242,240,235,.92)}
+.hero,.kpi-card.feature,.verdict{background:#421d24;box-shadow:none;border-radius:16px}
+.eyebrow{color:#d4c7ff}.eyebrow i{background:#d4c7ff}
+.hero h1 .paren{color:#d4c7ff}.lede{color:#f2e9e4}.hero-meta{color:#d8c9c4}
+.kpi-card,.card,.lease-card,.tl-item{box-shadow:none;border-radius:16px}
+.kpi-card.accent,.tl-item.now{background:#fff;border-color:#d4c7ff}
+thead th{background:#f2f0eb;color:#421d24}
+tbody td{color:#292827;border-bottom-color:#e3e3e2}
+tbody tr.hl td{background:#efeaff}
+.table-foot{background:#fbfaf7;border-top-color:#e3e3e2}
+.sw-lower{background:#714cb6}.sw-upper{background:#d4c7ff}.sw-single{background:#421d24}
+.lease-card.ref{background:#fbfaf7}
+.lease-meta span{background:#f2f0eb;color:#421d24}
+.premium-strip{background:#fff;border-color:#d4c7ff;box-shadow:none}
+.parrow{color:#714cb6}.pbadge{background:#0c4243}.pbadge small{color:#cfe8e4}
+.tl-item{border-top-color:#d4c7ff}.tl-item.now{border-top-color:#421d24}
+.tl-title{color:#292827}.tl-desc b{color:#421d24}
+.insight{background:#fff;border-color:#d4c7ff;border-left-color:#714cb6}
+.insight-tag{border-color:#d4c7ff}.insight p{color:#292827}
+.risk-card.up,.risk-card.down{background:#fff}
+.risk-card li{color:#292827}
+.verdict-tag{color:#421d24;background:#d4c7ff}
+.verdict p{color:#f7f0ec}.verdict p b{box-shadow:inset 0 -.42em 0 rgba(212,199,255,.45)}
+.print-btn{box-shadow:none}
 </style>
 </head>
 <body>
@@ -607,7 +635,7 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
   'use strict';
 
   var FONT = '"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
-  var NAVY = '#0d2b52';
+  var NAVY = '#421d24';
   var RED = '#c0392b';
   var charts = [];
 
@@ -724,8 +752,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         labels: dist,
         datasets: [{
           data: pyeong,
-          backgroundColor: ['#0d2b52', '#7c9cc8', '#9db4d2', '#adc0d8', '#bccbe0'],
-          hoverBackgroundColor: ['#0d2b52', '#6b8cbb', '#8ea8c9', '#9fb4cf', '#aebfd8'],
+          backgroundColor: ['#421d24', '#714cb6', '#9a7fd0', '#bda9e6', '#d4c7ff'],
+          hoverBackgroundColor: ['#421d24', '#5f3da3', '#8a6cc4', '#ab94dc', '#c6b4f2'],
           borderRadius: 6,
           borderSkipped: false,
           barPercentage: 0.6,
@@ -774,8 +802,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         labels: dist,
         datasets: [{
           data: vacancy,
-          backgroundColor: ['#0d2b52', '#c7d5e8', '#c7d5e8', '#c7d5e8', '#c7d5e8'],
-          hoverBackgroundColor: ['#0d2b52', '#b5c7de', '#b5c7de', '#b5c7de', '#b5c7de'],
+          backgroundColor: ['#421d24', '#c7d5e8', '#c7d5e8', '#c7d5e8', '#c7d5e8'],
+          hoverBackgroundColor: ['#421d24', '#b5c7de', '#b5c7de', '#b5c7de', '#b5c7de'],
           borderRadius: 6,
           borderSkipped: false,
           barPercentage: 0.6,
@@ -845,8 +873,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         datasets: [
           {
             data: askLow,
-            backgroundColor: ['#1d4477', '#1d4477', '#1d4477', '#16407a', 'rgba(0,0,0,0)'],
-            hoverBackgroundColor: ['#16407a', '#16407a', '#16407a', '#0d2b52', 'rgba(0,0,0,0)'],
+            backgroundColor: ['#714cb6', '#714cb6', '#714cb6', '#714cb6', 'rgba(0,0,0,0)'],
+            hoverBackgroundColor: ['#714cb6', '#714cb6', '#714cb6', '#421d24', 'rgba(0,0,0,0)'],
             borderRadius: 6,
             borderSkipped: false,
             barPercentage: 0.62,
@@ -855,8 +883,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
           },
           {
             data: askHigh,
-            backgroundColor: ['#bcd0e8', '#bcd0e8', '#bcd0e8', '#8fb1d9', '#0d2b52'],
-            hoverBackgroundColor: ['#a9c3e0', '#a9c3e0', '#a9c3e0', '#7da2d0', '#16407a'],
+            backgroundColor: ['#d4c7ff', '#d4c7ff', '#d4c7ff', '#8fb1d9', '#421d24'],
+            hoverBackgroundColor: ['#a9c3e0', '#a9c3e0', '#a9c3e0', '#7da2d0', '#714cb6'],
             borderRadius: 6,
             borderSkipped: false,
             barPercentage: 0.62,
@@ -917,8 +945,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         labels: supplyLabels,
         datasets: [{
           data: supplyRent,
-          backgroundColor: ['#0d2b52', '#1d4477', '#b3c6de'],
-          hoverBackgroundColor: ['#16407a', '#16407a', '#9db4d3'],
+          backgroundColor: ['#421d24', '#714cb6', '#d4c7ff'],
+          hoverBackgroundColor: ['#714cb6', '#714cb6', '#d4c7ff'],
           borderRadius: 6,
           borderSkipped: false,
           barPercentage: 0.56,
@@ -963,8 +991,8 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         labels: [['삼평동 전체 공개 매물', '19건'], ['유스페이스2', '중간값']],
         datasets: [{
           data: median,
-          backgroundColor: ['#b3c6de', '#0d2b52'],
-          hoverBackgroundColor: ['#9db4d3', '#16407a'],
+          backgroundColor: ['#d4c7ff', '#421d24'],
+          hoverBackgroundColor: ['#d4c7ff', '#714cb6'],
           borderRadius: 6,
           borderSkipped: false,
           barPercentage: 0.56,
