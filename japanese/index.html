@@ -23,13 +23,31 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
 .meaning{margin-top:10px;font-size:16px;line-height:1.45;color:#333;min-height:23px}
 .meaning.hidden{color:#c7c7cc} .state{margin-top:8px;font-size:12px;color:#86868b}
 footer{text-align:center;color:#86868b;font-size:13px;padding:0 16px 28px}
+
+.kana-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.kana-panel{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:16px}
+.kana-title{font-size:19px;font-weight:800;margin:0 0 4px}
+.kana-sub{color:#86868b;font-size:13px;margin-bottom:12px}
+.kana-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.kana-cell{background:#fff5f6;color:#1d1d1f;border:1px solid #ffe0e4;border-radius:14px;padding:9px 2px 7px;font-weight:400;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
+.kana-panel.kata .kana-cell{background:#f2f6ff;border-color:#dbe7ff}
+.kana-cell:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.08)}
+.kana-cell.playing{border-color:#e60023;box-shadow:0 0 0 3px rgba(230,0,35,.22)}
+.kana-char{display:block;font-size:28px;font-weight:700;line-height:1.15}
+.kana-read{display:block;font-size:11px;color:#86868b;margin-top:2px;white-space:nowrap}
+.kana-empty{visibility:hidden}
+@media(max-width:760px){.kana-wrap{grid-template-columns:1fr} .kana-char{font-size:24px}}
 @media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))} .word{font-size:20px} h1{font-size:24px}}
 </style></head><body>
 <header><h1>일본어 단어</h1><div class="sub">기초 일본어 · 총 500개 · 히라가나 + 한자 병기</div>
 <div class="controls"><input type="search" id="q" placeholder="단어, 한자 또는 뜻 검색">
 <button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>
 <a href="../hub/" style="align-self:center;color:#e60023;text-decoration:none;font-weight:600">← 허브</a></div></header>
-<main><div class="hint">단어를 누르면 발음이 나오고, 한 번 더 누르면 뜻이 나옵니다. 다시 누르면 뜻이 숨겨집니다.</div>
+<main><section class="kana-wrap" aria-label="히라가나 가타카나 표">
+<div class="kana-panel"><h2 class="kana-title">히라가나 46자</h2><div class="kana-sub">글자를 누르면 발음이 나옵니다</div><div class="kana-grid" id="kanaHira"></div></div>
+<div class="kana-panel kata"><h2 class="kana-title">가타카나 46자</h2><div class="kana-sub">글자를 누르면 발음이 나옵니다</div><div class="kana-grid" id="kanaKata"></div></div>
+</section>
+<div class="hint">단어를 누르면 발음이 나오고, 한 번 더 누르면 뜻이 나옵니다. 다시 누르면 뜻이 숨겨집니다.</div>
 <div class="grid" id="grid"></div></main>
 <footer>발음: 신경망 음성(ja-JP-NanamiNeural) · 기초 일본어 500단어</footer>
 <script>
@@ -77,5 +95,33 @@ document.getElementById('q').oninput=render;
 document.getElementById('shuffle').onclick=()=>{order.sort(()=>Math.random()-.5);render();};
 document.getElementById('showAll').onclick=()=>{WORDS.forEach((_,i)=>{shown.add(i);stage[i]=2;});render();};
 document.getElementById('hideAll').onclick=()=>{shown.clear();stage={};render();};
+const KANA_ROWS=[[{"h": "あ", "k": "ア", "r": "a", "ko": "아", "a": 0}, {"h": "い", "k": "イ", "r": "i", "ko": "이", "a": 1}, {"h": "う", "k": "ウ", "r": "u", "ko": "우", "a": 2}, {"h": "え", "k": "エ", "r": "e", "ko": "에", "a": 3}, {"h": "お", "k": "オ", "r": "o", "ko": "오", "a": 4}], [{"h": "か", "k": "カ", "r": "ka", "ko": "카", "a": 5}, {"h": "き", "k": "キ", "r": "ki", "ko": "키", "a": 6}, {"h": "く", "k": "ク", "r": "ku", "ko": "쿠", "a": 7}, {"h": "け", "k": "ケ", "r": "ke", "ko": "케", "a": 8}, {"h": "こ", "k": "コ", "r": "ko", "ko": "코", "a": 9}], [{"h": "さ", "k": "サ", "r": "sa", "ko": "사", "a": 10}, {"h": "し", "k": "シ", "r": "shi", "ko": "시", "a": 11}, {"h": "す", "k": "ス", "r": "su", "ko": "스", "a": 12}, {"h": "せ", "k": "セ", "r": "se", "ko": "세", "a": 13}, {"h": "そ", "k": "ソ", "r": "so", "ko": "소", "a": 14}], [{"h": "た", "k": "タ", "r": "ta", "ko": "타", "a": 15}, {"h": "ち", "k": "チ", "r": "chi", "ko": "치", "a": 16}, {"h": "つ", "k": "ツ", "r": "tsu", "ko": "츠", "a": 17}, {"h": "て", "k": "テ", "r": "te", "ko": "테", "a": 18}, {"h": "と", "k": "ト", "r": "to", "ko": "토", "a": 19}], [{"h": "な", "k": "ナ", "r": "na", "ko": "나", "a": 20}, {"h": "に", "k": "ニ", "r": "ni", "ko": "니", "a": 21}, {"h": "ぬ", "k": "ヌ", "r": "nu", "ko": "누", "a": 22}, {"h": "ね", "k": "ネ", "r": "ne", "ko": "네", "a": 23}, {"h": "の", "k": "ノ", "r": "no", "ko": "노", "a": 24}], [{"h": "は", "k": "ハ", "r": "ha", "ko": "하", "a": 25}, {"h": "ひ", "k": "ヒ", "r": "hi", "ko": "히", "a": 26}, {"h": "ふ", "k": "フ", "r": "fu", "ko": "후", "a": 27}, {"h": "へ", "k": "ヘ", "r": "he", "ko": "헤", "a": 28}, {"h": "ほ", "k": "ホ", "r": "ho", "ko": "호", "a": 29}], [{"h": "ま", "k": "マ", "r": "ma", "ko": "마", "a": 30}, {"h": "み", "k": "ミ", "r": "mi", "ko": "미", "a": 31}, {"h": "む", "k": "ム", "r": "mu", "ko": "무", "a": 32}, {"h": "め", "k": "メ", "r": "me", "ko": "메", "a": 33}, {"h": "も", "k": "モ", "r": "mo", "ko": "모", "a": 34}], [{"h": "や", "k": "ヤ", "r": "ya", "ko": "야", "a": 35}, null, {"h": "ゆ", "k": "ユ", "r": "yu", "ko": "유", "a": 36}, null, {"h": "よ", "k": "ヨ", "r": "yo", "ko": "요", "a": 37}], [{"h": "ら", "k": "ラ", "r": "ra", "ko": "라", "a": 38}, {"h": "り", "k": "リ", "r": "ri", "ko": "리", "a": 39}, {"h": "る", "k": "ル", "r": "ru", "ko": "루", "a": 40}, {"h": "れ", "k": "レ", "r": "re", "ko": "레", "a": 41}, {"h": "ろ", "k": "ロ", "r": "ro", "ko": "로", "a": 42}], [{"h": "わ", "k": "ワ", "r": "wa", "ko": "와", "a": 43}, null, null, null, {"h": "を", "k": "ヲ", "r": "wo", "ko": "오", "a": 44}], [{"h": "ん", "k": "ン", "r": "n", "ko": "응", "a": 45}, null, null, null, null]];
+function playKana(item,btn){
+ if(audio){audio.pause();}
+ if(playingCard) playingCard.classList.remove('playing');
+ document.querySelectorAll('.kana-cell.playing').forEach(e=>e.classList.remove('playing'));
+ playingCard=btn; btn.classList.add('playing');
+ audio=new Audio('kana-audio/'+String(item.a).padStart(2,'0')+'.mp3?v=20261220');
+ audio.onended=audio.onerror=()=>btn.classList.remove('playing');
+ audio.play().catch(()=>{
+   btn.classList.remove('playing');
+   const u=new SpeechSynthesisUtterance(item.h); u.lang='ja-JP'; u.rate=.8; speechSynthesis.speak(u);
+ });
+}
+function buildKana(id,key){
+ const box=document.getElementById(id);
+ KANA_ROWS.flat().forEach(item=>{
+  if(!item){const e=document.createElement('div');e.className='kana-empty';box.appendChild(e);return;}
+  const b=document.createElement('button');
+  b.type='button'; b.className='kana-cell';
+  b.setAttribute('aria-label',item[key]+' '+item.r+' 발음 듣기');
+  b.innerHTML='<span class="kana-char">'+item[key]+'</span><span class="kana-read">'+item.r+' · '+item.ko+'</span>';
+  b.onclick=()=>playKana(item,b);
+  box.appendChild(b);
+ });
+}
+buildKana('kanaHira','h');
+buildKana('kanaKata','k');
+
 render();
 </script></body></html>
