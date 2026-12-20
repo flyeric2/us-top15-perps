@@ -127,6 +127,59 @@ footer{flex:none;text-align:center;color:rgba(29,29,31,.62);font-weight:500;font
 .radio .rname{font-size:13px;font-weight:600;color:var(--sub);max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:640px){.radio .rname{display:none}.radio button{padding:8px 12px}}
 @media(max-height:620px){.radio{margin-bottom:10px}}
+
+/* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
+:root{
+  --bg:#f2f0eb;--card:#ffffff;--card-hover:#ffffff;
+  --text:#292827;--sub:#716c64;--accent:#714cb6;
+  --line:#e3e3e2;--line-strong:rgba(113,76,182,.45);
+  --wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--parchment:#f2f0eb;
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard",sans-serif;
+}
+::selection{background:var(--lilac);color:var(--text)}
+body{background:var(--parchment)}
+.window{max-width:1080px}
+.date{color:var(--violet);font-weight:600;letter-spacing:.02em}
+h1{font-weight:500;letter-spacing:-.028em;color:var(--text)}
+.search{background:#ffffff;border-color:var(--line);box-shadow:none;border-radius:16px}
+.search:focus-within{border-color:var(--line-strong);outline:3px solid rgba(113,76,182,.16)}
+.radio button{background:var(--wine);box-shadow:none;border-radius:16px}
+.radio button:hover{filter:brightness(1.18)}
+.radio .rstop{background:var(--lagoon)}
+.widget{border-radius:16px;box-shadow:none}
+.widget:nth-child(1){background:var(--wine)}
+.widget:nth-child(2){background:var(--lagoon)}
+.widget:nth-child(3){background:var(--violet)}
+.wlabel{font-weight:600}
+.wbig{font-weight:500;letter-spacing:-.028em}
+.weather:focus-visible{box-shadow:0 0 0 3px rgba(113,76,182,.45)}
+.wpop{background:#ffffff;color:var(--text);border-color:var(--line);border-radius:16px;box-shadow:0 18px 44px rgba(66,29,36,.16)}
+.wpop h3 span,.wnow span,.whours span{color:var(--sub)}
+.wnow div{background:var(--parchment)}
+.whours div{background:#faf8f4}
+.whours .rain,.wdays .r{color:var(--violet)}
+.wdays div{border-top-color:var(--line)}
+.wdays .c{color:#4a4642}
+.quote{background:#ffffff;color:var(--text);border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:16px;box-shadow:none}
+.quote .qlabel{color:var(--violet)}
+.quote .qtext{font-weight:500;letter-spacing:-.02em}
+.quote .qen{color:#5c574f}
+.quote .qauthor{color:var(--wine);font-weight:600}
+.quote .qpos{color:var(--sub)}
+.quote .qplay,.quote .qnav,.quote .qtoday{color:var(--wine);background:var(--parchment);border-color:var(--line);border-radius:16px}
+.quote .qplay:hover,.quote .qnav:hover,.quote .qtoday:hover{background:var(--lilac)}
+.quote .qplay:focus-visible,.quote .qnav:focus-visible,.quote .qtoday:focus-visible{outline:3px solid rgba(113,76,182,.4)}
+.quote.playing .qplay{background:var(--wine);color:#fff}
+a.card{background:#ffffff;border-color:var(--line);border-radius:16px;box-shadow:none}
+a.card:hover{border-color:rgba(113,76,182,.45);box-shadow:0 10px 26px rgba(66,29,36,.10)}
+a.card:focus-visible{outline:3px solid rgba(113,76,182,.35)}
+.icon{border-radius:16px;box-shadow:none}
+a.card:hover .icon,a.card:focus-visible .icon,a.card.zoom .icon{box-shadow:0 12px 24px rgba(66,29,36,.20)}
+.t{font-weight:600}
+.g-blue{background:#3d5a73}.g-red{background:#8c3b47}.g-green{background:#3f6b57}
+.g-orange{background:#b07a3f}.g-purple{background:#714cb6}.g-teal{background:#0c4243}
+.g-pink{background:#a05a7a}.g-naver{background:#1a7f4b}.g-youtube{background:#b03a30}.g-x{background:#292827}
+footer{color:var(--sub)}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
