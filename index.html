@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=674, viewport-fit=cover">
+<meta name="viewport" content="width=644, viewport-fit=cover">
 <title>미국 시총 TOP 20 + 삼성전자·SK하이닉스 · 바이낸스 선물 실시간 시세</title>
 <meta name="description" content="미국 시총 상위 20개 기업과 삼성전자·SK하이닉스의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
 <meta name="color-scheme" content="light">
@@ -36,7 +36,7 @@
     min-height:100vh;
     line-height:1.45;
   }
-  .app{width:674px;min-width:674px;max-width:674px;margin:0 auto;padding:28px 20px 56px}
+  .app{width:644px;min-width:644px;max-width:644px;margin:0 auto;padding:28px 20px 56px}
 
   /* ── header ───────────────────────────── */
   header.top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:nowrap;margin-bottom:22px}
@@ -110,10 +110,10 @@
   .updated b{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600}
 
   /* ── board ────────────────────────────── */
-  .board{width:634px;min-width:634px;max-width:634px;background:linear-gradient(180deg,rgba(18,23,32,.75),rgba(12,15,21,.75));border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+  .board{width:604px;min-width:604px;max-width:604px;background:linear-gradient(180deg,rgba(18,23,32,.75),rgba(12,15,21,.75));border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
   .head,.row{
     display:grid;
-    grid-template-columns:70px 40px 110px 96px 130px 100px;
+    grid-template-columns:70px 40px 110px 96px 100px 100px;
     align-items:center;gap:10px;
     padding:0 18px;
   }
@@ -164,8 +164,8 @@
   .vol small{display:block;font-size:10px;color:var(--muted-2);font-weight:500;margin-top:4px}
 
   /* ── 24h 미니 추이(sparkline) ─────────── */
-  .spark-wrap{position:relative;width:130px;min-width:130px;max-width:130px;height:32px;flex:none}
-  .spark{display:block;width:130px;min-width:130px;max-width:130px;height:32px;overflow:visible;color:var(--muted-2);transition:color .3s}
+  .spark-wrap{position:relative;width:100px;min-width:100px;max-width:100px;height:32px;flex:none}
+  .spark{display:block;width:100px;min-width:100px;max-width:100px;height:32px;overflow:visible;color:var(--muted-2);transition:color .3s}
   .spark.up{color:var(--up)}
   .spark.down{color:var(--down)}
   .spark.flat{color:var(--muted)}
@@ -697,8 +697,8 @@ footer a:hover{color:var(--violet)}
   function drawSpark(sym, tries) {
     var n = nodes[sym], h = hist[sym];
     if (!n || !n.svg) return;
-    // 그래프 폭·높이 고정: 확대/레이아웃 변화와 무관하게 130x32로 그린다
-    var W = 130;
+    // 그래프 폭·높이 고정: 확대/레이아웃 변화와 무관하게 100x32로 그린다
+    var W = 100;
     var H = 32;
     if (!h || !h.ready || !h.closes || h.closes.length < 2) { sparkClass(sym); setSparkState(sym); return; }
 
@@ -880,7 +880,7 @@ footer a:hover{color:var(--violet)}
     if (!g || !n.svg) return;
     var box = n.svg.getBoundingClientRect();
     if (!box.width) return;
-    var x = (ev.clientX - box.left) * (130 / box.width), best = 0, bestD = Infinity;
+    var x = (ev.clientX - box.left) * (100 / box.width), best = 0, bestD = Infinity;
     for (var i = 0; i < g.xs.length; i++) {
       var dx = Math.abs(g.xs[i] - x);
       if (dx < bestD) { bestD = dx; best = i; }
