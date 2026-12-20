@@ -137,7 +137,8 @@
 <body>
 <div id="ticker"><div class="track" id="tickerTrack"></div></div>
 <div id="map"></div>
-
+<div id="news">
+  <div class="viewport"><div class="track" id="newsTrack"></div></div>
 </div>
 
 <div id="chartTip">
@@ -879,7 +880,8 @@
   buildTicker();
   loadFx();
   setInterval(loadFx, 60 * 60 * 1000);
-  
+  loadNews();
+  setInterval(loadNews, 5 * 60 * 1000);
   render();
   restLoad()
     .then(function () { connectWS(); })
