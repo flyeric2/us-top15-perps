@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>제1판교테크노밸리(유스페이스 중심) 오피스 매매·임대 시장 분석 | 2026년 12월</title>
+<meta name="description" content="제1판교테크노밸리(유스페이스 중심) 오피스 매매·임대 시장 공개 데이터 분석 리포트 — 공실률, 경기 상권 비교, 건물별 매매 호가, 유스페이스2 임대 시세, 교통·경제축 모멘텀, 리스크와 전략 시사점.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#f2f5f9; --card:#ffffff; --soft:#f6f8fc;
+  --ink:#0f1d33; --sub:#55677f; --muted:#7d8ca1;
+  --line:#e2e8f1;
+  --navy:#0d2b52; --navy2:#173f73; --blue:#2563eb; --sky:#e9f0fb;
+  --good:#0b7a55; --good-bg:#eef9f4; --good-line:#cbe7d9;
+  --warn:#b54708; --warn-bg:#fff8ec; --warn-line:#f3ddb9;
+  --red:#c0392b;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(13,43,82,.04),0 8px 22px rgba(13,43,82,.06);
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+a{color:inherit}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(242,245,249,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(13,43,82,.08)}
+.topbar-inner{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--navy);white-space:nowrap}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--blue);display:inline-block;flex:none}
+.print-btn{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:8px 14px;font-family:var(--font);font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(13,43,82,.22);transition:transform .15s ease,background .15s ease}
+.print-btn:hover{background:var(--navy2)}
+.print-btn:active{transform:scale(.97)}
+.print-btn svg{width:15px;height:15px;flex:none}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;margin-top:18px;border-radius:24px;padding:34px 34px 28px;color:#fff;background:linear-gradient(135deg,#0a2140 0%,#123763 58%,#1b4d86 100%);box-shadow:0 14px 36px rgba(9,32,64,.24)}
+.hero::before{content:"";position:absolute;right:-130px;top:-140px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(96,160,255,.38),rgba(96,160,255,0) 68%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:-90px;bottom:-170px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(46,120,220,.28),rgba(46,120,220,0) 70%);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;letter-spacing:.02em;color:#c4dbff;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);padding:6px 13px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#59a0ff;display:inline-block}
+.hero h1{font-size:clamp(25px,4.2vw,40px);line-height:1.24;font-weight:800;letter-spacing:-.025em;margin:15px 0 0}
+.hero h1 .paren{font-weight:600;color:#cfe0fb}
+.lede{max-width:800px;margin:12px 0 0;color:#d5e3f6;font-size:clamp(14.5px,1.6vw,16.5px);line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:5px 18px;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:12.5px;color:#a9c4e6;letter-spacing:-.005em}
+
+/* KPI */
+.kpi-top{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.kpi-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.kpi-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.kpi-label{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--sub);letter-spacing:-.01em}
+.kpi-dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+.kpi-val{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px;margin-top:8px}
+.kpi-val .num{font-size:clamp(30px,4.1vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi-val.range .num{font-size:clamp(24px,2.9vw,34px);letter-spacing:-.02em;line-height:1.25}
+.kpi-val .unit{font-size:16px;font-weight:700;color:var(--sub);white-space:nowrap;letter-spacing:-.01em}
+.kpi-val.range .unit{font-size:14px}
+.kpi-sub{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);line-height:1.5}
+.kpi-card.feature{background:linear-gradient(150deg,#0a2140 0%,#123763 62%,#1a4a82 100%);border-color:transparent;box-shadow:0 10px 26px rgba(9,32,64,.22)}
+.kpi-card.feature .kpi-label{color:#b9d2f2}
+.kpi-card.feature .kpi-dot{background:#5aa2ff}
+.kpi-card.feature .kpi-val .num{color:#fff}
+.kpi-card.feature .kpi-val .unit{color:#bcd6ff}
+.kpi-card.feature .kpi-sub{color:#b9d2f2;border-top-color:rgba(255,255,255,.18)}
+.kpi-card.accent{border-color:#c9dbf5;background:linear-gradient(180deg,#f2f8ff 0%,#ffffff 70%)}
+
+/* section scaffold */
+.sec{margin-top:36px}
+.sec-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 14px}
+.chip{flex:none;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;letter-spacing:.02em;margin-top:2px}
+.sec-head h2{margin:0;font-size:clamp(20px,2.5vw,25px);font-weight:800;letter-spacing:-.025em;line-height:1.3}
+.sec-sub{margin:4px 0 0;font-size:14px;color:var(--sub);line-height:1.45}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chart-card{padding:20px 22px 16px;min-width:0}
+.card-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:16.5px;font-weight:800;letter-spacing:-.015em;color:var(--ink)}
+.card-note{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:0}
+.chart-box{position:relative;width:100%;height:292px}
+.chart-box.tall{height:392px}
+.chart-box.short{height:216px}
+
+/* table */
+.table-card{margin-top:16px;padding:6px 0 0;overflow:hidden}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:580px;border-collapse:collapse;font-size:14.5px}
+thead th{background:#f1f6fc;color:#34465f;font-size:12.5px;font-weight:700;padding:12px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+thead th:first-child{text-align:left;padding-left:20px}
+tbody td{padding:13px 14px;border-bottom:1px solid #eef2f7;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:#1e3149}
+tbody td:first-child{text-align:left;padding-left:20px;font-weight:700}
+tbody td .sub{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:1px}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.hl td{background:#edf4fd;color:var(--navy);font-weight:700}
+tbody tr.hl td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
+.table-foot{margin:0;padding:11px 20px 13px;font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid #eef2f7;background:#fbfcfe}
+
+/* asking price legend */
+.ask-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:8px;padding-top:12px;border-top:1px solid #eef2f7;font-size:12.5px;color:var(--sub)}
+.ask-legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.sw-lower{background:#1d4477}
+.sw-upper{background:#bcd0e8}
+.sw-single{background:#0d2b52}
+.ask-legend .ask-note{margin-left:auto;color:var(--muted)}
+
+/* lease */
+.lease-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
+.lease-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-width:0}
+.lease-card.ref{background:#f8fafd;border-style:dashed}
+.lease-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.floor{font-size:19px;font-weight:800;letter-spacing:-.02em;color:var(--navy);white-space:nowrap}
+.badge{flex:none;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:var(--sky);color:var(--blue);white-space:nowrap}
+.badge.gray{background:#eaeff5;color:#5b6b82}
+.lease-area{margin-top:4px;font-size:13px;color:var(--sub);line-height:1.45}
+.lease-rent{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:12px 0 0;font-size:14.5px}
+.lease-rent dt{color:var(--sub);font-weight:600}
+.lease-rent dd{margin:0;text-align:right;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+.lease-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
+.lease-meta span{font-size:12px;font-weight:700;color:#2f4462;background:#eef3f9;border-radius:6px;padding:3px 8px}
+
+.premium-strip{display:flex;align-items:stretch;gap:12px;margin-top:16px;background:linear-gradient(120deg,#f1f7ff 0%,#ffffff 62%);border:1px solid #cddef5;border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.pstat{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.plabel{font-size:12.5px;font-weight:700;color:var(--sub)}
+.pval{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pval small{font-size:14px;font-weight:700;color:var(--sub);margin-left:4px;letter-spacing:0}
+.pstat.hl .pval{color:var(--blue)}
+.parrow{flex:none;display:flex;align-items:center;font-size:24px;font-weight:800;color:#8fabd3}
+.pbadge{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:112px;padding:10px 14px;border-radius:14px;background:var(--navy);color:#fff;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.pbadge small{font-size:11.5px;font-weight:700;color:#bcd6ff;letter-spacing:0;margin-top:3px}
+
+.signal{margin-top:16px;background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:16px;padding:18px 20px}
+.signal-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:8px}
+.signal-tag{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#fff;background:#b45309;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.signal h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.015em;color:#6b3406}
+.signal h3 b{font-size:22px;font-weight:800;color:#8a4508;letter-spacing:-.02em}
+.signal p{margin:0;font-size:14.5px;line-height:1.65;color:#6b4a22}
+.signal p b{color:#5b3408}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tl-item{background:var(--card);border:1px solid var(--line);border-top:4px solid #94b2d8;border-radius:16px;padding:16px 16px 18px;box-shadow:var(--shadow);min-width:0}
+.tl-item.now{border-top-color:var(--navy);background:linear-gradient(180deg,#f3f8ff 0%,#ffffff 72%)}
+.tl-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--blue);background:var(--sky);border-radius:999px;padding:3px 9px;margin-bottom:6px}
+.tl-year{font-size:20px;font-weight:800;letter-spacing:-.025em;color:var(--navy);line-height:1.25}
+.tl-title{margin:7px 0 0;font-size:14.5px;font-weight:700;line-height:1.45;letter-spacing:-.01em;color:#152b47}
+.tl-desc{margin:7px 0 0;font-size:13px;line-height:1.55;color:var(--sub)}
+.tl-desc b{color:#1f3a60}
+
+.insight{display:flex;align-items:flex-start;gap:12px;margin-top:14px;background:#f1f7ff;border:1px solid #d3e2f6;border-left:5px solid var(--blue);border-radius:14px;padding:15px 18px}
+.insight-tag{flex:none;font-size:12px;font-weight:800;color:var(--blue);background:#fff;border:1px solid #c9dbf5;border-radius:999px;padding:4px 10px;white-space:nowrap;margin-top:1px}
+.insight p{margin:0;font-size:14.5px;line-height:1.6;color:#243b5a}
+.insight p b{color:var(--navy)}
+
+/* risk */
+.risk-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.risk-card{border-radius:16px;padding:20px 22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.risk-card.up{background:linear-gradient(180deg,#f0f9f4 0%,#ffffff 78%);border-color:var(--good-line)}
+.risk-card.down{background:linear-gradient(180deg,#fff8ee 0%,#ffffff 78%);border-color:var(--warn-line)}
+.risk-card h3{display:flex;align-items:center;gap:9px;margin:0 0 10px;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.risk-card.up h3{color:var(--good)}
+.risk-card.down h3{color:var(--warn)}
+.risk-card h3 .arrow{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;font-size:12px}
+.risk-card.up h3 .arrow{background:#d6efe2;color:var(--good)}
+.risk-card.down h3 .arrow{background:#f6e2c4;color:var(--warn)}
+.risk-card ul{list-style:none;margin:0;padding:0}
+.risk-card li{position:relative;padding-left:18px;margin:9px 0;font-size:15px;line-height:1.55;color:#22364f}
+.risk-card li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%}
+.risk-card.up li::before{background:#2f9e74}
+.risk-card.down li::before{background:#d08a2c}
+.risk-card li b{color:var(--navy)}
+
+.verdict{margin-top:16px;border-radius:18px;padding:22px 24px;color:#fff;background:linear-gradient(135deg,#0a2140 0%,#143c70 62%,#1b4d86 100%);box-shadow:0 12px 28px rgba(9,32,64,.2)}
+.verdict-tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:#0a2140;background:#bcd6ff;border-radius:999px;padding:4px 11px;margin-bottom:10px}
+.verdict p{margin:0;font-size:clamp(15px,1.8vw,17px);line-height:1.7;color:#e3eefc}
+.verdict p b{color:#ffffff;font-weight:800;box-shadow:inset 0 -0.42em 0 rgba(90,162,255,.32)}
+
+/* footer */
+footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);color:var(--sub);font-size:13.5px;line-height:1.65}
+footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.src-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px}
+.src-list li{position:relative;padding-left:14px;font-size:13.5px}
+.src-list li::before{content:"";position:absolute;left:2px;top:.66em;width:4px;height:4px;border-radius:50%;background:#9fb3cd}
+.src-list b{color:#2c4260;font-weight:700}
+.disclaimer{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.6}
+.noscript{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:#fff8ec;border:1px solid var(--warn-line);font-size:13px;color:#6b4a22}
+
+/* responsive */
+@media (max-width:900px){
+  .kpi-bottom{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .wrap{padding:0 14px 44px}
+  .hero{padding:26px 22px 22px;border-radius:20px;margin-top:12px}
+  .grid-2{grid-template-columns:1fr}
+  .chart-card{padding:16px 14px 12px}
+  .chart-box{height:268px}
+  .chart-box.tall{height:372px}
+  .chart-box.short{height:208px}
+  .lease-grid{grid-template-columns:1fr}
+  .risk-grid{grid-template-columns:1fr}
+  .premium-strip{flex-wrap:wrap}
+  .pstat{flex:1 1 120px}
+  .parrow{display:none}
+  .pbadge{flex:1 1 100%;flex-direction:row;justify-content:center;gap:10px;padding:10px 12px;font-size:22px}
+  .pbadge small{margin-top:0}
+  .src-list{grid-template-columns:1fr}
+  .ask-legend .ask-note{margin-left:0;flex-basis:100%}
+  .insight{flex-direction:column;gap:8px}
+}
+@media (max-width:560px){
+  .timeline{grid-template-columns:1fr}
+  .kpi-card{padding:16px 16px}
+  .kpi-sub{font-size:12.5px}
+  .topbar-inner{padding:8px 14px}
+  .brand{font-size:10.5px;letter-spacing:.08em}
+  .print-btn{padding:7px 11px;font-size:12.5px}
+  .sec{margin-top:30px}
+  .sec-head{gap:10px}
+  .chip{width:30px;height:30px;font-size:12px;border-radius:9px}
+}
+@media (max-width:360px){
+  .kpi-top{grid-template-columns:1fr}
+}
+
+/* print */
+@media print{
+  @page{size:A4;margin:11mm}
+  html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:12px}
+  .topbar{display:none !important}
+  .wrap{max-width:none;padding:0}
+  .hero{margin-top:0;border-radius:14px;padding:22px 24px 18px;box-shadow:none}
+  .kpi-top{grid-template-columns:1fr 1fr !important}
+  .kpi-bottom{grid-template-columns:repeat(3,1fr) !important}
+  .kpi-card{box-shadow:none;padding:14px 16px}
+  .kpi-val .num{font-size:26px !important}
+  .kpi-val.range .num{font-size:22px !important}
+  .grid-2{grid-template-columns:1fr 1fr !important;gap:10px}
+  .timeline{grid-template-columns:repeat(4,1fr) !important;gap:10px}
+  .lease-grid{grid-template-columns:repeat(3,1fr) !important;gap:10px}
+  .risk-grid{grid-template-columns:1fr 1fr !important;gap:10px}
+  .card,.kpi-card,.lease-card,.tl-item,.risk-card,.premium-strip,.signal,.insight,.verdict,.table-card{box-shadow:none;break-inside:avoid}
+  .chart-card{padding:12px 14px 8px}
+  .chart-box{height:210px !important}
+  .chart-box.tall{height:300px !important}
+  .chart-box.short{height:170px !important}
+  .sec{margin-top:20px;break-inside:auto}
+  .sec-head{break-after:avoid}
+  .premium-strip{flex-wrap:nowrap !important}
+  .parrow{display:flex !important}
+  .pbadge{flex:none !important;flex-direction:column !important;min-width:96px;font-size:20px !important}
+  .pbadge small{margin-top:3px !important}
+  .source-title{break-before:avoid}
+  footer{margin-top:22px}
+  .table-card{overflow:visible}
+  .table-scroll{overflow:visible}
+  table{min-width:0;font-size:10.5px}
+  thead th,tbody td{padding:6px 8px}
+  .kpi-sub,.lease-area,.tl-desc,.risk-card li,.signal p,.insight p,.verdict p{font-size:10.5px}
+  .card-title{font-size:12.5px}
+  .sec-head h2{font-size:15px}
+  .sec-sub{font-size:10.5px}
+  .tl-year{font-size:14px}
+  .tl-title{font-size:11px}
+  .floor{font-size:14px}
+  .lease-rent{font-size:11px}
+  .risk-card h3{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><i></i>PANGYO OFFICE MARKET REPORT</div>
+    <button class="print-btn" type="button" onclick="window.print()" aria-label="인쇄 또는 PDF로 저장">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+      인쇄 / PDF 저장
+    </button>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow"><i></i>기준: 2026년 12월 · 공개 데이터 기반 리포트</div>
+    <h1>제1판교테크노밸리 <span class="paren">(유스페이스 중심)</span><br>오피스 매매·임대 시장 분석</h1>
+    <p class="lede">공실률·임대료·매매 호가·교통 모멘텀을 공개 자료 기준으로 정리한 판교 오피스 시장 요약 리포트</p>
+    <div class="hero-meta">
+      <span>기준일 2026.12.21</span>
+      <span>한국부동산원 R-ONE 2026 Q3</span>
+      <span>JLL 코리아 2026.08</span>
+      <span>공개 매물 2026.12.20</span>
+    </div>
+  </header>
+
+  <!-- KPI -->
+  <section aria-labelledby="kpi-title">
+    <h2 class="sr-only" id="kpi-title">한눈에 보는 핵심 지표</h2>
+    <div class="kpi-top">
+      <article class="kpi-card feature">
+        <div class="kpi-label"><span class="kpi-dot"></span>판교 오피스 공실률</div>
+        <div class="kpi-val"><span class="num">1.2</span><span class="unit">%</span></div>
+        <div class="kpi-sub">JLL 코리아 · 2026.08 기준 · 국내 최저권</div>
+      </article>
+      <article class="kpi-card accent">
+        <div class="kpi-label"><span class="kpi-dot"></span>R-ONE 공실률</div>
+        <div class="kpi-val"><span class="num">4.1</span><span class="unit">%</span></div>
+        <div class="kpi-sub">한국부동산원 2026 Q3 · 경기 평균 8.8%</div>
+      </article>
+    </div>
+    <div class="kpi-bottom">
+      <article class="kpi-card">
+        <div class="kpi-label"><span class="kpi-dot"></span>유스페이스2 매매 호가</div>
+        <div class="kpi-val range"><span class="num">2,000~2,300</span><span class="unit">만 원/평</span></div>
+        <div class="kpi-sub">일반 중대형 · 최상단 2,795만 원</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label"><span class="kpi-dot"></span>유스페이스2 공개 임대 호가 (공급)</div>
+        <div class="kpi-val range"><span class="num">8.0~8.2</span><span class="unit">만 원/평</span></div>
+        <div class="kpi-sub">전용 17.0~17.4만 원 · 2026-12-20 공개 매물</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label"><span class="kpi-dot"></span>IT·정보통신 임차 비중</div>
+        <div class="kpi-val"><span class="num">73.3</span><span class="unit">%</span></div>
+        <div class="kpi-sub">JLL 코리아 · 판교 권역</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 01 상권 비교 -->
+  <section class="sec" aria-labelledby="s-district">
+    <div class="sec-head">
+      <span class="chip">01</span>
+      <div>
+        <h2 id="s-district">경기 주요 오피스 상권 비교</h2>
+        <p class="sec-sub">한국부동산원 R-ONE 2026 Q3 · 월세·공실률·전환율</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card chart-card">
+        <div class="card-title">평당 월세 비교 <span class="card-note">단위: 원/평</span></div>
+        <div class="chart-box">
+          <canvas id="chartDistrictRent" role="img" aria-label="경기 주요 오피스 상권 평당 월세 비교 막대 차트. 판교테크노밸리 92,674원, 분당역세권 64,990원, 마두역 33,931원, 평촌범계 32,218원, 수원시청역 23,315원.">판교테크노밸리 92,674원 · 분당역세권 64,990원 · 마두역 33,931원 · 평촌범계 32,218원 · 수원시청역 23,315원</canvas>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <div class="card-title">공실률 비교 <span class="card-note">% · 점선 = 경기 평균 8.8%</span></div>
+        <div class="chart-box">
+          <canvas id="chartDistrictVacancy" role="img" aria-label="경기 주요 오피스 상권 공실률 비교 막대 차트. 판교테크노밸리 4.1%, 분당역세권 10.9%, 마두역 8.6%, 평촌범계 7.3%, 수원시청역 5.3%. 경기 평균 8.8%.">판교테크노밸리 4.1% · 분당역세권 10.9% · 마두역 8.6% · 평촌범계 7.3% · 수원시청역 5.3%</canvas>
+        </div>
+      </div>
+    </div>
+    <div class="card table-card">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">상권</th>
+              <th scope="col">1㎡ 월세</th>
+              <th scope="col">평당 월세 (약)</th>
+              <th scope="col">공실률</th>
+              <th scope="col">전환율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hl">
+              <td>판교테크노밸리</td>
+              <td>28,083원</td>
+              <td>92,674원</td>
+              <td>4.1%</td>
+              <td>7.2%</td>
+            </tr>
+            <tr>
+              <td>분당역세권</td>
+              <td>19,694원</td>
+              <td>64,990원</td>
+              <td>10.9%</td>
+              <td>6.5%</td>
+            </tr>
+            <tr>
+              <td>마두역</td>
+              <td>10,282원</td>
+              <td>33,931원</td>
+              <td>8.6%</td>
+              <td>6.5%</td>
+            </tr>
+            <tr>
+              <td>평촌범계</td>
+              <td>9,763원</td>
+              <td>32,218원</td>
+              <td>7.3%</td>
+              <td>6.9%</td>
+            </tr>
+            <tr>
+              <td>수원시청역</td>
+              <td>7,065원</td>
+              <td>23,315원</td>
+              <td>5.3%</td>
+              <td>6.6%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-foot">자료: 한국부동산원 R-ONE(2026 Q3). 평당 월세는 1평=3.3㎡ 환산 기준(약)이며, 경기 평균 공실률은 8.8%입니다.</p>
+    </div>
+  </section>
+
+  <!-- 02 매매 호가 -->
+  <section class="sec" aria-labelledby="s-ask">
+    <div class="sec-head">
+      <span class="chip">02</span>
+      <div>
+        <h2 id="s-ask">주요 건물별 매매 호가 비교</h2>
+        <p class="sec-sub">공급 평당 만 원 기준 · 호가 밴드(하단~상단)</p>
+      </div>
+    </div>
+    <div class="card chart-card">
+      <div class="card-title">건물별 공급 평당 매매 호가 <span class="card-note">단위: 만 원/평</span></div>
+      <div class="chart-box tall">
+        <canvas id="chartBuildingPrice" role="img" aria-label="주요 건물별 공급 평당 매매 호가 차트. 우림W시티 1,500~2,000만 원, 삼환하이펙스 1,700~2,000만 원, 판교 세븐벤처밸리/PDC 2,000~2,200만 원, 유스페이스2 일반 2,000~2,300만 원, 유스페이스2 A동 7F 전층 최상단 호가 2,795만 원.">우림W시티 1,500~2,000 · 삼환하이펙스 1,700~2,000 · 판교 세븐벤처밸리/PDC 2,000~2,200 · 유스페이스2 일반 2,000~2,300 · 유스페이스2 A동 7F 2,795 (만 원/평)</canvas>
+      </div>
+      <div class="ask-legend">
+        <span><i class="sw sw-lower"></i>호가 하단</span>
+        <span><i class="sw sw-upper"></i>호가 상단까지 범위</span>
+        <span><i class="sw sw-single"></i>단일 최상단 호가</span>
+        <span class="ask-note">A동 7F 전층 최상단 호가: 공급 966평 · 270억 원 기준</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 임대 시장 -->
+  <section class="sec" aria-labelledby="s-lease">
+    <div class="sec-head">
+      <span class="chip">03</span>
+      <div>
+        <h2 id="s-lease">유스페이스2 임대 시장 상세</h2>
+        <p class="sec-sub">2026-12-20 공개 매물 기준 · 보증금·월세·평당 환산</p>
+      </div>
+    </div>
+    <div class="lease-grid">
+      <article class="lease-card">
+        <div class="lease-top"><span class="floor">5F</span><span class="badge">공개 호가</span></div>
+        <div class="lease-area">전용 83.3평 · 유스페이스2</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>1억 4,124만 원</dd>
+          <dt>월세</dt><dd>1,412만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 8.0만 원</span><span>전용 평당 17.0만 원</span></div>
+      </article>
+      <article class="lease-card">
+        <div class="lease-top"><span class="floor">4F</span><span class="badge">공개 호가</span></div>
+        <div class="lease-area">전용 106.5평 · 유스페이스2</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>1억 8,500만 원</dd>
+          <dt>월세</dt><dd>1,850만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 8.2만 원</span><span>전용 평당 17.4만 원</span></div>
+      </article>
+      <article class="lease-card ref">
+        <div class="lease-top"><span class="floor">B동 5F</span><span class="badge gray">실계약 참고 사례</span></div>
+        <div class="lease-area">전용 62평 / 공급 132평 · 2026.01 공개</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>8,500만 원</dd>
+          <dt>월세</dt><dd>850만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 6.4만 원</span></div>
+      </article>
+    </div>
+
+    <div class="grid-2">
+      <div class="card chart-card">
+        <div class="card-title">공급 평당 월세 <span class="card-note">단위: 만 원/평</span></div>
+        <div class="chart-box short">
+          <canvas id="chartLeaseSupply" role="img" aria-label="유스페이스2 공급 평당 월세 비교 차트. 5F 공개 호가 8.0만 원, 4F 공개 호가 8.2만 원, B동 5F 실계약 참고 사례 6.4만 원.">5F 호가 8.0만 · 4F 호가 8.2만 · B동 5F 실계약 6.4만 (만 원/평)</canvas>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <div class="card-title">전용 평당 월세 중간값 <span class="card-note">단위: 만 원/평</span></div>
+        <div class="chart-box short">
+          <canvas id="chartLeaseMedian" role="img" aria-label="전용 평당 월세 중간값 비교 차트. 삼평동 전체 공개 매물 19건 중간값 14.5만 원, 유스페이스2 중간값 17.2만 원.">삼평동 전체 19건 14.5만 · 유스페이스2 17.2만 (만 원/평)</canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="premium-strip" aria-label="삼평동 전체 대비 유스페이스2 임대 프리미엄">
+      <div class="pstat">
+        <span class="plabel">삼평동 전체 공개 매물 (19건)</span>
+        <span class="pval">14.5<small>만 원/평</small></span>
+      </div>
+      <div class="parrow" aria-hidden="true">→</div>
+      <div class="pstat hl">
+        <span class="plabel">유스페이스2 중간값</span>
+        <span class="pval">17.2<small>만 원/평</small></span>
+      </div>
+      <div class="pbadge">+19%<small>프리미엄</small></div>
+    </div>
+
+    <div class="signal">
+      <div class="signal-head">
+        <span class="signal-tag">전환기 신호</span>
+        <h3>2025.12~2026.05 판교권 본점 이전 <b>241곳</b></h3>
+      </div>
+      <p>본점 이전 기업 중 <b>IT 40% · 스타트업 47%</b>. 강남3구·분당 구축·제2판교로 분산되며 <b>BBD 임대료 조정 국면</b>이 이어지고 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 04 타임라인 -->
+  <section class="sec" aria-labelledby="s-timeline">
+    <div class="sec-head">
+      <span class="chip">04</span>
+      <div>
+        <h2 id="s-timeline">강남~경기남부 교통·경제축 장기 모멘텀</h2>
+        <p class="sec-sub">철도 계획·개통 일정 타임라인</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <article class="tl-item now">
+        <span class="tl-tag">진행 중</span>
+        <div class="tl-year">2026년 12월</div>
+        <h3 class="tl-title">제5차 국가철도망 구축계획 공청회(12/4) 신규사업 반영 → 연내 확정고시 예정</h3>
+        <p class="tl-desc"><b>경기남부광역철도</b> 잠실종합운동장~판교~수지~광교~화성 봉담 50.7km · 사업비 5.3조 원 · B/C 1.2</p>
+      </article>
+      <article class="tl-item">
+        <div class="tl-year">2027년</div>
+        <h3 class="tl-title">8호선 판교 연장 예비타당성조사 결과 예정</h3>
+        <p class="tl-desc">모란~판교 3.78km · 사업비 4,515억 원</p>
+      </article>
+      <article class="tl-item">
+        <div class="tl-year">2028년</div>
+        <h3 class="tl-title">GTX-A 삼성역 개통 예정</h3>
+        <p class="tl-desc">강남 핵심 접근성 대폭 강화</p>
+      </article>
+      <article class="tl-item">
+        <div class="tl-year">2030년 이후</div>
+        <h3 class="tl-title">경기남부광역철도 기본계획 수립 예상</h3>
+        <p class="tl-desc">8호선 판교 연장 착공 목표 2031년</p>
+      </article>
+    </div>
+    <div class="insight">
+      <span class="insight-tag">직주근접 시사점</span>
+      <p>서울 고가권 숨 고르기와 대비되는 <b>분당~수지~수원·용인·동탄 경기남부 주거·업무 벨트 결속 강화</b></p>
+    </div>
+  </section>
+
+  <!-- 05 리스크 & 전략 -->
+  <section class="sec" aria-labelledby="s-risk">
+    <div class="sec-head">
+      <span class="chip">05</span>
+      <div>
+        <h2 id="s-risk">리스크 &amp; 전략 시사점</h2>
+        <p class="sec-sub">상방 요인과 하방 요인, 종합 의견</p>
+      </div>
+    </div>
+    <div class="risk-grid">
+      <article class="risk-card up">
+        <h3><span class="arrow" aria-hidden="true">▲</span>상방 · 강점</h3>
+        <ul>
+          <li>신분당선 단일 축 → <b>3축 철도 확장</b></li>
+          <li>IT·반도체 인재 밀집도 최상위</li>
+          <li>제1판교 핵심 완성형 생태계</li>
+        </ul>
+      </article>
+      <article class="risk-card down">
+        <h3><span class="arrow" aria-hidden="true">▼</span>하방 · 유의</h3>
+        <ul>
+          <li>2012년 준공(14년 차) 노후화</li>
+          <li>2026년 말 제2판교 완공 · 제3판교 공급</li>
+          <li>IT 기업 비용 효율화</li>
+          <li>호가 vs 실계약 괴리</li>
+        </ul>
+      </article>
+    </div>
+    <div class="verdict">
+      <span class="verdict-tag">종합 의견</span>
+      <p>장기적으로 <b>지가·매매가 하방 지지 및 가치 재평가</b>가 유망합니다. 임대료 상승 속도는 신축 대비 경쟁력이 관건이므로, 무리한 인상보다 <b>우량 임차인 유지(공실 방어)</b> 중심 전략이 합리적입니다.</p>
+    </div>
+  </section>
+
+  <footer aria-labelledby="s-source">
+    <h2 id="s-source">출처</h2>
+    <ul class="src-list">
+      <li><b>JLL 코리아</b> (2026.09)</li>
+      <li><b>한국부동산원 R-ONE</b> (2026 Q3)</li>
+      <li><b>국토교통부·수원시·경기도·용인시 보도자료</b> (2026.12)</li>
+      <li><b>블루핀부동산중개 공개 매물</b> (2026.12.20)</li>
+      <li><b>뉴시스</b> (2026.07.11)</li>
+      <li><b>현지 중개사 공개 자료</b></li>
+    </ul>
+    <p class="disclaimer">본 리포트는 공개 자료를 바탕으로 작성한 시장 동향 분석으로, 특정 부동산의 매매·임대 권유나 투자 자문이 아닙니다. 호가·면적 환산 기준에 따라 수치가 달라질 수 있습니다. · 기준일 2026.12.21</p>
+    <noscript><p class="noscript">차트를 보려면 JavaScript를 켜 주세요. 표와 수치는 본문에 함께 표기되어 있습니다.</p></noscript>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var FONT = '"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+  var NAVY = '#0d2b52';
+  var RED = '#c0392b';
+  var charts = [];
+
+  function money(n) { return Number(n).toLocaleString('ko-KR'); }
+
+  var TT = {
+    backgroundColor: '#0b2342',
+    titleColor: '#ffffff',
+    bodyColor: '#dbe7f7',
+    padding: 10,
+    cornerRadius: 8,
+    displayColors: false,
+    titleFont: { weight: '700', size: 12.5 },
+    bodyFont: { size: 12.5 },
+    bodySpacing: 4,
+    caretPadding: 6
+  };
+
+  // 막대 끝 값 라벨 (수평 막대 전용)
+  var barEndLabels = {
+    id: 'barEndLabels',
+    afterDatasetsDraw: function (chart, args, opts) {
+      if (!opts || !opts.labels) return;
+      var ctx = chart.ctx;
+      var meta = chart.getDatasetMeta(opts.dataset != null ? opts.dataset : 0);
+      var xScale = chart.scales.x;
+      var area = chart.chartArea;
+      ctx.save();
+      ctx.font = '700 ' + (opts.size || 12) + 'px ' + FONT;
+      ctx.fillStyle = opts.color || NAVY;
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      for (var i = 0; i < opts.labels.length; i++) {
+        var el = meta.data[i];
+        if (!el || opts.labels[i] == null) continue;
+        var px = (opts.values ? xScale.getPixelForValue(opts.values[i]) : el.x) + 8;
+        var text = opts.labels[i];
+        var w = ctx.measureText(text).width;
+        if (px + w > area.right) px = area.right - w;
+        ctx.fillText(text, px, el.y);
+      }
+      ctx.restore();
+    }
+  };
+
+  // 기준선 (수평 막대: 세로 점선)
+  var refLine = {
+    id: 'refLine',
+    afterDatasetsDraw: function (chart, args, opts) {
+      if (!opts || opts.value == null) return;
+      var ctx = chart.ctx;
+      var area = chart.chartArea;
+      var x = chart.scales.x.getPixelForValue(opts.value);
+      ctx.save();
+      ctx.strokeStyle = opts.color || RED;
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([6, 4]);
+      ctx.beginPath();
+      ctx.moveTo(x, area.top);
+      ctx.lineTo(x, area.bottom);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      if (opts.label) {
+        ctx.font = '700 11px ' + FONT;
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'top';
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = '#ffffff';
+        ctx.strokeText(opts.label, x - 5, area.top + 1);
+        ctx.fillStyle = opts.color || RED;
+        ctx.fillText(opts.label, x - 5, area.top + 1);
+      }
+      ctx.restore();
+    }
+  };
+
+  function add(id, config) {
+    var el = document.getElementById(id);
+    if (!el) return null;
+    var c = new Chart(el, config);
+    charts.push(c);
+    return c;
+  }
+
+  function build() {
+    if (!window.Chart) return;
+
+    Chart.defaults.font.family = FONT;
+    Chart.defaults.font.size = 13;
+    Chart.defaults.color = '#465a75';
+    Chart.defaults.borderColor = '#e9eef5';
+    Chart.defaults.devicePixelRatio = Math.max(2, window.devicePixelRatio || 1);
+
+    var small = window.innerWidth < 600;
+    var endSize = small ? 10.5 : 12;
+    function yTick() { return { font: { size: small ? 11.5 : 13, weight: '600' }, color: '#1c3352', autoSkip: false }; }
+    function xGrid() { return { color: '#edf1f7' }; }
+    function yGrid() { return { display: false }; }
+    function noBorder() { return { display: false }; }
+
+    /* ---------- 01. 상권 비교 ---------- */
+    var dist = ['판교테크노밸리', '분당역세권', '마두역', '평촌범계', '수원시청역'];
+    var m2 = [28083, 19694, 10282, 9763, 7065];
+    var pyeong = [92674, 64990, 33931, 32218, 23315];
+
+    add('chartDistrictRent', {
+      type: 'bar',
+      data: {
+        labels: dist,
+        datasets: [{
+          data: pyeong,
+          backgroundColor: ['#0d2b52', '#7c9cc8', '#9db4d2', '#adc0d8', '#bccbe0'],
+          hoverBackgroundColor: ['#0d2b52', '#6b8cbb', '#8ea8c9', '#9fb4cf', '#aebfd8'],
+          borderRadius: 6,
+          borderSkipped: false,
+          barPercentage: 0.6,
+          categoryPercentage: 0.78
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: small ? 58 : 68, left: 2, top: 4, bottom: 2 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: Object.assign({}, TT, {
+            callbacks: {
+              title: function (items) { return items[0].label; },
+              label: function (c) {
+                return money(pyeong[c.dataIndex]) + '원/평 · 1㎡ 월세 ' + money(m2[c.dataIndex]) + '원';
+              }
+            }
+          }),
+          barEndLabels: { labels: pyeong.map(function (v) { return money(v) + '원'; }), values: pyeong, size: endSize }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 115000,
+            grid: xGrid(),
+            border: noBorder(),
+            ticks: {
+              font: { size: 11.5 },
+              callback: function (v) { return v === 0 ? '0' : money(v / 10000) + '만'; }
+            }
+          },
+          y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
+        }
+      },
+      plugins: [barEndLabels]
+    });
+
+    var vacancy = [4.1, 10.9, 8.6, 7.3, 5.3];
+    add('chartDistrictVacancy', {
+      type: 'bar',
+      data: {
+        labels: dist,
+        datasets: [{
+          data: vacancy,
+          backgroundColor: ['#0d2b52', '#c7d5e8', '#c7d5e8', '#c7d5e8', '#c7d5e8'],
+          hoverBackgroundColor: ['#0d2b52', '#b5c7de', '#b5c7de', '#b5c7de', '#b5c7de'],
+          borderRadius: 6,
+          borderSkipped: false,
+          barPercentage: 0.6,
+          categoryPercentage: 0.78
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: small ? 44 : 52, left: 2, top: 22, bottom: 2 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: Object.assign({}, TT, {
+            callbacks: {
+              title: function (items) { return items[0].label; },
+              label: function (c) { return '공실률 ' + vacancy[c.dataIndex].toFixed(1) + '%'; }
+            }
+          }),
+          barEndLabels: { labels: vacancy.map(function (v) { return v.toFixed(1) + '%'; }), values: vacancy, size: endSize },
+          refLine: { value: 8.8, label: '경기 평균 8.8%', color: RED }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 12.5,
+            grid: xGrid(),
+            border: noBorder(),
+            ticks: {
+              font: { size: 11.5 },
+              stepSize: 3,
+              callback: function (v) { return v + '%'; }
+            }
+          },
+          y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
+        }
+      },
+      plugins: [barEndLabels, refLine]
+    });
+
+    /* ---------- 02. 건물별 매매 호가 ---------- */
+    var askHigh = [2000, 2000, 2200, 2300, 2795];
+    var askLow = [1500, 1700, 2000, 2000, 0];
+    var askLabels = small
+      ? [['우림W시티', '소형~중형'], ['삼환하이펙스', '소형~중형'], ['세븐벤처밸리/PDC', '중대형'], ['유스페이스2', '일반 · 중대형'], ['유스페이스2 A동 7F', '전층 최상단 호가']]
+      : [['우림W시티', '소형~중형'], ['삼환하이펙스', '소형~중형'], ['판교 세븐벤처밸리/PDC', '중대형'], ['유스페이스2 (일반)', '중대형'], ['유스페이스2 A동 7F', '전층 최상단 호가']];
+    var askNames = [
+      '우림W시티 (소형~중형)',
+      '삼환하이펙스 (소형~중형)',
+      '판교 세븐벤처밸리/PDC (중대형)',
+      '유스페이스2 일반 (중대형)',
+      '유스페이스2 A동 7F 전층 최상단 호가'
+    ];
+    var askRange = [
+      '1,500 ~ 2,000만 원/평',
+      '1,700 ~ 2,000만 원/평',
+      '2,000 ~ 2,200만 원/평',
+      '2,000 ~ 2,300만 원/평',
+      '2,795만 원/평 · 공급 966평 · 270억 원'
+    ];
+    var askEnd = ['1,500~2,000', '1,700~2,000', '2,000~2,200', '2,000~2,300', '2,795'];
+
+    add('chartBuildingPrice', {
+      type: 'bar',
+      data: {
+        labels: askLabels,
+        datasets: [
+          {
+            data: askHigh,
+            backgroundColor: ['#bcd0e8', '#bcd0e8', '#bcd0e8', '#8fb1d9', '#0d2b52'],
+            hoverBackgroundColor: ['#a9c3e0', '#a9c3e0', '#a9c3e0', '#7da2d0', '#16407a'],
+            borderRadius: 6,
+            borderSkipped: false,
+            barPercentage: 0.62,
+            categoryPercentage: 0.72,
+            grouped: false
+          },
+          {
+            data: askLow,
+            backgroundColor: ['#1d4477', '#1d4477', '#1d4477', '#16407a', 'rgba(0,0,0,0)'],
+            hoverBackgroundColor: ['#16407a', '#16407a', '#16407a', '#0d2b52', 'rgba(0,0,0,0)'],
+            borderRadius: 6,
+            borderSkipped: false,
+            barPercentage: 0.62,
+            categoryPercentage: 0.72,
+            grouped: false
+          }
+        ]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: small ? 76 : 96, left: 2, top: 4, bottom: 2 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: Object.assign({}, TT, {
+            mode: 'index',
+            intersect: false,
+            filter: function (item) { return item.datasetIndex === 0; },
+            callbacks: {
+              title: function (items) { return askNames[items[0].dataIndex]; },
+              label: function (item) { return askRange[item.dataIndex]; }
+            }
+          }),
+          barEndLabels: { labels: askEnd, values: askHigh, size: small ? 10 : 12 }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 3350,
+            grid: xGrid(),
+            border: noBorder(),
+            ticks: {
+              stepSize: 500,
+              font: { size: 11.5 },
+              callback: function (v) { return v === 0 ? '0' : money(v); }
+            },
+            title: { display: true, text: '공급 평당 호가 (만 원/평)', font: { size: 11.5, weight: '600' }, color: '#70829a' }
+          },
+          y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
+        }
+      },
+      plugins: [barEndLabels]
+    });
+
+    /* ---------- 03. 유스페이스2 임대 ---------- */
+    var supplyRent = [8.0, 8.2, 6.4];
+    var supplyLabels = [['유스페이스2 5F', '공개 호가'], ['유스페이스2 4F', '공개 호가'], ['B동 5F', '실계약 · 2026.01']];
+    var supplyDetail = [
+      '공급 평당 8.0만 원 · 보증금 1억 4,124만 원 / 월 1,412만 원 (전용 83.3평)',
+      '공급 평당 8.2만 원 · 보증금 1억 8,500만 원 / 월 1,850만 원 (전용 106.5평)',
+      '공급 평당 6.4만 원 · 보증금 8,500만 원 / 월 850만 원 (전용 62평 / 공급 132평)'
+    ];
+
+    add('chartLeaseSupply', {
+      type: 'bar',
+      data: {
+        labels: supplyLabels,
+        datasets: [{
+          data: supplyRent,
+          backgroundColor: ['#0d2b52', '#1d4477', '#b3c6de'],
+          hoverBackgroundColor: ['#16407a', '#16407a', '#9db4d3'],
+          borderRadius: 6,
+          borderSkipped: false,
+          barPercentage: 0.56,
+          categoryPercentage: 0.7
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: small ? 50 : 56, left: 2, top: 2, bottom: 2 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: Object.assign({}, TT, {
+            callbacks: {
+              title: function (items) {
+                return items[0].dataIndex === 2 ? 'B동 5F 실계약 참고 사례' : '유스페이스2 ' + (items[0].dataIndex === 0 ? '5F' : '4F') + ' 공개 호가';
+              },
+              label: function (c) { return supplyDetail[c.dataIndex]; }
+            }
+          }),
+          barEndLabels: { labels: ['8.0만', '8.2만', '6.4만'], values: supplyRent, size: endSize }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 10.5,
+            grid: xGrid(),
+            border: noBorder(),
+            ticks: { stepSize: 2, font: { size: 11.5 }, callback: function (v) { return v === 0 ? '0' : v + '만'; } }
+          },
+          y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
+        }
+      },
+      plugins: [barEndLabels]
+    });
+
+    var median = [14.5, 17.2];
+    add('chartLeaseMedian', {
+      type: 'bar',
+      data: {
+        labels: [['삼평동 전체 공개 매물', '19건'], ['유스페이스2', '중간값']],
+        datasets: [{
+          data: median,
+          backgroundColor: ['#b3c6de', '#0d2b52'],
+          hoverBackgroundColor: ['#9db4d3', '#16407a'],
+          borderRadius: 6,
+          borderSkipped: false,
+          barPercentage: 0.56,
+          categoryPercentage: 0.7
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: small ? 54 : 60, left: 2, top: 2, bottom: 2 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: Object.assign({}, TT, {
+            callbacks: {
+              title: function (items) { return items[0].dataIndex === 0 ? '삼평동 전체 공개 매물 19건' : '유스페이스2 공개 매물'; },
+              label: function (c) { return '전용 평당 월세 중간값 ' + median[c.dataIndex].toFixed(1) + '만 원'; }
+            }
+          }),
+          barEndLabels: { labels: ['14.5만', '17.2만'], values: median, size: endSize }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 20.5,
+            grid: xGrid(),
+            border: noBorder(),
+            ticks: { stepSize: 5, font: { size: 11.5 }, callback: function (v) { return v === 0 ? '0' : v + '만'; } }
+          },
+          y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
+        }
+      },
+      plugins: [barEndLabels]
+    });
+
+    window.addEventListener('beforeprint', function () {
+      charts.forEach(function (c) { try { c.resize(); } catch (e) {} });
+    });
+  }
+
+  function start() {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', build);
+    } else {
+      build();
+    }
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(start, start);
+  } else {
+    start();
+  }
+})();
+</script>
+</body>
+</html>
