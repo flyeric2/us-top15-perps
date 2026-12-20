@@ -63,6 +63,40 @@ table{border-collapse:collapse;width:100%}
 .err{color:#df2b1d;font-weight:700;padding:30px 0;font-size:18px}
 @media(max-width:1020px){.widgets{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
 @media(max-width:560px){.page{padding:14px 14px 24px}.widgets{grid-template-columns:1fr 1fr;gap:10px}.widget{min-height:118px;padding:16px}.card{padding:18px 16px}.split{font-size:15px}.state{font-size:16px}}
+
+/* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
+:root{color-scheme:light;--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--mist:#e3e3e2;--sub:#716c64;--font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard",sans-serif}
+::selection{background:var(--lilac);color:var(--ink)}
+
+body{background:var(--parchment);color:var(--ink);font-family:var(--font)}
+.hub-back,.topbar button{background:var(--paper);border:1px solid var(--mist);border-radius:16px;color:var(--wine);box-shadow:none;backdrop-filter:none}
+.hub-back:hover,.topbar button:hover{border-color:rgba(113,76,182,.45);background:#faf8f4}
+.topbar button:focus-visible,.hub-back:focus-visible{outline:3px solid rgba(113,76,182,.35);outline-offset:2px}
+.stamp{color:var(--sub)}
+h1{font-weight:500;letter-spacing:-.028em;color:var(--ink)}
+.subtitle{color:var(--sub)}
+.widget{border-radius:16px;box-shadow:none}
+.widget .cap{font-weight:600}
+.widget .big{font-weight:500;letter-spacing:-.028em}
+.w-purple{background:var(--violet)}
+.w-blue{background:var(--lagoon)}
+.w-green{background:var(--ink)}
+.w-red{background:var(--wine)}
+.card{background:var(--paper);border:1px solid var(--mist);border-radius:16px;box-shadow:none;backdrop-filter:none}
+.card h2{font-weight:600;color:var(--ink)}
+.card .desc{color:var(--sub)}
+.badge{background:var(--lilac);color:var(--wine)}
+.badge.official{background:#e2ecec;color:var(--lagoon)}
+.total-box{background:var(--wine);border-radius:16px;box-shadow:none}
+.total-box .big{font-weight:500;letter-spacing:-.028em}
+.state th,.state td,.tbl th,.tbl td,.hist th,.hist td{border-bottom-color:var(--mist)}
+.state .sub{color:var(--sub)}
+.state tr.sum td{background:#efe9ff}
+.key{background:var(--parchment);border:1px solid var(--mist);border-radius:16px}
+.key h3{color:var(--wine);font-weight:600}
+.chart-title{font-weight:600;color:var(--ink)}
+.notes{color:var(--sub)}
+.notes a{color:var(--violet)}
 </style></head><body>
 <div class="page">
 <div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><button id="reload" type="button">↻ 최신 스냅샷</button></div>
