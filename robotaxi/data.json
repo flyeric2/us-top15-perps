@@ -145,7 +145,7 @@
    "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html"
   }
  ],
- "updated_at": "2026-12-19T15:10:00+09:00",
+ "updated_at": "2026-12-20T10:20:00+09:00",
  "texas_as_of": "2026-12-18",
  "florida_as_of": "2026-12-10",
  "florida_from": "2026-11-03",
@@ -222,5 +222,90 @@
    "from": 2936,
    "to": 3035
   }
- ]
+ ],
+ "deliveries": {
+  "source_label": "Tesla Investor Relations 분기 Production, Deliveries and Deployments 발표 수치 (공식 발표 정리본 대조)",
+  "source_url": "https://fsd-news.com/en/deliveries",
+  "next_release": "2027년 1월 초 Q4 2026 발표 예정",
+  "note": "월별 막대는 분기 공식 인도량 ÷ 3 균등 배분한 월평균 추정입니다. 테슬라는 글로벌 월별 인도량을 발표하지 않으며, 중국 CPCA 월별 수치는 중국 도매·소매만이라 합산하지 않았습니다. 새 분기 발표 시 이 표에 한 줄 추가하면 월별 추정·누적이 자동 계산됩니다.",
+  "quarters": [
+   {
+    "quarter": "2024 Q1",
+    "deliveries": 386810,
+    "production": 433371,
+    "model3y": 369783,
+    "other": 17027
+   },
+   {
+    "quarter": "2024 Q2",
+    "deliveries": 443956,
+    "production": 410831,
+    "model3y": 422405,
+    "other": 21551
+   },
+   {
+    "quarter": "2024 Q3",
+    "deliveries": 462890,
+    "production": 469796,
+    "model3y": 439975,
+    "other": 22915
+   },
+   {
+    "quarter": "2024 Q4",
+    "deliveries": 495570,
+    "production": 459445,
+    "model3y": 471930,
+    "other": 23640
+   },
+   {
+    "quarter": "2025 Q1",
+    "deliveries": 336681,
+    "production": 362615,
+    "model3y": 323800,
+    "other": 12881
+   },
+   {
+    "quarter": "2025 Q2",
+    "deliveries": 384122,
+    "production": 410244,
+    "model3y": 373728,
+    "other": 10394
+   },
+   {
+    "quarter": "2025 Q3",
+    "deliveries": 497099,
+    "production": 447450,
+    "model3y": 481166,
+    "other": 15933
+   },
+   {
+    "quarter": "2025 Q4",
+    "deliveries": 418227,
+    "production": 434358,
+    "model3y": 406585,
+    "other": 11642
+   },
+   {
+    "quarter": "2026 Q1",
+    "deliveries": 358023,
+    "production": 408386,
+    "model3y": 341893,
+    "other": 16130
+   },
+   {
+    "quarter": "2026 Q2",
+    "deliveries": 480126,
+    "production": 451758,
+    "model3y": 467762,
+    "other": 12364
+   },
+   {
+    "quarter": "2026 Q3",
+    "deliveries": 486532,
+    "production": 464391,
+    "model3y": 478237,
+    "other": 8295
+   }
+  ]
+ }
 }
