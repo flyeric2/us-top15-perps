@@ -747,10 +747,11 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         scales: {
           x: {
             beginAtZero: true,
-            max: 115000,
+            max: 120000,
             grid: xGrid(),
             border: noBorder(),
             ticks: {
+              stepSize: 30000,
               font: { size: 11.5 },
               callback: function (v) { return v === 0 ? '0' : money(v / 10000) + '만'; }
             }
@@ -795,7 +796,7 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         scales: {
           x: {
             beginAtZero: true,
-            max: 12.5,
+            max: 12,
             grid: xGrid(),
             border: noBorder(),
             ticks: {
@@ -838,9 +839,9 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         labels: askLabels,
         datasets: [
           {
-            data: askHigh,
-            backgroundColor: ['#bcd0e8', '#bcd0e8', '#bcd0e8', '#8fb1d9', '#0d2b52'],
-            hoverBackgroundColor: ['#a9c3e0', '#a9c3e0', '#a9c3e0', '#7da2d0', '#16407a'],
+            data: askLow,
+            backgroundColor: ['#1d4477', '#1d4477', '#1d4477', '#16407a', 'rgba(0,0,0,0)'],
+            hoverBackgroundColor: ['#16407a', '#16407a', '#16407a', '#0d2b52', 'rgba(0,0,0,0)'],
             borderRadius: 6,
             borderSkipped: false,
             barPercentage: 0.62,
@@ -848,9 +849,9 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
             grouped: false
           },
           {
-            data: askLow,
-            backgroundColor: ['#1d4477', '#1d4477', '#1d4477', '#16407a', 'rgba(0,0,0,0)'],
-            hoverBackgroundColor: ['#16407a', '#16407a', '#16407a', '#0d2b52', 'rgba(0,0,0,0)'],
+            data: askHigh,
+            backgroundColor: ['#bcd0e8', '#bcd0e8', '#bcd0e8', '#8fb1d9', '#0d2b52'],
+            hoverBackgroundColor: ['#a9c3e0', '#a9c3e0', '#a9c3e0', '#7da2d0', '#16407a'],
             borderRadius: 6,
             borderSkipped: false,
             barPercentage: 0.62,
@@ -869,18 +870,18 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
           tooltip: Object.assign({}, TT, {
             mode: 'index',
             intersect: false,
-            filter: function (item) { return item.datasetIndex === 0; },
+            filter: function (item) { return item.datasetIndex === 1; },
             callbacks: {
               title: function (items) { return askNames[items[0].dataIndex]; },
               label: function (item) { return askRange[item.dataIndex]; }
             }
           }),
-          barEndLabels: { labels: askEnd, values: askHigh, size: small ? 10 : 12 }
+          barEndLabels: { labels: askEnd, values: askHigh, dataset: 1, size: small ? 10 : 12 }
         },
         scales: {
           x: {
             beginAtZero: true,
-            max: 3350,
+            max: 3500,
             grid: xGrid(),
             border: noBorder(),
             ticks: {
@@ -939,7 +940,7 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         scales: {
           x: {
             beginAtZero: true,
-            max: 10.5,
+            max: 12,
             grid: xGrid(),
             border: noBorder(),
             ticks: { stepSize: 2, font: { size: 11.5 }, callback: function (v) { return v === 0 ? '0' : v + '만'; } }
@@ -983,10 +984,10 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         scales: {
           x: {
             beginAtZero: true,
-            max: 20.5,
+            max: 24,
             grid: xGrid(),
             border: noBorder(),
-            ticks: { stepSize: 5, font: { size: 11.5 }, callback: function (v) { return v === 0 ? '0' : v + '만'; } }
+            ticks: { stepSize: 6, font: { size: 11.5 }, callback: function (v) { return v === 0 ? '0' : v + '만'; } }
           },
           y: { grid: yGrid(), border: noBorder(), ticks: yTick() }
         }
