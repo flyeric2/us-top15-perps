@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영어 단어 대시보드</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo",sans-serif;background:#f5f5f7;color:#1d1d1f}
+header{position:sticky;top:0;z-index:10;background:rgba(245,245,247,.88);backdrop-filter:blur(14px);padding:18px 20px 12px;border-bottom:1px solid #e3e3e8}
+h1{margin:0;font-size:28px;letter-spacing:-.5px} .sub{color:#6e6e73;font-size:14px;margin-top:4px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+input[type=search]{flex:1;min-width:180px;padding:11px 16px;border:1px solid #d8d8de;border-radius:999px;font-size:16px;background:#fff;outline:none}
+button{padding:10px 16px;border:0;border-radius:999px;background:#0071e3;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+button.secondary{background:#e8e8ed;color:#1d1d1f} button:active{transform:scale(.97)}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
+.hint{background:linear-gradient(120deg,#5e5ce6,#bf5af2);color:#fff;border-radius:20px;padding:16px 20px;font-size:16px;font-weight:600;margin-bottom:16px;box-shadow:0 10px 26px rgba(94,92,230,.28)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:18px;cursor:pointer;min-height:104px;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.card.hl{border-color:#7dd3e8;background:linear-gradient(180deg,#f0fbff,#fff)}
+.card.playing{border-color:#0071e3;box-shadow:0 0 0 3px rgba(0,113,227,.25)}
+.word{font-size:23px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
+.badge{font-size:11px;font-weight:700;color:#0369a1;background:#e0f2fe;border-radius:999px;padding:3px 8px}
+.num{color:#aeaeb2;font-size:12px;font-weight:600}
+.meaning{margin-top:10px;font-size:16px;line-height:1.45;color:#333;min-height:23px}
+.meaning.hidden{color:#c7c7cc} .state{margin-top:8px;font-size:12px;color:#86868b}
+footer{text-align:center;color:#86868b;font-size:13px;padding:0 16px 28px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))} .word{font-size:19px} h1{font-size:24px}}
+</style></head><body>
+<header><h1>영어 단어</h1><div class="sub">LOGIC TREE V601 · smirch ~ tenebrous · 총 204개 · 파란 표시 = 사진에서 하이라이트된 단어</div>
+<div class="controls"><input type="search" id="q" placeholder="단어 또는 뜻 검색">
+<button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>
+<a href="../hub/" style="align-self:center;color:#0071e3;text-decoration:none;font-weight:600">← 허브</a></div></header>
+<main><div class="hint">단어를 누르면 발음이 나오고, 한 번 더 누르면 뜻이 나옵니다. 다시 누르면 뜻이 숨겨집니다.</div>
+<div class="grid" id="grid"></div></main>
+<footer>발음: 신경망 음성(en-US-MichelleNeural) · 단어와 뜻은 사진에서 추출</footer>
+<script>
+const WORDS=[{"w": "smirch", "m": "더럽히다", "h": false}, {"w": "smirk", "m": "의기양양하게 웃다, 자랑스럽게 웃다", "h": false}, {"w": "smolder", "m": "연기를 내다, (감정이) 끓어오르다", "h": false}, {"w": "smudge", "m": "흐리게 하여 알아보지 못하게 하다", "h": false}, {"w": "smug", "m": "점잖 빼는, 자만하는, 자기만족의; 깔끔한", "h": false}, {"w": "smuggler", "m": "밀수입(수출)자; 밀수선", "h": false}, {"w": "sneer", "m": "비웃다, 냉소하다, 조소하다", "h": false}, {"w": "snicker", "m": "소리를 죽이고 낄낄대며 웃다", "h": false}, {"w": "snide", "m": "심술궂은, 비열한; 가짜의", "h": false}, {"w": "snip", "m": "가위로 싹둑 자르다(자르기); 애송이", "h": false}, {"w": "snitch", "m": "밀고하다; 밀고자; 낚아채다, 훔치다", "h": false}, {"w": "snivel", "m": "코를 훌쩍거리다, 훌쩍훌쩍 울다", "h": false}, {"w": "snobbish", "m": "속물근성의", "h": false}, {"w": "snug", "m": "아늑한; 깔끔한; 넉넉한; 비밀의", "h": false}, {"w": "sociopath", "m": "반사회적 이상성격자", "h": false}, {"w": "sod", "m": "잔디(밭)", "h": false}, {"w": "sodden", "m": "흠뻑 젖은; 술 취한", "h": false}, {"w": "sojourn", "m": "일시적으로 살다, 체류하다", "h": false}, {"w": "solder", "m": "납땜(으로 잇다), 결합(하다)", "h": false}, {"w": "solecism", "m": "어법상의 작은 오류; 무례, 실례", "h": false}, {"w": "solemn", "m": "장엄한, 엄숙한, 진지한(sober)", "h": false}, {"w": "solicitousness", "m": "걱정, 근심; 간절한 염원", "h": false}, {"w": "solid-colored", "m": "한 가지 색깔의", "h": false}, {"w": "solidity", "m": "단단함, 건실함", "h": false}, {"w": "soliloquy", "m": "독백(monologue)", "h": false}, {"w": "solstice", "m": "태양의 지점(至點)", "h": false}, {"w": "somber", "m": "어두침침한; 침울한, 우울한", "h": false}, {"w": "somnambulist", "m": "몽유병 환자", "h": false}, {"w": "sonorous", "m": "소리가 울려 퍼지는", "h": false}, {"w": "soot", "m": "검댕(으로 더럽히다); 매연", "h": false}, {"w": "sophism", "m": "궤변", "h": false}, {"w": "sophist", "m": "궤변가", "h": false}, {"w": "sophistry", "m": "궤변", "h": false}, {"w": "sophomoric", "m": "건방진, 미숙하면서도 아는 체하는", "h": false}, {"w": "soupcon", "m": "의심; 소량", "h": false}, {"w": "spangle", "m": "번쩍거리는 작은 물건; 별", "h": false}, {"w": "spatial", "m": "공간의, 공간을 차지하는", "h": false}, {"w": "spatula", "m": "나이프 모양의 주걱; 약 숟가락", "h": false}, {"w": "speckle", "m": "반점(을 찍다)", "h": false}, {"w": "spectrum", "m": "분광, 잔상", "h": false}, {"w": "speculative", "m": "사색에 잠긴; 투기의", "h": false}, {"w": "spelunker", "m": "아마추어 동굴 탐험가", "h": false}, {"w": "sphinx-like", "m": "수수께끼 같은, 불가해한", "h": false}, {"w": "spindly", "m": "가늘고 긴, 호리호리한", "h": false}, {"w": "spiny", "m": "가시가 있는; 곤란한", "h": false}, {"w": "spiral", "m": "나선형(의)", "h": false}, {"w": "spleen", "m": "기분이 언짢음, 악의, 앙심", "h": false}, {"w": "splendor", "m": "광채, 화려함", "h": false}, {"w": "splice", "m": "연결하다, 결합하다", "h": false}, {"w": "splint", "m": "(골절부를 고정하는) 부목", "h": false}, {"w": "spoke", "m": "(차바퀴의) 살", "h": false}, {"w": "spoonerism", "m": "두음 전환(頭音 轉換)", "h": false}, {"w": "spore", "m": "포자(홀씨), 종자", "h": false}, {"w": "sportive", "m": "쾌활한, 까부는, 장난치는", "h": false}, {"w": "sprawling", "m": "(불규칙하게) 쭉 뻗은", "h": false}, {"w": "sprinkler", "m": "물 뿌리는 사람; 살수장치", "h": false}, {"w": "sprocket", "m": "쇠사슬로 구동하는 톱니바퀴", "h": false}, {"w": "spruce", "m": "세련된; 멋부리다(preen)", "h": false}, {"w": "spry", "m": "기운찬, 민첩한", "h": false}, {"w": "spume", "m": "거품(이 일다)", "h": false}, {"w": "spurn", "m": "퇴짜 놓다, 거절하다(snub, rebuff)", "h": false}, {"w": "squad", "m": "분대, 한 조", "h": false}, {"w": "squat", "m": "땅딸막한(stout); 쪼그리고 앉다", "h": false}, {"w": "squeamish", "m": "신경질이 많은; 쉽게 충격을 받는", "h": false}, {"w": "squirrel", "m": "다람쥐; 감추다, 저장하다", "h": false}, {"w": "stalk", "m": "(사냥감, 적 등에) 살금살금 다가가다", "h": false}, {"w": "stall", "m": "마구간, 축사(에 가두다)", "h": false}, {"w": "stanch", "m": "지혈하다, 피가 멎다(staunch)", "h": false}, {"w": "stanza", "m": "(시의) 연(聯)", "h": false}, {"w": "stasis", "m": "정체, 정지", "h": false}, {"w": "statesman", "m": "정치가", "h": false}, {"w": "statuary", "m": "조각상(의)", "h": false}, {"w": "statue", "m": "조각상", "h": false}, {"w": "statutory", "m": "법률의, 법률에 의해 정해진", "h": false}, {"w": "staunch", "m": "지혈하다(시키다); 견고한, 튼튼한", "h": false}, {"w": "steadfast", "m": "마음이 변하지 않는, 확고한", "h": false}, {"w": "steep", "m": "액체에 담그다; 몰두하게 하다; 가파른; 너무 비싼", "h": false}, {"w": "steeped", "m": "액체에 담근(적신), 깊이 스며든", "h": false}, {"w": "stein", "m": "(오지로 만든) 큰 맥주잔", "h": false}, {"w": "stencil", "m": "형판; 등사판 원지; 스텐실 인쇄", "h": false}, {"w": "stenographer", "m": "속기사", "h": false}, {"w": "stentorian", "m": "큰 (목)소리의", "h": false}, {"w": "stereochemistry", "m": "입체화학", "h": false}, {"w": "stereotyped", "m": "틀에 박힌, 진부한", "h": false}, {"w": "sterility", "m": "불임; 불모; 무익; 살균; 무취미", "h": false}, {"w": "sternness", "m": "엄함, 단호함, 냉혹, 준엄함", "h": false}, {"w": "stethoscope", "m": "청진기", "h": false}, {"w": "stickler", "m": "잔소리꾼; 까다로운 사람", "h": false}, {"w": "stigmatize", "m": "낙인을 찍다; 오명을 씌우다", "h": false}, {"w": "stilted", "m": "죽마(竹馬)에 탄; 허풍 떠는, 과장된", "h": false}, {"w": "stimulant", "m": "자극하는; 격려하는; 술; 흥분제", "h": false}, {"w": "stipple", "m": "점(dot)으로 그림; 점묘법(點描法)으로 그리다", "h": false}, {"w": "stockade", "m": "말뚝방책(을 치다)", "h": false}, {"w": "stodgy", "m": "(문체 등) 싫증나는, 진부한", "h": false}, {"w": "stomach", "m": "복부; (모욕 따위를) 참다(bear)", "h": false}, {"w": "stowaway", "m": "밀항자, 무임 승차자", "h": false}, {"w": "strait", "m": "해협; 곤경", "h": false}, {"w": "strand", "m": "외가닥 실이나 철사", "h": false}, {"w": "stratagem", "m": "전략, 계략, 책략", "h": false}, {"w": "stratify", "m": "층을 이루(게 하)다", "h": false}, {"w": "stratum", "m": "층, 계층", "h": false}, {"w": "stream", "m": "시내(brook)", "h": false}, {"w": "striate", "m": "줄(무늬)을 넣다", "h": false}, {"w": "striated", "m": "줄(무늬)이 있는", "h": false}, {"w": "stride", "m": "큰 걸음으로 걷다; 큰 발전", "h": false}, {"w": "stridency", "m": "삐걱거림, 귀에 거슬림", "h": false}, {"w": "strut", "m": "거드름을 피우며 걷다; 버팀목, 받침대", "h": false}, {"w": "stupendous", "m": "깜짝 놀랄만한; 거대한(colossal)", "h": false}, {"w": "stupor", "m": "혼미(coma), 망연자실; 무감각 상태", "h": true}, {"w": "sturdy", "m": "강건한, 건장한, 불굴의, 단호한", "h": false}, {"w": "sty", "m": "돼지우리(pigsty)", "h": true}, {"w": "stygian", "m": "지옥의(같은); 침울한(somber)", "h": true}, {"w": "suave", "m": "온화한, 상냥한; 맛이 순한", "h": false}, {"w": "subaltern", "m": "신하, 부하, 하인", "h": false}, {"w": "subalternate", "m": "하위의, 부하의", "h": true}, {"w": "subdued", "m": "정복된, 억제된", "h": false}, {"w": "subjugate", "m": "정복하다, 복종시키다(vanquish)", "h": false}, {"w": "subordinate", "m": "하위의, 종속하는; 부하", "h": false}, {"w": "suborn", "m": "매수하다, 돈을 주어 교사하다", "h": false}, {"w": "subsistence", "m": "생존, 호구지책", "h": false}, {"w": "substantiate", "m": "구체화하다, 실증하다", "h": false}, {"w": "substantive", "m": "실질적인; 매우 중요한", "h": false}, {"w": "subsume", "m": "포섭하다, 포함시키다", "h": false}, {"w": "subterfuge", "m": "책략, 핑계", "h": false}, {"w": "subterranean", "m": "지하의; 비밀리에 행해지는", "h": false}, {"w": "succor", "m": "구조하다, 구원하다", "h": false}, {"w": "suede", "m": "스웨이드 가죽", "h": true}, {"w": "suffragist", "m": "참정권 확장론자", "h": false}, {"w": "suffuse", "m": "전체를 뒤덮다(overspread)", "h": true}, {"w": "sulky", "m": "부루퉁한; (날씨 등이) 음울한", "h": true}, {"w": "summarily", "m": "즉석에서, 즉결로", "h": true}, {"w": "summon", "m": "소환하다, (의회 등을) 소집하다", "h": false}, {"w": "sumptuary", "m": "경비에 관한(pecuniary); 비용 절감의", "h": true}, {"w": "superannuated", "m": "노후 된, 구식으로 쓸모가 없는", "h": false}, {"w": "superimpose", "m": "덧붙이다; 위에 올려놓다", "h": true}, {"w": "superintend", "m": "관리하다, 감독하다(surveil)", "h": true}, {"w": "supernal", "m": "천상의; 지위가 높은", "h": true}, {"w": "supernova", "m": "초신성", "h": true}, {"w": "supernumerary", "m": "정원 이외의; 필요 이상의", "h": false}, {"w": "supine", "m": "나태한(recumbent)", "h": false}, {"w": "supple", "m": "유연한", "h": false}, {"w": "suppliant", "m": "탄원하는; 탄원자(supplicant)", "h": false}, {"w": "surcease", "m": "정지(하다), 그치다", "h": false}, {"w": "surfeit", "m": "과다, 과도", "h": false}, {"w": "surmount", "m": "극복하다; (산 위에) 오르다", "h": false}, {"w": "surreal", "m": "초현실적인", "h": false}, {"w": "surveillant", "m": "감시하는; 감시자(proctor)", "h": false}, {"w": "sustenance", "m": "음식; 영양; 유지, 부양", "h": true}, {"w": "suture", "m": "솔기; 봉합선, 봉합술", "h": false}, {"w": "svelte", "m": "날씬한; 세련된, 점잖은, 온화한", "h": false}, {"w": "swagger", "m": "거만하게 걷다", "h": false}, {"w": "swarthy", "m": "거무스레한, 가무잡잡한", "h": true}, {"w": "swathe", "m": "(붕대로) 감싸다", "h": true}, {"w": "swelter", "m": "무더위로 고생하다; 찌는 듯한 더위, 폭서", "h": true}, {"w": "swill", "m": "꿀꺽꿀꺽 마시다; 헹구다", "h": true}, {"w": "swindle", "m": "사기(치다), 사취(하다)", "h": false}, {"w": "swine", "m": "돼지; 야비한 남자", "h": true}, {"w": "sybarite", "m": "사치스럽게 놀고먹는 사람", "h": false}, {"w": "Sybaritic", "m": "Sybaris사람의; 사치(주색)에 빠진", "h": true}, {"w": "sycophantic", "m": "아첨 떠는, 알랑거리는", "h": false}, {"w": "syllabus", "m": "(강의의) 요강, 요목, 개요, 시간표", "h": true}, {"w": "symphony", "m": "조화, 조화음, 교향곡", "h": false}, {"w": "synapse", "m": "신경세포의 연결부", "h": false}, {"w": "synchronous", "m": "동시(성)의, 동시에 일어나는", "h": false}, {"w": "syncopate", "m": "앞 음을 생략하다, 중략(中略)하다", "h": true}, {"w": "syncretism", "m": "제설 혼합주의(여러 다른 종교·철학·사상의 혼합)", "h": true}, {"w": "synergic", "m": "함께 일하는, 공동작용의", "h": false}, {"w": "syringe", "m": "(의학용) 스포이트; 주사기", "h": true}, {"w": "tableau", "m": "그림; 극적인 장면", "h": false}, {"w": "tachometer", "m": "회전체의 속도계", "h": true}, {"w": "tackiness", "m": "점성; 끈기", "h": false}, {"w": "tact", "m": "재간(요령, 눈치)", "h": false}, {"w": "tactless", "m": "눈치가 없는; (언행이) 조심성이 없는", "h": false}, {"w": "tadpole", "m": "올챙이", "h": true}, {"w": "tailor", "m": "재단사, 재봉사", "h": false}, {"w": "talisman", "m": "부적", "h": false}, {"w": "talon", "m": "맹금류의 (날카로운) 발톱", "h": true}, {"w": "tamp", "m": "(화약을 구멍에 넣고) 틀어막다(occlude)", "h": true}, {"w": "tamper", "m": "매수하다; 잘못 다루어서 망쳐놓다", "h": false}, {"w": "tan", "m": "(가죽을) 무두질하다; 햇볕에 타다(태우다)", "h": true}, {"w": "tangle", "m": "뒤섞이게 하다; 혼란(시키다)", "h": false}, {"w": "tanker", "m": "유조선; 급유기", "h": true}, {"w": "tantrum", "m": "짜증, 울화", "h": false}, {"w": "taper", "m": "작은 양초; 끝이 점점 가늘어 지다/지는", "h": true}, {"w": "tapestry", "m": "벽에 거는 장식용 카펫", "h": true}, {"w": "tardiness", "m": "느림, 지각", "h": false}, {"w": "tare", "m": "밭의 잡초; -의 용기를 달다(공제하다)", "h": true}, {"w": "tarn", "m": "산 속의 작은 호수", "h": true}, {"w": "tarnish", "m": "녹슬게 하다; 변색시키다; 더럽히다", "h": false}, {"w": "tassel", "m": "옥수수 수염; 가장자리의 장식 술", "h": true}, {"w": "tasteless", "m": "무미건조한, 시시한; 저속한", "h": true}, {"w": "tasty", "m": "감칠맛이 있는; 세련된; 멋있는", "h": true}, {"w": "tatterdemalion", "m": "누더기를 걸친 사람", "h": true}, {"w": "taurine", "m": "황소의, 황소 같은", "h": false}, {"w": "taut", "m": "팽팽한; 긴장된", "h": false}, {"w": "tax", "m": "세금(부과하다); 많은 부담을 주다; 비난하다", "h": true}, {"w": "taxonomist", "m": "분류학자", "h": true}, {"w": "teetotaler", "m": "절대 금주자", "h": false}, {"w": "teetotalism", "m": "절대 금주", "h": false}, {"w": "teleology", "m": "목적론; (목적론의) 목적", "h": false}, {"w": "temperamental", "m": "흥분하기 쉬운", "h": true}, {"w": "temporize", "m": "미루다, 시간을 끌다", "h": true}, {"w": "tendentious", "m": "특정한 경향이 있는, 편향적인", "h": false}, {"w": "tenebrous(e)", "m": "어두운, 음침한", "h": true}];
+let order=WORDS.map((_,i)=>i), shown=new Set(), audio=null, playingCard=null;
+const grid=document.getElementById('grid');
+function render(){
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ grid.innerHTML='';
+ order.forEach(i=>{
+  const x=WORDS[i];
+  if(q && !x.w.toLowerCase().includes(q) && !x.m.includes(q)) return;
+  const c=document.createElement('div');
+  c.className='card'+(x.h?' hl':'');
+  const isShown=shown.has(i);
+  c.innerHTML='<div class="num">'+(i+1)+'</div><div class="word">'+x.w+(x.h?'<span class="badge">하이라이트</span>':'')+'</div>'+
+   '<div class="meaning'+(isShown?'':' hidden')+'">'+(isShown?x.m:'뜻은 한 번 더 누르면')+'</div>'+
+   '<div class="state">'+(isShown?'🔊 발음 다시 듣기 · 뜻 숨기기는 다시 클릭':'🔊 눌러서 발음 듣기')+'</div>';
+  c.onclick=()=>tap(i,c);
+  grid.appendChild(c);
+ });
+ if(!grid.children.length) grid.innerHTML='<p>검색 결과가 없습니다.</p>';
+}
+function speak(i,card){
+ if(audio){audio.pause();}
+ if(playingCard) playingCard.classList.remove('playing');
+ playingCard=card; card.classList.add('playing');
+ audio=new Audio('audio/'+String(i).padStart(3,'0')+'.mp3?v=20261220');
+ audio.onended=audio.onerror=()=>card.classList.remove('playing');
+ audio.play().catch(()=>{
+   card.classList.remove('playing');
+   const u=new SpeechSynthesisUtterance(WORDS[i].w.replace('(e)','')); u.lang='en-US'; u.rate=.85; speechSynthesis.speak(u);
+ });
+}
+let lastTap={};
+function tap(i,card){
+ speak(i,card);
+ const st=stage[i]||0;
+ if(st===0){ stage[i]=1; }
+ else if(st===1){ shown.add(i); stage[i]=2; }
+ else { shown.delete(i); stage[i]=1; }
+ setTimeout(render,60);
+}
+document.getElementById('q').oninput=render;
+document.getElementById('shuffle').onclick=()=>{order.sort(()=>Math.random()-.5);render();};
+document.getElementById('showAll').onclick=()=>{WORDS.forEach((_,i)=>shown.add(i));render();};
+document.getElementById('hideAll').onclick=()=>{shown.clear();stage={};render();};
+render();
+</script></body></html>
