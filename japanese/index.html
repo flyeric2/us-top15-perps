@@ -101,7 +101,7 @@ function playKana(item,btn){
  if(playingCard) playingCard.classList.remove('playing');
  document.querySelectorAll('.kana-cell.playing').forEach(e=>e.classList.remove('playing'));
  playingCard=btn; btn.classList.add('playing');
- audio=new Audio('kana-audio/'+String(item.a).padStart(2,'0')+'.mp3?v=202612201500');
+ audio=new Audio('kana-audio/'+String(item.a).padStart(2,'0')+'.mp3?v=202612201505');
  audio.onended=audio.onerror=()=>btn.classList.remove('playing');
  audio.play().catch(()=>{
    btn.classList.remove('playing');
