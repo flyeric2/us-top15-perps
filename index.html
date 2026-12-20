@@ -164,8 +164,8 @@
   .vol small{display:block;font-size:10px;color:var(--muted-2);font-weight:500;margin-top:4px}
 
   /* ── 24h 미니 추이(sparkline) ─────────── */
-  .spark-wrap{position:relative;height:32px;min-width:0}
-  .spark{display:block;width:100%;height:100%;overflow:visible;color:var(--muted-2);transition:color .3s}
+  .spark-wrap{position:relative;width:446px;min-width:446px;max-width:446px;height:32px;flex:none}
+  .spark{display:block;width:446px;min-width:446px;max-width:446px;height:32px;overflow:visible;color:var(--muted-2);transition:color .3s}
   .spark.up{color:var(--up)}
   .spark.down{color:var(--down)}
   .spark.flat{color:var(--muted)}
@@ -697,22 +697,9 @@ footer a:hover{color:var(--violet)}
   function drawSpark(sym, tries) {
     var n = nodes[sym], h = hist[sym];
     if (!n || !n.svg) return;
-    var box = n.wrap.getBoundingClientRect();
-    var bw = Math.round(box.width || n.wrap.clientWidth || 0);
-    var bh = Math.round(box.height || n.wrap.clientHeight || 0);
-    if (bw < 20 || bh < 8) {
-      // 모바일 첫 페인트: 레이아웃이 아직 확정되지 않았다 → rAF로 몇 프레임 더 시도
-      tries = tries || 0;
-      if (tries < 12 && !n.rafPending) {
-        n.rafPending = true;
-        var again = function () { n.rafPending = false; drawSpark(sym, tries + 1); };
-        if (window.requestAnimationFrame) window.requestAnimationFrame(again);
-        else setTimeout(again, 120);
-      }
-      return;
-    }
-    var W = Math.max(40, bw);
-    var H = Math.max(12, bh);
+    // 그래프 폭·높이 고정: 확대/레이아웃 변화와 무관하게 446x32로 그린다
+    var W = 446;
+    var H = 32;
     if (!h || !h.ready || !h.closes || h.closes.length < 2) { sparkClass(sym); setSparkState(sym); return; }
 
     var closes = h.closes, times = h.times;
@@ -893,7 +880,7 @@ footer a:hover{color:var(--violet)}
     if (!g || !n.svg) return;
     var box = n.svg.getBoundingClientRect();
     if (!box.width) return;
-    var x = ev.clientX - box.left, best = 0, bestD = Infinity;
+    var x = (ev.clientX - box.left) * (446 / box.width), best = 0, bestD = Infinity;
     for (var i = 0; i < g.xs.length; i++) {
       var dx = Math.abs(g.xs[i] - x);
       if (dx < bestD) { bestD = dx; best = i; }
