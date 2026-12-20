@@ -647,6 +647,11 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         var text = opts.labels[i];
         var w = ctx.measureText(text).width;
         if (px + w > area.right) px = area.right - w;
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = opts.halo || '#ffffff';
+        ctx.lineJoin = 'round';
+        ctx.strokeText(text, px, el.y);
+        ctx.fillStyle = opts.color || NAVY;
         ctx.fillText(text, px, el.y);
       }
       ctx.restore();
@@ -747,7 +752,7 @@ footer h2{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--ink);letter
         scales: {
           x: {
             beginAtZero: true,
-            max: 120000,
+            max: small ? 130000 : 120000,
             grid: xGrid(),
             border: noBorder(),
             ticks: {
