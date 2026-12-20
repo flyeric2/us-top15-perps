@@ -360,6 +360,32 @@ footer a:hover{color:var(--violet)}
 /* 확대/축소 시 페이지 폭 잘림 방지: 고정 레이아웃(704px)을 화면 폭에 맞춰 축소 */
 html{overflow-x:auto}
 @supports not (zoom:1){.app{margin:0}}
+
+/* 한 화면 대시보드: 행·여백 압축 + 스크롤 없이 전체 표시 */
+.app{padding:14px 20px 12px}
+header.top{margin-bottom:10px}
+.mark{width:40px;height:40px}
+h1{font-size:18px;white-space:nowrap}
+h1 span{display:none}
+.brand p{white-space:nowrap}
+.conn{padding:7px 10px}
+.btn{padding:7px 10px}
+footer .note{max-width:560px}
+footer>div:last-child{white-space:nowrap}
+.stats{gap:8px;margin-bottom:10px}
+.stat{padding:9px 13px}
+.stat .v{font-size:17px;margin-top:2px}
+.toolbar{margin-bottom:8px}
+.head{height:32px}
+.row{height:36px}
+.row::before{top:6px;bottom:6px}
+.nm b{font-size:13.5px}
+.nm i{font-size:10.5px}
+.pill{padding:4px 7px}
+.vol small{margin-top:2px}
+footer{margin-top:10px;font-size:10.5px;line-height:1.5}
+.one-screen,.one-screen body{height:100%;overflow:hidden}
+.one-screen body{display:flex;flex-direction:column;align-items:center}
 </style>
 </head>
 <body>
@@ -1519,12 +1545,21 @@ ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none'
   var W=704;
   function fit(){
     var vw=document.documentElement.clientWidth||window.innerWidth||W;
-    var scale=Math.min(1,vw/W);
+    var vh=document.documentElement.clientHeight||window.innerHeight||0;
+    var h=app.offsetHeight||1;
+    var scale=Math.min(1,vw/W,vh?vh/h:1);
     app.style.zoom=scale;
+    var top=vh?Math.max(0,(vh-h*scale)/2):0;
+    app.style.marginTop=(top/scale)+'px';
+    app.dataset.fitScale=scale.toFixed(4);
+    app.dataset.fitHeight=h;
+    document.documentElement.classList.add('one-screen');
   }
   fit();
   window.addEventListener('resize',fit);
   window.addEventListener('orientationchange',fit);
+  window.addEventListener('load',fit);
+  if(window.ResizeObserver)new ResizeObserver(fit).observe(app);
 })();
 </script>
 </body>
