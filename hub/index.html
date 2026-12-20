@@ -179,6 +179,16 @@ a.card:hover .icon,a.card:focus-visible .icon,a.card.zoom .icon{box-shadow:0 12p
 .g-blue{background:#3d5a73}.g-red{background:#8c3b47}.g-green{background:#3f6b57}
 .g-orange{background:#b07a3f}.g-purple{background:#714cb6}.g-teal{background:#0c4243}
 .g-pink{background:#a05a7a}.g-naver{background:#1a7f4b}.g-youtube{background:#b03a30}.g-x{background:#292827}
+.newsbar{flex:none;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px 12px;margin-bottom:12px;overflow:hidden}
+.newsbar .nlabel{flex:none;font-size:12px;font-weight:800;color:#fff;background:var(--wine);border-radius:999px;padding:3px 10px;letter-spacing:.04em}
+.newsbar .nview{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.newsbar .ntrack{display:inline-flex;gap:44px;white-space:nowrap;animation:nscroll 90s linear infinite;will-change:transform}
+.newsbar:hover .ntrack{animation-play-state:paused}
+.newsbar a{color:var(--text);text-decoration:none;font-size:13.5px;font-weight:600}
+.newsbar a:hover{color:var(--violet);text-decoration:underline}
+@keyframes nscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-height:620px){.newsbar{margin-bottom:10px;padding:4px 10px}.newsbar a{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){.newsbar .ntrack{animation:none}}
 footer{color:var(--sub)}
 </style></head><body>
 <div class="window">
@@ -186,7 +196,7 @@ footer{color:var(--sub)}
 <div class="widget"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div></div>
-</div><div class="quote" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><button class="qnav" id="qprev" type="button" aria-label="이전 영어표현">‹ <span>Previous</span></button><div class="qmain" id="qmain"><div class="qlabel"><span id="qlabeltext">오늘의 영어표현 · Daily English</span><span class="qpos" id="qpos"></span></div><div class="qtext" id="qtext"></div><div class="qen" id="qen" lang="en"></div><div class="qauthor" id="qauthor"></div></div><div class="qcontrols"><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="qtoday" id="qtoday" type="button" hidden>오늘 표현으로</button></div><button class="qnav" id="qnext" type="button" aria-label="다음 영어표현"><span>Next</span> ›</button></div><div class="grid" id="grid">
+</div><div class="quote" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><button class="qnav" id="qprev" type="button" aria-label="이전 영어표현">‹ <span>Previous</span></button><div class="qmain" id="qmain"><div class="qlabel"><span id="qlabeltext">오늘의 영어표현 · Daily English</span><span class="qpos" id="qpos"></span></div><div class="qtext" id="qtext"></div><div class="qen" id="qen" lang="en"></div><div class="qauthor" id="qauthor"></div></div><div class="qcontrols"><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="qtoday" id="qtoday" type="button" hidden>오늘 표현으로</button></div><button class="qnav" id="qnext" type="button" aria-label="다음 영어표현"><span>Next</span> ›</button></div><div class="newsbar" aria-label="뉴스 속보"><span class="nlabel">속보</span><div class="nview"><div class="ntrack" id="ntrack"><span style="font-size:13.5px;color:var(--sub)">뉴스 불러오는 중…</span></div></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
 <a class="card" style="--i:1" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube"><svg viewBox="0 0 24 24"><path class="fill" d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9z"/></svg></div><div class="t">유튜브</div><div class="s">동영상</div></a>
 <a class="card" style="--i:2" href="https://x.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-x"><span class="glyph">𝕏</span></div><div class="t">X</div><div class="s">실시간 소식</div></a>
@@ -338,4 +348,11 @@ document.querySelectorAll("a.card").forEach(function(c){
   c.addEventListener("blur",function(){c.classList.remove("zoom")});
 });
 </script>
-</body></html>
+<script>
+(function(){var feeds=["https://www.yna.co.kr/rss/news.xml","https://rss.donga.com/total.xml"];
+function load(i){if(i>=feeds.length)return;fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(feeds[i])).then(function(r){return r.json();}).then(function(j){var items=(j&&j.items)||[];if(!items.length){load(i+1);return;}
+var track=document.getElementById("ntrack");track.innerHTML="";
+for(var k=0;k<2;k++){items.slice(0,10).forEach(function(it){var a=document.createElement("a");a.href=it.link;a.target="_blank";a.rel="noopener noreferrer";a.textContent=it.title;track.appendChild(a);});}
+}).catch(function(){load(i+1);});}
+load(0);setInterval(function(){load(0);},300000);})();
+</script></body></html>
