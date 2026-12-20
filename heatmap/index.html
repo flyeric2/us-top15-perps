@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
 <title>시총 TOP 40 히트맵 · 바이낸스 선물 실시간</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -133,35 +132,6 @@
   #chartTip .ct-sub { font-size: 12px; color: #8fa2bb; margin: 2px 0 8px; font-variant-numeric: tabular-nums; }
   #chartTip canvas { display: block; width: 276px; height: 110px; }
   #chartTip .ct-foot { display: flex; justify-content: space-between; font-size: 12px; color: #8fa2bb; margin-top: 6px; font-variant-numeric: tabular-nums; }
-
-/* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
-
-:root{--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--mist:#e3e3e2;--text:#292827;--muted:#716c64;--line:#e3e3e2;--accent:#714cb6;--font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif}
-::selection{background:var(--lilac);color:var(--text)}
-html,body{background:var(--parchment)}
-body{font-family:var(--font);color:var(--text)}
-#ticker{background:#ffffff;border-bottom:1px solid var(--line)}
-#ticker .item{color:var(--muted)}
-#ticker .item .val{color:var(--text)}
-#ticker .item .chg.up{color:#0a8a5f}
-#ticker .item .chg.down{color:#d92d39}
-#ticker .sep{color:#c9c2b4}
-#news{background:#ffffff;border-top:1px solid var(--line)}
-#news .label{background:var(--wine);color:#fff}
-#news .item{color:var(--text)}
-#news .item .src{color:var(--muted)}
-#news .sep{color:var(--violet)}
-#map{background:var(--parchment)}
-.sector-label{background:var(--parchment);color:var(--text);font-family:var(--font)}
-#bar{background:rgba(255,255,255,.94);border-top:1px solid var(--line);color:var(--muted);font-family:var(--font)}
-#bar .title{color:var(--text)}
-#bar button{background:#ffffff;color:var(--text);border:1px solid var(--line);border-radius:16px;font-family:inherit}
-#bar button:hover{border-color:rgba(113,76,182,.45);color:var(--violet)}
-#err{border-radius:16px}
-#chartTip{background:#ffffff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 44px rgba(66,29,36,.16);font-family:var(--font)}
-#chartTip .ct-title{color:var(--text)}
-#chartTip .ct-sub,#chartTip .ct-foot{color:var(--muted)}
-
 </style>
 </head>
 <body>
@@ -184,7 +154,7 @@ body{font-family:var(--font);color:var(--text)}
   <span class="spacer"></span>
   <span id="clock"></span>
   <span id="updated"></span>
-  <a class="hub-back" href="../hub/" style="background:#ffffff;color:#292827;border:1px solid #e3e3e2;border-radius:16px;padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none">← 허브</a>
+  <a class="hub-back" href="../hub/" style="background:#1a2130;color:#e9eef6;border:1px solid #2a3448;border-radius:8px;padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none">← 허브</a>
   <button id="fsBtn" type="button">전체화면</button>
 </div>
 
@@ -526,7 +496,7 @@ body{font-family:var(--font);color:var(--text)}
     [ 5.0, [0, 96, 44]]
   ];
   function colorFor(chg) {
-    if (chg === null || chg === undefined || isNaN(chg)) return "#8a8478";
+    if (chg === null || chg === undefined || isNaN(chg)) return "#232a38";
     var c = Math.max(-5, Math.min(5, chg));
     for (var i = 1; i < COLOR_STOPS.length; i++) {
       if (c <= COLOR_STOPS[i][0]) {
@@ -592,7 +562,7 @@ body{font-family:var(--font);color:var(--text)}
       if (wsum > 0) {
         var avg = csum / wsum;
         avgEl.textContent = (avg >= 0 ? "+" : "") + avg.toFixed(2) + "%";
-        avgEl.style.color = avg >= 0 ? "#0a8a5f" : "#d92d39";
+        avgEl.style.color = avg >= 0 ? "#2ee6a8" : "#ff8d94";
       } else {
         avgEl.textContent = "";
       }
