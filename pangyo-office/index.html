@@ -310,7 +310,7 @@ tbody tr.hl td{background:#efeaff}
 
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="brand"><i></i>PANGYO OFFICE MARKET REPORT</div>
+    <div class="brand"><i></i>USPACE OFFICE MARKET REPORT</div>
     <button class="print-btn" type="button" onclick="window.print()" aria-label="인쇄 또는 PDF로 저장">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
       인쇄 / PDF 저장
@@ -323,7 +323,7 @@ tbody tr.hl td{background:#efeaff}
   <header class="hero">
     <div class="eyebrow"><i></i>기준: 2026년 12월 · 공개 데이터 기반 리포트</div>
     <h1>유스페이스 오피스 매매·임대 시장 분석</h1>
-    <p class="lede">공실률·임대료·매매 호가·교통 모멘텀을 공개 자료 기준으로 정리한 판교 오피스 시장 요약 리포트</p>
+    <p class="lede">유스페이스1·2의 매매 호가·실거래와 임대 호가·실계약을 중심으로 정리한 오피스 시장 분석 리포트. 판교 권역 지표는 입지 배경으로만 제시합니다.</p>
     <div class="hero-meta">
       <span>기준일 2026.12.21</span>
       <span>한국부동산원 R-ONE 2026 Q3</span>
@@ -337,12 +337,12 @@ tbody tr.hl td{background:#efeaff}
     <h2 class="sr-only" id="kpi-title">한눈에 보는 핵심 지표</h2>
     <div class="kpi-top">
       <article class="kpi-card feature">
-        <div class="kpi-label"><span class="kpi-dot"></span>판교 오피스 공실률</div>
+        <div class="kpi-label"><span class="kpi-dot"></span>배경 지표 · 판교 공실률</div>
         <div class="kpi-val"><span class="num">1.2</span><span class="unit">%</span></div>
         <div class="kpi-sub">JLL 코리아 · 2026.08 기준 · 국내 최저권</div>
       </article>
       <article class="kpi-card accent">
-        <div class="kpi-label"><span class="kpi-dot"></span>R-ONE 공실률</div>
+        <div class="kpi-label"><span class="kpi-dot"></span>배경 지표 · R-ONE 공실률</div>
         <div class="kpi-val"><span class="num">4.1</span><span class="unit">%</span></div>
         <div class="kpi-sub">한국부동산원 2026 Q3 · 경기 평균 8.8%</div>
       </article>
@@ -359,196 +359,19 @@ tbody tr.hl td{background:#efeaff}
         <div class="kpi-sub">전용 17.0~17.4만 원 · 2026-12-20 공개 매물</div>
       </article>
       <article class="kpi-card">
-        <div class="kpi-label"><span class="kpi-dot"></span>IT·정보통신 임차 비중</div>
+        <div class="kpi-label"><span class="kpi-dot"></span>배경 지표 · IT 임차 비중</div>
         <div class="kpi-val"><span class="num">73.3</span><span class="unit">%</span></div>
         <div class="kpi-sub">JLL 코리아 · 판교 권역</div>
       </article>
     </div>
   </section>
 
-  <!-- 01 상권 비교 -->
-  <section class="sec" aria-labelledby="s-district">
-    <div class="sec-head">
-      <span class="chip">01</span>
-      <div>
-        <h2 id="s-district">경기 주요 오피스 상권 비교</h2>
-        <p class="sec-sub">한국부동산원 R-ONE 2026 Q3 · 월세·공실률·전환율</p>
-      </div>
-    </div>
-    <div class="grid-2">
-      <div class="card chart-card">
-        <div class="card-title">평당 월세 비교 <span class="card-note">단위: 원/평</span></div>
-        <div class="chart-box">
-          <canvas id="chartDistrictRent" role="img" aria-label="경기 주요 오피스 상권 평당 월세 비교 막대 차트. 판교테크노밸리 92,674원, 분당역세권 64,990원, 마두역 33,931원, 평촌범계 32,218원, 수원시청역 23,315원.">판교테크노밸리 92,674원 · 분당역세권 64,990원 · 마두역 33,931원 · 평촌범계 32,218원 · 수원시청역 23,315원</canvas>
-        </div>
-      </div>
-      <div class="card chart-card">
-        <div class="card-title">공실률 비교 <span class="card-note">% · 점선 = 경기 평균 8.8%</span></div>
-        <div class="chart-box">
-          <canvas id="chartDistrictVacancy" role="img" aria-label="경기 주요 오피스 상권 공실률 비교 막대 차트. 판교테크노밸리 4.1%, 분당역세권 10.9%, 마두역 8.6%, 평촌범계 7.3%, 수원시청역 5.3%. 경기 평균 8.8%.">판교테크노밸리 4.1% · 분당역세권 10.9% · 마두역 8.6% · 평촌범계 7.3% · 수원시청역 5.3%</canvas>
-        </div>
-      </div>
-    </div>
-    <div class="card table-card">
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">상권</th>
-              <th scope="col">1㎡ 월세</th>
-              <th scope="col">평당 월세 (약)</th>
-              <th scope="col">공실률</th>
-              <th scope="col">전환율</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="hl">
-              <td>판교테크노밸리</td>
-              <td>28,083원</td>
-              <td>92,674원</td>
-              <td>4.1%</td>
-              <td>7.2%</td>
-            </tr>
-            <tr>
-              <td>분당역세권</td>
-              <td>19,694원</td>
-              <td>64,990원</td>
-              <td>10.9%</td>
-              <td>6.5%</td>
-            </tr>
-            <tr>
-              <td>마두역</td>
-              <td>10,282원</td>
-              <td>33,931원</td>
-              <td>8.6%</td>
-              <td>6.5%</td>
-            </tr>
-            <tr>
-              <td>평촌범계</td>
-              <td>9,763원</td>
-              <td>32,218원</td>
-              <td>7.3%</td>
-              <td>6.9%</td>
-            </tr>
-            <tr>
-              <td>수원시청역</td>
-              <td>7,065원</td>
-              <td>23,315원</td>
-              <td>5.3%</td>
-              <td>6.6%</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-foot">자료: 한국부동산원 R-ONE(2026 Q3). 평당 월세는 1평=3.3㎡ 환산 기준(약)이며, 경기 평균 공실률은 8.8%입니다.</p>
-    </div>
-  </section>
-
-  <!-- 02 매매 호가 -->
-  <section class="sec" aria-labelledby="s-ask">
-    <div class="sec-head">
-      <span class="chip">02</span>
-      <div>
-        <h2 id="s-ask">주요 건물별 매매 호가 비교</h2>
-        <p class="sec-sub">공급 평당 만 원 기준 · 호가 밴드(하단~상단)</p>
-      </div>
-    </div>
-    <div class="card chart-card">
-      <div class="card-title">건물별 공급 평당 매매 호가 <span class="card-note">단위: 만 원/평</span></div>
-      <div class="chart-box tall">
-        <canvas id="chartBuildingPrice" role="img" aria-label="주요 건물별 공급 평당 매매 호가 차트. 우림W시티 1,500~2,000만 원, 삼환하이펙스 1,700~2,000만 원, 판교 세븐벤처밸리/PDC 2,000~2,200만 원, 유스페이스2 일반 2,000~2,300만 원, 유스페이스2 A동 7F 전층 최상단 호가 2,795만 원.">우림W시티 1,500~2,000 · 삼환하이펙스 1,700~2,000 · 판교 세븐벤처밸리/PDC 2,000~2,200 · 유스페이스2 일반 2,000~2,300 · 유스페이스2 A동 7F 2,795 (만 원/평)</canvas>
-      </div>
-      <div class="ask-legend">
-        <span><i class="sw sw-lower"></i>호가 하단</span>
-        <span><i class="sw sw-upper"></i>호가 상단까지 범위</span>
-        <span><i class="sw sw-single"></i>단일 최상단 호가</span>
-        <span class="ask-note">A동 7F 전층 최상단 호가: 공급 966평 · 270억 원 기준</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 임대 시장 -->
-  <section class="sec" aria-labelledby="s-lease">
-    <div class="sec-head">
-      <span class="chip">03</span>
-      <div>
-        <h2 id="s-lease">유스페이스2 임대 시장 상세</h2>
-        <p class="sec-sub">2026-12-20 공개 매물 기준 · 보증금·월세·평당 환산</p>
-      </div>
-    </div>
-    <div class="lease-grid">
-      <article class="lease-card">
-        <div class="lease-top"><span class="floor">5F</span><span class="badge">공개 호가</span></div>
-        <div class="lease-area">전용 83.3평 · 유스페이스2</div>
-        <dl class="lease-rent">
-          <dt>보증금</dt><dd>1억 4,124만 원</dd>
-          <dt>월세</dt><dd>1,412만 원</dd>
-        </dl>
-        <div class="lease-meta"><span>공급 평당 8.0만 원</span><span>전용 평당 17.0만 원</span></div>
-      </article>
-      <article class="lease-card">
-        <div class="lease-top"><span class="floor">4F</span><span class="badge">공개 호가</span></div>
-        <div class="lease-area">전용 106.5평 · 유스페이스2</div>
-        <dl class="lease-rent">
-          <dt>보증금</dt><dd>1억 8,500만 원</dd>
-          <dt>월세</dt><dd>1,850만 원</dd>
-        </dl>
-        <div class="lease-meta"><span>공급 평당 8.2만 원</span><span>전용 평당 17.4만 원</span></div>
-      </article>
-      <article class="lease-card ref">
-        <div class="lease-top"><span class="floor">B동 5F</span><span class="badge gray">실계약 참고 사례</span></div>
-        <div class="lease-area">전용 62평 / 공급 132평 · 2026.01 공개</div>
-        <dl class="lease-rent">
-          <dt>보증금</dt><dd>8,500만 원</dd>
-          <dt>월세</dt><dd>850만 원</dd>
-        </dl>
-        <div class="lease-meta"><span>공급 평당 6.4만 원</span></div>
-      </article>
-    </div>
-
-    <div class="grid-2">
-      <div class="card chart-card">
-        <div class="card-title">공급 평당 월세 <span class="card-note">단위: 만 원/평</span></div>
-        <div class="chart-box short">
-          <canvas id="chartLeaseSupply" role="img" aria-label="유스페이스2 공급 평당 월세 비교 차트. 5F 공개 호가 8.0만 원, 4F 공개 호가 8.2만 원, B동 5F 실계약 참고 사례 6.4만 원.">5F 호가 8.0만 · 4F 호가 8.2만 · B동 5F 실계약 6.4만 (만 원/평)</canvas>
-        </div>
-      </div>
-      <div class="card chart-card">
-        <div class="card-title">전용 평당 월세 중간값 <span class="card-note">단위: 만 원/평</span></div>
-        <div class="chart-box short">
-          <canvas id="chartLeaseMedian" role="img" aria-label="전용 평당 월세 중간값 비교 차트. 삼평동 전체 공개 매물 19건 중간값 14.5만 원, 유스페이스2 중간값 17.2만 원.">삼평동 전체 19건 14.5만 · 유스페이스2 17.2만 (만 원/평)</canvas>
-        </div>
-      </div>
-    </div>
-
-    <div class="premium-strip" aria-label="삼평동 전체 대비 유스페이스2 임대 프리미엄">
-      <div class="pstat">
-        <span class="plabel">삼평동 전체 공개 매물 (19건)</span>
-        <span class="pval">14.5<small>만 원/평</small></span>
-      </div>
-      <div class="parrow" aria-hidden="true">→</div>
-      <div class="pstat hl">
-        <span class="plabel">유스페이스2 중간값</span>
-        <span class="pval">17.2<small>만 원/평</small></span>
-      </div>
-      <div class="pbadge">+19%<small>프리미엄</small></div>
-    </div>
-
-    <div class="signal">
-      <div class="signal-head">
-        <span class="signal-tag">전환기 신호</span>
-        <h3>2025.12~2026.05 판교권 본점 이전 <b>241곳</b></h3>
-      </div>
-      <p>본점 이전 기업 중 <b>IT 40% · 스타트업 47%</b>. 강남3구·분당 구축·제2판교로 분산되며 <b>BBD 임대료 조정 국면</b>이 이어지고 있습니다.</p>
-    </div>
-  </section>
-
   <!-- 04 유스페이스 전체 상세 -->
   <section class="sec" aria-labelledby="s-uspace">
     <div class="sec-head">
-      <span class="chip">04</span>
+      <span class="chip">01</span>
       <div>
-        <h2 id="s-uspace">유스페이스 전체(1·2) 매매·임대 상세 자료</h2>
+        <h2 id="s-uspace">유스페이스1·2 건물 개요와 매매·임대 상세 자료</h2>
         <p class="sec-sub">공개 호가·실거래·실계약 참고 사례 · 2026-12-21 확인 · 미확인 항목은 그대로 표시</p>
       </div>
     </div>
@@ -626,13 +449,190 @@ tbody tr.hl td{background:#efeaff}
     </div>
   </section>
 
+  <!-- 02 매매 호가 -->
+  <section class="sec" aria-labelledby="s-ask">
+    <div class="sec-head">
+      <span class="chip">02</span>
+      <div>
+        <h2 id="s-ask">유스페이스 매매 호가와 인근 건물 비교</h2>
+        <p class="sec-sub">공급 평당 만 원 기준 · 호가 밴드(하단~상단)</p>
+      </div>
+    </div>
+    <div class="card chart-card">
+      <div class="card-title">건물별 공급 평당 매매 호가 <span class="card-note">단위: 만 원/평</span></div>
+      <div class="chart-box tall">
+        <canvas id="chartBuildingPrice" role="img" aria-label="주요 건물별 공급 평당 매매 호가 차트. 우림W시티 1,500~2,000만 원, 삼환하이펙스 1,700~2,000만 원, 판교 세븐벤처밸리/PDC 2,000~2,200만 원, 유스페이스2 일반 2,000~2,300만 원, 유스페이스2 A동 7F 전층 최상단 호가 2,795만 원.">우림W시티 1,500~2,000 · 삼환하이펙스 1,700~2,000 · 판교 세븐벤처밸리/PDC 2,000~2,200 · 유스페이스2 일반 2,000~2,300 · 유스페이스2 A동 7F 2,795 (만 원/평)</canvas>
+      </div>
+      <div class="ask-legend">
+        <span><i class="sw sw-lower"></i>호가 하단</span>
+        <span><i class="sw sw-upper"></i>호가 상단까지 범위</span>
+        <span><i class="sw sw-single"></i>단일 최상단 호가</span>
+        <span class="ask-note">A동 7F 전층 최상단 호가: 공급 966평 · 270억 원 기준</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 임대 시장 -->
+  <section class="sec" aria-labelledby="s-lease">
+    <div class="sec-head">
+      <span class="chip">03</span>
+      <div>
+        <h2 id="s-lease">유스페이스 임대 시장</h2>
+        <p class="sec-sub">유스페이스2 공개 매물 중심 · 보증금·월세·평당 환산 (유스페이스1 사례는 상세 자료 참조)</p>
+      </div>
+    </div>
+    <div class="lease-grid">
+      <article class="lease-card">
+        <div class="lease-top"><span class="floor">5F</span><span class="badge">공개 호가</span></div>
+        <div class="lease-area">전용 83.3평 · 유스페이스2</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>1억 4,124만 원</dd>
+          <dt>월세</dt><dd>1,412만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 8.0만 원</span><span>전용 평당 17.0만 원</span></div>
+      </article>
+      <article class="lease-card">
+        <div class="lease-top"><span class="floor">4F</span><span class="badge">공개 호가</span></div>
+        <div class="lease-area">전용 106.5평 · 유스페이스2</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>1억 8,500만 원</dd>
+          <dt>월세</dt><dd>1,850만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 8.2만 원</span><span>전용 평당 17.4만 원</span></div>
+      </article>
+      <article class="lease-card ref">
+        <div class="lease-top"><span class="floor">B동 5F</span><span class="badge gray">실계약 참고 사례</span></div>
+        <div class="lease-area">전용 62평 / 공급 132평 · 2026.01 공개</div>
+        <dl class="lease-rent">
+          <dt>보증금</dt><dd>8,500만 원</dd>
+          <dt>월세</dt><dd>850만 원</dd>
+        </dl>
+        <div class="lease-meta"><span>공급 평당 6.4만 원</span></div>
+      </article>
+    </div>
+
+    <div class="grid-2">
+      <div class="card chart-card">
+        <div class="card-title">공급 평당 월세 <span class="card-note">단위: 만 원/평</span></div>
+        <div class="chart-box short">
+          <canvas id="chartLeaseSupply" role="img" aria-label="유스페이스2 공급 평당 월세 비교 차트. 5F 공개 호가 8.0만 원, 4F 공개 호가 8.2만 원, B동 5F 실계약 참고 사례 6.4만 원.">5F 호가 8.0만 · 4F 호가 8.2만 · B동 5F 실계약 6.4만 (만 원/평)</canvas>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <div class="card-title">전용 평당 월세 중간값 <span class="card-note">단위: 만 원/평</span></div>
+        <div class="chart-box short">
+          <canvas id="chartLeaseMedian" role="img" aria-label="전용 평당 월세 중간값 비교 차트. 삼평동 전체 공개 매물 19건 중간값 14.5만 원, 유스페이스2 중간값 17.2만 원.">삼평동 전체 19건 14.5만 · 유스페이스2 17.2만 (만 원/평)</canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="premium-strip" aria-label="삼평동 전체 대비 유스페이스2 임대 프리미엄">
+      <div class="pstat">
+        <span class="plabel">삼평동 전체 공개 매물 (19건)</span>
+        <span class="pval">14.5<small>만 원/평</small></span>
+      </div>
+      <div class="parrow" aria-hidden="true">→</div>
+      <div class="pstat hl">
+        <span class="plabel">유스페이스2 중간값</span>
+        <span class="pval">17.2<small>만 원/평</small></span>
+      </div>
+      <div class="pbadge">+19%<small>프리미엄</small></div>
+    </div>
+
+    <div class="signal">
+      <div class="signal-head">
+        <span class="signal-tag">권역 배경 신호</span>
+        <h3>2025.12~2026.05 판교권 본점 이전 <b>241곳</b></h3>
+      </div>
+      <p>본점 이전 기업 중 <b>IT 40% · 스타트업 47%</b>. 강남3구·분당 구축·제2판교로 분산되며 <b>BBD 임대료 조정 국면</b>이 이어지고 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 01 상권 비교 -->
+  <section class="sec" aria-labelledby="s-district">
+    <div class="sec-head">
+      <span class="chip">04</span>
+      <div>
+        <h2 id="s-district">배경: 판교 권역과 경기 주요 상권</h2>
+        <p class="sec-sub">유스페이스 입지 배경 · 한국부동산원 R-ONE 2026 Q3</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card chart-card">
+        <div class="card-title">평당 월세 비교 <span class="card-note">단위: 원/평</span></div>
+        <div class="chart-box">
+          <canvas id="chartDistrictRent" role="img" aria-label="경기 주요 오피스 상권 평당 월세 비교 막대 차트. 판교테크노밸리 92,674원, 분당역세권 64,990원, 마두역 33,931원, 평촌범계 32,218원, 수원시청역 23,315원.">판교테크노밸리 92,674원 · 분당역세권 64,990원 · 마두역 33,931원 · 평촌범계 32,218원 · 수원시청역 23,315원</canvas>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <div class="card-title">공실률 비교 <span class="card-note">% · 점선 = 경기 평균 8.8%</span></div>
+        <div class="chart-box">
+          <canvas id="chartDistrictVacancy" role="img" aria-label="경기 주요 오피스 상권 공실률 비교 막대 차트. 판교테크노밸리 4.1%, 분당역세권 10.9%, 마두역 8.6%, 평촌범계 7.3%, 수원시청역 5.3%. 경기 평균 8.8%.">판교테크노밸리 4.1% · 분당역세권 10.9% · 마두역 8.6% · 평촌범계 7.3% · 수원시청역 5.3%</canvas>
+        </div>
+      </div>
+    </div>
+    <div class="card table-card">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">상권</th>
+              <th scope="col">1㎡ 월세</th>
+              <th scope="col">평당 월세 (약)</th>
+              <th scope="col">공실률</th>
+              <th scope="col">전환율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hl">
+              <td>판교테크노밸리</td>
+              <td>28,083원</td>
+              <td>92,674원</td>
+              <td>4.1%</td>
+              <td>7.2%</td>
+            </tr>
+            <tr>
+              <td>분당역세권</td>
+              <td>19,694원</td>
+              <td>64,990원</td>
+              <td>10.9%</td>
+              <td>6.5%</td>
+            </tr>
+            <tr>
+              <td>마두역</td>
+              <td>10,282원</td>
+              <td>33,931원</td>
+              <td>8.6%</td>
+              <td>6.5%</td>
+            </tr>
+            <tr>
+              <td>평촌범계</td>
+              <td>9,763원</td>
+              <td>32,218원</td>
+              <td>7.3%</td>
+              <td>6.9%</td>
+            </tr>
+            <tr>
+              <td>수원시청역</td>
+              <td>7,065원</td>
+              <td>23,315원</td>
+              <td>5.3%</td>
+              <td>6.6%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-foot">자료: 한국부동산원 R-ONE(2026 Q3). 평당 월세는 1평=3.3㎡ 환산 기준(약)이며, 경기 평균 공실률은 8.8%입니다.</p>
+    </div>
+  </section>
+
   <!-- 05 타임라인 -->
   <section class="sec" aria-labelledby="s-timeline">
     <div class="sec-head">
       <span class="chip">05</span>
       <div>
-        <h2 id="s-timeline">강남~경기남부 교통·경제축 장기 모멘텀</h2>
-        <p class="sec-sub">철도 계획·개통 일정 타임라인</p>
+        <h2 id="s-timeline">입지 배경: 교통·경제축 장기 모멘텀</h2>
+        <p class="sec-sub">유스페이스 접근성에 영향을 주는 철도 계획·개통 일정</p>
       </div>
     </div>
     <div class="timeline">
@@ -669,8 +669,8 @@ tbody tr.hl td{background:#efeaff}
     <div class="sec-head">
       <span class="chip">06</span>
       <div>
-        <h2 id="s-risk">리스크 &amp; 전략 시사점</h2>
-        <p class="sec-sub">상방 요인과 하방 요인, 종합 의견</p>
+        <h2 id="s-risk">유스페이스 리스크 &amp; 전략 시사점</h2>
+        <p class="sec-sub">유스페이스 기준 상방·하방 요인과 종합 의견</p>
       </div>
     </div>
     <div class="risk-grid">
