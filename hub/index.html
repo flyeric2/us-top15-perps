@@ -48,6 +48,30 @@ h1{font-size:30px;font-weight:700;letter-spacing:-.022em;line-height:1.1;margin:
 
 .widget{position:relative}
 .weather{cursor:pointer;outline:none}.wicon{font-size:.82em;margin-right:.18em;vertical-align:.08em}
+.wicon{display:inline-block;position:relative;transform-origin:50% 55%;will-change:transform,filter}
+.wicon.wx-sun{animation:wxSun 7s ease-in-out infinite}
+@keyframes wxSun{0%{transform:rotate(0) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}50%{transform:rotate(180deg) scale(1.16);filter:drop-shadow(0 0 7px rgba(255,190,40,.85))}100%{transform:rotate(360deg) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}}
+.wicon.wx-partly{animation:wxPartly 3.2s ease-in-out infinite}
+@keyframes wxPartly{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg) scale(1.06)}}
+.wicon.wx-cloud{animation:wxCloud 4s ease-in-out infinite}
+@keyframes wxCloud{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
+.wicon.wx-fog{animation:wxFog 4.5s ease-in-out infinite}
+@keyframes wxFog{0%,100%{transform:translateX(-2px);opacity:.72;filter:blur(.4px)}50%{transform:translateX(2px);opacity:1;filter:blur(0)}}
+.wicon.wx-rain,.wicon.wx-drizzle{animation:wxRain .9s ease-in-out infinite}
+.wicon.wx-drizzle{animation-duration:1.6s}
+@keyframes wxRain{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(2.5px) rotate(2deg)}}
+.wicon.wx-rain::after,.wicon.wx-drizzle::after{content:"💧";position:absolute;right:-.42em;top:-.25em;font-size:.42em;animation:wxDrop .9s ease-in infinite;pointer-events:none}
+.wicon.wx-drizzle::after{animation-duration:1.6s}
+@keyframes wxDrop{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(.95em);opacity:0}}
+.wicon.wx-snow{animation:wxSnow 2.8s ease-in-out infinite}
+@keyframes wxSnow{0%,100%{transform:translate(-2px,0) rotate(-7deg)}50%{transform:translate(2px,3px) rotate(7deg)}}
+.wicon.wx-snow::after{content:"❄️";position:absolute;right:-.45em;top:-.3em;font-size:.42em;animation:wxFlake 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes wxFlake{0%{transform:translate(0,0) rotate(0);opacity:0}25%{opacity:1}100%{transform:translate(-.35em,1em) rotate(160deg);opacity:0}}
+.wicon.wx-storm{animation:wxStorm 1.8s ease-in-out infinite}
+@keyframes wxStorm{0%,55%,100%{transform:translate(0,0);filter:brightness(1)}60%{transform:translate(-1.5px,1px);filter:brightness(1.9) drop-shadow(0 0 8px rgba(255,220,80,.95))}66%{transform:translate(1.5px,0);filter:brightness(.9)}72%{transform:translate(0,1px);filter:brightness(1.7) drop-shadow(0 0 6px rgba(255,220,80,.8))}}
+.wicon.wx-storm::after{content:"⚡";position:absolute;right:-.42em;top:-.3em;font-size:.45em;animation:wxBolt 1.8s steps(1,end) infinite;pointer-events:none}
+@keyframes wxBolt{0%,55%,100%{opacity:0;transform:translateY(0) scale(.8)}60%,72%{opacity:1;transform:translateY(.25em) scale(1.15)}66%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.wicon,.wicon::after{animation:none!important}}
 .weather:focus-visible{box-shadow:0 0 0 3px rgba(10,132,255,.45),inset 0 1px 0 rgba(255,255,255,.45)}
 .wpop{position:absolute;left:50%;top:calc(100% + 10px);width:min(350px,88vw);background:rgba(255,255,255,.98);color:#1d1d1f;border:1px solid rgba(0,0,0,.06);border-radius:18px;padding:14px 16px;box-shadow:0 24px 60px rgba(40,40,110,.30);opacity:0;pointer-events:none;transform:translate(-50%,-4px);transition:opacity .18s var(--ease),transform .18s var(--ease);z-index:60;font-size:12.5px;line-height:1.45;text-align:left;cursor:default}
 .weather.open .wpop{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
@@ -389,8 +413,8 @@ footer{color:#8b93a3}
 </div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var d=new Date(),w=["일","월","화","수","목","금","토"][d.getDay()];document.getElementById("date").textContent=(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w+"요일";
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후",hh=h%12||12,mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("date").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+w+"요일";document.getElementById("wclock").textContent=ap+" "+hh+":"+mm+":"+ss;document.getElementById("wdate").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일";document.getElementById("wday").textContent=w+"요일";}tick();setInterval(tick,1000);
-(function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};var icons={0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌧️",56:"🌧️",57:"🌧️",61:"🌦️",63:"🌧️",65:"🌧️",66:"🌧️",67:"🌧️",71:"🌨️",73:"❄️",75:"❄️",77:"🌨️",80:"🌦️",81:"🌧️",82:"⛈️",85:"🌨️",86:"❄️",95:"⛈️",96:"⛈️",99:"⛈️"};
-fetch("https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=6&timezone=Asia%2FSeoul&models=ecmwf_ifs025").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML='<span class="wicon" role="img" aria-label="'+(codes[c.weather_code]||"날씨")+'" title="'+(codes[c.weather_code]||"날씨")+'">'+(icons[c.weather_code]||"🌡️")+'</span>'+c.temperature_2m.toFixed(1)+'<span class="unit">°C</span>';document.getElementById("wcond").textContent=(codes[c.weather_code]||"")+" · 최고 "+Math.round(dy.temperature_2m_max[0])+"° 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";
+(function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};var icons={0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌧️",56:"🌧️",57:"🌧️",61:"🌦️",63:"🌧️",65:"🌧️",66:"🌧️",67:"🌧️",71:"🌨️",73:"❄️",75:"❄️",77:"🌨️",80:"🌦️",81:"🌧️",82:"⛈️",85:"🌨️",86:"❄️",95:"⛈️",96:"⛈️",99:"⛈️"};function wxClass(c){if(c===0)return"wx-sun";if(c===1||c===2)return"wx-partly";if(c===3)return"wx-cloud";if(c===45||c===48)return"wx-fog";if(c>=51&&c<=57)return"wx-drizzle";if(c===82||c>=95)return"wx-storm";if((c>=71&&c<=77)||c===85||c===86)return"wx-snow";if((c>=61&&c<=67)||c===80||c===81)return"wx-rain";return"wx-partly";}
+fetch("https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=6&timezone=Asia%2FSeoul&models=ecmwf_ifs025").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML='<span class="wicon '+wxClass(c.weather_code)+'" role="img" aria-label="'+(codes[c.weather_code]||"날씨")+'" title="'+(codes[c.weather_code]||"날씨")+'">'+(icons[c.weather_code]||"🌡️")+'</span>'+c.temperature_2m.toFixed(1)+'<span class="unit">°C</span>';document.getElementById("wcond").textContent=(codes[c.weather_code]||"")+" · 최고 "+Math.round(dy.temperature_2m_max[0])+"° 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";
 var dirs=["북","북동","동","남동","남","남서","서","북서"],dir=dirs[Math.round((c.wind_direction_10m||0)/45)%8];
 var nowH=new Date().getHours(),hours="";
 for(var i=0;i<6;i++){var idx=nowH+i;if(idx>=j.hourly.time.length)break;hours+="<div><span>"+(idx%24)+"시</span><b>"+Math.round(j.hourly.temperature_2m[idx])+"°</b><span class='rain'>"+(j.hourly.precipitation_probability[idx]==null?"-":j.hourly.precipitation_probability[idx]+"%")+"</span></div>";}
