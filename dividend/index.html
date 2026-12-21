@@ -19,10 +19,12 @@ h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
 .stat .v{font-weight:700;font-variant-numeric:tabular-nums}
 .panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
 .panel h3{font-size:17px;font-weight:650;margin-bottom:14px}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:640px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:640px}
 th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
-th{color:#6f6a63;font-weight:600;font-size:12.5px}
+th{color:#6f6a63;font-weight:600;font-size:12.5px;white-space:normal;word-break:keep-all}
 th:first-child,td:first-child{text-align:left}
+thead th{background:#ece4fa}
+tbody td:first-child{background:#f5f1fc;font-weight:600}
 tr.total td{font-weight:750;border-top:2px solid #292827}
 tr.tax td{color:#8c3b47}
 tr.after td{font-weight:700;border-bottom:none}
@@ -74,7 +76,7 @@ return '<td>'+(typeof v==='number'?fmt(s,v):(v?'<span class="mut">'+v+'</span>':
 }).join('')+'</tr>';
 }
 const totRow=(label,cls,f)=>'<tr class="'+cls+'"><td>'+label+'</td>'+S.map(s=>'<td>'+f(s,sum(s))+'</td>').join('')+'</tr>';
-document.getElementById('table').innerHTML='<table><thead><tr><th>월</th>'+S.map(s=>'<th>'+s.name+'</th>').join('')+'</tr></thead><tbody>'+rows
+document.getElementById('table').innerHTML='<table><colgroup><col style="width:10%">' + S.map(()=>'<col style="width:22.5%">').join('') + '</colgroup><thead><tr><th>월</th>'+S.map(s=>'<th>'+s.name+'</th>').join('')+'</tr></thead><tbody>'+rows
 +totRow('합계 (세전)','total',(s,t)=>t?fmt(s,t):'무배당')
 +totRow('세액','tax',(s,t)=>t?fmt(s,t*s.taxRate):'-')
 +totRow('세후 합계','after',(s,t)=>t?fmt(s,t*(1-s.taxRate)):'-')
