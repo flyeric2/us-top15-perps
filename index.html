@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>미국시총 Top 20</title>
 <meta name="description" content="미국시총 Top 20 대시보드 — 현재가, 24시간 등락률, 고가·저가.">
 <meta name="color-scheme" content="dark">
+<script>(function(){try{var t=localStorage.getItem("us-top20-theme");document.documentElement.dataset.theme=(t==="white"?"white":"dark");}catch(e){document.documentElement.dataset.theme="dark";}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23421d24'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23d4c7ff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -462,6 +463,58 @@ footer a:hover{color:var(--accent)}
 .hm-fs-btn:hover{border-color:#3b2d63;color:var(--accent)}
 .hm-box.is-fs{background:#0b0d12}
 .row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b,.row[data-sym="SAMSUNGUSDT"] .nm b,.row[data-sym="SKHYNIXUSDT"] .nm b{color:#60a5fa}
+
+/* Dark / White 테마 선택 — 2026-12-22 */
+body{transition:background-color .2s,color .2s}
+.theme-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.theme-switch button{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap;transition:.16s}
+.theme-switch button:hover{color:var(--text)}
+.theme-switch button[aria-pressed="true"]{background:#714cb6;color:#fff}
+html[data-theme="white"]{--bg:#f5f5f7;--panel:#ffffff;--panel-2:#f5f5f7;--line:#d9d9de;--line-soft:#e5e5ea;--text:#1d1d1f;--muted:#6e6e73;--muted-2:#86868b;--up:#0a8a5f;--down:#d92d39;--accent:#714cb6;--parchment:#f5f5f7;--ink:#1d1d1f;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--paper:#ffffff;--mist:#e5e5ea;color-scheme:light}
+html[data-theme="white"] body{background:#f5f5f7;color:var(--text)}
+html[data-theme="white"] ::selection{background:var(--lilac);color:var(--text)}
+html[data-theme="white"] .mark{background:var(--wine);border-color:var(--wine)}
+html[data-theme="white"] .conn{background:#ffffff;border-color:var(--line);color:var(--muted)}
+html[data-theme="white"] .conn.live{color:#0a8a5f;background:rgba(22,199,132,.10)}
+html[data-theme="white"] .conn.connecting,html[data-theme="white"] .conn.slow{color:#96690a;background:rgba(240,185,11,.13)}
+html[data-theme="white"] .conn.down{color:#c92a33;background:rgba(234,57,67,.07)}
+html[data-theme="white"] .btn{background:#ffffff;border-color:var(--line);color:var(--text)}
+html[data-theme="white"] .btn:hover{background:#f5f5f7;border-color:rgba(113,76,182,.45);color:var(--wine)}
+html[data-theme="white"] .theme-switch{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .stat{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] #s-up{color:#0a8a5f!important}
+html[data-theme="white"] #s-down{color:#d92d39!important}
+html[data-theme="white"] .sorts{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .sorts button{color:var(--muted)}
+html[data-theme="white"] .sorts button:hover{color:var(--text)}
+html[data-theme="white"] .sorts button[aria-pressed="true"]{background:var(--wine);color:#fff}
+html[data-theme="white"] .board{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .head{background:#f5f5f7;color:var(--muted-2)}
+html[data-theme="white"] .row{color:var(--text)}
+html[data-theme="white"] .row:hover{background:#f5f5f7}
+html[data-theme="white"] .row:hover .nm b{color:var(--wine)}
+html[data-theme="white"] .mcap,html[data-theme="white"] .vol{color:#3a3a3c}
+html[data-theme="white"] .price{color:#1d1d1f}
+html[data-theme="white"] .pill.up{color:#0a8a5f;background:rgba(22,199,132,.12)}
+html[data-theme="white"] .pill.down{color:#d92d39;background:rgba(234,57,67,.10)}
+html[data-theme="white"] .pill.flat{color:var(--muted);background:#f5f5f7}
+html[data-theme="white"] .range .track{background:var(--mist)}
+html[data-theme="white"] .spark-ph{background:#f5f5f7}
+html[data-theme="white"] .spark-ph::after{background:linear-gradient(90deg,transparent,rgba(113,76,182,.08),transparent)}
+html[data-theme="white"] .spark-wrap.nodata .spark-ph{background:#fafafa;border-color:var(--line)}
+html[data-theme="white"] .spark-tip{background:#ffffff;border-color:var(--line);color:var(--text);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+html[data-theme="white"] .banner{background:rgba(234,57,67,.07);border-color:rgba(234,57,67,.30);color:#b4232e}
+html[data-theme="white"] footer{color:var(--muted-2)}
+html[data-theme="white"] footer a{color:var(--muted);border-bottom-color:#c7c7cc}
+html[data-theme="white"] footer a:hover{color:var(--violet)}
+html[data-theme="white"] .hm-tabs{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .hm-tabs button[aria-pressed="true"]{background:var(--wine);color:#fff}
+html[data-theme="white"] .hm-box{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .hm-tile{border-color:#ffffff}
+html[data-theme="white"] .hm-fs-btn{background:#ffffff;border-color:var(--line);color:var(--text)}
+html[data-theme="white"] .hm-fs-btn:hover{border-color:rgba(113,76,182,.45);color:var(--violet)}
+html[data-theme="white"] .hm-box.is-fs{background:#f5f5f7}
+html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"] .row[data-sym="ANTUSDT"] .nm b,html[data-theme="white"] .row[data-sym="SAMSUNGUSDT"] .nm b,html[data-theme="white"] .row[data-sym="SKHYNIXUSDT"] .nm b{color:#2563eb}
 </style>
 </head>
 <body>
@@ -479,6 +532,7 @@ footer a:hover{color:var(--accent)}
     </div>
     <div class="top-right">
       <span class="conn" id="conn"><span class="dot"></span><span id="conn-txt">연결 중</span></span>
+      <div class="theme-switch" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="true">Dark</button><button type="button" data-theme-btn="white" aria-pressed="false">White</button></div>
       <a class="btn hub-back" href="hub/" style="text-decoration:none;display:inline-flex;align-items:center">← 허브</a>
       <button class="btn" id="refresh" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
@@ -1604,7 +1658,7 @@ var modes=[{k:'일일',i:'30m',l:48},{k:'주별',i:'4h',l:42},{k:'월별',i:'1d'
 var cur=0,sym='';
 var ov=document.createElement('div');
 ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:9999';
-ov.innerHTML='<div style="background:#171a21;color:#f4f4f6;border:1px solid #2a2f3a;box-shadow:0 18px 44px rgba(0,0,0,.55);padding:16px;border-radius:16px;width:min(92vw,720px);font-family:Inter,-apple-system,BlinkMacSystemFont,Pretendard,sans-serif"><div id="ct" style="font-weight:700;margin-bottom:8px"></div><canvas id="cc" width="680" height="320" style="width:100%;cursor:pointer"></canvas><div style="font-size:12px;opacity:.7">그래프를 누르면 일일→주별→월별 · 바깥을 누르면 닫기</div></div>';
+ov.innerHTML='<div style="background:var(--panel);color:var(--text);border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.35);padding:16px;border-radius:16px;width:min(92vw,720px);font-family:Inter,-apple-system,BlinkMacSystemFont,Pretendard,sans-serif"><div id="ct" style="font-weight:700;margin-bottom:8px"></div><canvas id="cc" width="680" height="320" style="width:100%;cursor:pointer"></canvas><div style="font-size:12px;opacity:.7">그래프를 누르면 일일→주별→월별 · 바깥을 누르면 닫기</div></div>';
 document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
@@ -1646,6 +1700,22 @@ ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none'
   window.addEventListener('orientationchange',fit);
   window.addEventListener('load',fit);
   if(window.ResizeObserver)new ResizeObserver(fit).observe(app);
+})();
+</script>
+<script>
+(function(){
+  var KEY="us-top20-theme";
+  var btns=document.querySelectorAll("[data-theme-btn]");
+  var meta=document.querySelector('meta[name="color-scheme"]');
+  function apply(theme,save){
+    theme=(theme==="white")?"white":"dark";
+    document.documentElement.dataset.theme=theme;
+    if(meta)meta.setAttribute("content",theme==="white"?"light":"dark");
+    btns.forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-theme-btn")===theme?"true":"false");});
+    if(save){try{localStorage.setItem(KEY,theme);}catch(e){}}
+  }
+  apply(document.documentElement.dataset.theme,false);
+  btns.forEach(function(b){b.addEventListener("click",function(){apply(b.getAttribute("data-theme-btn"),true);});});
 })();
 </script>
 </body>
