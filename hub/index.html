@@ -390,6 +390,37 @@ a.card .t{font-size:16px}
 a.card .s{font-size:12px}
 @media(max-width:640px){.content{padding-left:8px;padding-right:8px}.grid{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:none;gap:4px}a.card{padding:5px 3px;border-radius:14px}a.card .icon{width:33px;height:33px;border-radius:11px;margin-bottom:4px}a.card .icon svg{width:19px;height:19px}a.card .icon .glyph{font-size:15px}a.card .t{font-size:11px;line-height:1.15}a.card .t.long{font-size:8.5px}a.card .s{display:none}}
 @media(min-width:641px) and (max-height:700px){.grid{grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}a.card .icon{width:35px;height:35px;margin-bottom:3px}a.card .icon svg{width:20px;height:20px}a.card .icon .glyph{font-size:19px}a.card .t{font-size:11px}a.card .s{display:none}}
+
+/* Bigger shortcut boxes v2 (2026-12-22): slim header/widgets/EnglishNOW, maximize grid */
+body{padding:0 0 6px}
+.window{max-width:none}
+.content{padding:10px 8px 8px}
+.date{font-size:11px}
+h1{font-size:22px;margin:2px 0 8px}
+.search{padding:6px 12px;margin-bottom:8px}
+.radio{margin-bottom:8px}.radio button{padding:7px 13px}
+.widgets{gap:12px;margin-bottom:8px}
+.widget{padding:8px 14px;border-radius:18px}
+.wlabel{font-size:11px}
+.wbig{font-size:25px;margin-top:3px}
+.wbig .unit{font-size:14px}
+.wsub{font-size:12px;margin-top:2px}
+.fxgrid{margin-top:3px;font-size:12px;gap:0 14px}
+.fxgrid .btc{font-size:11px}
+.eng-card{padding:7px 16px;min-height:68px;gap:13px;margin-bottom:8px}
+.eng-thumb{width:46px;height:46px;font-size:13px}
+.eng-card .qlabel{font-size:12.5px}
+.eng-card .issue-label{font-size:13.5px}
+.eng-card .qtext{font-size:23px;margin-top:1px}
+.eng-card .issue-sum{font-size:13.5px;margin-top:2px}
+.eng-card .qen{font-size:13.5px}
+.eng-card .qauthor{font-size:12.5px}
+.eng-card .qplay{font-size:12.5px;padding:7px 11px}
+.eng-card .issue-btn{width:33px;height:33px;font-size:18px}
+.grid{gap:8px;width:min(100%,calc((100dvh - 252px)*2.3333))}
+footer{margin-top:6px;font-size:11px}
+@media(max-width:640px){.content{padding:8px 6px 6px}.eng-card{padding:7px 11px;min-height:64px}.eng-thumb{width:38px;height:38px}.eng-card .qtext{font-size:18px}.grid{width:100%;gap:5px}}
+@media(min-width:641px) and (max-height:700px){.grid{grid-template-columns:repeat(8,minmax(0,1fr));width:100%}}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
