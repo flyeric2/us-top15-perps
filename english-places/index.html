@@ -50,7 +50,7 @@ h1{font-size:30px;font-weight:600;letter-spacing:-.028em;color:var(--wine)}
 </div>
 <script>
 const PLACES=["공항","버스","지하철","택시","호텔","식당","백화점","관광지","병원·약국","길 묻기·긴급상황"];
-let data=[],cur="전체",q="",rate=0.92,autoOn=false,autoIdx=0,currentList=[],cardEls=[];
+let data=[],cur="전체",q="",rate=0.92,autoOn=false,autoIdx=0,currentList=[],cardEls=[],autoTimer=null,autoWatch=null,autoSeq=0;
 const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),count=document.getElementById('count');
 ["전체",...PLACES].forEach(p=>{
   const b=document.createElement('button');b.className='tab'+(p==="전체"?' on':'');b.textContent=p;
@@ -68,7 +68,12 @@ function startAuto(){
   autoBtn.textContent='■ 자동 정지';autoBtn.classList.add('playing');
   playNext();
 }
+function clearAutoTimers(){
+  if(autoTimer){clearTimeout(autoTimer);autoTimer=null;}
+  if(autoWatch){clearInterval(autoWatch);autoWatch=null;}
+}
 function stopAuto(){
+  autoSeq++;clearAutoTimers();
   if(!autoOn)return;
   autoOn=false;
   if('speechSynthesis' in window)speechSynthesis.cancel();
@@ -82,12 +87,33 @@ function playNext(){
   document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
   if(card){card.classList.add('playing');card.scrollIntoView({behavior:'smooth',block:'center'});}
   count.textContent=currentList.length.toLocaleString()+'개 표현 · 자동 재생 '+(autoIdx+1)+' / '+currentList.length;
+  const seq=++autoSeq;
+  let advanced=false;
+  const advance=()=>{
+    if(advanced||!autoOn||seq!==autoSeq)return;
+    advanced=true;clearAutoTimers();
+    autoIdx++;
+    setTimeout(()=>{if(autoOn&&seq===autoSeq)playNext();},450);
+  };
+  // onend가 안 불리는 브라우저 대비: 문장 길이 기반 타이머 폴백 (먼저 오는 쪽이 진행)
+  const words=d.en.trim().split(/\s+/).length;
+  const estMs=Math.max(2800,words/(2.4*rate)*1000+1800);
+  autoTimer=setTimeout(()=>{
+    if('speechSynthesis' in window)speechSynthesis.cancel();
+    advance();
+  },estMs);
+  if(!('speechSynthesis' in window))return;
   const u=new SpeechSynthesisUtterance(d.en);
   u.lang='en-US';u.rate=rate;
   const v=pickVoice();if(v)u.voice=v;
-  u.onend=()=>{if(autoOn){autoIdx++;setTimeout(playNext,450);}};
-  u.onerror=()=>{if(autoOn){autoIdx++;setTimeout(playNext,450);}};
+  u.onend=advance;
+  u.onerror=advance;
   speechSynthesis.speak(u);
+  // Chrome에서 speechSynthesis가 멈추는 버그 대비
+  autoWatch=setInterval(()=>{
+    if(!autoOn||seq!==autoSeq){clearAutoTimers();return;}
+    if(speechSynthesis.paused)speechSynthesis.resume();
+  },1000);
 }
 function pickVoice(){
   const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.startsWith('en'));
