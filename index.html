@@ -347,23 +347,22 @@ footer a:hover{color:var(--violet)}
 .hm-fs-close:hover{border-color:var(--lilac);color:var(--lilac)}
 .hm-box.is-fs{background:var(--parchment)}
 
-/* 테슬라 강조 */
-.row[data-sym="TSLAUSDT"]{background:linear-gradient(90deg,rgba(66,29,36,.22),rgba(167,139,250,.48));box-shadow:inset 0 2px 0 rgba(66,29,36,.45),inset 0 -2px 0 rgba(66,29,36,.45)}
-.row[data-sym="TSLAUSDT"]::before{width:6px;background:var(--wine)}
-.row[data-sym="TSLAUSDT"]:hover{background:linear-gradient(90deg,rgba(66,29,36,.28),rgba(167,139,250,.58))}
-.row[data-sym="TSLAUSDT"] .nm b{color:var(--wine);font-size:15.5px;font-weight:800}
-.row[data-sym="TSLAUSDT"] .nm i{color:var(--violet);font-weight:700}
+/* 테슬라·앤트로픽 강조 (옅은 노란색, 박스 라인 없음, 농도 차이로만 구분) */
+.row[data-sym="TSLAUSDT"]{background:linear-gradient(90deg,rgba(255,232,120,.62),rgba(255,247,190,.88));box-shadow:none;border-bottom-color:transparent}
+.row[data-sym="TSLAUSDT"]::before{width:6px;background:#f0cf4a}
+.row[data-sym="TSLAUSDT"]:hover{background:linear-gradient(90deg,rgba(255,228,105,.72),rgba(255,244,175,.94))}
+.row[data-sym="TSLAUSDT"] .nm b{color:#6b5200;font-size:15.5px;font-weight:800}
+.row[data-sym="TSLAUSDT"] .nm i{color:#a07d00;font-weight:700}
 .row[data-sym="TSLAUSDT"] .price{font-weight:800}
-.row[data-sym="TSLAUSDT"] .mcap,.row[data-sym="TSLAUSDT"] .vol{color:var(--wine);font-weight:700}
+.row[data-sym="TSLAUSDT"] .mcap,.row[data-sym="TSLAUSDT"] .vol{color:#6b5200;font-weight:700}
 
-/* 앤트로픽 강조 (클로드 클레이 오렌지, 테슬라 와인/라일락과 구분) */
-.row[data-sym="ANTUSDT"]{background:linear-gradient(90deg,rgba(217,119,87,.38),rgba(245,197,160,.75));box-shadow:inset 0 2px 0 rgba(184,92,56,.55),inset 0 -2px 0 rgba(184,92,56,.55)}
-.row[data-sym="ANTUSDT"]::before{width:6px;background:#c65f36}
-.row[data-sym="ANTUSDT"]:hover{background:linear-gradient(90deg,rgba(217,119,87,.46),rgba(245,197,160,.85))}
-.row[data-sym="ANTUSDT"] .nm b{color:#b85c38;font-size:15.5px;font-weight:800}
-.row[data-sym="ANTUSDT"] .nm i{color:#d97757;font-weight:700}
+.row[data-sym="ANTUSDT"]{background:linear-gradient(90deg,rgba(255,240,165,.45),rgba(255,250,215,.78));box-shadow:none;border-bottom-color:transparent}
+.row[data-sym="ANTUSDT"]::before{width:6px;background:#f6df7e}
+.row[data-sym="ANTUSDT"]:hover{background:linear-gradient(90deg,rgba(255,237,150,.55),rgba(255,248,200,.86))}
+.row[data-sym="ANTUSDT"] .nm b{color:#6b5200;font-size:15.5px;font-weight:800}
+.row[data-sym="ANTUSDT"] .nm i{color:#a07d00;font-weight:700}
 .row[data-sym="ANTUSDT"] .price{font-weight:800}
-.row[data-sym="ANTUSDT"] .mcap,.row[data-sym="ANTUSDT"] .vol{color:#b85c38;font-weight:700}
+.row[data-sym="ANTUSDT"] .mcap,.row[data-sym="ANTUSDT"] .vol{color:#6b5200;font-weight:700}
 
 
 /* 확대/축소 시 페이지 폭 잘림 방지: 고정 레이아웃(704px)을 화면 폭에 맞춰 축소 */
