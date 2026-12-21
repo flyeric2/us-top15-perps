@@ -1,181 +1,181 @@
 {
-  "updated_at": "2026-12-21 18:23 KST",
+  "updated_at": "2026-12-21 19:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "임웅순 외교부 장관 취임사",
+      "keyword": "헌재 조희대 탄핵심판 논의",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%9B%85%EC%88%9C%20%EC%99%B8%EA%B5%90%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%B7%A8%EC%9E%84%EC%82%AC"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%85%BC%EC%9D%98"
     },
     {
       "rank": 2,
-      "keyword": "대전고법 대법원장 탄핵 유감",
+      "keyword": "허경환 결혼 임신 소식",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%EA%B3%A0%EB%B2%95%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%9C%A0%EA%B0%90"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EC%86%8C%EC%8B%9D"
     },
     {
       "rank": 3,
-      "keyword": "허경환 결혼 임신 혜택 재조명",
+      "keyword": "중국 미 반도체 수출통제 반발",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%ED%98%9C%ED%83%9D%20%EC%9E%AC%EC%A1%B0%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%AF%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EB%B0%98%EB%B0%9C"
     },
     {
       "rank": 4,
-      "keyword": "GTX 삼성역 점검 결과 발표",
+      "keyword": "최민희 당원권 정지",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=GTX%20%EC%82%BC%EC%84%B1%EC%97%AD%20%EC%A0%90%EA%B2%80%20%EA%B2%B0%EA%B3%BC%20%EB%B0%9C%ED%91%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80"
     },
     {
       "rank": 5,
-      "keyword": "일산신도시",
+      "keyword": "정점식 발언 듣는 장동혁",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EC%82%B0%EC%8B%A0%EB%8F%84%EC%8B%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%A0%90%EC%8B%9D%20%EB%B0%9C%EC%96%B8%20%EB%93%A3%EB%8A%94%20%EC%9E%A5%EB%8F%99%ED%98%81"
     },
     {
       "rank": 6,
-      "keyword": "코스피 5,290 마감",
+      "keyword": "모두의 재정 기념식",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205%2C290%20%EB%A7%88%EA%B0%90"
+      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%91%90%EC%9D%98%20%EC%9E%AC%EC%A0%95%20%EA%B8%B0%EB%85%90%EC%8B%9D"
     },
     {
       "rank": 7,
-      "keyword": "파주시",
+      "keyword": "천대엽",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8C%8C%EC%A3%BC%EC%8B%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%B2%9C%EB%8C%80%EC%97%BD"
     },
     {
       "rank": 8,
-      "keyword": "사드기밀 유출 1심",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%93%9C%EA%B8%B0%EB%B0%80%20%EC%9C%A0%EC%B6%9C%201%EC%8B%AC"
-    },
-    {
-      "rank": 9,
-      "keyword": "가수",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98"
-    },
-    {
-      "rank": 10,
-      "keyword": "대구 레미콘 사고",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EB%A0%88%EB%AF%B8%EC%BD%98%20%EC%82%AC%EA%B3%A0"
-    },
-    {
-      "rank": 11,
-      "keyword": "허경환 결혼 축하해요",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%B6%95%ED%95%98%ED%95%B4%EC%9A%94"
-    },
-    {
-      "rank": 12,
-      "keyword": "임웅순 외교부 장관 취임식",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%9B%85%EC%88%9C%20%EC%99%B8%EA%B5%90%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%B7%A8%EC%9E%84%EC%8B%9D"
-    },
-    {
-      "rank": 13,
-      "keyword": "정점식 발언 듣기",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%A0%90%EC%8B%9D%20%EB%B0%9C%EC%96%B8%20%EB%93%A3%EA%B8%B0"
-    },
-    {
-      "rank": 14,
-      "keyword": "한국체육기자연맹 시상식",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%B2%B4%EC%9C%A1%EA%B8%B0%EC%9E%90%EC%97%B0%EB%A7%B9%20%EC%8B%9C%EC%83%81%EC%8B%9D"
-    },
-    {
-      "rank": 15,
-      "keyword": "유정연 첫 연기 도전",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%A0%95%EC%97%B0%20%EC%B2%AB%20%EC%97%B0%EA%B8%B0%20%EB%8F%84%EC%A0%84"
-    },
-    {
-      "rank": 16,
       "keyword": "권한대행 법원장 보류",
-      "source": "네이트(실검)",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%ED%95%9C%EB%8C%80%ED%96%89%20%EB%B2%95%EC%9B%90%EC%9E%A5%20%EB%B3%B4%EB%A5%98"
     },
     {
-      "rank": 17,
-      "keyword": "헌재 논의 전반",
+      "rank": 9,
+      "keyword": "진중권",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EC%A4%91%EA%B6%8C"
+    },
+    {
+      "rank": 10,
+      "keyword": "염경엽",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%BC%EA%B2%BD%EC%97%BD"
+    },
+    {
+      "rank": 11,
+      "keyword": "최민희 당원권 2년 정지 확정",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EB%85%BC%EC%9D%98%20%EC%A0%84%EB%B0%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%202%EB%85%84%20%EC%A0%95%EC%A7%80%20%ED%99%95%EC%A0%95"
+    },
+    {
+      "rank": 12,
+      "keyword": "헌재 소추권 남용 논의",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%86%8C%EC%B6%94%EA%B6%8C%20%EB%82%A8%EC%9A%A9%20%EB%85%BC%EC%9D%98"
+    },
+    {
+      "rank": 13,
+      "keyword": "허경환 아빠 된다",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%95%84%EB%B9%A0%20%EB%90%9C%EB%8B%A4"
+    },
+    {
+      "rank": 14,
+      "keyword": "학교 총회 참석 학생들",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%99%EA%B5%90%20%EC%B4%9D%ED%9A%8C%20%EC%B0%B8%EC%84%9D%20%ED%95%99%EC%83%9D%EB%93%A4"
+    },
+    {
+      "rank": 15,
+      "keyword": "정하원 미트윌란 이적 확정",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%ED%95%98%EC%9B%90%20%EB%AF%B8%ED%8A%B8%EC%9C%8C%EB%9E%80%20%EC%9D%B4%EC%A0%81%20%ED%99%95%EC%A0%95"
+    },
+    {
+      "rank": 16,
+      "keyword": "모두의 재정 개통 기념식",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%91%90%EC%9D%98%20%EC%9E%AC%EC%A0%95%20%EA%B0%9C%ED%86%B5%20%EA%B8%B0%EB%85%90%EC%8B%9D"
+    },
+    {
+      "rank": 17,
+      "keyword": "횡단보도 건너던 우회전",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%9A%A1%EB%8B%A8%EB%B3%B4%EB%8F%84%20%EA%B1%B4%EB%84%88%EB%8D%98%20%EC%9A%B0%ED%9A%8C%EC%A0%84"
     },
     {
       "rank": 18,
-      "keyword": "정하원, 미트윌란 이적",
+      "keyword": "유재석, 반찬 가게 살리기",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%ED%95%98%EC%9B%90%2C%20%EB%AF%B8%ED%8A%B8%EC%9C%8C%EB%9E%80%20%EC%9D%B4%EC%A0%81"
+      "url": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%2C%20%EB%B0%98%EC%B0%AC%20%EA%B0%80%EA%B2%8C%20%EC%82%B4%EB%A6%AC%EA%B8%B0"
     },
     {
       "rank": 19,
-      "keyword": "최민희 2년 당원권 정지 재심 소명",
+      "keyword": "정대세 명서현, 셋째 유산 슬픔",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%202%EB%85%84%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%20%EC%9E%AC%EC%8B%AC%20%EC%86%8C%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%8C%80%EC%84%B8%20%EB%AA%85%EC%84%9C%ED%98%84%2C%20%EC%85%8B%EC%A7%B8%20%EC%9C%A0%EC%82%B0%20%EC%8A%AC%ED%94%94"
     },
     {
       "rank": 20,
+      "keyword": "KAI 복합비행 성공",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=KAI%20%EB%B3%B5%ED%95%A9%EB%B9%84%ED%96%89%20%EC%84%B1%EA%B3%B5"
+    },
+    {
+      "rank": 21,
+      "keyword": "앤트로픽",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+    },
+    {
+      "rank": 22,
+      "keyword": "이종섭",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A2%85%EC%84%AD"
+    },
+    {
+      "rank": 23,
+      "keyword": "최민희",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC"
+    },
+    {
+      "rank": 24,
       "keyword": "new zealand vs australia",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=new%20zealand%20vs%20australia"
     },
     {
-      "rank": 21,
+      "rank": 25,
       "keyword": "kt wiz",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=kt%20wiz"
     },
     {
-      "rank": 22,
+      "rank": 26,
       "keyword": "신용카드",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C"
     },
     {
-      "rank": 23,
-      "keyword": "장동주",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%EC%A3%BC"
-    },
-    {
-      "rank": 24,
-      "keyword": "수사",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%88%98%EC%82%AC"
-    },
-    {
-      "rank": 25,
-      "keyword": "권력 남용",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%EB%A0%A5%20%EB%82%A8%EC%9A%A9"
-    },
-    {
-      "rank": 26,
-      "keyword": "퇴직금",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%87%B4%EC%A7%81%EA%B8%88"
-    },
-    {
       "rank": 27,
-      "keyword": "[속보] 헌재 \"회의서 재판관 기피·조희대 측 탄핵소추 남용 주장 전반 논의\"",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%ED%97%8C%EC%9E%AC%20%22%ED%9A%8C%EC%9D%98%EC%84%9C%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EA%B8%B0%ED%94%BC%C2%B7%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%20%EB%82%A8%EC%9A%A9%20%EC%A3%BC%EC%9E%A5%20%EC%A0%84%EB%B0%98%20%EB%85%BC%EC%9D%98%22"
+      "keyword": "일산신도시",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EC%82%B0%EC%8B%A0%EB%8F%84%EC%8B%9C"
     },
     {
       "rank": 28,
-      "keyword": "'검은 정장·넥타이' 법관대표 \"대법원장 탄핵소추, 깊은 우려·유감\"",
+      "keyword": "與 윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%27%EA%B2%80%EC%9D%80%20%EC%A0%95%EC%9E%A5%C2%B7%EB%84%A5%ED%83%80%EC%9D%B4%27%20%EB%B2%95%EA%B4%80%EB%8C%80%ED%91%9C%20%22%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%2C%20%EA%B9%8A%EC%9D%80%20%EC%9A%B0%EB%A0%A4%C2%B7%EC%9C%A0%EA%B0%90%22"
+      "url": "https://search.naver.com/search.naver?query=%E8%88%87%20%EC%9C%A4%EB%A6%AC%EC%8B%AC%ED%8C%90%EC%9B%90%2C%20%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EC%9E%AC%EC%8B%AC%EC%8B%A0%EC%B2%AD%20%EA%B8%B0%EA%B0%81%E2%80%A6%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%202%EB%85%84%20%ED%99%95%EC%A0%95"
     },
     {
       "rank": 29,
-      "keyword": "곧 중앙대 학생총회…'탄핵 규탄' 집단행동 확산",
+      "keyword": "헌재, 90분간 회의…\"조희대 답변서 전반 논의\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EA%B3%A7%20%EC%A4%91%EC%95%99%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%E2%80%A6%27%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%27%20%EC%A7%91%EB%8B%A8%ED%96%89%EB%8F%99%20%ED%99%95%EC%82%B0"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%2C%2090%EB%B6%84%EA%B0%84%20%ED%9A%8C%EC%9D%98%E2%80%A6%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8B%B5%EB%B3%80%EC%84%9C%20%EC%A0%84%EB%B0%98%20%EB%85%BC%EC%9D%98%22"
     },
     {
       "rank": 30,
