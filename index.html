@@ -429,7 +429,7 @@ footer .note{max-width:720px}
       </div>
       <div>
         <h1>미국시총 Top 20</h1>
-        <p>TradFi Perps · 21개 종목 24시간 실시간 시세</p>
+        <p>TradFi Perps · 20개 종목 24시간 실시간 시세</p>
       </div>
     </div>
     <div class="top-right">
@@ -483,7 +483,7 @@ footer .note{max-width:720px}
   "use strict";
 
   /* ── 대상 종목 (2026-12-21 23:47 KST 기준 · 미국 12/21 장중 / KRX 12/21 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
-     미국 시총 상위 기업(AAPL~XOM) + TSMC·삼성전자·SK하이닉스 = 21종목. (존슨앤드존슨 제외·TSMC 추가, 2026-12-21)      */
+     미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 20종목. (존슨앤드존슨·엑슨모빌 제외, 2026-12-21~22)      */
   var ASSETS = [
     { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.947 },
     { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.558 },
@@ -504,8 +504,7 @@ footer .note{max-width:720px}
     { rank: 17, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.83440 },
     { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.80876 },
     { rank: 19, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.80205 },
-    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.65940 },
-    { rank: 21, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.63142 }
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.65940 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
