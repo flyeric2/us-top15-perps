@@ -347,23 +347,9 @@ footer a:hover{color:var(--violet)}
 .hm-fs-close:hover{border-color:var(--lilac);color:var(--lilac)}
 .hm-box.is-fs{background:var(--parchment)}
 
-/* 테슬라·앤트로픽 강조 (옅은 노란색, 박스 라인 없음, 농도 차이로만 구분) */
-.row[data-sym="TSLAUSDT"]{background:linear-gradient(90deg,rgba(255,232,120,.62),rgba(255,247,190,.88));box-shadow:none;border-bottom-color:transparent}
-.row[data-sym="TSLAUSDT"]::before{width:6px;background:#f0cf4a}
-.row[data-sym="TSLAUSDT"]:hover{background:linear-gradient(90deg,rgba(255,228,105,.72),rgba(255,244,175,.94))}
-.row[data-sym="TSLAUSDT"] .nm b{color:#6b5200;font-size:15.5px;font-weight:800}
-.row[data-sym="TSLAUSDT"] .nm i{color:#a07d00;font-weight:700}
-.row[data-sym="TSLAUSDT"] .price{font-weight:800}
-.row[data-sym="TSLAUSDT"] .mcap,.row[data-sym="TSLAUSDT"] .vol{color:#6b5200;font-weight:700}
-
-.row[data-sym="ANTUSDT"]{background:linear-gradient(90deg,rgba(255,240,165,.45),rgba(255,250,215,.78));box-shadow:none;border-bottom-color:transparent}
-.row[data-sym="ANTUSDT"]::before{width:6px;background:#f6df7e}
-.row[data-sym="ANTUSDT"]:hover{background:linear-gradient(90deg,rgba(255,237,150,.55),rgba(255,248,200,.86))}
-.row[data-sym="ANTUSDT"] .nm b{color:#6b5200;font-size:15.5px;font-weight:800}
-.row[data-sym="ANTUSDT"] .nm i{color:#a07d00;font-weight:700}
-.row[data-sym="ANTUSDT"] .price{font-weight:800}
-.row[data-sym="ANTUSDT"] .mcap,.row[data-sym="ANTUSDT"] .vol{color:#6b5200;font-weight:700}
-
+/* 테슬라·앤트로픽: 종목명만 강조 (배경·바 없음) */
+.row[data-sym="TSLAUSDT"] .nm b{color:#8f1d2c;font-size:15.5px;font-weight:900}
+.row[data-sym="ANTUSDT"] .nm b{color:#c2410c;font-size:15.5px;font-weight:900}
 
 /* 확대/축소 시 페이지 폭 잘림 방지: 고정 레이아웃(704px)을 화면 폭에 맞춰 축소 */
 html{overflow-x:auto}
