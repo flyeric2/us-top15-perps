@@ -295,6 +295,19 @@ footer{color:#8b93a3}
 .eng-card .qplay:hover,.eng-card .qtoday:hover{background:#342b52}
 .eng-card.playing .qplay{background:#881337;color:#fff}
 @media(max-width:640px){.eng-card .qplay{padding:6px 9px}.eng-card .qtext{font-size:14.5px}}
+/* EnglishNOW enlarged (IssueNOW removed) */
+.eng-card{padding:16px 20px;min-height:104px;gap:16px}
+.eng-thumb{width:66px;height:66px;font-size:16px}
+.eng-card .qlabel{font-size:15px}
+.eng-card .issue-label{font-size:16px}
+.eng-card .qtext{font-size:25px;font-weight:800;line-height:1.25;margin-top:3px;white-space:normal}
+.eng-card .issue-sum{font-size:16.5px;margin-top:4px;white-space:normal}
+.eng-card .qen{font-size:16.5px}
+.eng-card .qauthor{font-size:15px}
+.eng-card .qplay,.eng-card .qtoday{font-size:14px;padding:9px 14px}
+.eng-card .issue-btn{width:38px;height:38px;font-size:20px}
+@media(max-width:640px){.eng-card{padding:12px 14px;min-height:88px;gap:11px}.eng-thumb{width:50px;height:50px;font-size:13px}.eng-card .qlabel{font-size:13px}.eng-card .issue-label{font-size:14px}.eng-card .qtext{font-size:19px}.eng-card .issue-sum,.eng-card .qen{font-size:14px}.eng-card .qauthor{font-size:13px}.eng-card .qplay{font-size:12.5px;padding:7px 10px}.eng-card .issue-btn{width:32px;height:32px;font-size:17px}}
+@media(max-height:620px){.eng-card{padding:10px 16px;min-height:80px}.eng-thumb{width:52px;height:52px}.eng-card .qtext{font-size:20px}.eng-card .issue-sum,.eng-card .qen{font-size:14px}}
 /* FX detail popover */
 .fxwidget{cursor:pointer;outline:none}
 .fxwidget:focus-visible{box-shadow:0 0 0 3px rgba(167,139,250,.5),0 14px 34px rgba(0,0,0,.38)}
@@ -358,7 +371,7 @@ footer{color:#8b93a3}
 <div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="wtitle">세계시계 · 서울 기준</div><div class="worldgrid" id="worldgrid"></div><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
-</div><div class="quote issue-card eng-card" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span><span class="qpos" id="qpos"></span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><b>뜻 ⓘ</b> <span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button><button class="qtoday" id="qtoday" type="button" hidden>오늘 표현으로</button></div></div><section class="issue" id="issue" aria-label="이슈NOW 뉴스"><div class="issue-card"><img class="issue-thumb" id="issueThumb" alt="" hidden><div class="issue-thumb issue-thumb-fallback" id="issueThumbFallback">NOW</div><div class="issue-main" id="issueMain"><div class="issue-label">이슈NOW</div><a class="issue-title" id="issueTitle" href="https://news.naver.com/" target="_blank" rel="noopener noreferrer">뉴스 불러오는 중…</a><div class="issue-sum"><b>AI 요약 ⓘ</b> <span id="issueSum">최신 이슈를 불러오고 있습니다.</span></div></div><div class="issue-ctrl"><span class="issue-count" id="issueCount"></span><button class="issue-btn" id="issuePrev" type="button" aria-label="이전 이슈">‹</button><button class="issue-btn" id="issueNext" type="button" aria-label="다음 이슈">›</button><button class="issue-btn issue-toggle" id="issueToggle" type="button" aria-label="이슈 목록 펼치기" aria-expanded="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></button></div><div class="issue-prog" id="issueProg"></div></div><div class="issue-list" id="issueList" hidden><div class="issue-list-head"><b>이슈NOW</b><span id="issueSource">최신기사 · RSS 요약</span></div><div id="issueItems"></div></div></section><div class="grid" id="grid">
+</div><div class="quote issue-card eng-card" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span><span class="qpos" id="qpos"></span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><b>뜻 ⓘ</b> <span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button><button class="qtoday" id="qtoday" type="button" hidden>오늘 표현으로</button></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
 <a class="card" style="--i:1" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube"><svg viewBox="0 0 24 24"><path class="fill" d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9z"/></svg></div><div class="t">유튜브</div><div class="s">동영상</div></a>
 <a class="card" style="--i:2" href="https://x.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-x"><span class="glyph">𝕏</span></div><div class="t">X</div><div class="s">실시간 소식</div></a>
@@ -624,80 +637,6 @@ document.querySelectorAll("a.card").forEach(function(c){
   c.addEventListener("focus",function(){c.classList.add("zoom")});
   c.addEventListener("blur",function(){c.classList.remove("zoom")});
 });
-</script>
-<script>
-(function(){
-var feeds=[{url:"https://www.yna.co.kr/rss/news.xml",name:"연합뉴스"},{url:"https://rss.donga.com/total.xml",name:"동아일보"}];
-var box=document.getElementById("issue"),main=document.getElementById("issueMain"),
-titleEl=document.getElementById("issueTitle"),sumEl=document.getElementById("issueSum"),
-thumb=document.getElementById("issueThumb"),fallback=document.getElementById("issueThumbFallback"),
-count=document.getElementById("issueCount"),list=document.getElementById("issueList"),
-itemsEl=document.getElementById("issueItems"),sourceEl=document.getElementById("issueSource"),
-toggle=document.getElementById("issueToggle"),prog=document.getElementById("issueProg");
-var items=[],idx=0,timer=null,paused=false;
-function clean(t){var d=document.createElement("div");d.innerHTML=t||"";return (d.textContent||"").replace(/\s+/g," ").trim();}
-function summarize(t){var x=clean(t);x=x.replace(/^\([^)]*\)\s*/,"");x=x.replace(/^[^=]{0,45}=\s*/,"");x=x.replace(/\.{3,}$/,"").trim();
-if(x.length>118)x=x.slice(0,118).replace(/\s+\S*$/,"")+"…";return x||"기사 내용을 확인해 주세요.";}
-function imgOf(it){return it.thumbnail||(it.enclosure&&(it.enclosure.thumbnail||it.enclosure.link))||"";}
-function restartProg(){prog.classList.remove("run");void prog.offsetWidth;if(!paused&&items.length>1)prog.classList.add("run");}
-function schedule(){clearTimeout(timer);restartProg();if(paused||items.length<2)return;
-timer=setTimeout(function(){show(idx+1);},8000);}
-function renderList(){itemsEl.innerHTML="";items.forEach(function(it,i){
-var b=document.createElement("button");b.type="button";b.className="issue-item"+(i===idx?" active":"");
-var im=imgOf(it);
-if(im){var m=document.createElement("img");m.className="issue-thumb";m.src=im;m.alt="";m.loading="lazy";m.onerror=function(){m.remove();};b.appendChild(m);}
-else{var f=document.createElement("div");f.className="issue-thumb issue-thumb-fallback";f.textContent="NOW";b.appendChild(f);}
-var w=document.createElement("span");w.className="issue-item-main";
-var t=document.createElement("span");t.className="issue-item-title";t.textContent=clean(it.title);
-var sm=document.createElement("span");sm.className="issue-item-sum";sm.innerHTML="<b>AI 요약 ⓘ</b> ";sm.appendChild(document.createTextNode(summarize(it.description||it.content)));
-w.appendChild(t);w.appendChild(sm);b.appendChild(w);
-var a=document.createElement("a");a.href=it.link;a.target="_blank";a.rel="noopener noreferrer";a.textContent="↗";a.setAttribute("aria-label","기사 열기");
-a.addEventListener("click",function(e){e.stopPropagation();});b.appendChild(a);
-b.addEventListener("click",function(){show(i);setOpen(false);});
-itemsEl.appendChild(b);});}
-function apply(){var it=items[idx];if(!it)return;
-titleEl.textContent=clean(it.title);titleEl.href=it.link;
-sumEl.textContent=summarize(it.description||it.content);
-var im=imgOf(it);
-if(im){thumb.src=im;thumb.hidden=false;fallback.hidden=true;
-thumb.onerror=function(){thumb.hidden=true;fallback.hidden=false;};}
-else{thumb.hidden=true;fallback.hidden=false;}
-count.textContent=(idx+1)+" / "+items.length;renderList();}
-function show(i){if(!items.length)return;idx=(i+items.length)%items.length;
-main.classList.add("fade");setTimeout(function(){apply();main.classList.remove("fade");},160);schedule();}
-function setOpen(open){box.classList.toggle("open",open);list.hidden=!open;
-toggle.setAttribute("aria-expanded",open?"true":"false");
-toggle.setAttribute("aria-label",open?"이슈 목록 접기":"이슈 목록 펼치기");
-paused=open||box.matches(":hover");box.classList.toggle("paused",paused);schedule();}
-toggle.addEventListener("click",function(){setOpen(!box.classList.contains("open"));});
-document.getElementById("issuePrev").addEventListener("click",function(){show(idx-1);});
-document.getElementById("issueNext").addEventListener("click",function(){show(idx+1);});
-box.addEventListener("mouseenter",function(){paused=true;box.classList.add("paused");clearTimeout(timer);});
-box.addEventListener("mouseleave",function(){if(!box.classList.contains("open")){paused=false;box.classList.remove("paused");schedule();}});
-box.addEventListener("focusin",function(){paused=true;box.classList.add("paused");clearTimeout(timer);});
-box.addEventListener("focusout",function(){if(!box.contains(document.activeElement)&&!box.classList.contains("open")){paused=false;box.classList.remove("paused");schedule();}});
-document.addEventListener("click",function(e){if(box.classList.contains("open")&&!box.contains(e.target))setOpen(false);});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("open"))setOpen(false);});
-function load(i){if(i>=feeds.length){titleEl.textContent="뉴스를 불러오지 못했습니다";sumEl.textContent="잠시 후 다시 확인해 주세요.";return;}
-fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(feeds[i].url))
-.then(function(r){return r.json();}).then(function(j){
-var seen={},arr=((j&&j.items)||[]).filter(function(it){var t=clean(it.title);if(!t||seen[t])return false;seen[t]=1;return true;}).slice(0,8);
-if(!arr.length){load(i+1);return;}
-items=arr;idx=0;sourceEl.textContent=feeds[i].name+" 최신기사 · RSS 요약";apply();schedule();
-}).catch(function(){load(i+1);});}
-function loadNews(){
-fetch("news.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
-var now=Date.now(),arr=((j&&j.items)||[]).filter(function(it){return clean(it.title)&&it.link;}).slice(0,8);
-var newest=arr.length?Date.parse(arr[0].pubDate):NaN;
-var fresh=j&&now-j.updated<=1800000&&isFinite(newest)&&now-newest<=1800000&&newest-now<=300000;
-if(!arr.length||!fresh){load(0);return;}
-items=arr;idx=0;
-var d=new Date(newest),hh=("0"+d.getHours()).slice(-2),mm=("0"+d.getMinutes()).slice(-2);
-sourceEl.textContent=(j.source||"연합뉴스")+" 최신기사 · RSS 요약 · "+hh+":"+mm;
-apply();schedule();
-}).catch(function(){load(0);});}
-loadNews();setInterval(loadNews,300000);
-})();
 </script>
 <script>
 (function(){
