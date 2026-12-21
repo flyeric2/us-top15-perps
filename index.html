@@ -476,17 +476,6 @@ footer .note{max-width:720px}
     <div id="rows"></div>
   </div>
 
-  <footer>
-    <div class="note">
-      가격은 바이낸스 선물(USDT 마진) 기준이며 24시간 거래됩니다. 구성은 2026-12-19 08:47 KST(미국 12/18 정규장 마감 · KRX 12/18 마감) 기준 미국 시총 상위 20개 기업과 삼성전자·SK하이닉스이며, 22개 종목을 시가총액이 큰 순서대로 표시합니다. 삼성전자·SK하이닉스 시가총액은 companiesmarketcap.com 기준 2026-12-18 KRX 마감 달러 환산 시가총액($864.41B · $643.84B)을 반영했습니다.
-      미니 추이 그래프는 30분봉 종가 기준 최근 24시간 흐름이며 6분마다 갱신됩니다.
-      통신 환경상 이력을 받지 못한 종목은 실시간 체결가로 그래프를 대신 그리며, 데이터가 없으면 '차트 대기'로 표시됩니다.
-      본 페이지는 정보 제공 목적이며 투자 권유가 아닙니다.
-    </div>
-    <div>
-      데이터 <a href="https://www.binance.com/en/futures" target="_blank" rel="noopener">Binance Futures</a>
-    </div>
-  </footer>
 </div>
 
 <script>
@@ -517,7 +506,7 @@ footer .note{max-width:720px}
     { rank: 19, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.64384 },
     { rank: 20, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.62946 },
     { rank: 21, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.61172 },
-    { rank: 22, sym: "MAUSDT",      name: "마스터카드",      tick: "MA",           c: "#eb001b", cap: 0.57044 }
+    { rank: 22, sym: "MAUSDT",      name: "마스터카드",      tick: "MA",           c: "#eb001b", cap: 0.57044, src: "bybit" }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
@@ -536,6 +525,25 @@ footer .note{max-width:720px}
   var HIST_RETRY_ROUND = 30000;       // 이력 전면 실패 시 자동 재시도 간격(ms)
   var API_CACHE_KEY = "utp.apiBase";
   var API_CACHE_TTL = 6 * 3600 * 1000;
+
+  // 바이낸스 선물 미상장 종목(MA)은 바이비트 선물로 대체한다.
+  var BYBIT_SYMS = {};
+  ASSETS.forEach(function (a) { if (a.src === "bybit") BYBIT_SYMS[a.sym] = true; });
+  function loadBybitTicker(sym) {
+    return fetchJSON("https://api.bybit.com/v5/market/tickers?category=linear&symbol=" + sym, FETCH_TIMEOUT)
+      .then(function (j) {
+        var t = j && j.result && j.result.list && j.result.list[0];
+        if (!t) throw new Error("bybit empty");
+        applyTicker({ s: sym, c: t.lastPrice, P: parseFloat(t.price24hPcnt) * 100,
+                      q: t.turnover24h, h: t.highPrice24h, l: t.lowPrice24h }, !everLoaded);
+        return 1;
+      });
+  }
+  function loadBybitAll() {
+    return Promise.all(Object.keys(BYBIT_SYMS).map(function (sym) {
+      return loadBybitTicker(sym).catch(function () { return 0; });
+    }));
+  }
 
   var K_INT = "30m";          // 30분봉 × 48개 = 최근 24시간
   var K_LIMIT = 48;
@@ -863,6 +871,23 @@ footer .note{max-width:720px}
   }
 
   function loadHistory(sym) {
+    if (BYBIT_SYMS[sym]) {
+      return fetchJSON("https://api.bybit.com/v5/market/kline?category=linear&symbol=" + sym + "&interval=30&limit=" + K_LIMIT, 15000)
+        .then(function (j) {
+          var rows = (j && j.result && j.result.list) || [];
+          var closes = [], times = [];
+          rows.slice().reverse().forEach(function (k) {
+            var c = parseFloat(k[4]);
+            if (isFinite(c)) { closes.push(c); times.push(parseInt(k[0], 10)); }
+          });
+          if (closes.length < 2) throw new Error("short");
+          hist[sym] = { closes: closes, times: times, ready: true, live: false, at: Date.now() };
+          var n = nodes[sym];
+          if (n) { n.failed = false; setSparkState(sym); }
+          drawSpark(sym);
+          return true;
+        });
+    }
     var path = API_KLINES + "?symbol=" + sym + "&interval=" + K_INT + "&limit=" + K_LIMIT;
     return apiRequest(path, 15000).then(function (rows) {
       if (!Array.isArray(rows) || rows.length < 2) throw new Error("empty");
@@ -1182,7 +1207,7 @@ footer .note{max-width:720px}
     clearTimeout(reconnectTimer);
     setConn("connecting");
 
-    var streams = ASSETS.map(function (a) { return a.sym.toLowerCase() + "@ticker"; }).join("/");
+    var streams = ASSETS.filter(function (a) { return !BYBIT_SYMS[a.sym]; }).map(function (a) { return a.sym.toLowerCase() + "@ticker"; }).join("/");
     var base = WS_HOSTS[wsTryIdx % WS_HOSTS.length];
     var sock;
     try {
@@ -1254,9 +1279,10 @@ footer .note{max-width:720px}
       var idx = {};
       all.forEach(function (t) { idx[t.symbol] = t; });
       var rows = [], missing = [];
-      ASSETS.forEach(function (a) { if (idx[a.sym]) rows.push(idx[a.sym]); else missing.push(a.sym); });
+      ASSETS.forEach(function (a) { if (idx[a.sym]) rows.push(idx[a.sym]); else if (!BYBIT_SYMS[a.sym]) missing.push(a.sym); });
       var hit = applyRestRows(rows);
       if (missing.length) symbolTickers(missing).catch(function () {});
+      loadBybitAll().catch(function () {});
       return hit;
     }).catch(function (err) {
       // 전체 스냅샷 자체가 막힌 환경(일부 통신사·해외 로밍 등) → 종목별 소량 요청으로 폴백
@@ -1280,7 +1306,9 @@ footer .note{max-width:720px}
 
   // 종목별 24hr 조회(4개씩 배치). 전체 스냅샷·폴링 대체용.
   function symbolTickers(syms) {
-    var list = syms.slice(), done = 0;
+    var bybit = syms.filter(function (x) { return BYBIT_SYMS[x]; });
+    if (bybit.length) loadBybitAll().catch(function () {});
+    var list = syms.filter(function (x) { return !BYBIT_SYMS[x]; }), done = 0;
     function step() {
       var batch = list.splice(0, HIST_BATCH);
       if (!batch.length) {
@@ -1328,6 +1356,7 @@ footer .note{max-width:720px}
 
   // 실시간 스트림이 건강하지 않을 때만 REST 폴링으로 값을 유지한다.
   pollTimer = setInterval(function () {
+    loadBybitAll().catch(function () {});
     if (!wsHealthy()) loadPoll().catch(function () {});
   }, 10000);
 
@@ -1554,7 +1583,7 @@ document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
  document.getElementById('ct').textContent=sym+' '+m.k+' 그래프';
- (cur===0?fetch("https://fapi.binance.com/fapi/v1/klines?symbol="+sym+"&interval=5m&limit=288").then(function(r){return r.json()}).then(function(rows){return {binance:rows}}):fetch("heatmap/history.json")).then(function(r){return r.json()}).then(function(h){var d=h.binance?h.binance.map(function(k){return [k[0],+k[4]]}):(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
+ (cur===0?(sym==="MAUSDT"?fetch("https://api.bybit.com/v5/market/kline?category=linear&symbol=MAUSDT&interval=5&limit=288").then(function(r){return r.json()}).then(function(j){return {binance:((j.result&&j.result.list)||[]).slice().reverse().map(function(k){return [parseInt(k[0],10),0,0,0,k[4]]})}}):fetch("https://fapi.binance.com/fapi/v1/klines?symbol="+sym+"&interval=5m&limit=288").then(function(r){return r.json()}).then(function(rows){return {binance:rows}})):fetch("heatmap/history.json")).then(function(r){return r.json()}).then(function(h){var d=h.binance?h.binance.map(function(k){return [k[0],+k[4]]}):(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
   var c=document.getElementById('cc'),x=c.getContext('2d');x.clearRect(0,0,680,320);
   var v=d.map(function(k){return +k[1]}),mn=Math.min.apply(null,v),mx=Math.max.apply(null,v);
   x.strokeStyle=v[v.length-1]>=v[0]?'#22c55e':'#ef4444';x.lineWidth=2;x.beginPath();

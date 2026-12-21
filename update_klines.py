@@ -11,6 +11,15 @@ for s in syms:
     except Exception as e:
         print(s,"fail",e)
     time.sleep(0.3)
+
+# MA는 바이낸스 미상장이라 바이비트 선물로 수집
+try:
+    req=urllib.request.Request("https://api.bybit.com/v5/market/kline?category=linear&symbol=MAUSDT&interval=30&limit=48",headers={"User-Agent":"Mozilla/5.0"})
+    rows=json.load(urllib.request.urlopen(req,timeout=15))["result"]["list"]
+    out["MAUSDT"]=[[int(r[0]),float(r[4])] for r in reversed(rows)]
+except Exception as e:
+    print("MAUSDT fail",e)
+
 if len(out)>=15:
     json.dump({"updated":int(time.time()*1000),"data":out},open("klines.json","w"))
     subprocess.run(["git","add","klines.json"])
