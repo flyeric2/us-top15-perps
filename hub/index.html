@@ -702,7 +702,18 @@ var seen={},arr=((j&&j.items)||[]).filter(function(it){var t=clean(it.title);if(
 if(!arr.length){load(i+1);return;}
 items=arr;idx=0;sourceEl.textContent=feeds[i].name+" 최신기사 · RSS 요약";apply();schedule();
 }).catch(function(){load(i+1);});}
-load(0);setInterval(function(){load(0);},300000);
+function loadNews(){
+fetch("news.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+var now=Date.now(),arr=((j&&j.items)||[]).filter(function(it){return clean(it.title)&&it.link;}).slice(0,8);
+var newest=arr.length?Date.parse(arr[0].pubDate):NaN;
+var fresh=j&&now-j.updated<=1800000&&isFinite(newest)&&now-newest<=1800000&&newest-now<=300000;
+if(!arr.length||!fresh){load(0);return;}
+items=arr;idx=0;
+var d=new Date(newest),hh=("0"+d.getHours()).slice(-2),mm=("0"+d.getMinutes()).slice(-2);
+sourceEl.textContent=(j.source||"연합뉴스")+" 최신기사 · RSS 요약 · "+hh+":"+mm;
+apply();schedule();
+}).catch(function(){load(0);});}
+loadNews();setInterval(loadNews,300000);
 })();
 </script>
 <script>
