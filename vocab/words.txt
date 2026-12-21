@@ -1,204 +1,200 @@
-smirch|더럽히다|
-smirk|의기양양하게 웃다, 자랑스럽게 웃다|
-smolder|연기를 내다, (감정이) 끓어오르다|
-smudge|흐리게 하여 알아보지 못하게 하다|
-smug|점잖 빼는, 자만하는, 자기만족의; 깔끔한|
-smuggler|밀수입(수출)자; 밀수선|
-sneer|비웃다, 냉소하다, 조소하다|
-snicker|소리를 죽이고 낄낄대며 웃다|
-snide|심술궂은, 비열한; 가짜의|
-snip|가위로 싹둑 자르다(자르기); 애송이|
-snitch|밀고하다; 밀고자; 낚아채다, 훔치다|
-snivel|코를 훌쩍거리다, 훌쩍훌쩍 울다|
-snobbish|속물근성의|
-snug|아늑한; 깔끔한; 넉넉한; 비밀의|
-sociopath|반사회적 이상성격자|
-sod|잔디(밭)|
-sodden|흠뻑 젖은; 술 취한|
-sojourn|일시적으로 살다, 체류하다|
-solder|납땜(으로 잇다), 결합(하다)|
-solecism|어법상의 작은 오류; 무례, 실례|
-solemn|장엄한, 엄숙한, 진지한(sober)|
-solicitousness|걱정, 근심; 간절한 염원|
-solid-colored|한 가지 색깔의|
-solidity|단단함, 건실함|
-soliloquy|독백(monologue)|
-solstice|태양의 지점(至點)|
-somber|어두침침한; 침울한, 우울한|
-somnambulist|몽유병 환자|
-sonorous|소리가 울려 퍼지는|
-soot|검댕(으로 더럽히다); 매연|
-sophism|궤변|
-sophist|궤변가|
-sophistry|궤변|
-sophomoric|건방진, 미숙하면서도 아는 체하는|
-soupcon|의심; 소량|
-spangle|번쩍거리는 작은 물건; 별|
-spatial|공간의, 공간을 차지하는|
-spatula|나이프 모양의 주걱; 약 숟가락|
-speckle|반점(을 찍다)|
-spectrum|분광, 잔상|
-speculative|사색에 잠긴; 투기의|
-spelunker|아마추어 동굴 탐험가|
-sphinx-like|수수께끼 같은, 불가해한|
-spindly|가늘고 긴, 호리호리한|
-spiny|가시가 있는; 곤란한|
-spiral|나선형(의)|
-spleen|기분이 언짢음, 악의, 앙심|
-splendor|광채, 화려함|
-splice|연결하다, 결합하다|
-splint|(골절부를 고정하는) 부목|
-spoke|(차바퀴의) 살|
-spoonerism|두음 전환(頭音 轉換)|
-spore|포자(홀씨), 종자|
-sportive|쾌활한, 까부는, 장난치는|
-sprawling|(불규칙하게) 쭉 뻗은|
-sprinkler|물 뿌리는 사람; 살수장치|
-sprocket|쇠사슬로 구동하는 톱니바퀴|
-spruce|세련된; 멋부리다(preen)|
-spry|기운찬, 민첩한|
-spume|거품(이 일다)|
-spurn|퇴짜 놓다, 거절하다(snub, rebuff)|
-squad|분대, 한 조|
-squat|땅딸막한(stout); 쪼그리고 앉다|
-squeamish|신경질이 많은; 쉽게 충격을 받는|
-squirrel|다람쥐; 감추다, 저장하다|
-stalk|(사냥감, 적 등에) 살금살금 다가가다|
-stall|마구간, 축사(에 가두다)|
-stanch|지혈하다, 피가 멎다(staunch)|
-stanza|(시의) 연(聯)|
-stasis|정체, 정지|
-statesman|정치가|
-statuary|조각상(의)|
-statue|조각상|
-statutory|법률의, 법률에 의해 정해진|
-staunch|지혈하다(시키다); 견고한, 튼튼한|
-steadfast|마음이 변하지 않는, 확고한|
-steep|액체에 담그다; 몰두하게 하다; 가파른; 너무 비싼|
-steeped|액체에 담근(적신), 깊이 스며든|
-stein|(오지로 만든) 큰 맥주잔|
-stencil|형판; 등사판 원지; 스텐실 인쇄|
-stenographer|속기사|
-stentorian|큰 (목)소리의|
-stereochemistry|입체화학|
-stereotyped|틀에 박힌, 진부한|
-sterility|불임; 불모; 무익; 살균; 무취미|
-sternness|엄함, 단호함, 냉혹, 준엄함|
-stethoscope|청진기|
-stickler|잔소리꾼; 까다로운 사람|
-stigmatize|낙인을 찍다; 오명을 씌우다|
-stilted|죽마(竹馬)에 탄; 허풍 떠는, 과장된|
-stimulant|자극하는; 격려하는; 술; 흥분제|
-stipple|점(dot)으로 그림; 점묘법(點描法)으로 그리다|
-stockade|말뚝방책(을 치다)|
-stodgy|(문체 등) 싫증나는, 진부한|
-stomach|복부; (모욕 따위를) 참다(bear)|
-stowaway|밀항자, 무임 승차자|
-strait|해협; 곤경|
-strand|외가닥 실이나 철사|
-stratagem|전략, 계략, 책략|
-stratify|층을 이루(게 하)다|
-stratum|층, 계층|
-stream|시내(brook)|
-striate|줄(무늬)을 넣다|
-striated|줄(무늬)이 있는|
-stride|큰 걸음으로 걷다; 큰 발전|
-stridency|삐걱거림, 귀에 거슬림|
-strut|거드름을 피우며 걷다; 버팀목, 받침대|
-stupendous|깜짝 놀랄만한; 거대한(colossal)|
-stupor|혼미(coma), 망연자실; 무감각 상태|1
-sturdy|강건한, 건장한, 불굴의, 단호한|
-sty|돼지우리(pigsty)|1
-stygian|지옥의(같은); 침울한(somber)|1
-suave|온화한, 상냥한; 맛이 순한|
-subaltern|신하, 부하, 하인|
-subalternate|하위의, 부하의|1
-subdued|정복된, 억제된|
-subjugate|정복하다, 복종시키다(vanquish)|
-subordinate|하위의, 종속하는; 부하|
-suborn|매수하다, 돈을 주어 교사하다|
-subsistence|생존, 호구지책|
-substantiate|구체화하다, 실증하다|
-substantive|실질적인; 매우 중요한|
-subsume|포섭하다, 포함시키다|
-subterfuge|책략, 핑계|
-subterranean|지하의; 비밀리에 행해지는|
-succor|구조하다, 구원하다|
-suede|스웨이드 가죽|1
-suffragist|참정권 확장론자|
-suffuse|전체를 뒤덮다(overspread)|1
-sulky|부루퉁한; (날씨 등이) 음울한|1
-summarily|즉석에서, 즉결로|1
-summon|소환하다, (의회 등을) 소집하다|
-sumptuary|경비에 관한(pecuniary); 비용 절감의|1
-superannuated|노후 된, 구식으로 쓸모가 없는|
-superimpose|덧붙이다; 위에 올려놓다|1
-superintend|관리하다, 감독하다(surveil)|1
-supernal|천상의; 지위가 높은|1
-supernova|초신성|1
-supernumerary|정원 이외의; 필요 이상의|
-supine|나태한(recumbent)|
-supple|유연한|
-suppliant|탄원하는; 탄원자(supplicant)|
-surcease|정지(하다), 그치다|
-surfeit|과다, 과도|
-surmount|극복하다; (산 위에) 오르다|
-surreal|초현실적인|
-surveillant|감시하는; 감시자(proctor)|
-sustenance|음식; 영양; 유지, 부양|1
-suture|솔기; 봉합선, 봉합술|
-svelte|날씬한; 세련된, 점잖은, 온화한|
-swagger|거만하게 걷다|
-swarthy|거무스레한, 가무잡잡한|1
-swathe|(붕대로) 감싸다|1
-swelter|무더위로 고생하다; 찌는 듯한 더위, 폭서|1
-swill|꿀꺽꿀꺽 마시다; 헹구다|1
-swindle|사기(치다), 사취(하다)|
-swine|돼지; 야비한 남자|1
-sybarite|사치스럽게 놀고먹는 사람|
-Sybaritic|Sybaris사람의; 사치(주색)에 빠진|1
-sycophantic|아첨 떠는, 알랑거리는|
-syllabus|(강의의) 요강, 요목, 개요, 시간표|1
-symphony|조화, 조화음, 교향곡|
-synapse|신경세포의 연결부|
-synchronous|동시(성)의, 동시에 일어나는|
-syncopate|앞 음을 생략하다, 중략(中略)하다|1
-syncretism|제설 혼합주의(여러 다른 종교·철학·사상의 혼합)|1
-synergic|함께 일하는, 공동작용의|
-syringe|(의학용) 스포이트; 주사기|1
-tableau|그림; 극적인 장면|
-tachometer|회전체의 속도계|1
-tackiness|점성; 끈기|
-tact|재간(요령, 눈치)|
-tactless|눈치가 없는; (언행이) 조심성이 없는|
-tadpole|올챙이|1
-tailor|재단사, 재봉사|
-talisman|부적|
-talon|맹금류의 (날카로운) 발톱|1
-tamp|(화약을 구멍에 넣고) 틀어막다(occlude)|1
-tamper|매수하다; 잘못 다루어서 망쳐놓다|
-tan|(가죽을) 무두질하다; 햇볕에 타다(태우다)|1
-tangle|뒤섞이게 하다; 혼란(시키다)|
-tanker|유조선; 급유기|1
-tantrum|짜증, 울화|
-taper|작은 양초; 끝이 점점 가늘어 지다/지는|1
-tapestry|벽에 거는 장식용 카펫|1
-tardiness|느림, 지각|
-tare|밭의 잡초; -의 용기를 달다(공제하다)|1
-tarn|산 속의 작은 호수|1
-tarnish|녹슬게 하다; 변색시키다; 더럽히다|
-tassel|옥수수 수염; 가장자리의 장식 술|1
-tasteless|무미건조한, 시시한; 저속한|1
-tasty|감칠맛이 있는; 세련된; 멋있는|1
-tatterdemalion|누더기를 걸친 사람|1
-taurine|황소의, 황소 같은|
-taut|팽팽한; 긴장된|
-tax|세금(부과하다); 많은 부담을 주다; 비난하다|1
-taxonomist|분류학자|1
-teetotaler|절대 금주자|
-teetotalism|절대 금주|
-teleology|목적론; (목적론의) 목적|
-temperamental|흥분하기 쉬운|1
-temporize|미루다, 시간을 끌다|1
-tendentious|특정한 경향이 있는, 편향적인|
-tenebrous(e)|어두운, 음침한|1
+itinerary|여행 일정표|공항
+layover|경유 대기 시간|공항
+baggage claim|수하물 찾는 곳|공항
+boarding pass|탑승권|공항
+aisle seat|통로 쪽 좌석|공항
+overhead bin|기내 수하물 선반|공항
+carry-on|기내 휴대 수하물|공항
+checked baggage|위탁 수하물|공항
+departure gate|출발 게이트|공항
+customs|세관|공항
+immigration|입국 심사|공항
+customs declaration|세관 신고서|공항
+duty-free|면세의|공항
+connecting flight|연결 항공편, 환승 항공편|공항
+security screening|보안 검색|공항
+passport control|여권 심사|공항
+boarding time|탑승 시간|공항
+final call|최종 탑승 안내|공항
+excess baggage|초과 수하물|공항
+fragile|깨지기 쉬운|공항
+refundable|환불 가능한|공항
+voucher|바우처, 이용권|공항
+upgrade|좌석 등급을 올리다|공항
+standby|대기 탑승, 대기자 명단|공항
+gate change|게이트 변경|공항
+fare|교통 요금|교통
+transfer|환승, 갈아타다|교통
+detour|우회로, 우회하다|교통
+round trip|왕복|교통
+one-way ticket|편도표|교통
+platform|승강장|교통
+timetable|시간표|교통
+express|급행|교통
+last train|막차|교통
+rush hour|혼잡 시간대|교통
+traffic jam|교통 체증|교통
+drop-off point|하차 지점|교통
+pick-up point|승차 지점, 픽업 장소|교통
+meter|택시 미터기|교통
+surcharge|추가 요금|교통
+toll|통행료|교통
+rental agreement|렌터카 계약서|교통
+insurance coverage|보험 보장 범위|교통
+deductible|자기부담금|교통
+fuel policy|연료 정책|교통
+mileage|주행 거리 제한, 마일리지|교통
+intersection|교차로|교통
+pedestrian crossing|횡단보도|교통
+reserved seat|지정석|교통
+fine|벌금|교통
+reservation|예약|호텔
+check-in|체크인, 투숙 등록|호텔
+vacancy|빈 객실|호텔
+amenity|편의시설|호텔
+deposit|보증금|호텔
+concierge|컨시어지, 호텔 안내 담당 직원|호텔
+luggage|짐, 수하물|호텔
+suite|스위트룸|호텔
+occupancy|수용 인원|호텔
+check-out|체크아웃, 퇴실|호텔
+housekeeping|객실 청소 서비스|호텔
+complimentary|무료로 제공되는|호텔
+turndown service|취침 준비 서비스|호텔
+availability|이용 가능 여부, 빈 객실 여부|호텔
+confirmation|예약 확인서|호텔
+valet parking|발레 주차|호텔
+shuttle|셔틀, 셔틀버스|호텔
+bellhop|짐 운반 직원|호텔
+front desk|프런트 데스크, 안내 데스크|호텔
+room service|룸서비스|호텔
+minibar|미니바|호텔
+balcony|발코니|호텔
+wake-up call|모닝콜|호텔
+late check-out|늦은 체크아웃|호텔
+adjoining rooms|인접 객실, 연결된 객실|호텔
+appetizer|전채요리|식당
+gratuity|팁|식당
+medium rare|미디엄 레어, 중간 정도 덜 익힌|식당
+entrée|메인 요리|식당
+beverage|음료|식당
+server|종업원, 서빙 담당자|식당
+waitlist|대기자 명단|식당
+booth|부스석|식당
+patio|야외 테라스 좌석|식당
+allergy|알레르기|식당
+ingredient|재료|식당
+seasoning|양념, 간|식당
+portion|1인분 양|식당
+refill|리필, 다시 채우기|식당
+tap water|수돗물|식당
+sparkling water|탄산수|식당
+vegetarian|채식주의자, 채식의|식당
+gluten-free|글루텐이 없는|식당
+recommendation|추천|식당
+side dish|곁들임 요리, 사이드 메뉴|식당
+well-done|완전히 익힌|식당
+leftovers|남은 음식|식당
+split the bill|계산서를 나눠 내다|식당
+takeout|포장 음식|식당
+corkage|콜키지, 외부 주류 반입료|식당
+refund|환불|쇼핑
+exchange|교환하다|쇼핑
+haggle|가격을 흥정하다|쇼핑
+souvenir|기념품|쇼핑
+bargain|흥정하다, 특가품|쇼핑
+discount|할인|쇼핑
+receipt|영수증|쇼핑
+warranty|보증, 품질 보증서|쇼핑
+fitting room|탈의실|쇼핑
+cashier|계산원|쇼핑
+checkout|계산대, 계산|쇼핑
+currency|통화|쇼핑
+tax refund|세금 환급|쇼핑
+gift wrapping|선물 포장|쇼핑
+merchandise|상품|쇼핑
+aisle|통로|쇼핑
+price tag|가격표|쇼핑
+clearance sale|재고 정리 세일|쇼핑
+return policy|반품 정책|쇼핑
+out of stock|품절된|쇼핑
+in stock|재고가 있는|쇼핑
+installment|할부|쇼핑
+authentic|정품의, 진짜의|쇼핑
+handmade|수제의|쇼핑
+wholesale|도매의|쇼핑
+admission|입장료, 입장|관광
+guided tour|가이드 투어|관광
+landmark|랜드마크, 주요 명소|관광
+scenic|경치 좋은|관광
+day trip|당일 여행|관광
+destination|목적지|관광
+attraction|관광 명소|관광
+exhibition|전시회|관광
+heritage|유산, 전통|관광
+ancient|고대의|관광
+panoramic|전경의, 파노라마의|관광
+viewpoint|전망 지점|관광
+hiking trail|하이킹 코스|관광
+sightseeing|관광|관광
+excursion|당일 여행, 소풍|관광
+local cuisine|현지 음식|관광
+night market|야시장|관광
+architecture|건축, 건축 양식|관광
+cathedral|대성당|관광
+palace|궁전|관광
+fortress|요새|관광
+waterfall|폭포|관광
+island hopping|섬 투어, 섬을 돌아다니기|관광
+sunset cruise|일몰 크루즈|관광
+photogenic|사진 찍기 좋은|관광
+prescription|처방전|긴급
+pharmacy|약국|긴급
+insurance|보험|긴급
+emergency|긴급 상황|긴급
+ambulance|구급차|긴급
+symptom|증상|긴급
+fever|발열|긴급
+nausea|메스꺼움|긴급
+dizziness|어지럼증|긴급
+allergic|알레르기가 있는|긴급
+diagnosis|진단|긴급
+painkiller|진통제|긴급
+antibiotic|항생제|긴급
+dosage|복용량|긴급
+sprain|염좌, 삐다|긴급
+fracture|골절|긴급
+bleeding|출혈|긴급
+unconscious|의식을 잃은|긴급
+vomit|토하다|긴급
+diarrhea|설사|긴급
+constipation|변비|긴급
+swollen|부어오른|긴급
+rash|발진|긴급
+stitches|봉합, 꿰맨 자리|긴급
+appointment|진료 예약|긴급
+valuables|귀중품|일상
+banknote|지폐|일상
+exchange rate|환율|일상
+adapter|어댑터|일상
+belongings|소지품|일상
+schedule change|일정 변경|일상
+booking reference|예약 번호|일상
+accommodation|숙소|일상
+boarding|탑승|일상
+departure|출발|일상
+arrival|도착|일상
+voltage|전압|일상
+plug type|플러그 규격|일상
+dry cleaning|드라이클리닝|일상
+facilities|시설|일상
+forecast|예보|일상
+must-see|꼭 봐야 할 곳|일상
+local specialty|현지 특산물|일상
+transit pass|교통 패스|일상
+travel insurance|여행자 보험|일상
+return ticket|왕복 티켓|일상
+single ticket|편도 티켓|일상
+charger|충전기|일상
+outlet|콘센트|일상
+laundry|세탁|일상
