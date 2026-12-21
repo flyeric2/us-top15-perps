@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>철도 진행상황 모니터링</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
+.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
+.sub a{color:#714cb6;font-weight:600;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e3e3e2;border-top:5px solid #714cb6;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
+.card h2{font-size:20px;font-weight:700}
+.route{color:#6f6a63;font-size:12.5px;margin:4px 0 12px;line-height:1.5}
+.stage{display:inline-block;font-size:13px;font-weight:750;color:#fff;border-radius:999px;padding:5px 13px;margin-bottom:14px}
+.prog{display:flex;align-items:flex-start;margin:6px 0 16px}
+.step{flex:1;text-align:center;position:relative}
+.step .dot{width:14px;height:14px;border-radius:50%;background:#e3e3e2;margin:0 auto 5px;position:relative;z-index:1;border:2px solid #fff}
+.step::before{content:"";position:absolute;top:7px;left:-50%;width:100%;height:3px;background:#e3e3e2}
+.step:first-child::before{display:none}
+.step.done .dot{background:var(--c)}
+.step.done::before{background:var(--c)}
+.step.cur .dot{background:#fff;border:4px solid var(--c);width:16px;height:16px;margin-top:-1px}
+.step .lb{font-size:11px;color:#9a948a;font-weight:600}
+.step.cur .lb{color:#292827;font-weight:800}
+.summary{font-size:13.5px;line-height:1.65;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:14px}
+td{padding:6px 4px;border-bottom:1px solid #efede8;vertical-align:top;line-height:1.45}
+td:first-child{color:#6f6a63;font-weight:600;white-space:nowrap;width:86px}
+td:last-child{font-weight:650;text-align:right}
+h4{font-size:13px;font-weight:750;margin:14px 0 8px;color:#421d24}
+.tl{list-style:none;font-size:13px;line-height:1.55}
+.tl li{padding:4px 0 4px 14px;position:relative}
+.tl li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--c)}
+.tl .d{font-weight:750;margin-right:6px;font-variant-numeric:tabular-nums}
+.news{list-style:none;font-size:13px;line-height:1.55}
+.news li{padding:4px 0}
+.news a{color:#292827;text-decoration:none}
+.news a:hover{color:#714cb6;text-decoration:underline}
+.news .d{color:#9a948a;font-weight:650;margin-right:6px;font-variant-numeric:tabular-nums}
+.next{background:#f5f1fc;border:1px solid #e3d9f7;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;margin-top:14px}
+.next b{color:#714cb6}
+.foot{color:#9a948a;font-size:12px;margin-top:18px;line-height:1.7}
+</style></head>
+<body><div class="wrap">
+<a class="hub" href="../hub/">← 허브</a>
+<h1>철도 진행상황 모니터링</h1>
+<p class="sub" id="sub">불러오는 중…</p>
+<div class="cards" id="cards"></div>
+<p class="foot">단계: 계획 → 예타 → 기본계획 → 설계 → 착공 → 개통. 전망·목표 일정은 공식 확정과 구분해 표기했습니다. 미확인은 미확인으로 표시합니다.</p>
+</div>
+<script>
+fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
+ document.getElementById('sub').innerHTML='8호선 판교 연장 · 경기남부광역철도 · 동백신봉선 — 기준일 '+d.updated+' · <a href="../southern-rail-map/">남부 철도 지도 보기 →</a>';
+ document.getElementById('cards').innerHTML=d.lines.map(L=>{
+  const prog=d.stages.map((s,i)=>'<div class="step '+(i<L.stageIndex?'done':i===L.stageIndex?'cur':'')+'"><div class="dot"></div><div class="lb">'+s+'</div></div>').join('');
+  const metrics=L.metrics.map(m=>'<tr><td>'+m[0]+'</td><td>'+m[1]+'</td></tr>').join('');
+  const tl=L.timeline.map(t=>'<li><span class="d">'+t[0]+'</span>'+t[1]+'</li>').join('');
+  const news=L.news.map(n=>'<li><span class="d">'+n[0]+'</span><a href="'+n[2]+'" target="_blank" rel="noopener noreferrer">'+n[1]+'</a></li>').join('');
+  return '<section class="card" style="--c:'+L.color+';border-top-color:'+L.color+'"><h2>'+L.name+'</h2><div class="route">'+L.route+'</div>'
+   +'<span class="stage" style="background:'+L.color+'">'+L.stageLabel+'</span>'
+   +'<div class="prog">'+prog+'</div><p class="summary">'+L.summary+'</p>'
+   +'<table>'+metrics+'</table><h4>타임라인</h4><ul class="tl">'+tl+'</ul>'
+   +'<h4>최근 소식</h4><ul class="news">'+news+'</ul>'
+   +'<div class="next"><b>다음 관문</b><br>'+L.next+'</div></section>';
+ }).join('');
+}).catch(e=>{document.getElementById('sub').textContent='데이터를 불러오지 못했습니다.'});
+</script></body></html>
