@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공간별 영어표현 1,000</title>
+<style>
+:root{--bg:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--card:#fff;--border:#e3e3e2;--muted:#6f6a66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;padding:24px 16px 60px}
+.wrap{max-width:1080px;margin:0 auto}
+.hub{display:inline-block;margin-bottom:14px;color:var(--violet);text-decoration:none;font-weight:600;font-size:14px}
+h1{font-size:30px;font-weight:600;letter-spacing:-.028em;color:var(--wine)}
+.sub{color:var(--muted);margin:6px 0 18px;font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tab{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.tab.on{background:var(--violet);color:#fff;border-color:var(--violet);font-weight:700}
+.search{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:14px;font-size:15px;margin-bottom:8px;background:var(--card)}
+.count{color:var(--muted);font-size:13px;margin:8px 2px 14px}
+.controls{display:flex;gap:8px;align-items:center;margin:4px 0 6px;flex-wrap:wrap}
+.auto{border:none;background:var(--lagoon);color:#fff;border-radius:999px;padding:10px 20px;font-size:15px;font-weight:700;cursor:pointer}
+.auto.playing{background:var(--wine)}
+.speed{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:9px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.speed.on{background:var(--lilac);font-weight:700;border-color:var(--violet)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;cursor:pointer;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 6px 20px rgba(66,29,36,.10);transform:translateY(-1px)}
+.place{display:inline-block;background:#efe9fb;color:var(--violet);font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:9px}
+.en{font-size:17px;font-weight:600;line-height:1.45}
+.ko{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.5}
+.speak{color:var(--lagoon);font-size:12px;margin-top:10px;font-weight:600}
+.card.playing{border-color:var(--violet);box-shadow:0 0 0 2px var(--lilac)}
+@media(max-width:640px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="hub" href="../hub/">← 허브</a>
+<h1>공간별 영어표현 1,000</h1>
+<p class="sub">공항·버스·지하철·택시·호텔·식당·백화점·관광지·병원·약국·길 묻기·긴급상황 — 카드를 누르면 발음이 나옵니다.</p>
+<div class="tabs" id="tabs"></div>
+<input class="search" id="search" type="search" placeholder="영어 또는 한국어 검색">
+<div class="controls">
+<button class="auto" id="autoBtn">▶ 자동 재생</button>
+<button class="speed" id="slowBtn">느리게</button>
+<button class="speed on" id="normalBtn">보통</button>
+</div>
+<div class="count" id="count"></div>
+<div class="grid" id="grid"></div>
+</div>
+<script>
+const PLACES=["공항","버스","지하철","택시","호텔","식당","백화점","관광지","병원·약국","길 묻기·긴급상황"];
+let data=[],cur="전체",q="",rate=0.92,autoOn=false,autoIdx=0,currentList=[],cardEls=[];
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),count=document.getElementById('count');
+["전체",...PLACES].forEach(p=>{
+  const b=document.createElement('button');b.className='tab'+(p==="전체"?' on':'');b.textContent=p;
+  b.onclick=()=>{stopAuto();cur=p;document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.textContent===p));render();};
+  tabs.appendChild(b);
+});
+document.getElementById('search').addEventListener('input',e=>{stopAuto();q=e.target.value.trim().toLowerCase();render();});
+const autoBtn=document.getElementById('autoBtn'),slowBtn=document.getElementById('slowBtn'),normalBtn=document.getElementById('normalBtn');
+slowBtn.onclick=()=>{rate=0.72;slowBtn.classList.add('on');normalBtn.classList.remove('on');};
+normalBtn.onclick=()=>{rate=0.92;normalBtn.classList.add('on');slowBtn.classList.remove('on');};
+autoBtn.onclick=()=>{autoOn?stopAuto():startAuto();};
+function startAuto(){
+  if(!currentList.length)return;
+  autoOn=true;autoIdx=0;
+  autoBtn.textContent='■ 자동 정지';autoBtn.classList.add('playing');
+  playNext();
+}
+function stopAuto(){
+  if(!autoOn)return;
+  autoOn=false;
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  autoBtn.textContent='▶ 자동 재생';autoBtn.classList.remove('playing');
+  document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
+}
+function playNext(){
+  if(!autoOn)return;
+  if(autoIdx>=currentList.length){stopAuto();return;}
+  const d=currentList[autoIdx],card=cardEls[autoIdx];
+  document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
+  if(card){card.classList.add('playing');card.scrollIntoView({behavior:'smooth',block:'center'});}
+  count.textContent=currentList.length.toLocaleString()+'개 표현 · 자동 재생 '+(autoIdx+1)+' / '+currentList.length;
+  const u=new SpeechSynthesisUtterance(d.en);
+  u.lang='en-US';u.rate=rate;
+  const v=pickVoice();if(v)u.voice=v;
+  u.onend=()=>{if(autoOn){autoIdx++;setTimeout(playNext,450);}};
+  u.onerror=()=>{if(autoOn){autoIdx++;setTimeout(playNext,450);}};
+  speechSynthesis.speak(u);
+}
+function pickVoice(){
+  const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.startsWith('en'));
+  const male=vs.find(v=>/Andrew|David|Guy|Christopher|Eric|Roger|Steffan|Brian|male/i.test(v.name)&&/US|en[-_]US/i.test(v.lang+v.name));
+  return male||vs.find(v=>v.lang==='en-US')||vs[0]||null;
+}
+if('speechSynthesis' in window)speechSynthesis.onvoiceschanged=()=>{};
+function speak(text,card){
+  if(!('speechSynthesis' in window))return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang='en-US';u.rate=rate;
+  const v=pickVoice();if(v)u.voice=v;
+  document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
+  if(card){card.classList.add('playing');u.onend=u.onerror=()=>card.classList.remove('playing');}
+  speechSynthesis.speak(u);
+}
+function render(){
+  const list=data.filter(d=>(cur==="전체"||d.place===cur)&&(!q||d.en.toLowerCase().includes(q)||d.ko.includes(q)));
+  currentList=list;cardEls=[];
+  count.textContent=list.length.toLocaleString()+'개 표현';
+  grid.innerHTML='';
+  const frag=document.createDocumentFragment();
+  list.forEach(d=>{
+    const c=document.createElement('div');c.className='card';
+    c.innerHTML='<span class="place">('+d.place+')</span><div class="en"></div><div class="ko"></div><div class="speak">🔊 눌러서 듣기</div>';
+    c.querySelector('.en').textContent=d.en;
+    c.querySelector('.ko').textContent=d.ko;
+    c.onclick=()=>{stopAuto();speak(d.en,c);};
+    cardEls.push(c);
+    frag.appendChild(c);
+  });
+  grid.appendChild(frag);
+}
+fetch('expressions.json?v='+Date.now()).then(r=>r.json()).then(j=>{data=j;render();})
+.catch(()=>{count.textContent='데이터를 불러오지 못했습니다.';});
+</script>
+</body>
+</html>

@@ -1,0 +1,5002 @@
+[
+ {
+  "en": "Where is the check-in counter for Korean Air?",
+  "ko": "대한항공 체크인 카운터는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'd like to check in for my flight to Tokyo.",
+  "ko": "도쿄행 비행편 체크인을 하고 싶습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can I have a window seat, please?",
+  "ko": "창가 자리로 주시겠어요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I have an aisle seat, please?",
+  "ko": "통로 쪽 자리로 주시겠어요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is there a seat available near the front?",
+  "ko": "앞쪽에 빈자리가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "How many bags can I check in?",
+  "ko": "위탁 수하물은 몇 개까지 가능한가요?",
+  "place": "공항"
+ },
+ {
+  "en": "This bag is over the weight limit.",
+  "ko": "이 가방은 무게 제한을 초과했습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "How much is the excess baggage fee?",
+  "ko": "초과 수하물 요금은 얼마인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I carry this bag on board?",
+  "ko": "이 가방을 기내에 들고 탈 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Please put your bag on the scale.",
+  "ko": "가방을 저울 위에 올려 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "Here is my passport and ticket.",
+  "ko": "여기 제 여권과 항공권입니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I booked my ticket online.",
+  "ko": "온라인으로 항공권을 예약했습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I can't find my booking confirmation.",
+  "ko": "예약 확인서를 찾을 수 없습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "My name is spelled wrong on the ticket.",
+  "ko": "항공권에 제 이름 철자가 잘못되어 있습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can you change my seat?",
+  "ko": "제 자리를 바꿔 주실 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is the flight on time?",
+  "ko": "비행편이 정시에 출발하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Has my flight been delayed?",
+  "ko": "제 비행편이 지연되었나요?",
+  "place": "공항"
+ },
+ {
+  "en": "How long is the delay?",
+  "ko": "얼마나 지연되나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Has the departure gate changed?",
+  "ko": "출발 게이트가 변경되었나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Which gate does my flight leave from?",
+  "ko": "제 비행편은 몇 번 게이트에서 출발하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "What time does boarding start?",
+  "ko": "탑승은 몇 시에 시작하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Boarding will begin in twenty minutes.",
+  "ko": "탑승은 20분 후에 시작됩니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Please have your boarding pass ready.",
+  "ko": "탑승권을 준비해 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "I lost my boarding pass.",
+  "ko": "탑승권을 잃어버렸습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can you print a new boarding pass for me?",
+  "ko": "새 탑승권을 출력해 주실 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the security checkpoint?",
+  "ko": "보안 검색대는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Please take off your shoes and belt.",
+  "ko": "신발과 벨트를 벗어 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "Do I need to take my laptop out of my bag?",
+  "ko": "가방에서 노트북을 꺼내야 하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Liquids must be in containers of 100 milliliters or less.",
+  "ko": "액체는 100밀리리터 이하 용기에 담아야 합니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can I bring this water bottle through security?",
+  "ko": "이 물병을 보안 검색대를 통과시켜 가져갈 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Please empty your pockets.",
+  "ko": "주머니를 비워 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "I have a metal implant in my knee.",
+  "ko": "제 무릎에 금속 임플란트가 있습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where is passport control?",
+  "ko": "여권 심사대는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "What is the purpose of your visit?",
+  "ko": "방문 목적이 무엇인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'm here for tourism.",
+  "ko": "관광하러 왔습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I'm here on business.",
+  "ko": "출장으로 왔습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "How long will you stay?",
+  "ko": "얼마나 머무르실 예정인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'll stay for five days.",
+  "ko": "5일 동안 머무를 예정입니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where will you be staying?",
+  "ko": "어디에 머무르실 예정인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'll be staying at a hotel near the airport.",
+  "ko": "공항 근처 호텔에 머무를 예정입니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Do you have a return ticket?",
+  "ko": "귀국 항공권을 가지고 계신가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Yes, here it is.",
+  "ko": "네, 여기 있습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Please look at the camera.",
+  "ko": "카메라를 봐 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "Please place your fingers on the scanner.",
+  "ko": "스캐너에 손가락을 올려 주세요.",
+  "place": "공항"
+ },
+ {
+  "en": "Where can I exchange money?",
+  "ko": "어디에서 환전할 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "What's the exchange rate for Korean won?",
+  "ko": "한국 원화 환율은 얼마인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'd like to exchange 200 dollars.",
+  "ko": "200달러를 환전하고 싶습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the nearest ATM?",
+  "ko": "가장 가까운 현금인출기는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where can I buy a SIM card?",
+  "ko": "유심 카드를 어디에서 살 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is there free Wi-Fi at the airport?",
+  "ko": "공항에 무료 와이파이가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "How do I connect to the airport Wi-Fi?",
+  "ko": "공항 와이파이에 어떻게 연결하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the duty-free shop?",
+  "ko": "면세점은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I buy duty-free items with my boarding pass?",
+  "ko": "탑승권으로 면세품을 살 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the lounge?",
+  "ko": "라운지는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I use the lounge with this card?",
+  "ko": "이 카드로 라운지를 이용할 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "How much does lounge access cost?",
+  "ko": "라운지 이용 요금은 얼마인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where can I charge my phone?",
+  "ko": "휴대폰을 어디에서 충전할 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is there a water fountain nearby?",
+  "ko": "근처에 식수대가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where are the restrooms?",
+  "ko": "화장실은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Excuse me, where is Terminal 2?",
+  "ko": "실례합니다, 2터미널은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "How do I get to Terminal 1?",
+  "ko": "1터미널로 어떻게 가나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is there a shuttle bus between terminals?",
+  "ko": "터미널 간 셔틀버스가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "How long does it take to get to the other terminal?",
+  "ko": "다른 터미널까지 얼마나 걸리나요?",
+  "place": "공항"
+ },
+ {
+  "en": "I have a connecting flight in Seoul.",
+  "ko": "서울에서 환승 비행편이 있습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Will my luggage go straight to my final destination?",
+  "ko": "제 수하물이 최종 목적지까지 바로 가나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Do I need to pick up my luggage during the layover?",
+  "ko": "경유 중에 수하물을 찾아야 하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "My connection is only one hour.",
+  "ko": "환승 시간이 1시간밖에 없습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I missed my connecting flight.",
+  "ko": "환승 비행편을 놓쳤습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can you book me on the next flight?",
+  "ko": "다음 비행편으로 예약해 주실 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "My flight was cancelled.",
+  "ko": "제 비행편이 취소되었습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "When is the next flight to Busan?",
+  "ko": "부산행 다음 비행편은 언제인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Will the airline provide a hotel for tonight?",
+  "ko": "항공사가 오늘 밤 호텔을 제공하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I get a meal voucher?",
+  "ko": "식사 쿠폰을 받을 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "I need to change my flight to tomorrow.",
+  "ko": "비행편을 내일로 변경해야 합니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Is there a fee to change my ticket?",
+  "ko": "항공권 변경 수수료가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Can I get a refund for this ticket?",
+  "ko": "이 항공권을 환불받을 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is baggage claim?",
+  "ko": "수하물 찾는 곳은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Which carousel is for flight KE123?",
+  "ko": "KE123편 수하물은 몇 번 컨베이어에서 나오나요?",
+  "place": "공항"
+ },
+ {
+  "en": "My suitcase hasn't come out yet.",
+  "ko": "제 여행 가방이 아직 나오지 않았습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "My luggage is missing.",
+  "ko": "제 수하물이 없어졌습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "My suitcase is damaged.",
+  "ko": "제 여행 가방이 파손되었습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where do I report lost luggage?",
+  "ko": "분실 수하물은 어디에 신고하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "This is not my bag.",
+  "ko": "이것은 제 가방이 아닙니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Someone took my bag by mistake.",
+  "ko": "누군가 제 가방을 실수로 가져갔습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Can you deliver my luggage to my hotel?",
+  "ko": "제 수하물을 호텔로 배송해 주실 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the customs declaration area?",
+  "ko": "세관 신고 구역은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "I have nothing to declare.",
+  "ko": "신고할 물품이 없습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I have some gifts to declare.",
+  "ko": "신고할 선물이 몇 개 있습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "How much duty do I need to pay?",
+  "ko": "관세를 얼마나 내야 하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where can I rent a car?",
+  "ko": "어디에서 렌터카를 빌릴 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the taxi stand?",
+  "ko": "택시 승강장은 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "How much is a taxi to the city center?",
+  "ko": "시내 중심까지 택시 요금은 얼마인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where does the airport bus leave from?",
+  "ko": "공항버스는 어디에서 출발하나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Which bus goes to downtown?",
+  "ko": "시내로 가는 버스는 어느 것인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Where can I buy a train ticket into the city?",
+  "ko": "시내로 가는 기차표는 어디에서 살 수 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "Is there a left-luggage service?",
+  "ko": "수하물 보관 서비스가 있나요?",
+  "place": "공항"
+ },
+ {
+  "en": "I'd like to store my suitcase for three hours.",
+  "ko": "여행 가방을 3시간 보관하고 싶습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "I left my phone on the plane.",
+  "ko": "비행기에 휴대폰을 두고 내렸습니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the lost and found?",
+  "ko": "분실물 보관소는 어디인가요?",
+  "place": "공항"
+ },
+ {
+  "en": "Could you help me? This is my first time at this airport.",
+  "ko": "도와주실 수 있나요? 이 공항은 처음입니다.",
+  "place": "공항"
+ },
+ {
+  "en": "Where is the nearest bus stop?",
+  "ko": "가장 가까운 버스 정류장은 어디인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Which bus goes to the city center?",
+  "ko": "시내 중심까지 가는 버스는 어느 것인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Does this bus go to the airport?",
+  "ko": "이 버스는 공항으로 가나요?",
+  "place": "버스"
+ },
+ {
+  "en": "How often does the bus come?",
+  "ko": "버스는 얼마나 자주 오나요?",
+  "place": "버스"
+ },
+ {
+  "en": "When is the next bus?",
+  "ko": "다음 버스는 언제 오나요?",
+  "place": "버스"
+ },
+ {
+  "en": "When is the last bus tonight?",
+  "ko": "오늘 밤 막차는 몇 시인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "How much is the fare?",
+  "ko": "요금은 얼마인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I pay with a card?",
+  "ko": "카드로 결제할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I pay in cash?",
+  "ko": "현금으로 결제할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Do you accept exact change only?",
+  "ko": "잔돈 없이 정확한 금액만 받나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I'd like a one-way ticket, please.",
+  "ko": "편도 표 한 장 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "I'd like a round-trip ticket, please.",
+  "ko": "왕복 표 한 장 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Two tickets to downtown, please.",
+  "ko": "시내까지 표 두 장 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Is there a discount for students?",
+  "ko": "학생 할인이 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there a day pass for the bus?",
+  "ko": "버스 일일 이용권이 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Where can I buy a bus pass?",
+  "ko": "버스 이용권은 어디에서 살 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I buy a ticket on the bus?",
+  "ko": "버스 안에서 표를 살 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Please tap your card when you get on.",
+  "ko": "승차할 때 카드를 찍어 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Please tap your card again when you get off.",
+  "ko": "하차할 때 카드를 다시 찍어 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "My card isn't working.",
+  "ko": "제 카드가 작동하지 않습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "I don't have enough balance on my card.",
+  "ko": "카드 잔액이 부족합니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Where can I top up my transit card?",
+  "ko": "교통카드는 어디에서 충전할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Excuse me, is this seat taken?",
+  "ko": "실례합니다, 이 자리 비어 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "May I sit here?",
+  "ko": "여기 앉아도 될까요?",
+  "place": "버스"
+ },
+ {
+  "en": "Please take my seat.",
+  "ko": "제 자리에 앉으세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Is this seat reserved for elderly passengers?",
+  "ko": "이 자리는 노약자석인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Could you move your bag, please?",
+  "ko": "가방을 옮겨 주시겠어요?",
+  "place": "버스"
+ },
+ {
+  "en": "Excuse me, I need to get off at the next stop.",
+  "ko": "실례합니다, 다음 정류장에서 내려야 합니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Could you let me know when we reach the museum?",
+  "ko": "박물관에 도착하면 알려 주시겠어요?",
+  "place": "버스"
+ },
+ {
+  "en": "Please tell me where to get off.",
+  "ko": "어디에서 내려야 하는지 알려 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "How many stops is it to the station?",
+  "ko": "역까지 몇 정거장인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is the next stop Central Station?",
+  "ko": "다음 정류장이 중앙역인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Did we pass my stop?",
+  "ko": "제 정류장을 지나쳤나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I missed my stop.",
+  "ko": "내릴 정류장을 놓쳤습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "How long does it take to get downtown?",
+  "ko": "시내까지 얼마나 걸리나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there a lot of traffic at this time?",
+  "ko": "이 시간에는 교통이 많이 혼잡한가요?",
+  "place": "버스"
+ },
+ {
+  "en": "The bus is running late.",
+  "ko": "버스가 늦게 운행되고 있습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Why has the bus stopped?",
+  "ko": "버스가 왜 멈췄나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is this bus going in the right direction?",
+  "ko": "이 버스가 올바른 방향으로 가고 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I think I got on the wrong bus.",
+  "ko": "잘못된 버스를 탄 것 같습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Where should I transfer?",
+  "ko": "어디에서 환승해야 하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Do I need to transfer to reach the beach?",
+  "ko": "해변에 가려면 환승해야 하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is the transfer free?",
+  "ko": "환승은 무료인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "How long do I have to wait for the connecting bus?",
+  "ko": "환승 버스를 얼마나 기다려야 하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "This bus is full.",
+  "ko": "이 버스는 만원입니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Please move to the back of the bus.",
+  "ko": "버스 뒤쪽으로 이동해 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Please hold on to the handrail.",
+  "ko": "손잡이를 잡아 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Please press the stop button before your stop.",
+  "ko": "내리실 정류장 전에 하차 버튼을 눌러 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "The stop button isn't working.",
+  "ko": "하차 버튼이 작동하지 않습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Driver, please stop at the next stop.",
+  "ko": "기사님, 다음 정류장에서 세워 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Can you open the back door, please?",
+  "ko": "뒷문을 열어 주시겠어요?",
+  "place": "버스"
+ },
+ {
+  "en": "The door won't open.",
+  "ko": "문이 열리지 않습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Please watch your step.",
+  "ko": "발밑을 조심하세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Can I bring a large suitcase on the bus?",
+  "ko": "큰 여행 가방을 버스에 들고 탈 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Where should I put my luggage?",
+  "ko": "수하물은 어디에 두어야 하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there space for a stroller?",
+  "ko": "유모차를 둘 공간이 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is the bus wheelchair accessible?",
+  "ko": "이 버스는 휠체어로 이용할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I bring my dog on the bus?",
+  "ko": "개를 버스에 데리고 탈 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Are bicycles allowed on this bus?",
+  "ko": "이 버스에 자전거를 실을 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is eating allowed on the bus?",
+  "ko": "버스 안에서 음식을 먹어도 되나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Please keep your voice down.",
+  "ko": "목소리를 낮춰 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Could you turn down the air conditioning?",
+  "ko": "에어컨을 약하게 해 주시겠어요?",
+  "place": "버스"
+ },
+ {
+  "en": "It's very cold in here.",
+  "ko": "여기는 너무 춥습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "It's very hot in here.",
+  "ko": "여기는 너무 덥습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Can I open the window?",
+  "ko": "창문을 열어도 될까요?",
+  "place": "버스"
+ },
+ {
+  "en": "The window won't close.",
+  "ko": "창문이 닫히지 않습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "I left my umbrella on the bus.",
+  "ko": "버스에 우산을 두고 내렸습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "I think I left my wallet on the bus.",
+  "ko": "버스에 지갑을 두고 내린 것 같습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Who should I contact about a lost item?",
+  "ko": "분실물에 대해 누구에게 연락해야 하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "What is the bus company's phone number?",
+  "ko": "버스 회사 전화번호는 무엇인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "This bus broke down.",
+  "ko": "이 버스가 고장 났습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Will another bus come to pick us up?",
+  "ko": "다른 버스가 우리를 태우러 오나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I get a refund for my ticket?",
+  "ko": "표를 환불받을 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I bought the wrong ticket.",
+  "ko": "표를 잘못 샀습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "The ticket machine is out of order.",
+  "ko": "표 판매기가 고장 났습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Where is the bus terminal?",
+  "ko": "버스 터미널은 어디인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Which platform does the bus to Busan leave from?",
+  "ko": "부산행 버스는 몇 번 승강장에서 출발하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "What time does the bus to Daegu depart?",
+  "ko": "대구행 버스는 몇 시에 출발하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Are there any seats left on the 3 o'clock bus?",
+  "ko": "3시 버스에 남은 자리가 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I'd like to book a seat for tomorrow morning.",
+  "ko": "내일 아침 자리 하나를 예약하고 싶습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Can I choose my seat?",
+  "ko": "자리를 선택할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "I'd like a seat near the front, please.",
+  "ko": "앞쪽 자리로 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "Does this bus make any rest stops?",
+  "ko": "이 버스는 휴게소에 들르나요?",
+  "place": "버스"
+ },
+ {
+  "en": "How long is the rest stop?",
+  "ko": "휴게소 정차 시간은 얼마나 되나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there a restroom on this bus?",
+  "ko": "이 버스에 화장실이 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Does the bus have Wi-Fi?",
+  "ko": "버스에 와이파이가 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Can I charge my phone on the bus?",
+  "ko": "버스에서 휴대폰을 충전할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "The bus will depart in five minutes.",
+  "ko": "버스는 5분 후에 출발합니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Please return to your seats.",
+  "ko": "자리로 돌아와 주세요.",
+  "place": "버스"
+ },
+ {
+  "en": "We will arrive in about thirty minutes.",
+  "ko": "약 30분 후에 도착합니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Is this the final stop?",
+  "ko": "여기가 종점인가요?",
+  "place": "버스"
+ },
+ {
+  "en": "Everyone must get off here.",
+  "ko": "모두 여기서 내려야 합니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Where can I catch a bus back to the hotel?",
+  "ko": "호텔로 돌아가는 버스는 어디에서 탈 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there a night bus to the airport?",
+  "ko": "공항으로 가는 심야 버스가 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Does the bus run on Sundays?",
+  "ko": "일요일에도 버스가 운행하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Does the bus run on holidays?",
+  "ko": "공휴일에도 버스가 운행하나요?",
+  "place": "버스"
+ },
+ {
+  "en": "The schedule has changed.",
+  "ko": "시간표가 변경되었습니다.",
+  "place": "버스"
+ },
+ {
+  "en": "Where can I check the bus schedule?",
+  "ko": "버스 시간표는 어디에서 확인할 수 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Is there an app for bus arrival times?",
+  "ko": "버스 도착 시간을 확인할 수 있는 앱이 있나요?",
+  "place": "버스"
+ },
+ {
+  "en": "Thank you, driver. Have a good day!",
+  "ko": "감사합니다, 기사님. 좋은 하루 보내세요!",
+  "place": "버스"
+ },
+ {
+  "place": "지하철",
+  "en": "Where is the nearest subway station?",
+  "ko": "가장 가까운 지하철역은 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How do I get to the subway station?",
+  "ko": "지하철역까지 어떻게 가나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which line should I take to downtown?",
+  "ko": "시내로 가려면 어느 노선을 타야 하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Does this train go to Central Station?",
+  "ko": "이 열차는 센트럴역으로 가나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How many stops is it to the airport?",
+  "ko": "공항까지 몇 정거장인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where can I buy a ticket?",
+  "ko": "표는 어디서 살 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "I'd like a one-way ticket to City Hall, please.",
+  "ko": "시청까지 편도표 한 장 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Two round-trip tickets, please.",
+  "ko": "왕복표 두 장 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "How much is a single ticket?",
+  "ko": "편도표는 얼마인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Do you sell a day pass?",
+  "ko": "1일권을 파나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How much is a weekly pass?",
+  "ko": "주간권은 얼마인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Can I pay by credit card?",
+  "ko": "신용카드로 결제할 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Can I pay with my phone?",
+  "ko": "휴대폰으로 결제할 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "The ticket machine isn't working.",
+  "ko": "표 판매기가 작동하지 않아요."
+ },
+ {
+  "place": "지하철",
+  "en": "Could you help me buy a ticket?",
+  "ko": "표 사는 것을 도와주시겠어요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which direction should I go?",
+  "ko": "어느 방향으로 가야 하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is this the right platform for Line 2?",
+  "ko": "여기가 2호선 타는 승강장이 맞나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where is Platform 3?",
+  "ko": "3번 승강장은 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which platform does the train to Brooklyn leave from?",
+  "ko": "브루클린행 열차는 몇 번 승강장에서 출발하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "When is the next train?",
+  "ko": "다음 열차는 언제 오나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How often do the trains run?",
+  "ko": "열차는 얼마나 자주 오나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How long does it take to get there?",
+  "ko": "거기까지 얼마나 걸리나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is there a direct train?",
+  "ko": "직행 열차가 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Do I need to transfer?",
+  "ko": "환승해야 하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where do I transfer?",
+  "ko": "어디서 환승하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How do I transfer to Line 1?",
+  "ko": "1호선으로 어떻게 환승하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is this the transfer station?",
+  "ko": "여기가 환승역인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which exit should I take?",
+  "ko": "어느 출구로 나가야 하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where is Exit 5?",
+  "ko": "5번 출구는 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is there an elevator here?",
+  "ko": "여기에 엘리베이터가 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where is the elevator?",
+  "ko": "엘리베이터는 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is this station wheelchair accessible?",
+  "ko": "이 역은 휠체어로 이용할 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is anyone sitting in this seat?",
+  "ko": "이 자리에 앉은 사람이 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Would you mind if I sat here?",
+  "ko": "여기 앉아도 괜찮을까요?"
+ },
+ {
+  "place": "지하철",
+  "en": "You can have my seat.",
+  "ko": "제 자리에 앉으셔도 됩니다."
+ },
+ {
+  "place": "지하철",
+  "en": "Could you move over a little, please?",
+  "ko": "조금만 옆으로 가 주시겠어요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Excuse me, I need to get off here.",
+  "ko": "실례합니다, 여기서 내려야 해요."
+ },
+ {
+  "place": "지하철",
+  "en": "Are we at Times Square yet?",
+  "ko": "벌써 타임스스퀘어에 도착했나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "What is the next stop?",
+  "ko": "다음 역은 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Please let me know when we get to Central Park.",
+  "ko": "센트럴파크에 도착하면 알려 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "I think I got on the wrong train.",
+  "ko": "잘못 탄 것 같아요."
+ },
+ {
+  "place": "지하철",
+  "en": "I went one station too far.",
+  "ko": "한 역 지나쳐 왔어요."
+ },
+ {
+  "place": "지하철",
+  "en": "How do I get back to my hotel?",
+  "ko": "호텔로 어떻게 돌아가나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is this train express or local?",
+  "ko": "이 열차는 급행인가요, 완행인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Does this train stop at every station?",
+  "ko": "이 열차는 모든 역에 서나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which train is faster?",
+  "ko": "어느 열차가 더 빠른가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "The train is very crowded.",
+  "ko": "열차가 너무 붐비네요."
+ },
+ {
+  "place": "지하철",
+  "en": "Let's wait for the next train.",
+  "ko": "다음 열차를 기다립시다."
+ },
+ {
+  "place": "지하철",
+  "en": "Stand behind the yellow line, please.",
+  "ko": "노란 선 뒤에 서 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Mind the gap.",
+  "ko": "열차와 승강장 사이를 조심하세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Watch your step.",
+  "ko": "발밑을 조심하세요."
+ },
+ {
+  "place": "지하철",
+  "en": "The doors are closing.",
+  "ko": "문이 닫히고 있습니다."
+ },
+ {
+  "place": "지하철",
+  "en": "Please don't block the doors.",
+  "ko": "문을 막지 말아 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Let people get off first.",
+  "ko": "내리는 사람이 먼저 내리게 해 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Move to the center of the car, please.",
+  "ko": "객차 안쪽으로 들어가 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Hold on to the handrail.",
+  "ko": "손잡이를 잡으세요."
+ },
+ {
+  "place": "지하철",
+  "en": "I lost my ticket.",
+  "ko": "표를 잃어버렸어요."
+ },
+ {
+  "place": "지하철",
+  "en": "I lost my bag on the train.",
+  "ko": "열차에 가방을 두고 내렸어요."
+ },
+ {
+  "place": "지하철",
+  "en": "Where do I report a lost item on the train?",
+  "ko": "지하철 분실물은 어디에 신고하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "I left my umbrella on the train.",
+  "ko": "열차에 우산을 두고 내렸어요."
+ },
+ {
+  "place": "지하철",
+  "en": "My transit card won't scan.",
+  "ko": "교통카드가 찍히지 않아요."
+ },
+ {
+  "place": "지하철",
+  "en": "The gate won't open.",
+  "ko": "개찰구가 열리지 않아요."
+ },
+ {
+  "place": "지하철",
+  "en": "Where can I recharge my transit card?",
+  "ko": "교통카드는 어디서 충전할 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "I'd like to top up my card, please.",
+  "ko": "카드를 충전하고 싶어요."
+ },
+ {
+  "place": "지하철",
+  "en": "How much money is left on my card?",
+  "ko": "카드에 잔액이 얼마 남아 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Can children ride for free?",
+  "ko": "어린이는 무료로 탈 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is there a discount for seniors?",
+  "ko": "노인 할인이 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Do I need to tap out when I leave?",
+  "ko": "나갈 때도 카드를 찍어야 하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "What time does the subway close?",
+  "ko": "지하철은 몇 시에 운행을 마치나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "What time is the first train?",
+  "ko": "첫차는 몇 시인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "What time is the last train?",
+  "ko": "막차는 몇 시인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is the subway running all night?",
+  "ko": "지하철이 밤새 운행하나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is there a train to the airport?",
+  "ko": "공항으로 가는 열차가 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Which line goes to the museum?",
+  "ko": "박물관으로 가는 노선은 어느 것인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Can you show me on the map?",
+  "ko": "지도에서 보여 주시겠어요?"
+ },
+ {
+  "place": "지하철",
+  "en": "I'm looking for this address.",
+  "ko": "이 주소를 찾고 있어요."
+ },
+ {
+  "place": "지하철",
+  "en": "Is it far from the station?",
+  "ko": "역에서 먼가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "How far is it from here?",
+  "ko": "여기서 얼마나 먼가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Can I walk there from the station?",
+  "ko": "역에서 걸어갈 수 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "It's a five-minute walk from the station.",
+  "ko": "역에서 걸어서 5분 거리예요."
+ },
+ {
+  "place": "지하철",
+  "en": "Go straight and turn left.",
+  "ko": "똑바로 가서 왼쪽으로 도세요."
+ },
+ {
+  "place": "지하철",
+  "en": "The station is just around the corner.",
+  "ko": "역은 바로 모퉁이를 돌면 있어요."
+ },
+ {
+  "place": "지하철",
+  "en": "Is this the downtown train?",
+  "ko": "이게 시내행 열차인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is this the uptown train?",
+  "ko": "이게 업타운행 열차인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "I need to go in the opposite direction.",
+  "ko": "반대 방향으로 가야 해요."
+ },
+ {
+  "place": "지하철",
+  "en": "You need to take the train on the other side.",
+  "ko": "반대편 승강장에서 열차를 타셔야 해요."
+ },
+ {
+  "place": "지하철",
+  "en": "This train is out of service.",
+  "ko": "이 열차는 운행하지 않습니다."
+ },
+ {
+  "place": "지하철",
+  "en": "The train is delayed.",
+  "ko": "열차가 지연되고 있어요."
+ },
+ {
+  "place": "지하철",
+  "en": "Why is the train stopped?",
+  "ko": "열차가 왜 멈춰 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "There is a service disruption.",
+  "ko": "운행에 차질이 생겼어요."
+ },
+ {
+  "place": "지하철",
+  "en": "Please use the shuttle bus instead.",
+  "ko": "대신 셔틀버스를 이용해 주세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Where can I find a restroom?",
+  "ko": "화장실은 어디에 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is there a restroom in this station?",
+  "ko": "이 역에 화장실이 있나요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Where is the information desk?",
+  "ko": "안내 데스크는 어디인가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Could you give me a subway map?",
+  "ko": "지하철 노선도를 주시겠어요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Is it safe to ride at night?",
+  "ko": "밤에 타도 안전한가요?"
+ },
+ {
+  "place": "지하철",
+  "en": "Keep your belongings with you.",
+  "ko": "소지품을 잘 챙기세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Be careful of pickpockets.",
+  "ko": "소매치기를 조심하세요."
+ },
+ {
+  "place": "지하철",
+  "en": "Thank you for your help.",
+  "ko": "도와주셔서 감사합니다."
+ },
+ {
+  "place": "지하철",
+  "en": "You have been very helpful.",
+  "ko": "정말 많은 도움이 됐어요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you call a taxi for me, please?",
+  "ko": "택시를 불러 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Where can I get a taxi?",
+  "ko": "택시는 어디서 탈 수 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Is there a taxi stand nearby?",
+  "ko": "근처에 택시 승강장이 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Are you free?",
+  "ko": "지금 탈 수 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please take me to the airport.",
+  "ko": "공항으로 가 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please take me to this address.",
+  "ko": "이 주소로 가 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "I'd like to go to the Hilton Hotel.",
+  "ko": "힐튼 호텔로 가고 싶어요."
+ },
+ {
+  "place": "택시",
+  "en": "How much will it cost to go downtown?",
+  "ko": "시내까지 얼마인가요?"
+ },
+ {
+  "place": "택시",
+  "en": "How long will it take?",
+  "ko": "얼마나 걸릴까요?"
+ },
+ {
+  "place": "택시",
+  "en": "Can you take the fastest route?",
+  "ko": "가장 빠른 길로 가 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please avoid the highway.",
+  "ko": "고속도로는 피해 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please take the highway.",
+  "ko": "고속도로로 가 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "I'm in a hurry.",
+  "ko": "급해요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you drive a little faster, please?",
+  "ko": "조금 더 빨리 가 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Could you slow down, please?",
+  "ko": "속도를 줄여 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please drive safely.",
+  "ko": "안전하게 운전해 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please stop here.",
+  "ko": "여기서 세워 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please pull over here.",
+  "ko": "여기에 차를 세워 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "This is fine, thank you.",
+  "ko": "여기서 내릴게요, 감사합니다."
+ },
+ {
+  "place": "택시",
+  "en": "Could you wait here for a moment?",
+  "ko": "여기서 잠시 기다려 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "I'll be back in five minutes.",
+  "ko": "5분 뒤에 돌아올게요."
+ },
+ {
+  "place": "택시",
+  "en": "How much will the ride cost?",
+  "ko": "택시 요금이 얼마나 나올까요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please turn on the meter.",
+  "ko": "미터기를 켜 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Is the meter on?",
+  "ko": "미터기가 켜져 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "That seems too expensive.",
+  "ko": "너무 비싼 것 같아요."
+ },
+ {
+  "place": "택시",
+  "en": "Can you give me a fixed price?",
+  "ko": "정액 요금으로 해 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Do you accept credit cards?",
+  "ko": "신용카드를 받나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Do you take cash?",
+  "ko": "현금을 받으시나요?"
+ },
+ {
+  "place": "택시",
+  "en": "I only have a large bill.",
+  "ko": "큰 지폐밖에 없어요."
+ },
+ {
+  "place": "택시",
+  "en": "Do you have change?",
+  "ko": "잔돈이 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please keep the change.",
+  "ko": "잔돈은 가지세요."
+ },
+ {
+  "place": "택시",
+  "en": "Could I get a receipt, please?",
+  "ko": "영수증을 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "I need a receipt for my company.",
+  "ko": "회사 제출용 영수증이 필요해요."
+ },
+ {
+  "place": "택시",
+  "en": "Is the tip included?",
+  "ko": "팁이 포함되어 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Here's your tip.",
+  "ko": "여기 팁입니다."
+ },
+ {
+  "place": "택시",
+  "en": "Could you open the trunk, please?",
+  "ko": "트렁크를 열어 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "I have two suitcases.",
+  "ko": "여행 가방이 두 개 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you help me with my luggage?",
+  "ko": "짐을 도와주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please be careful, it's fragile.",
+  "ko": "조심해 주세요, 깨지기 쉬워요."
+ },
+ {
+  "place": "택시",
+  "en": "There's one more bag.",
+  "ko": "가방이 하나 더 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "Can we fit four people?",
+  "ko": "네 명이 탈 수 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "We need a larger taxi.",
+  "ko": "더 큰 택시가 필요해요."
+ },
+ {
+  "place": "택시",
+  "en": "There are five of us.",
+  "ko": "저희는 다섯 명이에요."
+ },
+ {
+  "place": "택시",
+  "en": "Do you have a child seat?",
+  "ko": "어린이용 카시트가 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please turn on the air conditioning.",
+  "ko": "에어컨을 켜 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please turn off the air conditioning.",
+  "ko": "에어컨을 꺼 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "It's too hot in here.",
+  "ko": "차 안이 너무 더워요."
+ },
+ {
+  "place": "택시",
+  "en": "It's too cold in here.",
+  "ko": "차 안이 너무 추워요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you turn down the music?",
+  "ko": "음악 소리를 줄여 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Could I open the window?",
+  "ko": "창문을 열어도 될까요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please close the window.",
+  "ko": "창문을 닫아 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "I feel carsick.",
+  "ko": "차멀미가 나요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you stop for a moment?",
+  "ko": "잠시 세워 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "I need some fresh air.",
+  "ko": "신선한 공기가 필요해요."
+ },
+ {
+  "place": "택시",
+  "en": "Are we almost there?",
+  "ko": "거의 다 왔나요?"
+ },
+ {
+  "place": "택시",
+  "en": "How much farther is it?",
+  "ko": "얼마나 더 가야 하나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Is traffic bad today?",
+  "ko": "오늘 교통이 많이 막히나요?"
+ },
+ {
+  "place": "택시",
+  "en": "There's a lot of traffic.",
+  "ko": "차가 많이 막히네요."
+ },
+ {
+  "place": "택시",
+  "en": "Is there a shortcut?",
+  "ko": "지름길이 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Which way is faster?",
+  "ko": "어느 길이 더 빠른가요?"
+ },
+ {
+  "place": "택시",
+  "en": "Please follow that car.",
+  "ko": "저 차를 따라가 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "My friend is in that taxi.",
+  "ko": "제 친구가 저 택시에 타고 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "Please drop me off at the corner.",
+  "ko": "모퉁이에서 내려 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please drop me off in front of the hotel.",
+  "ko": "호텔 앞에서 내려 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "The entrance is on the other side.",
+  "ko": "입구는 반대쪽에 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you go around the block?",
+  "ko": "한 바퀴 돌아 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "This isn't the right address.",
+  "ko": "여기는 맞는 주소가 아니에요."
+ },
+ {
+  "place": "택시",
+  "en": "I think we passed it.",
+  "ko": "지나친 것 같아요."
+ },
+ {
+  "place": "택시",
+  "en": "Please turn left at the next light.",
+  "ko": "다음 신호등에서 왼쪽으로 도세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please turn right here.",
+  "ko": "여기서 오른쪽으로 도세요."
+ },
+ {
+  "place": "택시",
+  "en": "Go straight, please.",
+  "ko": "똑바로 가 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "It's on your left.",
+  "ko": "왼쪽에 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "It's just ahead.",
+  "ko": "바로 앞에 있어요."
+ },
+ {
+  "place": "택시",
+  "en": "Can you pick me up at six?",
+  "ko": "6시에 데리러 와 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "I'd like to book a taxi for tomorrow morning.",
+  "ko": "내일 아침 택시를 예약하고 싶어요."
+ },
+ {
+  "place": "택시",
+  "en": "I need a taxi at 7 a.m. to the airport.",
+  "ko": "오전 7시에 공항으로 갈 택시가 필요해요."
+ },
+ {
+  "place": "택시",
+  "en": "My flight leaves at nine.",
+  "ko": "제 비행기는 9시에 출발해요."
+ },
+ {
+  "place": "택시",
+  "en": "What time should I leave for the airport?",
+  "ko": "공항으로 몇 시에 출발해야 하나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Is this taxi available for a tour?",
+  "ko": "이 택시로 관광을 할 수 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "How much do you charge per hour?",
+  "ko": "시간당 요금이 얼마인가요?"
+ },
+ {
+  "place": "택시",
+  "en": "Could you recommend a good restaurant?",
+  "ko": "좋은 식당을 추천해 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Is this area safe at night?",
+  "ko": "이 지역은 밤에 안전한가요?"
+ },
+ {
+  "place": "택시",
+  "en": "Have you lived here long?",
+  "ko": "여기에 오래 사셨나요?"
+ },
+ {
+  "place": "택시",
+  "en": "This is my first time here.",
+  "ko": "여기는 처음이에요."
+ },
+ {
+  "place": "택시",
+  "en": "I'm here on vacation.",
+  "ko": "휴가로 왔어요."
+ },
+ {
+  "place": "택시",
+  "en": "I'm traveling for work.",
+  "ko": "일 때문에 여행 중이에요."
+ },
+ {
+  "place": "택시",
+  "en": "I left my phone in the taxi.",
+  "ko": "택시에 휴대폰을 두고 내렸어요."
+ },
+ {
+  "place": "택시",
+  "en": "I think I left something in your car.",
+  "ko": "차에 뭔가 두고 내린 것 같아요."
+ },
+ {
+  "place": "택시",
+  "en": "Could you check the back seat?",
+  "ko": "뒷좌석을 확인해 주시겠어요?"
+ },
+ {
+  "place": "택시",
+  "en": "Here's my phone number.",
+  "ko": "제 전화번호입니다."
+ },
+ {
+  "place": "택시",
+  "en": "Please call me if you find it.",
+  "ko": "찾으시면 전화해 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "The driver was very kind.",
+  "ko": "기사님이 정말 친절하셨어요."
+ },
+ {
+  "place": "택시",
+  "en": "Thank you for the ride.",
+  "ko": "태워 주셔서 감사합니다."
+ },
+ {
+  "place": "택시",
+  "en": "Have a nice day.",
+  "ko": "좋은 하루 보내세요."
+ },
+ {
+  "place": "택시",
+  "en": "Drive safely.",
+  "ko": "안전 운전하세요."
+ },
+ {
+  "place": "택시",
+  "en": "Please wear your seat belt.",
+  "ko": "안전벨트를 매 주세요."
+ },
+ {
+  "place": "택시",
+  "en": "Where is the seat belt?",
+  "ko": "안전벨트는 어디에 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "The seat belt is stuck.",
+  "ko": "안전벨트가 걸렸어요."
+ },
+ {
+  "place": "택시",
+  "en": "Can I charge my phone here?",
+  "ko": "여기서 휴대폰을 충전할 수 있나요?"
+ },
+ {
+  "place": "택시",
+  "en": "Do you have a phone charger?",
+  "ko": "휴대폰 충전기가 있나요?"
+ },
+ {
+  "en": "I have a reservation under the name Lee.",
+  "ko": "이씨 이름으로 예약했습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to check in, please.",
+  "ko": "체크인하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to check out, please.",
+  "ko": "체크아웃하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Do you have any rooms available tonight?",
+  "ko": "오늘 밤 빈 방이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like a double room for two nights.",
+  "ko": "더블룸을 2박 예약하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like a single room with a sea view.",
+  "ko": "바다가 보이는 싱글룸을 원합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "How much is a room per night?",
+  "ko": "객실 1박 요금은 얼마인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is breakfast included in the price?",
+  "ko": "요금에 조식이 포함되어 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time is breakfast served?",
+  "ko": "조식은 몇 시에 제공되나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time is check-in?",
+  "ko": "체크인은 몇 시인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time is check-out?",
+  "ko": "체크아웃은 몇 시인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I check in early?",
+  "ko": "일찍 체크인할 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I have a late check-out?",
+  "ko": "늦게 체크아웃할 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could I extend my stay by one more night?",
+  "ko": "하루 더 묵을 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to cancel my reservation.",
+  "ko": "예약을 취소하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to change my reservation.",
+  "ko": "예약을 변경하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I see the room first?",
+  "ko": "먼저 방을 볼 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a room on a higher floor?",
+  "ko": "더 높은 층에 방이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd prefer a quiet room away from the elevator.",
+  "ko": "엘리베이터에서 떨어진 조용한 방을 선호합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Do you have a non-smoking room?",
+  "ko": "금연 객실이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a twin room available?",
+  "ko": "트윈룸이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "We need an extra bed, please.",
+  "ko": "침대 하나를 더 넣어 주세요.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could we have an extra pillow?",
+  "ko": "베개 하나를 더 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could we have more towels, please?",
+  "ko": "수건을 더 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "The air conditioner isn't working.",
+  "ko": "에어컨이 작동하지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The heating isn't working.",
+  "ko": "난방이 작동하지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "There's no hot water in the shower.",
+  "ko": "샤워기에서 뜨거운 물이 나오지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The toilet is clogged.",
+  "ko": "변기가 막혔습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The sink is leaking.",
+  "ko": "세면대에서 물이 샙니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The TV remote doesn't work.",
+  "ko": "TV 리모컨이 작동하지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The Wi-Fi password isn't working.",
+  "ko": "와이파이 비밀번호가 작동하지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "What's the Wi-Fi password?",
+  "ko": "와이파이 비밀번호가 무엇인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is Wi-Fi free in the room?",
+  "ko": "객실 와이파이는 무료인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could someone bring my bags to the room?",
+  "ko": "짐을 방으로 가져다주실 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Please bring my luggage to my room.",
+  "ko": "제 짐을 방으로 가져다 주세요.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you store my luggage until this evening?",
+  "ko": "오늘 저녁까지 짐을 보관해 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a safe in the room?",
+  "ko": "방에 금고가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to use the hotel safe.",
+  "ko": "호텔 금고를 사용하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Where is the swimming pool?",
+  "ko": "수영장은 어디에 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time does the gym close?",
+  "ko": "헬스장은 몇 시에 닫나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a laundry service?",
+  "ko": "세탁 서비스가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "How much does laundry service cost?",
+  "ko": "세탁 서비스 비용은 얼마인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you clean my room, please?",
+  "ko": "제 방을 청소해 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Please don't disturb us.",
+  "ko": "방해하지 말아 주세요.",
+  "place": "호텔"
+ },
+ {
+  "en": "We don't need housekeeping today.",
+  "ko": "오늘은 객실 청소가 필요 없습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you wake me up at seven tomorrow morning?",
+  "ko": "내일 아침 7시에 깨워 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to book a taxi for the airport.",
+  "ko": "공항으로 가는 택시를 예약하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "How far is the hotel from the airport?",
+  "ko": "호텔에서 공항까지 얼마나 먼가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there an airport shuttle bus?",
+  "ko": "공항 셔틀버스가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time does the shuttle leave?",
+  "ko": "셔틀은 몇 시에 출발하나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I park my car here?",
+  "ko": "여기에 차를 주차할 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is parking free for guests?",
+  "ko": "투숙객 주차는 무료인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "How do I get to the subway from the hotel?",
+  "ko": "호텔에서 지하철역까지 어떻게 가나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you recommend a good restaurant nearby?",
+  "ko": "근처 좋은 식당을 추천해 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a convenience store near here?",
+  "ko": "이 근처에 편의점이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I lost my room key.",
+  "ko": "객실 열쇠를 잃어버렸습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "My key card doesn't work.",
+  "ko": "제 카드키가 작동하지 않습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I locked myself out of my room.",
+  "ko": "방 밖에 나왔는데 문이 잠겼습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "There's too much noise from the next room.",
+  "ko": "옆 방에서 소음이 너무 심합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The room next door is too loud.",
+  "ko": "옆 방이 너무 시끄럽습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could I move to another room?",
+  "ko": "다른 방으로 옮길 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "The room smells like smoke.",
+  "ko": "방에서 담배 냄새가 납니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "The bed sheets are dirty.",
+  "ko": "침대 시트가 더럽습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "There's a stain on the towel.",
+  "ko": "수건에 얼룩이 있습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "We need toilet paper, please.",
+  "ko": "화장지가 필요합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "There's no shampoo in the bathroom.",
+  "ko": "욕실에 샴푸가 없습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could I get a hair dryer?",
+  "ko": "헤어드라이어를 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there an iron I can borrow?",
+  "ko": "빌릴 수 있는 다리미가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you bring some drinking water?",
+  "ko": "마실 물을 가져다 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like room service, please.",
+  "ko": "룸서비스를 이용하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I order food to my room?",
+  "ko": "방으로 음식을 주문할 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "What time does room service end?",
+  "ko": "룸서비스는 몇 시에 끝나나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I'd like to pay by credit card.",
+  "ko": "신용카드로 결제하고 싶습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Is cash accepted at the front desk?",
+  "ko": "프런트에서 현금 결제가 되나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could I have the bill, please?",
+  "ko": "청구서를 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I think there's a mistake on the bill.",
+  "ko": "청구서에 오류가 있는 것 같습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "What is this charge for?",
+  "ko": "이 요금은 무엇에 대한 것인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Do you accept foreign currency?",
+  "ko": "외화를 받으시나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you split the bill between two cards?",
+  "ko": "두 장의 카드로 나눠서 결제해 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Please put the company name on the receipt.",
+  "ko": "영수증에 회사명을 넣어 주세요.",
+  "place": "호텔"
+ },
+ {
+  "en": "Is a deposit required?",
+  "ko": "보증금이 필요한가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "When will my deposit be refunded?",
+  "ko": "보증금은 언제 환불되나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I left something in my room.",
+  "ko": "방에 물건을 두고 왔습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "I think I left my charger behind.",
+  "ko": "충전기를 두고 온 것 같습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you check if you found a passport?",
+  "ko": "여권을 찾으셨는지 확인해 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is breakfast served on the first floor?",
+  "ko": "조식은 1층에서 제공되나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Where is the business center?",
+  "ko": "비즈니스 센터는 어디에 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Can I print a document here?",
+  "ko": "여기서 문서를 인쇄할 수 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a meeting room available?",
+  "ko": "사용할 수 있는 회의실이 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "We'd like a room with a bathtub.",
+  "ko": "욕조가 있는 방을 원합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Does the room have a balcony?",
+  "ko": "방에 발코니가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Is there a minibar in the room?",
+  "ko": "방에 미니바가 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "How much is the minibar water?",
+  "ko": "미니바 생수는 얼마인가요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you turn down the music in the lobby?",
+  "ko": "로비 음악 소리를 줄여 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "The elevator is out of order.",
+  "ko": "엘리베이터가 고장 났습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "What floor is my room on?",
+  "ko": "제 방은 몇 층에 있나요?",
+  "place": "호텔"
+ },
+ {
+  "en": "Could you call a doctor, please?",
+  "ko": "의사를 불러 주시겠어요?",
+  "place": "호텔"
+ },
+ {
+  "en": "I need help right away.",
+  "ko": "지금 바로 도움이 필요합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "Thank you for your hospitality.",
+  "ko": "친절히 대해 주셔서 감사합니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "We had a wonderful stay.",
+  "ko": "정말 좋은 숙박이었습니다.",
+  "place": "호텔"
+ },
+ {
+  "en": "A table for two, please.",
+  "ko": "2인용 테이블 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Do you have a table for four?",
+  "ko": "4인용 테이블이 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like to make a reservation for tonight.",
+  "ko": "오늘 저녁 예약하고 싶습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "I have a reservation for seven o'clock.",
+  "ko": "7시로 예약했습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "How long is the wait?",
+  "ko": "얼마나 기다려야 하나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can we sit by the window?",
+  "ko": "창가에 앉을 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can we sit outside?",
+  "ko": "밖에 앉을 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "We'd prefer a quiet table.",
+  "ko": "조용한 테이블을 선호합니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Could we see the menu, please?",
+  "ko": "메뉴판을 보여 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Do you have an English menu?",
+  "ko": "영어 메뉴판이 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "What do you recommend?",
+  "ko": "무엇을 추천하시나요?",
+  "place": "식당"
+ },
+ {
+  "en": "What's today's special?",
+  "ko": "오늘의 특선 요리는 무엇인가요?",
+  "place": "식당"
+ },
+ {
+  "en": "What's the most popular dish here?",
+  "ko": "여기서 가장 인기 있는 요리는 무엇인가요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is this dish spicy?",
+  "ko": "이 요리는 매운가요?",
+  "place": "식당"
+ },
+ {
+  "en": "How spicy is it?",
+  "ko": "얼마나 매운가요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can you make it less spicy?",
+  "ko": "덜 맵게 해 주실 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can you make it without garlic?",
+  "ko": "마늘 없이 만들어 주실 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'm allergic to peanuts.",
+  "ko": "저는 땅콩 알레르기가 있습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "I don't eat pork.",
+  "ko": "저는 돼지고기를 먹지 않습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "I'm a vegetarian.",
+  "ko": "저는 채식주의자입니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Do you have vegetarian options?",
+  "ko": "채식 메뉴가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Does this contain seafood?",
+  "ko": "여기에 해산물이 들어 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is this dish gluten-free?",
+  "ko": "이 요리는 글루텐이 없나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like the grilled chicken, please.",
+  "ko": "구운 닭고기로 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "I'll have the same, please.",
+  "ko": "저도 같은 걸로 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Can I get the steak medium rare?",
+  "ko": "스테이크를 미디엄 레어로 해 주실 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like my steak medium, please.",
+  "ko": "스테이크는 미디엄으로 해 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "What comes with this dish?",
+  "ko": "이 요리에는 무엇이 함께 나오나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can I substitute fries for salad?",
+  "ko": "샐러드 대신 감자튀김으로 바꿀 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like extra cheese, please.",
+  "ko": "치즈를 더 넣어 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "No onions, please.",
+  "ko": "양파는 빼 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Sauce on the side, please.",
+  "ko": "소스는 따로 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Could we have some more bread?",
+  "ko": "빵을 더 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could we get more water, please?",
+  "ko": "물을 더 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like a glass of red wine.",
+  "ko": "레드 와인 한 잔 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "What beers do you have on tap?",
+  "ko": "생맥주는 어떤 종류가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like an iced tea, please.",
+  "ko": "아이스티 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Coffee after the meal, please.",
+  "ko": "커피는 식사 후에 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Can we order drinks first?",
+  "ko": "음료를 먼저 주문할 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "We're ready to order.",
+  "ko": "주문할 준비가 됐습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "We need a few more minutes.",
+  "ko": "몇 분만 더 필요합니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Could you come back in five minutes?",
+  "ko": "5분 후에 다시 와 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Excuse me, we haven't ordered yet.",
+  "ko": "죄송합니다, 아직 주문하지 않았습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Our food hasn't arrived yet.",
+  "ko": "음식이 아직 나오지 않았습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "How much longer will our food take?",
+  "ko": "음식이 나오려면 얼마나 더 걸리나요?",
+  "place": "식당"
+ },
+ {
+  "en": "This isn't what I ordered.",
+  "ko": "이건 제가 주문한 것이 아닙니다.",
+  "place": "식당"
+ },
+ {
+  "en": "I ordered the fish, not the chicken.",
+  "ko": "닭고기가 아니라 생선을 주문했습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "The soup is cold.",
+  "ko": "수프가 차갑습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "The meat is undercooked.",
+  "ko": "고기가 덜 익었습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "This is too salty.",
+  "ko": "이건 너무 짭니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Could you heat this up, please?",
+  "ko": "이것을 데워 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "There's a hair in my food.",
+  "ko": "음식에 머리카락이 있습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Could we have some napkins?",
+  "ko": "냅킨을 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could I have a fork and knife, please?",
+  "ko": "포크와 나이프를 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could I have chopsticks, please?",
+  "ko": "젓가락을 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "We need an extra plate.",
+  "ko": "접시가 하나 더 필요합니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Can we share this dish?",
+  "ko": "이 요리를 나눠 먹을 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is this enough for two people?",
+  "ko": "이건 두 사람이 먹기에 충분한가요?",
+  "place": "식당"
+ },
+ {
+  "en": "How big is the portion?",
+  "ko": "양이 얼마나 되나요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like a smaller portion, please.",
+  "ko": "양을 적게 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Do you have a kids' menu?",
+  "ko": "어린이 메뉴가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Can we get this to go?",
+  "ko": "포장해 갈 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could you pack the leftovers, please?",
+  "ko": "남은 음식을 포장해 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like to order takeout.",
+  "ko": "포장 주문을 하고 싶습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Do you deliver to hotels?",
+  "ko": "호텔로 배달해 주시나요?",
+  "place": "식당"
+ },
+ {
+  "en": "What time do you close?",
+  "ko": "몇 시에 닫나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Are you still serving lunch?",
+  "ko": "아직 점심 메뉴를 제공하나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is there a lunch set menu?",
+  "ko": "점심 세트 메뉴가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Does the set include a drink?",
+  "ko": "세트에 음료가 포함되어 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is service charge included?",
+  "ko": "서비스 요금이 포함되어 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Check, please.",
+  "ko": "계산서 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Can we pay separately?",
+  "ko": "따로 계산할 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "We'll pay together.",
+  "ko": "함께 계산하겠습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Can I pay the bill by card?",
+  "ko": "계산서를 카드로 결제할 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Does this restaurant accept mobile payments?",
+  "ko": "이 식당은 모바일 결제가 되나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Keep the change.",
+  "ko": "잔돈은 가지세요.",
+  "place": "식당"
+ },
+ {
+  "en": "The tip is included, right?",
+  "ko": "팁이 포함되어 있는 거죠?",
+  "place": "식당"
+ },
+ {
+  "en": "May I have an itemized receipt?",
+  "ko": "항목별 영수증을 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Everything was delicious.",
+  "ko": "모든 음식이 맛있었습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "The food was excellent.",
+  "ko": "음식이 훌륭했습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Thank you for the great service.",
+  "ko": "훌륭한 서비스 감사합니다.",
+  "place": "식당"
+ },
+ {
+  "en": "We'll definitely come back.",
+  "ko": "꼭 다시 오겠습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Where is the restroom?",
+  "ko": "화장실은 어디에 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is there a high chair for our baby?",
+  "ko": "아기용 의자가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could we move to another table?",
+  "ko": "다른 테이블로 옮길 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "It's too cold near the air conditioner.",
+  "ko": "에어컨 근처는 너무 춥습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "The music is too loud.",
+  "ko": "음악이 너무 큽니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Could you turn the music down a bit?",
+  "ko": "음악 소리를 조금 줄여 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "We have a food allergy.",
+  "ko": "저희는 음식 알레르기가 있습니다.",
+  "place": "식당"
+ },
+ {
+  "en": "Please make sure there are no nuts in it.",
+  "ko": "견과류가 들어 있지 않은지 꼭 확인해 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like it without sugar.",
+  "ko": "설탕 없이 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Less ice, please.",
+  "ko": "얼음은 적게 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "No ice, please.",
+  "ko": "얼음은 빼 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "Can I have a refill, please?",
+  "ko": "리필해 주실 수 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Is the water free?",
+  "ko": "물은 무료인가요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could we have sparkling water instead?",
+  "ko": "대신 탄산수를 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "I'd like dessert, please.",
+  "ko": "디저트를 주세요.",
+  "place": "식당"
+ },
+ {
+  "en": "What desserts do you have?",
+  "ko": "어떤 디저트가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Do you have decaf coffee?",
+  "ko": "디카페인 커피가 있나요?",
+  "place": "식당"
+ },
+ {
+  "en": "Could you recommend a local dish?",
+  "ko": "현지 요리를 추천해 주시겠어요?",
+  "place": "식당"
+ },
+ {
+  "en": "Excuse me, where is the women's clothing section?",
+  "ko": "실례합니다, 여성 의류 코너는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "What floor is the shoe department on?",
+  "ko": "신발 매장은 몇 층인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'm just looking around, thank you.",
+  "ko": "그냥 둘러보고 있어요, 감사합니다.",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you help me find a gift for my wife?",
+  "ko": "아내 선물 고르는 걸 도와주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have this in a smaller size?",
+  "ko": "이거 더 작은 사이즈 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have this in a larger size?",
+  "ko": "이거 더 큰 사이즈 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have this in another color?",
+  "ko": "이거 다른 색상 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'd like to try this on.",
+  "ko": "이거 입어보고 싶어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the fitting room?",
+  "ko": "탈의실은 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "How many items can I take into the fitting room?",
+  "ko": "탈의실에 몇 개까지 가지고 들어갈 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "This is too tight.",
+  "ko": "이건 너무 꽉 껴요.",
+  "place": "백화점"
+ },
+ {
+  "en": "This is too loose.",
+  "ko": "이건 너무 헐렁해요.",
+  "place": "백화점"
+ },
+ {
+  "en": "This fits perfectly.",
+  "ko": "이건 딱 맞아요.",
+  "place": "백화점"
+ },
+ {
+  "en": "The sleeves are too long.",
+  "ko": "소매가 너무 길어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "The pants are too short.",
+  "ko": "바지가 너무 짧아요.",
+  "place": "백화점"
+ },
+ {
+  "en": "What sizes do you have?",
+  "ko": "어떤 사이즈가 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I usually wear a medium.",
+  "ko": "저는 보통 미디엄을 입어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Is this 100 percent cotton?",
+  "ko": "이거 면 100%인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "What material is this made of?",
+  "ko": "이건 무슨 소재로 만들어졌나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "How much is this?",
+  "ko": "이거 얼마인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is this on sale?",
+  "ko": "이거 세일 중인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "When does the sale end?",
+  "ko": "세일은 언제 끝나나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Can you give me a discount?",
+  "ko": "할인해 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is there a discount if I buy two?",
+  "ko": "두 개 사면 할인이 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "This is a bit over my budget.",
+  "ko": "이건 제 예산을 조금 넘어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have anything cheaper?",
+  "ko": "더 저렴한 거 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'm looking for something around fifty dollars.",
+  "ko": "50달러 정도인 것을 찾고 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the checkout counter?",
+  "ko": "계산대는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'll pay by credit card.",
+  "ko": "신용카드로 결제하겠습니다.",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you accept cash?",
+  "ko": "현금도 받나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Can I pay in installments?",
+  "ko": "할부로 결제할 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could I have a receipt, please?",
+  "ko": "영수증 주세요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you offer tax-free shopping for tourists?",
+  "ko": "관광객 면세 쇼핑이 되나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the tax refund counter?",
+  "ko": "세금 환급 창구는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "What documents do I need for a tax refund?",
+  "ko": "세금 환급에는 어떤 서류가 필요한가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you gift-wrap this, please?",
+  "ko": "이거 선물 포장해 주세요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Is gift wrapping free?",
+  "ko": "선물 포장은 무료인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you put this in a shopping bag?",
+  "ko": "이걸 쇼핑백에 넣어 주세요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have a larger bag?",
+  "ko": "더 큰 봉투 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'd like to return this.",
+  "ko": "이걸 반품하고 싶어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "I'd like to exchange this for another size.",
+  "ko": "이걸 다른 사이즈로 교환하고 싶어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "I bought this yesterday.",
+  "ko": "이걸 어제 샀어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "I have the receipt.",
+  "ko": "영수증이 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "This item is damaged.",
+  "ko": "이 제품이 손상됐어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "There's a stain on this shirt.",
+  "ko": "이 셔츠에 얼룩이 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "The zipper is broken.",
+  "ko": "지퍼가 고장 났어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Can I get a refund?",
+  "ko": "환불받을 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "How long does a refund take?",
+  "ko": "환불은 얼마나 걸리나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the cosmetics section?",
+  "ko": "화장품 코너는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'm looking for perfume for men.",
+  "ko": "남성 향수를 찾고 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Can I try this perfume?",
+  "ko": "이 향수를 테스트해 봐도 되나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have samples?",
+  "ko": "샘플이 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is this suitable for sensitive skin?",
+  "ko": "이건 민감성 피부에 적합한가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where are the watches?",
+  "ko": "시계는 어디에 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'd like to see that bag in the window.",
+  "ko": "쇼윈도에 있는 그 가방을 보고 싶어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Is this bag made of real leather?",
+  "ko": "이 가방은 진짜 가죽으로 만들어졌나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have this model in stock?",
+  "ko": "이 모델 재고가 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "When will it be back in stock?",
+  "ko": "언제 재입고되나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Can you check another store for me?",
+  "ko": "다른 매장에 있는지 확인해 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you reserve this for me?",
+  "ko": "이걸 예약해 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'll take this one.",
+  "ko": "이걸로 할게요.",
+  "place": "백화점"
+ },
+ {
+  "en": "I'll think about it and come back.",
+  "ko": "생각해 보고 다시 올게요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Which floor is the elevator on?",
+  "ko": "엘리베이터는 몇 층에 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you point me to the restrooms?",
+  "ko": "화장실이 어디인지 알려주시겠어요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is there a nursing room?",
+  "ko": "수유실이 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where can I store my luggage?",
+  "ko": "짐은 어디에 맡길 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have a locker?",
+  "ko": "사물함이 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "What time does the store close?",
+  "ko": "백화점은 몇 시에 문을 닫나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "What time does the store open?",
+  "ko": "백화점은 몇 시에 문을 여나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is the store open on Sundays?",
+  "ko": "백화점은 일요일에도 여나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the food court?",
+  "ko": "푸드코트는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is there a cafe in the store?",
+  "ko": "백화점 안에 카페가 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the customer service desk?",
+  "ko": "고객센터는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I lost my shopping bag.",
+  "ko": "쇼핑백을 잃어버렸어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "I think I left my umbrella here.",
+  "ko": "여기에 우산을 두고 간 것 같아요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you make an announcement?",
+  "ko": "방송해 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the parking lot?",
+  "ko": "주차장은 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Can I get my parking validated?",
+  "ko": "주차 할인을 받을 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "How much is parking per hour?",
+  "ko": "주차비는 시간당 얼마인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is there free Wi-Fi here?",
+  "ko": "여기에 무료 와이파이가 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you speak more slowly, please?",
+  "ko": "천천히 말씀해 주세요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you write down the price?",
+  "ko": "가격을 적어 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'm looking for a souvenir for my daughter.",
+  "ko": "딸에게 줄 기념품을 찾고 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "What do you recommend as a souvenir?",
+  "ko": "기념품으로 무엇을 추천하시나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is this a popular brand here?",
+  "ko": "이건 여기서 인기 있는 브랜드인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you sell electronics here?",
+  "ko": "여기서 전자제품도 파나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the children's section?",
+  "ko": "아동 코너는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'm looking for shoes for my son.",
+  "ko": "아들에게 줄 신발을 찾고 있어요.",
+  "place": "백화점"
+ },
+ {
+  "en": "My shoe size is 270 millimeters.",
+  "ko": "제 신발 사이즈는 270밀리미터예요.",
+  "place": "백화점"
+ },
+ {
+  "en": "These shoes are comfortable.",
+  "ko": "이 신발은 편해요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Do you have waterproof shoes?",
+  "ko": "방수 신발이 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I'd like a pair of sunglasses.",
+  "ko": "선글라스 하나 주세요.",
+  "place": "백화점"
+ },
+ {
+  "en": "Can I see the warranty?",
+  "ko": "보증서를 볼 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "How long is the warranty?",
+  "ko": "보증 기간은 얼마나 되나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Does this come with a charger?",
+  "ko": "이거 충전기 포함인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Is the battery included?",
+  "ko": "배터리가 포함되어 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Could you show me how to use this?",
+  "ko": "사용법을 보여 주실 수 있나요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Where is the exit?",
+  "ko": "출구는 어디인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "Which floor is the rooftop garden on?",
+  "ko": "옥상 정원은 몇 층인가요?",
+  "place": "백화점"
+ },
+ {
+  "en": "I appreciate your assistance.",
+  "ko": "도와주셔서 감사드립니다.",
+  "place": "백화점"
+ },
+ {
+  "en": "How do I get to the museum?",
+  "ko": "박물관에 어떻게 가나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is it within walking distance?",
+  "ko": "걸어갈 수 있는 거리인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How long is the walk to the entrance?",
+  "ko": "입구까지 걸어서 얼마나 걸리나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I buy tickets?",
+  "ko": "표는 어디서 살 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How much is the entrance fee?",
+  "ko": "입장료는 얼마인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Two adults and one child, please.",
+  "ko": "성인 두 명, 어린이 한 명 주세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Do students get a discount here?",
+  "ko": "여기 학생 할인이 되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a senior admission price?",
+  "ko": "노인 입장료가 따로 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Children under six are free, right?",
+  "ko": "6세 미만 어린이는 무료 맞죠?",
+  "place": "관광지"
+ },
+ {
+  "en": "What time does it open?",
+  "ko": "몇 시에 여나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What time does it close?",
+  "ko": "몇 시에 닫나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What is the last admission time?",
+  "ko": "마지막 입장 시간은 몇 시인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is it open on Mondays?",
+  "ko": "월요일에도 여나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is it closed on holidays?",
+  "ko": "공휴일에는 닫나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Do I need to book in advance?",
+  "ko": "미리 예약해야 하나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I buy tickets online?",
+  "ko": "온라인으로 표를 살 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is the ticket valid for today only?",
+  "ko": "이 표는 오늘만 유효한가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I re-enter with this ticket?",
+  "ko": "이 표로 재입장할 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where is the entrance?",
+  "ko": "입구는 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Which way is the exit?",
+  "ko": "출구는 어느 쪽인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Could you take a photo of us?",
+  "ko": "저희 사진 좀 찍어 주실 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I take photos here?",
+  "ko": "여기서 사진을 찍어도 되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is flash photography allowed?",
+  "ko": "플래시 촬영이 허용되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is video recording allowed?",
+  "ko": "동영상 촬영이 허용되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where is the best photo spot?",
+  "ko": "사진 찍기 가장 좋은 곳은 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Could you take one more photo, please?",
+  "ko": "사진 한 장 더 찍어 주세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Please stand over there.",
+  "ko": "저쪽에 서 주세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "The view is amazing.",
+  "ko": "경치가 정말 멋져요.",
+  "place": "관광지"
+ },
+ {
+  "en": "What is this building?",
+  "ko": "이 건물은 무엇인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "When was this built?",
+  "ko": "이건 언제 지어졌나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Who built this palace?",
+  "ko": "이 궁전은 누가 지었나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How old is this temple?",
+  "ko": "이 절은 얼마나 오래됐나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there an English guide?",
+  "ko": "영어 가이드가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "When does the guided tour start?",
+  "ko": "가이드 투어는 언제 시작하나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How long is the tour?",
+  "ko": "투어는 얼마나 걸리나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How much is the guided tour?",
+  "ko": "가이드 투어는 얼마인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Do you have an audio guide in Korean?",
+  "ko": "한국어 오디오 가이드가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I rent an audio guide?",
+  "ko": "오디오 가이드는 어디서 빌릴 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Could I have a map, please?",
+  "ko": "지도 하나 주세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Do you have a brochure in English?",
+  "ko": "영어 안내 책자가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where are we on this map?",
+  "ko": "이 지도에서 지금 어디에 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "I'm lost.",
+  "ko": "길을 잃었어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Could you show me the way to the station?",
+  "ko": "역으로 가는 길을 알려 주실 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is this the right way to the castle?",
+  "ko": "성으로 가는 길이 맞나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How many minutes away is it?",
+  "ko": "여기서 몇 분 거리에 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Should I take a bus or the subway?",
+  "ko": "버스를 타야 하나요, 지하철을 타야 하나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Which bus goes to the beach?",
+  "ko": "해변으로 가는 버스는 어느 것인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where is the bus stop?",
+  "ko": "버스 정류장은 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Which subway station is closest to here?",
+  "ko": "여기서 가장 가까운 지하철역은 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a shuttle bus?",
+  "ko": "셔틀버스가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I park my car?",
+  "ko": "차는 어디에 주차할 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is parking free?",
+  "ko": "주차는 무료인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where is the ticket office?",
+  "ko": "매표소는 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "The line is very long.",
+  "ko": "줄이 아주 길어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "What's the waiting time right now?",
+  "ko": "지금 대기 시간은 얼마나 되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a fast-track ticket?",
+  "ko": "패스트트랙 표가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I skip the line with this pass?",
+  "ko": "이 패스로 줄을 서지 않아도 되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a restroom nearby?",
+  "ko": "근처에 화장실이 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a gift shop?",
+  "ko": "기념품 가게가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I buy souvenirs?",
+  "ko": "기념품은 어디서 살 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a restaurant nearby?",
+  "ko": "근처에 식당이 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "I'm looking for a place to eat lunch.",
+  "ko": "점심 먹을 곳을 찾고 있어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a cafe with a view?",
+  "ko": "전망 좋은 카페가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can we sit here?",
+  "ko": "여기에 앉아도 되나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is smoking allowed here?",
+  "ko": "여기서 흡연이 가능한가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Please don't touch the exhibits.",
+  "ko": "전시품을 만지지 마세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Is it safe to walk here at night?",
+  "ko": "밤에 여기서 걸어도 안전한가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What time is sunset?",
+  "ko": "일몰은 몇 시인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I watch the sunset?",
+  "ko": "일몰은 어디서 볼 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a night view tour?",
+  "ko": "야경 투어가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Are there fireworks tonight?",
+  "ko": "오늘 밤 불꽃놀이가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What events are happening today?",
+  "ko": "오늘 어떤 행사가 열리나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a festival this weekend?",
+  "ko": "이번 주말에 축제가 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I rent a bicycle here?",
+  "ko": "여기서 자전거를 빌릴 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How much is it per hour?",
+  "ko": "시간당 얼마인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Where is the observation deck?",
+  "ko": "전망대는 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How high is this tower?",
+  "ko": "이 탑은 얼마나 높나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Can we go to the top?",
+  "ko": "꼭대기까지 갈 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is the elevator working?",
+  "ko": "엘리베이터가 운행 중인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "I feel dizzy.",
+  "ko": "어지러워요.",
+  "place": "관광지"
+ },
+ {
+  "en": "I need some water.",
+  "ko": "물이 필요해요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I get drinking water?",
+  "ko": "마실 물은 어디서 구할 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is the water safe to drink?",
+  "ko": "이 물은 마셔도 안전한가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "I've misplaced my admission ticket.",
+  "ko": "입장권을 잃어버렸어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "I left my bag on the bench.",
+  "ko": "벤치에 가방을 두고 왔어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "My child is missing.",
+  "ko": "아이를 잃어버렸어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Could you call the police, please?",
+  "ko": "경찰을 불러 주세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "I need help.",
+  "ko": "도움이 필요해요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Where can I find visitor information?",
+  "ko": "관광 안내를 받을 수 있는 곳은 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What are the must-see places here?",
+  "ko": "여기서 꼭 봐야 할 곳은 어디인가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "What do you recommend visiting first?",
+  "ko": "먼저 방문하기에 무엇을 추천하시나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "How much time should I spend here?",
+  "ko": "여기서 시간을 얼마나 보내면 좋을까요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is one hour enough to look around?",
+  "ko": "둘러보기에 한 시간이면 충분한가요?",
+  "place": "관광지"
+ },
+ {
+  "en": "The weather is perfect today.",
+  "ko": "오늘 날씨가 완벽해요.",
+  "place": "관광지"
+ },
+ {
+  "en": "It's starting to rain.",
+  "ko": "비가 오기 시작해요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Can I buy an umbrella nearby?",
+  "ko": "근처에서 우산을 살 수 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Is there a place to rest in the shade?",
+  "ko": "그늘에서 쉴 곳이 있나요?",
+  "place": "관광지"
+ },
+ {
+  "en": "Please be careful on the stairs.",
+  "ko": "계단에서 조심하세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "Mind the steps, please.",
+  "ko": "계단을 조심하세요.",
+  "place": "관광지"
+ },
+ {
+  "en": "We had a wonderful time here.",
+  "ko": "여기서 멋진 시간을 보냈어요.",
+  "place": "관광지"
+ },
+ {
+  "en": "I need to see a doctor.",
+  "ko": "의사 진료가 필요해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I don't feel well.",
+  "ko": "몸이 안 좋아요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a fever.",
+  "ko": "열이 나요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a headache.",
+  "ko": "머리가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a stomachache.",
+  "ko": "배가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a sore throat.",
+  "ko": "목이 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a cough.",
+  "ko": "기침이 나요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a runny nose.",
+  "ko": "콧물이 나요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My nose is stuffed up.",
+  "ko": "코가 막혔어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I feel lightheaded and nauseous.",
+  "ko": "어지럽고 속이 메스꺼워요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I feel nauseous.",
+  "ko": "속이 메스꺼워요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I threw up this morning.",
+  "ko": "오늘 아침에 토했어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have diarrhea.",
+  "ko": "설사를 해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I'm constipated.",
+  "ko": "변비가 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My back hurts.",
+  "ko": "허리가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My knee hurts.",
+  "ko": "무릎이 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My tooth hurts.",
+  "ko": "이가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My ear hurts.",
+  "ko": "귀가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My eyes are red and itchy.",
+  "ko": "눈이 빨갛고 가려워요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I twisted my ankle.",
+  "ko": "발목을 삐었어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I think I broke my arm.",
+  "ko": "팔이 부러진 것 같아요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I cut my finger.",
+  "ko": "손가락을 베었어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I'm bleeding.",
+  "ko": "피가 나고 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I burned my hand.",
+  "ko": "손을 데었어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have a rash on my skin.",
+  "ko": "피부에 발진이 났어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I got bitten by an insect.",
+  "ko": "벌레에 물렸어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have allergies.",
+  "ko": "알레르기가 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I'm allergic to penicillin.",
+  "ko": "페니실린 알레르기가 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I'm allergic to nuts.",
+  "ko": "견과류 알레르기가 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have asthma.",
+  "ko": "천식이 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have high blood pressure.",
+  "ko": "고혈압이 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have diabetes.",
+  "ko": "당뇨가 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I take this medicine every day.",
+  "ko": "이 약을 매일 복용해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I ran out of my medication.",
+  "ko": "약이 다 떨어졌어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need a prescription refill.",
+  "ko": "처방 리필이 필요해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I get this without a prescription?",
+  "ko": "처방전 없이 살 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have painkillers?",
+  "ko": "진통제 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have medicine for a cold?",
+  "ko": "감기약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have cough medicine?",
+  "ko": "기침약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have something for a headache?",
+  "ko": "두통약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have medicine for an upset stomach?",
+  "ko": "속이 불편할 때 먹는 약이 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have diarrhea medicine?",
+  "ko": "설사약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have allergy medicine?",
+  "ko": "알레르기약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have eye drops?",
+  "ko": "안약 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have bandages?",
+  "ko": "밴드 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have sunscreen?",
+  "ko": "선크림 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you have mosquito repellent?",
+  "ko": "모기 기피제 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "How often should I take this?",
+  "ko": "얼마나 자주 복용해야 하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "How many pills should I take?",
+  "ko": "몇 알 복용해야 하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Should I take it before or after meals?",
+  "ko": "식전에 복용하나요, 식후에 복용하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I take this on an empty stomach?",
+  "ko": "공복에 복용해도 되나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Are there any side effects?",
+  "ko": "부작용이 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Will this make me sleepy?",
+  "ko": "이 약을 먹으면 졸리나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "How long should I take this medicine?",
+  "ko": "이 약을 얼마나 오래 복용해야 하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Is this safe for children?",
+  "ko": "아이가 복용해도 안전한가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I'm pregnant.",
+  "ko": "임신 중이에요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Is this safe during pregnancy?",
+  "ko": "임신 중에 복용해도 안전한가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need to make an appointment.",
+  "ko": "예약을 하고 싶어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I see a doctor today?",
+  "ko": "오늘 진료 볼 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Is there a walk-in clinic nearby?",
+  "ko": "근처에 예약 없이 갈 수 있는 병원이 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Where is the nearest pharmacy?",
+  "ko": "가장 가까운 약국이 어디인가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Where is the nearest hospital?",
+  "ko": "가장 가까운 병원이 어디인가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "What time does the pharmacy close?",
+  "ko": "약국은 몇 시에 문 닫나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Is there a 24-hour pharmacy?",
+  "ko": "24시간 약국이 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have travel insurance.",
+  "ko": "여행자 보험이 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you accept my insurance?",
+  "ko": "제 보험이 적용되나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "How much will the treatment cost?",
+  "ko": "치료비가 얼마나 들까요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do you accept cards at the pharmacy?",
+  "ko": "약국에서 카드 결제가 되나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I get a receipt for my insurance?",
+  "ko": "보험용 영수증을 받을 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I get a medical certificate?",
+  "ko": "진단서를 받을 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need a doctor's note.",
+  "ko": "의사 소견서가 필요해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Please speak slowly.",
+  "ko": "천천히 말씀해 주세요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I don't understand medical terms.",
+  "ko": "의학 용어를 이해하지 못해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Could you write that down for me?",
+  "ko": "적어 주실 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "It hurts here.",
+  "ko": "여기가 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "The pain started yesterday.",
+  "ko": "통증이 어제 시작됐어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "The pain is getting worse.",
+  "ko": "통증이 점점 심해져요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "The pain comes and goes.",
+  "ko": "통증이 왔다 갔다 해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "It hurts when I walk.",
+  "ko": "걸을 때 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "It hurts when I breathe.",
+  "ko": "숨 쉴 때 아파요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have chest pain.",
+  "ko": "가슴 통증이 있어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have trouble breathing.",
+  "ko": "숨쉬기가 힘들어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "My heart is beating fast.",
+  "ko": "심장이 빨리 뛰어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I feel very tired.",
+  "ko": "너무 피곤해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I couldn't sleep last night.",
+  "ko": "어젯밤에 잠을 못 잤어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need something to help me sleep.",
+  "ko": "수면에 도움이 되는 약이 필요해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I have jet lag.",
+  "ko": "시차 적응이 안 돼요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I got sunburned.",
+  "ko": "햇볕에 탔어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I think I have food poisoning.",
+  "ko": "식중독인 것 같아요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I ate something that didn't agree with me.",
+  "ko": "먹은 음식이 몸에 안 맞았어요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need to check my blood pressure.",
+  "ko": "혈압을 재야 해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "I need a blood test.",
+  "ko": "혈액 검사가 필요해요.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do I need an X-ray?",
+  "ko": "엑스레이가 필요한가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Is it serious?",
+  "ko": "심각한가요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "How long will it take to recover?",
+  "ko": "회복하는 데 얼마나 걸리나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Do I need to stay in the hospital?",
+  "ko": "입원해야 하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Can I travel tomorrow?",
+  "ko": "내일 여행해도 되나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Should I rest today?",
+  "ko": "오늘 쉬어야 하나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Thank you for taking care of me.",
+  "ko": "돌봐주셔서 감사합니다.",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Where can I fill this prescription?",
+  "ko": "이 처방전은 어디서 조제할 수 있나요?",
+  "place": "병원·약국"
+ },
+ {
+  "en": "Excuse me, where is the subway station?",
+  "ko": "실례합니다, 지하철역이 어디인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How do I get to the airport?",
+  "ko": "공항에 어떻게 가나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it far from here?",
+  "ko": "여기서 먼가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Can I walk there?",
+  "ko": "걸어갈 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How long does it take on foot?",
+  "ko": "걸어서 얼마나 걸리나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Which bus goes downtown?",
+  "ko": "시내로 가는 버스는 몇 번인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Which way is the nearest bus stop?",
+  "ko": "가장 가까운 버스 정류장은 어느 쪽인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where are tickets sold around here?",
+  "ko": "이 근처에서 표는 어디서 사나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Which way is the city center?",
+  "ko": "시내 중심가는 어느 쪽인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is this the right way to the museum?",
+  "ko": "박물관으로 가는 길이 맞나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Am I going in the right direction?",
+  "ko": "제가 올바른 방향으로 가고 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Could you show me on the map?",
+  "ko": "지도에서 보여 주실 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Could you write down the address?",
+  "ko": "주소를 적어 주실 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "What is the address of this hotel?",
+  "ko": "이 호텔 주소가 어떻게 되나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is there an ATM on this street?",
+  "ko": "이 거리에 ATM이 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where is the nearest restroom?",
+  "ko": "가장 가까운 화장실이 어디인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where can I find a taxi?",
+  "ko": "택시는 어디서 탈 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Could you drive me to this address?",
+  "ko": "이 주소까지 태워다 주시겠어요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How much is the fare to the airport?",
+  "ko": "공항까지 요금이 얼마인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Please pull over right here.",
+  "ko": "바로 여기서 세워 주세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I think we're lost.",
+  "ko": "길을 잃은 것 같아요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I lost my way.",
+  "ko": "길을 잃었어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I can't find my hotel.",
+  "ko": "호텔을 찾을 수 없어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My phone battery is dead.",
+  "ko": "휴대폰 배터리가 다 됐어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I have no internet connection.",
+  "ko": "인터넷이 연결되지 않아요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Can I use your phone?",
+  "ko": "전화를 빌려 쓸 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Please call a taxi for me.",
+  "ko": "택시를 불러 주세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How do I get to the main entrance?",
+  "ko": "정문으로 어떻게 가나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Which way is the nearest exit?",
+  "ko": "가장 가까운 출구는 어느 쪽인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is there an elevator nearby?",
+  "ko": "근처에 엘리베이터가 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How do I get to the second floor?",
+  "ko": "2층으로 어떻게 가나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Should I go straight?",
+  "ko": "직진해야 하나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Should I turn left or right?",
+  "ko": "왼쪽으로 돌아야 하나요, 오른쪽으로 돌아야 하나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it on the left or on the right?",
+  "ko": "왼쪽에 있나요, 오른쪽에 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it across the street?",
+  "ko": "길 건너편에 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it next to the bank?",
+  "ko": "은행 옆에 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it behind that building?",
+  "ko": "저 건물 뒤에 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How many blocks is it from here?",
+  "ko": "여기서 몇 블록 떨어져 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Which station should I get off at?",
+  "ko": "어느 역에서 내려야 하나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "How many stops is it?",
+  "ko": "몇 정거장 가야 하나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Does this train stop at Central Station?",
+  "ko": "이 기차는 센트럴역에 서나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "At which station should I change lines?",
+  "ko": "어느 역에서 갈아타야 하나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I got off at the wrong stop.",
+  "ko": "잘못 내렸어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I got on the wrong bus.",
+  "ko": "버스를 잘못 탔어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need to go back.",
+  "ko": "돌아가야 해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Help!",
+  "ko": "도와주세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Please help me.",
+  "ko": "저를 도와주세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Call an ambulance!",
+  "ko": "구급차를 불러 주세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Call the police!",
+  "ko": "경찰을 불러 주세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Call 911!",
+  "ko": "911에 전화해 주세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "There's been an accident.",
+  "ko": "사고가 났어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Someone is hurt.",
+  "ko": "다친 사람이 있어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "He's unconscious.",
+  "ko": "그가 의식을 잃었어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Someone is not breathing.",
+  "ko": "숨을 쉬지 않는 사람이 있어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Please help me immediately.",
+  "ko": "지금 바로 도와주세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "It's an emergency.",
+  "ko": "긴급 상황이에요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My bag was stolen.",
+  "ko": "가방을 도둑맞았어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My wallet was stolen.",
+  "ko": "지갑을 도둑맞았어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My passport was stolen.",
+  "ko": "여권을 도둑맞았어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I lost my passport.",
+  "ko": "여권을 잃어버렸어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I lost my wallet.",
+  "ko": "지갑을 잃어버렸어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I lost my phone.",
+  "ko": "휴대폰을 잃어버렸어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where is the police station?",
+  "ko": "경찰서가 어디인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need to report a theft.",
+  "ko": "도난 신고를 해야 해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Someone took my bag.",
+  "ko": "누군가 제 가방을 가져갔어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Stop! Thief!",
+  "ko": "멈춰요! 도둑이에요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Leave me alone.",
+  "ko": "저를 내버려 두세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Don't follow me.",
+  "ko": "저를 따라오지 마세요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I feel unsafe here.",
+  "ko": "여기서는 안전하지 않다고 느껴요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is it safe to walk here after dark?",
+  "ko": "밤에 여기서 걸어 다녀도 안전한가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where is the Korean embassy?",
+  "ko": "한국 대사관이 어디인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need to contact the Korean embassy.",
+  "ko": "한국 대사관에 연락해야 해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need an interpreter.",
+  "ko": "통역사가 필요해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I don't speak English well.",
+  "ko": "영어를 잘 못해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Do you speak Korean?",
+  "ko": "한국어를 하실 수 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is there someone who speaks Korean?",
+  "ko": "한국어를 할 수 있는 사람이 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Could you repeat that, please?",
+  "ko": "다시 한 번 말씀해 주시겠어요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I don't understand.",
+  "ko": "이해하지 못했어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "What does this sign mean?",
+  "ko": "이 표지판은 무슨 뜻인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Is this road closed?",
+  "ko": "이 도로는 통제 중인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "There's a fire!",
+  "ko": "불이 났어요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Get out of the building!",
+  "ko": "건물 밖으로 나가세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Where is the emergency exit?",
+  "ko": "비상구가 어디인가요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Watch out!",
+  "ko": "위험해요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Be careful!",
+  "ko": "조심하세요!",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Are you okay?",
+  "ko": "괜찮으세요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I'm okay, thank you.",
+  "ko": "괜찮아요, 감사합니다.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need water.",
+  "ko": "물이 필요해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My child is lost.",
+  "ko": "아이를 잃어버렸어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Have you seen this child?",
+  "ko": "이 아이를 보신 적 있나요?",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "We got separated from our group.",
+  "ko": "일행과 떨어졌어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "My friend is missing.",
+  "ko": "친구가 보이지 않아요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "The car broke down.",
+  "ko": "차가 고장 났어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "We had a car accident.",
+  "ko": "자동차 사고가 났어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I locked my keys in the car.",
+  "ko": "차 안에 열쇠를 두고 잠갔어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I'm locked out of my room.",
+  "ko": "방 열쇠가 없어서 들어갈 수 없어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "The elevator is stuck.",
+  "ko": "엘리베이터가 멈췄어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "There's a power outage.",
+  "ko": "정전이 됐어요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "I need to get to a safe place.",
+  "ko": "안전한 곳으로 가야 해요.",
+  "place": "길 묻기·긴급상황"
+ },
+ {
+  "en": "Please stay with me until help arrives.",
+  "ko": "도움이 올 때까지 저와 함께 있어 주세요.",
+  "place": "길 묻기·긴급상황"
+ }
+]
