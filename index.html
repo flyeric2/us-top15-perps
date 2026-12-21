@@ -356,6 +356,15 @@ footer a:hover{color:var(--violet)}
 .row[data-sym="TSLAUSDT"] .price{font-weight:800}
 .row[data-sym="TSLAUSDT"] .mcap,.row[data-sym="TSLAUSDT"] .vol{color:var(--wine);font-weight:700}
 
+/* 앤트로픽 강조 (클로드 클레이 오렌지, 테슬라 와인/라일락과 구분) */
+.row[data-sym="ANTUSDT"]{background:linear-gradient(90deg,rgba(217,119,87,.14),rgba(240,220,200,.45));box-shadow:inset 0 1px 0 rgba(217,119,87,.28),inset 0 -1px 0 rgba(217,119,87,.28)}
+.row[data-sym="ANTUSDT"]::before{width:4px;background:#d97757}
+.row[data-sym="ANTUSDT"]:hover{background:linear-gradient(90deg,rgba(217,119,87,.20),rgba(240,220,200,.60))}
+.row[data-sym="ANTUSDT"] .nm b{color:#b85c38;font-size:15.5px;font-weight:800}
+.row[data-sym="ANTUSDT"] .nm i{color:#d97757;font-weight:700}
+.row[data-sym="ANTUSDT"] .price{font-weight:800}
+.row[data-sym="ANTUSDT"] .mcap,.row[data-sym="ANTUSDT"] .vol{color:#b85c38;font-weight:700}
+
 
 /* 확대/축소 시 페이지 폭 잘림 방지: 고정 레이아웃(704px)을 화면 폭에 맞춰 축소 */
 html{overflow-x:auto}
@@ -410,7 +419,7 @@ h1{font-size:22px}
 .row::before{top:8px;bottom:8px}
 .nm b{font-size:17px}
 .nm i{font-size:12.5px}
-.row[data-sym="TSLAUSDT"] .nm b{font-size:18.5px}
+.row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b{font-size:18.5px}
 .mcap{font-size:14.5px}
 .price{font-size:18px}
 .price small{font-size:11px}
