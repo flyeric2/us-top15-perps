@@ -31,6 +31,11 @@ tr.total td{font-weight:750;border-top:2px solid #292827}
 tr.tax td{color:#8c3b47}
 tr.after td{font-weight:700;border-bottom:none}
 .mut{color:#b3aca1}
+.ynav{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ynav button{font:inherit;font-size:13.5px;font-weight:650;color:#714cb6;background:#f5f1fc;border:1px solid #e3d9f7;border-radius:999px;padding:7px 16px;cursor:pointer}
+.ynav button:hover:not(:disabled){background:#ece4fa}
+.ynav button:disabled{color:#b3aca1;background:#f7f5f1;border-color:#e9e6df;cursor:default}
+.ynav .yy{font-size:15px;font-weight:750;min-width:64px;text-align:center}
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
 .bars{display:flex;align-items:flex-end;gap:4px;height:160px;padding-top:16px}
 .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;min-width:0}
@@ -45,7 +50,7 @@ tr.after td{font-weight:700;border-bottom:none}
 <h1>배당 대시보드</h1>
 <div class="sub">삼성전자 · SK하이닉스 · KODEX 200타겟위클리커버드콜 · TSLL — 2026년 월별 배당과 세액 · 주당 세전 기준 · <span id="updated"></span> 기준 · 매일 아침 갱신</div>
 <div class="cards" id="cards"></div>
-<div class="panel"><h3>2026년 월별 배당금 (주당 세전)</h3><div id="table"></div></div>
+<div class="panel"><div class="ynav"><button id="yprev" type="button">‹ 이전연도</button><span class="yy" id="yyear"></span><button id="ynext" type="button">다음연도 ›</button></div><h3 id="ttitle"></h3><div id="table"></div></div>
 <div class="charts" id="charts"></div>
 <div class="panel tax"><h3>세금 구조</h3>
 <p><b>TSLL</b> — 미국 상장 ETF라 분배금에서 미국 원천징수 15%가 빠지고 국내 추가 배당소득세는 없습니다. 금융소득 연 2,000만원 초과 시 종합과세 대상에 포함됩니다.</p>
@@ -58,40 +63,53 @@ tr.after td{font-weight:700;border-bottom:none}
 fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
 document.getElementById('updated').textContent=d.updated;
 const S=d.stocks;
-const sum=s=>s.monthly.reduce((a,v)=>a+(typeof v==='number'?v:0),0);
+const YEARS=(d.years&&d.years.length?d.years:[d.year]).slice().sort((a,b)=>a-b);
+let curYear=d.year;
+const monthlyOf=(s,y)=>(s.monthlyByYear&&s.monthlyByYear[y])||(y==d.year?s.monthly:Array(12).fill(null));
+const sum=(s,y)=>monthlyOf(s,y).reduce((a,v)=>a+(typeof v==='number'?v:0),0);
 const fmt=(s,v)=>s.unit==='$'?'$'+v.toFixed(s.decimals):Math.round(v).toLocaleString()+'원';
 const price=s=>s.unit==='$'?'$'+s.price.toFixed(2):s.price.toLocaleString()+'원';
+function render(year){
+curYear=year;
+document.getElementById('yyear').textContent=year+'년';
+document.getElementById('ttitle').textContent=year+'년 월별 배당금 (주당 세전)';
+document.getElementById('yprev').disabled=year<=YEARS[0];
+document.getElementById('ynext').disabled=year>=YEARS[YEARS.length-1];
 document.getElementById('cards').innerHTML=S.map(s=>{
-const t=sum(s),tax=t*s.taxRate;
+const t=sum(s,year),tax=t*s.taxRate;
 return `<div class="card" style="border-top-color:${s.color}"><h2>${s.name}</h2><div class="desc">${s.desc}</div>
 <div class="stat"><span class="l">현재가 (${s.priceNote})</span><span class="v">${price(s)}</span></div>
 <div class="stat"><span class="l">연 배당금(주당)</span><span class="v">${t?fmt(s,t):'무배당'}</span></div>
-<div class="stat hl"><span class="l">배당률</span><span class="v" style="color:${s.color}">${s.yieldNote}</span></div>
+<div class="stat hl"><span class="l">배당률</span><span class="v" style="color:${s.color}">${year==d.year?s.yieldNote:'-'}</span></div>
 <div class="stat hl"><span class="l">${s.taxLabel}</span><span class="v" style="color:${s.color}">${t?fmt(s,tax):'-'}</span></div>
 <div class="stat"><span class="l">세후 배당금</span><span class="v">${t?fmt(s,t-tax):'-'}</span></div></div>`;
 }).join('');
 let rows='';
 for(let m=0;m<12;m++){
 rows+='<tr><td>'+(m+1)+'월</td>'+S.map(s=>{
-const v=s.monthly[m];
+const v=monthlyOf(s,year)[m];
 return '<td>'+(typeof v==='number'?fmt(s,v):(v?'<span class="mut">'+v+'</span>':'<span class="mut">-</span>'))+'</td>';
 }).join('')+'</tr>';
 }
-const totRow=(label,cls,f)=>'<tr class="'+cls+'"><td>'+label+'</td>'+S.map(s=>'<td>'+f(s,sum(s))+'</td>').join('')+'</tr>';
+const totRow=(label,cls,f)=>'<tr class="'+cls+'"><td>'+label+'</td>'+S.map(s=>'<td>'+f(s,sum(s,year))+'</td>').join('')+'</tr>';
 document.getElementById('table').innerHTML='<table><colgroup><col style="width:10%">' + S.map(()=>'<col style="width:22.5%">').join('') + '</colgroup><thead><tr><th>월</th>'+S.map(s=>'<th>'+s.name+'</th>').join('')+'</tr></thead><tbody>'+rows
 +totRow('합계 (세전)','total',(s,t)=>t?fmt(s,t):'무배당')
 +totRow('세액','tax',(s,t)=>t?fmt(s,t*s.taxRate):'-')
 +totRow('세후 합계','after',(s,t)=>t?fmt(s,t*(1-s.taxRate)):'-')
 +'</tbody></table>';
 document.getElementById('charts').innerHTML=S.map(s=>{
-const vals=s.monthly.filter(v=>typeof v==='number');
+const mon=monthlyOf(s,year);const vals=mon.filter(v=>typeof v==='number');
 const max=vals.length?Math.max(...vals):1;
-const bars=s.monthly.map((v,i)=>{
+const bars=mon.map((v,i)=>{
 const h=typeof v==='number'?Math.max(3,v/max*104):2;
 const label=typeof v==='number'?(s.unit==='$'?v.toFixed(3):v.toLocaleString()):(v||'');
 return `<div class="bar"><span class="bv">${label}</span><i style="height:${h}px;background:${typeof v==='number'?s.color:'#ddd8cf'}"></i><span class="bl">${i+1}월</span></div>`;
 }).join('');
-return `<div class="panel"><h3>${s.name} 월별 배당 (${s.unit})</h3><div class="bars">${bars}</div></div>`;
+return `<div class="panel"><h3>${s.name} ${year}년 월별 배당 (${s.unit})</h3><div class="bars">${bars}</div></div>`;
 }).join('');
+}
+document.getElementById('yprev').onclick=()=>{const i=YEARS.indexOf(curYear);if(i>0)render(YEARS[i-1]);};
+document.getElementById('ynext').onclick=()=>{const i=YEARS.indexOf(curYear);if(i<YEARS.length-1)render(YEARS[i+1]);};
+render(d.year);
 });
 </script></body></html>
