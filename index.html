@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>미국 시총 TOP 20 + 삼성전자·SK하이닉스 · 바이낸스 선물 실시간 시세</title>
-<meta name="description" content="미국 시총 상위 20개 기업과 삼성전자·SK하이닉스의 바이낸스 선물(TradFi Perps) 실시간 시세 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
+<title>미국시총 Top 20</title>
+<meta name="description" content="미국시총 Top 20 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23421d24'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23d4c7ff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -428,8 +428,8 @@ footer .note{max-width:720px}
         <svg viewBox="0 0 32 32" fill="none"><path d="M5 22l6.5-7.5 4.5 4.5L26 8" stroke="#d4c7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8h6v6" stroke="#d4c7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div>
-        <h1>미국 시총 TOP 20 + 삼성전자·SK하이닉스 <span>바이낸스 선물</span></h1>
-        <p>TradFi Perps · 22개 종목 24시간 실시간 시세</p>
+        <h1>미국시총 Top 20</h1>
+        <p>TradFi Perps · 21개 종목 24시간 실시간 시세</p>
       </div>
     </div>
     <div class="top-right">
@@ -464,7 +464,7 @@ footer .note{max-width:720px}
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
 
-  <div class="board" role="table" aria-label="미국 시총 상위 20개 기업과 삼성전자·SK하이닉스 선물 시세">
+  <div class="board" role="table" aria-label="미국시총 Top 20 선물 시세">
     <div class="head" role="row">
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">시가총액</div>
@@ -483,7 +483,7 @@ footer .note{max-width:720px}
   "use strict";
 
   /* ── 대상 종목 (2026-12-21 재확인 · 미국 12/18 마감 / KRX 12/18 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
-     미국 시총 상위 20개 기업(AAPL~MA) + 삼성전자·SK하이닉스 = 22종목.      */
+     미국 시총 상위 기업(AAPL~JNJ) + 삼성전자·SK하이닉스 = 21종목.      */
   var ASSETS = [
     { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.908 },
     { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.425 },
@@ -505,8 +505,7 @@ footer .note{max-width:720px}
     { rank: 18, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.79831 },
     { rank: 19, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.64384 },
     { rank: 20, sym: "XOMUSDT",     name: "엑슨모빌",        tick: "XOM",          c: "#e11d48", cap: 0.62946 },
-    { rank: 21, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.61172 },
-    { rank: 22, sym: "MAUSDT",      name: "마스터카드",      tick: "MA",           c: "#eb001b", cap: 0.57044, src: "bybit" }
+    { rank: 21, sym: "JNJUSDT",     name: "존슨앤드존슨",    tick: "JNJ",          c: "#dc2626", cap: 0.61172 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
