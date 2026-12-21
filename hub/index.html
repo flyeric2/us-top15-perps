@@ -213,6 +213,19 @@ body{background:radial-gradient(120% 90% at 50% -10%,#1c2130 0%,var(--bg) 58%)}
 .whours .rain,.wdays .r{color:#93c5fd}
 .wdays div{border-top-color:#2c323f}
 .wdays .c{color:#d6dae2}
+
+#wpop{width:min(384px,92vw);max-height:84vh;overflow-y:auto}
+.wair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.wair div{background:#242936;border-radius:10px;padding:7px 10px;display:flex;align-items:center;gap:8px}
+.wair .lab{color:var(--sub);font-size:11px;flex:1}
+.wair b{font-size:15px;font-variant-numeric:tabular-nums}
+.wair .unit2{color:var(--sub);font-size:10px}
+.wair .grade{font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px}
+.g-good{background:rgba(52,199,89,.18);color:#4ade80}.g-mid{background:rgba(250,204,21,.16);color:#facc15}.g-bad{background:rgba(251,146,60,.18);color:#fb923c}.g-vbad{background:rgba(248,113,113,.18);color:#f87171}
+.wchart{background:#222733;border-radius:10px;padding:8px 10px 4px;margin-bottom:10px}
+.wchart .ct{display:flex;justify-content:space-between;color:var(--sub);font-size:11px;margin-bottom:2px}
+.wchart .ct b{color:var(--text);font-size:11.5px}
+.wchart svg{display:block;width:100%;height:auto}
 .quote{background:#171a21;color:var(--text);border-color:var(--line);border-left-color:#e11d48}
 .quote .qlabel{color:#c4b5fd}
 .quote .qen{color:#c9ced8}
@@ -369,9 +382,14 @@ var nowH=new Date().getHours(),hours="";
 for(var i=0;i<6;i++){var idx=nowH+i;if(idx>=j.hourly.time.length)break;hours+="<div><span>"+(idx%24)+"시</span><b>"+Math.round(j.hourly.temperature_2m[idx])+"°</b><span class='rain'>"+(j.hourly.precipitation_probability[idx]==null?"-":j.hourly.precipitation_probability[idx]+"%")+"</span></div>";}
 var days="",wd=["일","월","화","수","목","금","토"];
 for(var k=0;k<Math.min(5,dy.time.length);k++){var dt=new Date(dy.time[k]+"T00:00:00");days+="<div><span class='d'>"+(k===0?"오늘":wd[dt.getDay()]+"요일")+"</span><span class='c'>"+(codes[dy.weather_code[k]]||"")+"</span><span class='r'>💧"+(dy.precipitation_probability_max[k]==null?"-":dy.precipitation_probability_max[k]+"%")+"</span><span class='t2'>"+Math.round(dy.temperature_2m_min[k])+"° / "+Math.round(dy.temperature_2m_max[k])+"°</span></div>";}
+
+var chart="";(function(){var temps=[],rains=[],labels=[];for(var i=0;i<24;i++){var idx=nowH+i;if(idx>=j.hourly.time.length)break;temps.push(j.hourly.temperature_2m[idx]);rains.push(j.hourly.precipitation_probability[idx]||0);labels.push(idx%24);}if(temps.length>1){var mn=Math.min.apply(null,temps),mx=Math.max.apply(null,temps),rg=(mx-mn)||1,W=340,H=86,pl=16,pr=16,pt=14,pb=16;var X=function(i){return pl+i*(W-pl-pr)/(temps.length-1);},Y=function(t){return pt+(mx-t)/rg*(H-pt-pb);};var pts=temps.map(function(t,i){return X(i).toFixed(1)+","+Y(t).toFixed(1);}).join(" ");var bars="",labs="";for(var i=0;i<temps.length;i++){var bh=rains[i]/100*(H-pt-pb);if(bh>0)bars+="<rect x='"+(X(i)-3).toFixed(1)+"' y='"+(H-pb-bh).toFixed(1)+"' width='6' height='"+bh.toFixed(1)+"' rx='2' fill='rgba(96,165,250,.45)'/>";if(i%6===0||i===temps.length-1)labs+="<text x='"+X(i).toFixed(1)+"' y='"+(H-3)+"' font-size='9' fill='#9aa3b2' text-anchor='middle'>"+labels[i]+"시</text>";}var imn=temps.indexOf(mn),imx=temps.indexOf(mx);chart="<div class='wchart'><div class='ct'><b>시간별 기온 · 강수확률</b><span>최저 "+Math.round(mn)+"° · 최고 "+Math.round(mx)+"°</span></div><svg viewBox='0 0 "+W+" "+H+"'>"+bars+"<polyline points='"+pts+"' fill='none' stroke='#fbbf24' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='"+X(imx).toFixed(1)+"' cy='"+Y(mx).toFixed(1)+"' r='3' fill='#fbbf24'/><text x='"+X(imx).toFixed(1)+"' y='"+(Y(mx)-5).toFixed(1)+"' font-size='9.5' fill='#fbbf24' text-anchor='middle'>"+Math.round(mx)+"°</text><circle cx='"+X(imn).toFixed(1)+"' cy='"+Y(mn).toFixed(1)+"' r='3' fill='#93c5fd'/><text x='"+X(imn).toFixed(1)+"' y='"+(Y(mn)+12).toFixed(1)+"' font-size='9.5' fill='#93c5fd' text-anchor='middle'>"+Math.round(mn)+"°</text>"+labs+"</svg></div>";}})();
 document.getElementById("wpop").innerHTML="<h3>용인 상세 날씨 <span>Open-Meteo ECMWF · 마우스 오버/클릭</span></h3>"
 +"<div class='wnow'><div><span>체감온도</span><b>"+Math.round(c.apparent_temperature)+"°C</b></div><div><span>습도</span><b>"+c.relative_humidity_2m+"%</b></div><div><span>바람</span><b>"+dir+" "+Math.round(c.wind_speed_10m)+"km/h</b></div><div><span>강수량</span><b>"+(c.precipitation||0)+"mm</b></div></div>"
-+"<div class='whours'>"+hours+"</div><div class='wdays'>"+days+"</div>";}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
++"<div class='wair' id='wair'><div><span class='lab'>미세먼지 PM10</span><b>--</b></div><div><span class='lab'>초미세먼지 PM2.5</span><b>--</b></div></div>"
++chart
++"<div class='whours'>"+hours+"</div><div class='wdays'>"+days+"</div>";
+fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(a){function grade(v,t){return v<=t[0]?["좋음","g-good"]:v<=t[1]?["보통","g-mid"]:v<=t[2]?["나쁨","g-bad"]:["매우나쁨","g-vbad"];}var g10=grade(a.current.pm10,[30,80,150]),g25=grade(a.current.pm2_5,[15,35,75]);document.getElementById("wair").innerHTML="<div><span class='lab'>미세먼지 PM10</span><b>"+Math.round(a.current.pm10)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g10[1]+"'>"+g10[0]+"</span></div><div><span class='lab'>초미세먼지 PM2.5</span><b>"+Math.round(a.current.pm2_5)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g25[1]+"'>"+g25[0]+"</span></div>";}).catch(function(){});}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
 
 (function(){var w=document.getElementById("weather");function set(o){w.classList.toggle("open",o);w.setAttribute("aria-expanded",o?"true":"false");}
 w.addEventListener("click",function(e){if(e.target.closest(".wpop"))return;set(!w.classList.contains("open"));});
