@@ -422,7 +422,7 @@ function renderPop(){
   +"<div class='fxchart'>"+chartSvg(pts,cur)+"</div>"
   +stats
   +"<div class='fxrows'>"+rows+"</div>"
-  +"<div class='fxnote'>현재값은 네이버 금융(하나은행 고시) 기준, 그래프는 ECB 일별 환율(Frankfurter) 최근 30일입니다. BTC 그래프는 업비트 최근 24시간 시간봉입니다.</div>";
+  +"<div class='fxnote'>현재값은 네이버 금융(하나은행 고시) 기준, 그래프는 ECB 일별 환율(Frankfurter) 최근 30일입니다. BTC 그래프는 CoinGecko 최근 24시간입니다.</div>";
  pop.querySelectorAll("[data-cur]").forEach(function(el){el.addEventListener("click",function(e){e.stopPropagation();cur=el.getAttribute("data-cur");renderPop();});});
 }
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
@@ -440,10 +440,19 @@ function loadSeries(){
     if(r.EUR)series.EUR.push({t:dt.slice(5),v:r.KRW/r.EUR});
    });
   }).catch(function(){});
- var pBtc=fetch("https://api.upbit.com/v1/candles/minutes/60?market=KRW-BTC&count=24")
-  .then(function(r){return r.json();}).then(function(j){
-   btcSeries=j.slice().reverse().map(function(c){return{t:c.candle_date_time_kst.slice(5,10)+" "+c.candle_date_time_kst.slice(11,16),v:c.trade_price};});
-  }).catch(function(){});
+ function btcLabel(ts){var d=new Date(ts);return (d.getMonth()+1)+"-"+String(d.getDate()).padStart(2,"0")+" "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");}
+ var pBtc=fetch("https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=krw&days=1")
+  .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){
+   var prices=(j.prices||[]).filter(function(x,i,a){return i%12===0||i===a.length-1;});
+   if(prices.length<2)throw new Error("empty");
+   btcSeries=prices.map(function(x){return{t:btcLabel(x[0]),v:x[1]};});
+  }).catch(function(){
+   return fetch("https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600")
+    .then(function(r){return r.json();}).then(function(j){
+     var rate=(window.__fx&&window.__fx.usd)||1337.9;
+     btcSeries=j.slice(0,24).reverse().map(function(c){return{t:btcLabel(c[0]*1000),v:c[4]*rate};});
+    }).catch(function(){});
+  });
  Promise.all([pFx,pBtc]).then(function(){loaded=true;loading=false;renderPop();});
 }
 function setOpen(o){box.classList.toggle("open",o);box.setAttribute("aria-expanded",o?"true":"false");if(o)loadSeries();}
@@ -452,7 +461,7 @@ box.addEventListener("focus",loadSeries);
 box.addEventListener("click",function(e){if(e.target.closest(".fxpop"))return;setOpen(!box.classList.contains("open"));});
 box.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();setOpen(!box.classList.contains("open"));}if(e.key==="Escape")setOpen(false);});
 document.addEventListener("click",function(e){if(!box.contains(e.target))setOpen(false);});
-if(/[?&]fx=open/.test(location.search))setOpen(true);
+var curParam=(location.search.match(/[?&]cur=(USD|CNY|JPY|EUR|BTC)/)||[])[1];if(curParam)cur=curParam;if(/[?&]fx=open/.test(location.search))setOpen(true);
 
 fetch("../heatmap/fx.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
  window.__fx=j;
