@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배당 대시보드</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
+.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:14px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:18px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
+.card h2{font-size:17px;font-weight:650;line-height:1.3}
+.card .desc{color:#6f6a63;font-size:12px;margin:3px 0 14px;min-height:28px}
+.stat{display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;border-bottom:1px solid #efede8;font-size:13px}
+.stat:last-child{border-bottom:none}
+.stat .l{color:#6f6a63}
+.stat .v{font-weight:700;font-variant-numeric:tabular-nums}
+.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
+.panel h3{font-size:17px;font-weight:650;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:640px}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
+th{color:#6f6a63;font-weight:600;font-size:12.5px}
+th:first-child,td:first-child{text-align:left}
+tr.total td{font-weight:750;border-top:2px solid #292827}
+tr.tax td{color:#8c3b47}
+tr.after td{font-weight:700;border-bottom:none}
+.mut{color:#b3aca1}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.bars{display:flex;align-items:flex-end;gap:4px;height:160px;padding-top:16px}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;min-width:0}
+.bar i{display:block;width:100%;border-radius:4px 4px 2px 2px;min-height:2px}
+.bar .bv{font-size:9px;color:#6f6a63;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .bl{font-size:10.5px;color:#6f6a63}
+.tax p{font-size:14.5px;line-height:1.75;margin-bottom:10px}
+.note{color:#6f6a63;font-size:12.5px;line-height:1.7}
+@media(max-width:760px){h1{font-size:27px}.panel{padding:16px}}
+</style></head><body><div class="wrap">
+<a class="hub" href="../hub/">← 허브</a>
+<h1>배당 대시보드</h1>
+<div class="sub">TSLL · KODEX 200타겟위클리커버드콜 · 삼성전자 · SK하이닉스 · 테슬라 — 2026년 월별 배당과 세액 · 주당 세전 기준 · <span id="updated"></span> 기준 · 매일 아침 갱신</div>
+<div class="cards" id="cards"></div>
+<div class="panel"><h3>2026년 월별 배당금 (주당 세전)</h3><div id="table"></div></div>
+<div class="charts" id="charts"></div>
+<div class="panel tax"><h3>세금 구조</h3>
+<p><b>TSLL</b> — 미국 상장 ETF라 분배금에서 미국 원천징수 15%가 빠지고 국내 추가 배당소득세는 없습니다. 금융소득 연 2,000만원 초과 시 종합과세 대상에 포함됩니다.</p>
+<p><b>KODEX 200타겟위클리커버드콜</b> — 국내 주식·국내 장내 콜옵션 운용이라 분배금 중 옵션 프리미엄 몫은 비과세입니다. 주식 배당 몫(과세표준, 최근 약 6.7%)에만 15.4%가 붙어 실효 세율은 분배금의 약 1% 수준이고, 비과세 몫은 금융소득종합과세·건강보험료 소득에서 제외됩니다. 월별 과세 비중은 변동하므로 정확한 세액은 증권사 원천징수 내역 확인이 필요합니다.</p>
+<p><b>삼성전자·SK하이닉스</b> — 국내 주식 배당이라 전액 15.4%(소득세 14%+지방소득세 1.4%) 원천징수됩니다. 삼성전자는 3분기 추가 주주환원으로 주당 4,601원, SK하이닉스는 3분기 실적 반영 10,000원+키옥시아 특별배당 10,000원=20,000원이 지급됐습니다. 두 종목 모두 2026년 결산배당은 미정입니다.</p>
+<p><b>테슬라(TSLA)</b> — 무배당입니다. 2010년 상장 이후 현금배당을 한 적이 없고, 회사도 가까운 미래에 배당 계획이 없다고 밝히고 있습니다. TSLL 분배금은 테슬라 배당이 아니라 펀드 운용에서 나오는 금액입니다.</p>
+<p class="note">주의: KODEX 분배율 24.15%에는 옵션 프리미엄과 원금 일부가 섞여 있어 주가 하락 시 원금 손실이 가능합니다. TSLL은 2배 레버리지 상품이라 분배금보다 주가 변동이 훨씬 큽니다. 삼성전자·SK하이닉스 월 표기는 배당기준일 기준이며 실제 지급은 약 1~2개월 뒤입니다.</p>
+</div>
+</div>
+<script>
+fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
+document.getElementById('updated').textContent=d.updated;
+const S=d.stocks;
+const sum=s=>s.monthly.reduce((a,v)=>a+(typeof v==='number'?v:0),0);
+const fmt=(s,v)=>s.unit==='$'?'$'+v.toFixed(s.decimals):Math.round(v).toLocaleString()+'원';
+const price=s=>s.unit==='$'?'$'+s.price.toFixed(2):s.price.toLocaleString()+'원';
+document.getElementById('cards').innerHTML=S.map(s=>{
+const t=sum(s),tax=t*s.taxRate;
+return `<div class="card" style="border-top-color:${s.color}"><h2>${s.name}</h2><div class="desc">${s.desc}</div>
+<div class="stat"><span class="l">현재가 (${s.priceNote})</span><span class="v">${price(s)}</span></div>
+<div class="stat"><span class="l">연 배당금(주당)</span><span class="v">${t?fmt(s,t):'무배당'}</span></div>
+<div class="stat"><span class="l">배당률</span><span class="v">${s.yieldNote}</span></div>
+<div class="stat"><span class="l">${s.taxLabel}</span><span class="v">${t?fmt(s,tax):'-'}</span></div>
+<div class="stat"><span class="l">세후 배당금</span><span class="v">${t?fmt(s,t-tax):'-'}</span></div></div>`;
+}).join('');
+let rows='';
+for(let m=0;m<12;m++){
+rows+='<tr><td>'+(m+1)+'월</td>'+S.map(s=>{
+const v=s.monthly[m];
+return '<td>'+(typeof v==='number'?fmt(s,v):(v?'<span class="mut">'+v+'</span>':'<span class="mut">-</span>'))+'</td>';
+}).join('')+'</tr>';
+}
+const totRow=(label,cls,f)=>'<tr class="'+cls+'"><td>'+label+'</td>'+S.map(s=>'<td>'+f(s,sum(s))+'</td>').join('')+'</tr>';
+document.getElementById('table').innerHTML='<table><thead><tr><th>월</th>'+S.map(s=>'<th>'+s.name+'</th>').join('')+'</tr></thead><tbody>'+rows
++totRow('합계 (세전)','total',(s,t)=>t?fmt(s,t):'무배당')
++totRow('세액','tax',(s,t)=>t?fmt(s,t*s.taxRate):'-')
++totRow('세후 합계','after',(s,t)=>t?fmt(s,t*(1-s.taxRate)):'-')
++'</tbody></table>';
+document.getElementById('charts').innerHTML=S.map(s=>{
+const vals=s.monthly.filter(v=>typeof v==='number');
+const max=vals.length?Math.max(...vals):1;
+const bars=s.monthly.map((v,i)=>{
+const h=typeof v==='number'?Math.max(3,v/max*104):2;
+const label=typeof v==='number'?(s.unit==='$'?v.toFixed(3):v.toLocaleString()):(v||'');
+return `<div class="bar"><span class="bv">${label}</span><i style="height:${h}px;background:${typeof v==='number'?s.color:'#ddd8cf'}"></i><span class="bl">${i+1}월</span></div>`;
+}).join('');
+return `<div class="panel"><h3>${s.name} 월별 배당 (${s.unit})</h3><div class="bars">${bars}</div></div>`;
+}).join('');
+});
+</script></body></html>
