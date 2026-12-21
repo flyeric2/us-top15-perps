@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국 수출 그래프</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
+.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:18px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
+.card .l{color:#6f6a63;font-size:12.5px;font-weight:600}
+.card .v{font-size:27px;font-weight:800;letter-spacing:-.02em;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.card .d{color:#6f6a63;font-size:12.5px;line-height:1.5}
+.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
+.panel h3{font-size:17px;font-weight:650;margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#6f6a63;margin:8px 0 4px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.legend .ln{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+svg.chart{width:100%;min-width:760px;height:auto;display:block}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13.5px;min-width:760px}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
+th{color:#6f6a63;font-weight:600;font-size:12.5px}
+th:first-child,td:first-child{text-align:left}
+thead th{background:#ece4fa}
+tbody td:first-child{background:#f5f1fc;font-weight:600}
+tr.prov td{background:#fdf6e3}
+.pos{color:#0c7a5c;font-weight:700}.neg{color:#b4232e;font-weight:700}
+.note{color:#6f6a63;font-size:12.5px;line-height:1.7}
+.note a{color:#714cb6}
+</style></head><body>
+<div class="wrap">
+<a class="hub" href="../hub/">← 허브</a>
+<h1>한국 수출 그래프</h1>
+<p class="sub">2025년 1월 ~ 2026년 12월 월별 수출액 (억 달러) · 2026년 12월은 1~20일 잠정치 별도 표시 · 관세청 통관기준, 산업통상부 분석</p>
+
+<div class="cards">
+<div class="card" style="border-top-color:#714cb6"><div class="l">2026년 1~11월 누적 수출</div><div class="v">1조 518억$</div><div class="d">사상 첫 연 수출 1조 달러 돌파 (세계 4번째)</div></div>
+<div class="card" style="border-top-color:#421d24"><div class="l">2026년 11월 수출 (월간 역대 최대)</div><div class="v">1,216.4억$</div><div class="d">전년 동월 대비 +100.2%</div></div>
+<div class="card" style="border-top-color:#d9a441"><div class="l">2026년 12월 1~20일 (잠정)</div><div class="v">789억$</div><div class="d">1~20일 기준 역대 최대 · 전년 동기 +83.5%</div></div>
+<div class="card" style="border-top-color:#0c4243"><div class="l">반도체 비중 (2026년 11월)</div><div class="v">51.8%</div><div class="d">반도체 629.8억$ · 비중 절반 돌파는 사상 처음</div></div>
+</div>
+
+<div class="panel">
+<h3>월별 수출액 · 전년 동월 대비 증감률</h3>
+<div class="legend">
+<span><i style="background:#c9b8f2"></i>수출액 (2025)</span>
+<span><i style="background:#714cb6"></i>수출액 (2026)</span>
+<span><i style="background:#421d24"></i>막대 하단 진한 부분 = 반도체 수출</span>
+<span><i style="background:#e8c97a"></i>2026.12월 1~20일 잠정</span>
+<span><span class="ln" style="background:#0c7a5c"></span>전년 동월 대비 증감률 (오른쪽 축)</span>
+</div>
+<svg class="chart" id="chart" viewBox="0 0 1080 460" role="img" aria-label="2025년 1월부터 2026년 12월까지 월별 수출액 막대 그래프와 증감률 선 그래프"></svg>
+</div>
+
+<div class="panel">
+<h3>월별 수치</h3>
+<table id="tbl">
+<thead><tr><th>월</th><th>수출액 (억$)</th><th>전년 동월 대비</th><th>반도체 수출 (억$)</th><th>반도체 비중</th><th>구분</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+
+<div class="panel note">
+<b>읽는 법 · 출처</b><br>
+· 월별 수출액과 증감률은 관세청 2026년 11월 수출입 현황(잠정치) 월별 표 기준입니다. 연간 통계 확정(2027년 2월)까지 정정될 수 있습니다.<br>
+· 2026년 12월은 1~20일 잠정치(789억 달러, 반도체 393억 달러)라 전월·전년 동월 전체와 직접 비교할 수 없어 노란 막대로 구분했습니다. 증감률 +83.5%는 전년 같은 기간(12월 1~20일) 대비입니다.<br>
+· 반도체 수출·비중은 산업통상부 2026년 11월 수출입 동향 20대 품목 표 기준이며, 2025년 1~10월 반도체 금액은 2026년 동월 금액과 전년 대비 증가율로 역산한 값입니다.<br>
+· 출처: <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791648" target="_blank" rel="noopener">관세청 2026년 11월 수출입 현황</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148976919" target="_blank" rel="noopener">산업통상부 2026년 11월 수출입 동향</a> · <a href="https://n.news.naver.com/article/029/0003065460" target="_blank" rel="noopener">2026년 12월 1~20일 수출 속보</a>
+</div>
+</div>
+<script>
+// [연월, 수출액(백만$), 증감률(%), 반도체(백만$), 잠정여부]
+var D=[
+["25.1",49177,-10.1,10129,0],["25.2",52292,0.4,9645,0],["25.3",58065,2.7,13057,0],["25.4",58036,3.4,11667,0],
+["25.5",57261,-1.3,13792,0],["25.6",59834,4.3,14963,0],["25.7",60724,5.7,14709,0],["25.8",58259,1.1,15097,0],
+["25.9",65904,12.6,16621,0],["25.10",59512,3.5,15701,0],["25.11",60753,7.9,17258,0],["25.12",69514,13.3,20768,0],
+["26.1",65843,33.9,20541,0],["26.2",67645,29.4,25137,0],["26.3",87365,50.5,32828,0],["26.4",85736,47.7,31893,0],
+["26.5",87524,52.9,37158,0],["26.6",101960,70.4,44813,0],["26.7",99217,63.4,41007,0],["26.8",98249,68.6,46651,0],
+["26.9",121254,84.0,60296,0],["26.10",115410,93.9,56437,0],["26.11",121639,100.2,62977,0],
+["26.12*",78858,83.5,39300,1]
+];
+(function(){
+var W=1080,H=460,pl=64,pr=64,pt=34,pb=46,cw=W-pl-pr,ch=H-pt-pb;
+var maxV=130000,minG=-20,maxG=110;
+var n=D.length,bw=cw/n;
+function Y(v){return pt+ch-(v/maxV)*ch;}
+function YG(g){return pt+ch-((g-minG)/(maxG-minG))*ch;}
+var s="";
+// gridlines (left axis, 억$)
+[0,250,500,750,1000,1250].forEach(function(v){
+  var y=Y(v*100);
+  s+='<line x1="'+pl+'" y1="'+y+'" x2="'+(W-pr)+'" y2="'+y+'" stroke="#efede8" stroke-width="1"/>';
+  s+='<text x="'+(pl-8)+'" y="'+(y+4)+'" font-size="11.5" fill="#6f6a63" text-anchor="end">'+v.toLocaleString()+'</text>';
+});
+// right axis labels (%)
+[-0,25,50,75,100].forEach(function(g){
+  s+='<text x="'+(W-pr+8)+'" y="'+(YG(g)+4)+'" font-size="11.5" fill="#0c7a5c">'+g+'%</text>';
+});
+// zero growth line
+s+='<line x1="'+pl+'" y1="'+YG(0)+'" x2="'+(W-pr)+'" y2="'+YG(0)+'" stroke="#0c7a5c" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>';
+// bars
+D.forEach(function(d,i){
+  var x=pl+i*bw+bw*0.16,w=bw*0.68;
+  var col=d[4]?"#e8c97a":(i<12?"#c9b8f2":"#714cb6");
+  var y=Y(d[1]),ys=Y(d[3]);
+  s+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+(pt+ch-y).toFixed(1)+'" rx="3" fill="'+col+'"><title>'+d[0]+' 수출 '+(d[1]/100).toFixed(1)+'억$ ('+(d[2]>0?"+":"")+d[2]+'%) 반도체 '+(d[3]/100).toFixed(1)+'억$</title></rect>';
+  s+='<rect x="'+x.toFixed(1)+'" y="'+ys.toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+(pt+ch-ys).toFixed(1)+'" rx="3" fill="#421d24" opacity="0.88"/>';
+  // value label on top for 2026 and Dec provisional
+  if(i>=12){
+    s+='<text x="'+(x+w/2).toFixed(1)+'" y="'+(y-6).toFixed(1)+'" font-size="11" font-weight="700" fill="#292827" text-anchor="middle">'+Math.round(d[1]/100).toLocaleString()+'</text>';
+  }
+  // x labels
+  var lab=d[0];
+  s+='<text x="'+(x+w/2).toFixed(1)+'" y="'+(H-pb+18)+'" font-size="11" fill="'+(d[4]?"#9a7414":"#6f6a63")+'" font-weight="'+(d[4]?"700":"400")+'" text-anchor="middle">'+lab+'</text>';
+});
+// growth line
+var pts=D.map(function(d,i){return (pl+i*bw+bw/2).toFixed(1)+","+YG(d[2]).toFixed(1);}).join(" ");
+s+='<polyline points="'+pts+'" fill="none" stroke="#0c7a5c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
+D.forEach(function(d,i){
+  s+='<circle cx="'+(pl+i*bw+bw/2).toFixed(1)+'" cy="'+YG(d[2]).toFixed(1)+'" r="3" fill="#fff" stroke="#0c7a5c" stroke-width="2"><title>'+d[0]+' 증감률 '+(d[2]>0?"+":"")+d[2]+'%</title></circle>';
+});
+// year divider
+var dx=pl+12*bw;
+s+='<line x1="'+dx+'" y1="'+pt+'" x2="'+dx+'" y2="'+(pt+ch)+'" stroke="#d8d2c4" stroke-width="1.5" stroke-dasharray="3 4"/>';
+s+='<text x="'+(pl+6*bw)+'" y="'+(pt-12)+'" font-size="13" font-weight="700" fill="#6f6a63" text-anchor="middle">2025년</text>';
+s+='<text x="'+(pl+18*bw)+'" y="'+(pt-12)+'" font-size="13" font-weight="700" fill="#714cb6" text-anchor="middle">2026년</text>';
+s+='<text x="'+(W-pr)+'" y="'+(H-6)+'" font-size="11" fill="#9a7414" text-anchor="end">* 26.12는 1~20일 잠정</text>';
+document.getElementById("chart").innerHTML=s;
+// table
+var tb=document.querySelector("#tbl tbody"),rows="";
+D.forEach(function(d){
+  var share=(d[3]/d[1]*100).toFixed(1);
+  rows+='<tr'+(d[4]?' class="prov"':'')+'><td>'+d[0].replace("*","")+(d[4]?" (1~20일)":"")+'</td><td>'+(d[1]/100).toLocaleString(undefined,{minimumFractionDigits:1,maximumFractionDigits:1})+'</td><td class="'+(d[2]>=0?"pos":"neg")+'">'+(d[2]>0?"+":"")+d[2].toFixed(1)+'%</td><td>'+(d[3]/100).toLocaleString(undefined,{minimumFractionDigits:1,maximumFractionDigits:1})+'</td><td>'+share+'%</td><td>'+(d[4]?"잠정 (20일)":"확정·잠정")+'</td></tr>';
+});
+tb.innerHTML=rows;
+})();
+</script>
+</body></html>
