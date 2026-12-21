@@ -10,7 +10,8 @@ a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;fo
 h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
 .sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
 .sub a{color:#714cb6;font-weight:600;text-decoration:none}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:720px){.cards{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid #e3e3e2;border-top:5px solid #714cb6;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
 .card h2{font-size:20px;font-weight:700}
 .route{color:#6f6a63;font-size:12.5px;margin:4px 0 12px;line-height:1.5}
