@@ -214,7 +214,7 @@ body{background:radial-gradient(120% 90% at 50% -10%,#1c2130 0%,var(--bg) 58%)}
 .wdays div{border-top-color:#2c323f}
 .wdays .c{color:#d6dae2}
 
-#wpop{width:min(460px,94vw);max-height:84vh;overflow-y:auto}
+#wpop{width:min(460px,94vw);max-height:min(84vh,calc(100dvh - 260px));overflow-y:auto}
 .wair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
 .wair div{background:#242936;border-radius:10px;padding:7px 10px;display:flex;align-items:center;gap:8px}
 .wair .lab{color:var(--sub);font-size:11px;flex:1}
@@ -298,7 +298,7 @@ footer{color:#8b93a3}
 /* FX detail popover */
 .fxwidget{cursor:pointer;outline:none}
 .fxwidget:focus-visible{box-shadow:0 0 0 3px rgba(167,139,250,.5),0 14px 34px rgba(0,0,0,.38)}
-.fxpop{left:auto;right:0;transform:translateY(-4px);width:min(600px,94vw);max-height:calc(100vh - 24px);overflow:auto;padding:12px}
+.fxpop{left:auto;right:0;transform:translateY(-4px);width:min(600px,94vw);max-height:calc(100dvh - 260px);overflow:auto;padding:12px}
 .fxall{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .fxmini{background:#141821;border:1px solid #2c323f;border-radius:12px;padding:7px 9px 3px;min-width:0}
 .fxmini.wide{grid-column:span 2}
@@ -329,7 +329,7 @@ footer{color:#8b93a3}
 /* Clock detail popover */
 .clockwidget{cursor:pointer;outline:none}
 .clockwidget:focus-visible{box-shadow:0 0 0 3px rgba(167,139,250,.5),0 14px 34px rgba(0,0,0,.38)}
-.clockpop{left:0;transform:translateY(-4px);width:min(364px,94vw);text-align:center;padding:14px 16px 12px;max-height:calc(100vh - 24px);overflow:auto;background:radial-gradient(120% 90% at 50% -10%,#2a2140 0%,#1b1f28 62%)}
+.clockpop{left:0;transform:translateY(-4px);width:min(364px,94vw);text-align:center;padding:14px 16px 12px;max-height:calc(100dvh - 260px);overflow:auto;background:radial-gradient(120% 90% at 50% -10%,#2a2140 0%,#1b1f28 62%)}
 .clockwidget.open .clockpop{opacity:1;pointer-events:auto;transform:none}
 @media(hover:hover){.clockwidget:hover .clockpop,.clockwidget:focus-within .clockpop{opacity:1;pointer-events:auto;transform:none}}
 .clockpop .cdate{font-size:13px;font-weight:700;color:#c4b5fd;letter-spacing:.02em}
