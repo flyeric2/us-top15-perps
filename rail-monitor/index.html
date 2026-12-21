@@ -53,7 +53,7 @@ h4{font-size:13px;font-weight:750;margin:14px 0 8px;color:#421d24}
 </div>
 <script>
 fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
- document.getElementById('sub').innerHTML='8호선 판교 연장 · 경기남부광역철도 · 동백신봉선 — 기준일 '+d.updated+' · <a href="../southern-rail-map/">남부 철도 지도 보기 →</a>';
+ document.getElementById('sub').innerHTML='동백신봉선 · 8호선 판교 연장 · 경기남부광역철도 — 기준일 '+d.updated+' · <a href="../southern-rail-map/">남부 철도 지도 보기 →</a>';
  document.getElementById('cards').innerHTML=d.lines.map(L=>{
   const prog=d.stages.map((s,i)=>'<div class="step '+(i<L.stageIndex?'done':i===L.stageIndex?'cur':'')+'"><div class="dot"></div><div class="lb">'+s+'</div></div>').join('');
   const metrics=L.metrics.map(m=>'<tr><td>'+m[0]+'</td><td>'+m[1]+'</td></tr>').join('');
