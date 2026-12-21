@@ -49,29 +49,28 @@ h1{font-size:30px;font-weight:700;letter-spacing:-.022em;line-height:1.1;margin:
 .widget{position:relative}
 .weather{cursor:pointer;outline:none}.wicon{font-size:.82em;margin-right:.18em;vertical-align:.08em}
 .wicon{display:inline-block;position:relative;transform-origin:50% 55%;will-change:transform,filter}
-.wicon.wx-sun{animation:wxSun 7s ease-in-out infinite}
-@keyframes wxSun{0%{transform:rotate(0) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}50%{transform:rotate(180deg) scale(1.16);filter:drop-shadow(0 0 7px rgba(255,190,40,.85))}100%{transform:rotate(360deg) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}}
+.wicon.wx-sun{animation:wxSun 4s ease-in-out infinite}
+@keyframes wxSun{0%{transform:rotate(0) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}50%{transform:rotate(180deg) scale(1.3);filter:drop-shadow(0 0 7px rgba(255,190,40,.85))}100%{transform:rotate(360deg) scale(1);filter:drop-shadow(0 0 0 rgba(255,190,40,0))}}
 .wicon.wx-partly{animation:wxPartly 3.2s ease-in-out infinite}
-@keyframes wxPartly{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg) scale(1.06)}}
+@keyframes wxPartly{0%,100%{transform:translateY(0) rotate(-8deg) scale(1)}50%{transform:translateY(-6px) rotate(8deg) scale(1.18)}}
 .wicon.wx-cloud{animation:wxCloud 4s ease-in-out infinite}
-@keyframes wxCloud{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
+@keyframes wxCloud{0%,100%{transform:translateX(-6px) scale(1)}50%{transform:translateX(6px) scale(1.12)}}
 .wicon.wx-fog{animation:wxFog 4.5s ease-in-out infinite}
-@keyframes wxFog{0%,100%{transform:translateX(-2px);opacity:.72;filter:blur(.4px)}50%{transform:translateX(2px);opacity:1;filter:blur(0)}}
+@keyframes wxFog{0%,100%{transform:translateX(-5px);opacity:.6;filter:blur(.6px)}50%{transform:translateX(5px) scale(1.1);opacity:1;filter:blur(0)}}
 .wicon.wx-rain,.wicon.wx-drizzle{animation:wxRain .9s ease-in-out infinite}
 .wicon.wx-drizzle{animation-duration:1.6s}
-@keyframes wxRain{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(2.5px) rotate(2deg)}}
+@keyframes wxRain{0%,100%{transform:translateY(-2px) rotate(-5deg) scale(1)}50%{transform:translateY(4px) rotate(5deg) scale(1.12)}}
 .wicon.wx-rain::after,.wicon.wx-drizzle::after{content:"💧";position:absolute;right:-.42em;top:-.25em;font-size:.42em;animation:wxDrop .9s ease-in infinite;pointer-events:none}
 .wicon.wx-drizzle::after{animation-duration:1.6s}
 @keyframes wxDrop{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(.95em);opacity:0}}
 .wicon.wx-snow{animation:wxSnow 2.8s ease-in-out infinite}
-@keyframes wxSnow{0%,100%{transform:translate(-2px,0) rotate(-7deg)}50%{transform:translate(2px,3px) rotate(7deg)}}
+@keyframes wxSnow{0%,100%{transform:translate(-4px,-2px) rotate(-12deg) scale(1)}50%{transform:translate(4px,5px) rotate(12deg) scale(1.15)}}
 .wicon.wx-snow::after{content:"❄️";position:absolute;right:-.45em;top:-.3em;font-size:.42em;animation:wxFlake 2.8s ease-in-out infinite;pointer-events:none}
 @keyframes wxFlake{0%{transform:translate(0,0) rotate(0);opacity:0}25%{opacity:1}100%{transform:translate(-.35em,1em) rotate(160deg);opacity:0}}
 .wicon.wx-storm{animation:wxStorm 1.8s ease-in-out infinite}
 @keyframes wxStorm{0%,55%,100%{transform:translate(0,0);filter:brightness(1)}60%{transform:translate(-1.5px,1px);filter:brightness(1.9) drop-shadow(0 0 8px rgba(255,220,80,.95))}66%{transform:translate(1.5px,0);filter:brightness(.9)}72%{transform:translate(0,1px);filter:brightness(1.7) drop-shadow(0 0 6px rgba(255,220,80,.8))}}
 .wicon.wx-storm::after{content:"⚡";position:absolute;right:-.42em;top:-.3em;font-size:.45em;animation:wxBolt 1.8s steps(1,end) infinite;pointer-events:none}
 @keyframes wxBolt{0%,55%,100%{opacity:0;transform:translateY(0) scale(.8)}60%,72%{opacity:1;transform:translateY(.25em) scale(1.15)}66%{opacity:.25}}
-@media(prefers-reduced-motion:reduce){.wicon,.wicon::after{animation:none!important}}
 .weather:focus-visible{box-shadow:0 0 0 3px rgba(10,132,255,.45),inset 0 1px 0 rgba(255,255,255,.45)}
 .wpop{position:absolute;left:50%;top:calc(100% + 10px);width:min(350px,88vw);background:rgba(255,255,255,.98);color:#1d1d1f;border:1px solid rgba(0,0,0,.06);border-radius:18px;padding:14px 16px;box-shadow:0 24px 60px rgba(40,40,110,.30);opacity:0;pointer-events:none;transform:translate(-50%,-4px);transition:opacity .18s var(--ease),transform .18s var(--ease);z-index:60;font-size:12.5px;line-height:1.45;text-align:left;cursor:default}
 .weather.open .wpop{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
@@ -386,7 +385,7 @@ footer{color:#8b93a3}
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
 <div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
-<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
+<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
