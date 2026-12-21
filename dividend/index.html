@@ -17,6 +17,8 @@ h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
 .stat:last-child{border-bottom:none}
 .stat .l{color:#6f6a63}
 .stat .v{font-weight:700;font-variant-numeric:tabular-nums}
+.stat.hl .l{font-weight:700;color:#292827}
+.stat.hl .v{font-size:16.5px;font-weight:800}
 .panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
 .panel h3{font-size:17px;font-weight:650;margin-bottom:14px}
 table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:640px}
@@ -64,8 +66,8 @@ const t=sum(s),tax=t*s.taxRate;
 return `<div class="card" style="border-top-color:${s.color}"><h2>${s.name}</h2><div class="desc">${s.desc}</div>
 <div class="stat"><span class="l">현재가 (${s.priceNote})</span><span class="v">${price(s)}</span></div>
 <div class="stat"><span class="l">연 배당금(주당)</span><span class="v">${t?fmt(s,t):'무배당'}</span></div>
-<div class="stat"><span class="l">배당률</span><span class="v">${s.yieldNote}</span></div>
-<div class="stat"><span class="l">${s.taxLabel}</span><span class="v">${t?fmt(s,tax):'-'}</span></div>
+<div class="stat hl"><span class="l">배당률</span><span class="v" style="color:${s.color}">${s.yieldNote}</span></div>
+<div class="stat hl"><span class="l">${s.taxLabel}</span><span class="v" style="color:${s.color}">${t?fmt(s,tax):'-'}</span></div>
 <div class="stat"><span class="l">세후 배당금</span><span class="v">${t?fmt(s,t-tax):'-'}</span></div></div>`;
 }).join('');
 let rows='';
