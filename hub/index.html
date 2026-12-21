@@ -348,13 +348,6 @@ footer{color:#8b93a3}
 .clockpop .cdate{font-size:13px;font-weight:700;color:#c4b5fd;letter-spacing:.02em}
 .clockpop svg{display:block;margin:6px auto 0}
 
-.clockpop .wtitle{margin:10px 0 6px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#c4b5fd;text-align:left}
-.worldgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.wcity{background:rgba(255,255,255,.05);border:1px solid #2c323f;border-radius:12px;padding:7px 10px;text-align:left}
-.wcity .cn{font-size:11.5px;color:var(--sub);font-weight:700;display:flex;justify-content:space-between;gap:6px}
-.wcity .cn em{font-style:normal;color:#fda4af;font-weight:700}
-.wcity .ct{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.25}
-.wcity .ct small{font-size:11px;color:var(--sub);font-weight:600}
 .calhead{display:flex;justify-content:space-between;align-items:baseline;margin:12px 0 6px}
 .calhead b{font-size:13.5px}
 .calhead span{font-size:10.5px;color:var(--sub)}
@@ -368,7 +361,7 @@ footer{color:#8b93a3}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
-<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="wtitle">세계시계 · 서울 기준</div><div class="worldgrid" id="worldgrid"></div><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
+<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button></div></div><div class="grid" id="grid">
@@ -488,19 +481,7 @@ function loadSeries(){
  Promise.all([pFx,pBtc]).then(function(){loaded=true;loading=false;renderPop();});
 }
 
-var CITIES=[["뉴욕","America/New_York"],["런던","Europe/London"],["도쿄","Asia/Tokyo"],["베이징","Asia/Shanghai"]];
 var HOL={"2026-1-1":"신정","2026-2-16":"설날 연휴","2026-2-17":"설날","2026-2-18":"설날 연휴","2026-3-1":"삼일절","2026-3-2":"대체공휴일","2026-5-1":"노동절","2026-5-5":"어린이날","2026-5-24":"부처님오신날","2026-5-25":"대체공휴일","2026-6-3":"지방선거일","2026-6-6":"현충일","2026-7-17":"제헌절","2026-8-15":"광복절","2026-8-17":"대체공휴일","2026-9-24":"추석 연휴","2026-9-25":"추석","2026-9-26":"추석 연휴","2026-10-3":"개천절","2026-10-5":"대체공휴일","2026-10-9":"한글날","2026-12-25":"성탄절","2027-1-1":"신정","2027-2-6":"설날 연휴","2027-2-7":"설날","2027-2-8":"설날 연휴","2027-2-9":"대체공휴일","2027-3-1":"삼일절","2027-5-1":"노동절","2027-5-3":"대체공휴일","2027-5-5":"어린이날","2027-5-13":"부처님오신날","2027-6-6":"현충일","2027-7-17":"제헌절","2027-7-19":"대체공휴일","2027-8-15":"광복절","2027-8-16":"대체공휴일","2027-9-14":"추석 연휴","2027-9-15":"추석","2027-9-16":"추석 연휴","2027-10-3":"개천절","2027-10-4":"대체공휴일","2027-10-9":"한글날","2027-10-11":"대체공휴일","2027-12-25":"성탄절","2027-12-27":"대체공휴일"};
-function partsIn(tz,d){var o={};new Intl.DateTimeFormat("en-US",{timeZone:tz,year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",hour12:false}).formatToParts(d).forEach(function(x){o[x.type]=x.value;});return o;}
-function world(){
- var now=new Date(),seoul=partsIn("Asia/Seoul",now);
- var sDay=Date.UTC(+seoul.year,+seoul.month-1,+seoul.day);
- document.getElementById("worldgrid").innerHTML=CITIES.map(function(c){
-  var q=partsIn(c[1],now),diff=Math.round((Date.UTC(+q.year,+q.month-1,+q.day)-sDay)/864e5);
-  var h=+q.hour%24,ap=h<12?"오전":"오후";
-  var tag=diff===0?"오늘":(diff<0?"어제":"내일");
-  return "<div class='wcity'><div class='cn'><span>"+c[0]+"</span><em>"+tag+"</em></div><div class='ct'>"+ap+" "+(h%12||12)+":"+q.minute+"<small>:"+q.second+"</small></div></div>";
- }).join("");
-}
 function calendar(){
  var n=new Date(),y=n.getFullYear(),m=n.getMonth();
  document.getElementById("caltitle").textContent=y+"년 "+(m+1)+"월";
@@ -514,7 +495,7 @@ function calendar(){
  }
  document.getElementById("calgrid").innerHTML=html;
 }
-world();calendar();setInterval(world,1000);setInterval(calendar,60000);
+calendar();setInterval(calendar,60000);
 function setOpen(o){box.classList.toggle("open",o);box.setAttribute("aria-expanded",o?"true":"false");if(o)loadSeries();}
 box.addEventListener("mouseenter",loadSeries);
 box.addEventListener("focus",loadSeries);
