@@ -282,12 +282,35 @@ footer{color:#8b93a3}
 .eng-card .qplay:hover,.eng-card .qtoday:hover{background:#342b52}
 .eng-card.playing .qplay{background:#881337;color:#fff}
 @media(max-width:640px){.eng-card .qplay{padding:6px 9px}.eng-card .qtext{font-size:14.5px}}
+/* FX detail popover */
+.fxwidget{cursor:pointer;outline:none}
+.fxwidget:focus-visible{box-shadow:0 0 0 3px rgba(167,139,250,.5),0 14px 34px rgba(0,0,0,.38)}
+.fxpop{left:auto;right:0;transform:translateY(-4px);width:min(392px,92vw)}
+.fxwidget.open .fxpop{opacity:1;pointer-events:auto;transform:none}
+@media(hover:hover){.fxwidget:hover .fxpop,.fxwidget:focus-within .fxpop{opacity:1;pointer-events:auto;transform:none}}
+.fxtabs{display:flex;gap:5px;margin:0 0 9px}
+.fxtabs button{flex:1;font:inherit;font-size:12px;font-weight:750;color:#c9ced8;background:#242936;border:1px solid #343b4a;border-radius:999px;padding:5px 0;cursor:pointer}
+.fxtabs button:hover{background:#342b52}
+.fxtabs button.on{background:#6d28d9;border-color:#8b5cf6;color:#fff}
+.fxchart{background:#141821;border:1px solid #2c323f;border-radius:12px;padding:8px 8px 4px;margin-bottom:9px}
+.fxchart svg{display:block;width:100%;height:auto}
+.fxstats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:9px}
+.fxstats div{background:#242936;border-radius:10px;padding:6px 4px;text-align:center}
+.fxstats b{display:block;font-size:12.5px;font-variant-numeric:tabular-nums}
+.fxstats span{color:var(--sub);font-size:10.5px}
+.fxrows div{display:flex;align-items:center;gap:8px;padding:3.5px 2px;border-top:1px solid #2c323f;cursor:pointer;border-radius:6px}
+.fxrows div:hover{background:#262b38}
+.fxrows .c{flex:none;width:58px;font-weight:750}
+.fxrows .v{flex:1;text-align:right;font-variant-numeric:tabular-nums}
+.fxrows .chg{flex:none;width:86px;text-align:right;font-variant-numeric:tabular-nums;font-weight:650}
+.up{color:#f87171}.dn{color:#60a5fa}.flat{color:var(--sub)}
+.fxnote{color:var(--sub);font-size:11px;margin-top:7px;line-height:1.4}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
 <div class="widget"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp">--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
-<div class="widget"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div></div>
+<div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="영어표현을 클릭하면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span><span class="qpos" id="qpos"></span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><b>뜻 ⓘ</b> <span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button><button class="qtoday" id="qtoday" type="button" hidden>오늘 표현으로</button></div></div><section class="issue" id="issue" aria-label="이슈NOW 뉴스"><div class="issue-card"><img class="issue-thumb" id="issueThumb" alt="" hidden><div class="issue-thumb issue-thumb-fallback" id="issueThumbFallback">NOW</div><div class="issue-main" id="issueMain"><div class="issue-label">이슈NOW</div><a class="issue-title" id="issueTitle" href="https://news.naver.com/" target="_blank" rel="noopener noreferrer">뉴스 불러오는 중…</a><div class="issue-sum"><b>AI 요약 ⓘ</b> <span id="issueSum">최신 이슈를 불러오고 있습니다.</span></div></div><div class="issue-ctrl"><span class="issue-count" id="issueCount"></span><button class="issue-btn" id="issuePrev" type="button" aria-label="이전 이슈">‹</button><button class="issue-btn" id="issueNext" type="button" aria-label="다음 이슈">›</button><button class="issue-btn issue-toggle" id="issueToggle" type="button" aria-label="이슈 목록 펼치기" aria-expanded="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></button></div><div class="issue-prog" id="issueProg"></div></div><div class="issue-list" id="issueList" hidden><div class="issue-list-head"><b>이슈NOW</b><span id="issueSource">최신기사 · RSS 요약</span></div><div id="issueItems"></div></div></section><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
 <a class="card" style="--i:1" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><div class="icon g-youtube"><svg viewBox="0 0 24 24"><path class="fill" d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9z"/></svg></div><div class="t">유튜브</div><div class="s">동영상</div></a>
@@ -325,14 +348,109 @@ document.getElementById("wpop").innerHTML="<h3>용인 상세 날씨 <span>Open-M
 w.addEventListener("click",function(e){if(e.target.closest(".wpop"))return;set(!w.classList.contains("open"));});
 w.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();set(!w.classList.contains("open"));}if(e.key==="Escape")set(false);});
 document.addEventListener("click",function(e){if(!w.contains(e.target))set(false);});})();
-function loadBtc(){function render(krw,usd,ksrc,usrc){var el=document.getElementById("btcprice");if(!el)return;var parts=[];if(usd)parts.push("$"+Math.round(usd).toLocaleString("en-US"));if(krw)parts.push("\u20a9"+Math.round(krw).toLocaleString("ko-KR"));el.textContent=parts.length?parts.join(" \u00b7 "):"미확인";var lab=el.previousElementSibling;if(lab){var src=[];if(ksrc)src.push(ksrc);if(usrc&&usrc!==ksrc)src.push(usrc);lab.innerHTML="BTC"+(src.length?" <small>"+src.join("\u00b7")+"</small>":"");}}
+function loadBtc(){function render(krw,usd,ksrc,usrc){window.__btcKrw=krw;window.__btcUsd=usd;var el=document.getElementById("btcprice");if(!el)return;var parts=[];if(usd)parts.push("$"+Math.round(usd).toLocaleString("en-US"));if(krw)parts.push("\u20a9"+Math.round(krw).toLocaleString("ko-KR"));el.textContent=parts.length?parts.join(" \u00b7 "):"미확인";var lab=el.previousElementSibling;if(lab){var src=[];if(ksrc)src.push(ksrc);if(usrc&&usrc!==ksrc)src.push(usrc);lab.innerHTML="BTC"+(src.length?" <small>"+src.join("\u00b7")+"</small>":"");}}
 var pKrw=fetch("https://api.upbit.com/v1/ticker?markets=KRW-BTC").then(function(r){return r.json();}).then(function(j){return j[0].trade_price;}).catch(function(){return null;});
 var pCg=fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,krw").then(function(r){return r.json();}).then(function(j){return j.bitcoin;}).catch(function(){return null;});
 Promise.all([pKrw,pCg]).then(function(res){var up=res[0],cg=res[1];var krw=up||(cg&&cg.krw)||null,ksrc=up?"업비트":(cg?"CoinGecko":"");var usd=(cg&&cg.usd)||null,usrc=cg?"CoinGecko":"";
 if(usd){render(krw,usd,ksrc,usrc);return;}
 fetch("https://api.coinbase.com/v2/prices/BTC-USD/spot").then(function(r){return r.json();}).then(function(j){render(krw,parseFloat(j.data.amount),ksrc,"Coinbase");}).catch(function(){render(krw,null,ksrc,"");});});}
 loadBtc();setInterval(loadBtc,60000);
-(function(){fetch("../heatmap/fx.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){function f(v){return v==null?"--":Number(v).toLocaleString("ko-KR",{minimumFractionDigits:2,maximumFractionDigits:2});}document.getElementById("fxgrid").innerHTML="<div><span>USD</span><b>"+f(j.usd)+"</b></div><div><span>CNY</span><b>"+f(j.cny)+"</b></div><div><span>JPY 100</span><b>"+f(j.jpy)+"</b></div><div><span>EUR</span><b>"+f(j.eur)+"</b></div><div class=\"btc\"><span>BTC <small>업비트·CoinGecko</small></span><b id=\"btcprice\">--</b></div>";loadBtc();if(j.updated)document.getElementById("fxupd").textContent=j.updated+" 기준";}).catch(function(){document.getElementById("fxupd").textContent="환율 미확인";loadBtc();});})();
+(function(){
+var CURS=["USD","CNY","JPY","EUR","BTC"];
+var LABEL={USD:"USD 달러",CNY:"CNY 위안",JPY:"JPY 100엔",EUR:"EUR 유로",BTC:"BTC 비트코인"};
+var cur="USD",loaded=false,loading=false,series={},btcSeries=null;
+var box=document.getElementById("fxwidget"),pop=document.getElementById("fxpop");
+function fmt(v,dec){if(v==null||!isFinite(v))return"--";return Number(v).toLocaleString("ko-KR",{minimumFractionDigits:dec==null?2:dec,maximumFractionDigits:dec==null?2:dec});}
+function fmtCur(c,v){return c==="BTC"?fmt(v,0):fmt(v,2);}
+function currentVal(c){var j=window.__fx||{};if(c==="USD")return j.usd;if(c==="CNY")return j.cny;if(c==="JPY")return j.jpy;if(c==="EUR")return j.eur;if(c==="BTC")return window.__btcKrw;return null;}
+function chgHtml(diff,pct,dec){if(diff==null||!isFinite(diff))return"<span class='flat'>-</span>";var cls=diff>0?"up":(diff<0?"dn":"flat"),arrow=diff>0?"▲":(diff<0?"▼":"-");return"<span class='"+cls+"'>"+arrow+" "+fmt(Math.abs(diff),dec)+" ("+(pct>=0?"+":"")+pct.toFixed(2)+"%)</span>";}
+function chartSvg(pts,c){
+ if(!pts||pts.length<2)return"<div class='fxnote'>그래프 데이터 미확인</div>";
+ var W=352,H=118,padL=4,padR=4,padT=14,padB=18;
+ var vals=pts.map(function(p){return p.v;}),mn=Math.min.apply(null,vals),mx=Math.max.apply(null,vals);
+ if(mx===mn){mx+=1;mn-=1;}
+ var span=mx-mn;mn-=span*0.08;mx+=span*0.08;
+ function X(i){return padL+(W-padL-padR)*i/(pts.length-1);}
+ function Y(v){return padT+(H-padT-padB)*(1-(v-mn)/(mx-mn));}
+ var line=pts.map(function(p,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(p.v).toFixed(1);}).join(" ");
+ var area=line+" L"+X(pts.length-1).toFixed(1)+" "+(H-padB)+" L"+X(0).toFixed(1)+" "+(H-padB)+" Z";
+ var up=pts[pts.length-1].v>=pts[0].v,col=up?"#f87171":"#60a5fa";
+ var dots=pts.map(function(p,i){return"<circle cx='"+X(i).toFixed(1)+"' cy='"+Y(p.v).toFixed(1)+"' r='7' fill='transparent'><title>"+p.t+" · "+fmtCur(c,p.v)+"</title></circle>";}).join("");
+ var last=pts[pts.length-1];
+ return"<svg viewBox='0 0 "+W+" "+H+"' role='img' aria-label='"+LABEL[c]+" 그래프'>"
+ +"<path d='"+area+"' fill='"+col+"' opacity='0.14'/>"
+ +"<path d='"+line+"' fill='none' stroke='"+col+"' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>"
+ +"<circle cx='"+X(pts.length-1).toFixed(1)+"' cy='"+Y(last.v).toFixed(1)+"' r='3.2' fill='"+col+"'/>"
+ +"<text x='"+padL+"' y='10' fill='#a7adb8' font-size='10'>최고 "+fmtCur(c,Math.max.apply(null,vals))+"</text>"
+ +"<text x='"+(W-padR)+"' y='10' fill='#a7adb8' font-size='10' text-anchor='end'>최저 "+fmtCur(c,Math.min.apply(null,vals))+"</text>"
+ +"<text x='"+padL+"' y='"+(H-4)+"' fill='#a7adb8' font-size='10'>"+pts[0].t+"</text>"
+ +"<text x='"+(W-padR)+"' y='"+(H-4)+"' fill='#a7adb8' font-size='10' text-anchor='end'>"+last.t+"</text>"
+ +dots+"</svg>";
+}
+function renderPop(){
+ var pts=cur==="BTC"?btcSeries:series[cur];
+ var tabs=CURS.map(function(c){return"<button type='button' data-cur='"+c+"' class='"+(c===cur?"on":"")+"'>"+(c==="JPY"?"JPY100":c)+"</button>";}).join("");
+ var stats="",rows="";
+ if(pts&&pts.length>1){
+  var first=pts[0].v,last=pts[pts.length-1].v,prev=pts[pts.length-2].v;
+  var vals=pts.map(function(p){return p.v;});
+  var period=cur==="BTC"?"24시간":"30일";
+  stats="<div class='fxstats'>"
+   +"<div><span>현재</span><b>"+fmtCur(cur,currentVal(cur)!=null?currentVal(cur):last)+"</b></div>"
+   +"<div><span>"+(cur==="BTC"?"1시간 전 대비":"전일 대비")+"</span><b>"+chgHtml(last-prev,(last-prev)/prev*100,cur==="BTC"?0:2)+"</b></div>"
+   +"<div><span>"+period+" 최고</span><b>"+fmtCur(cur,Math.max.apply(null,vals))+"</b></div>"
+   +"<div><span>"+period+" 변동</span><b>"+chgHtml(last-first,(last-first)/first*100,cur==="BTC"?0:2)+"</b></div></div>";
+ }
+ rows=CURS.map(function(c){
+  var p=c==="BTC"?btcSeries:series[c],chg="-";
+  if(p&&p.length>1){var l=p[p.length-1].v,pr=p[p.length-2].v;chg=chgHtml(l-pr,(l-pr)/pr*100,c==="BTC"?0:2);}
+  return"<div data-cur='"+c+"'><span class='c'>"+(c==="JPY"?"JPY 100":c)+"</span><span class='v'>"+fmtCur(c,currentVal(c))+"</span><span class='chg'>"+chg+"</span></div>";
+ }).join("");
+ pop.innerHTML="<h3>환율 상세 <span>마우스 오버/클릭 · 통화 선택</span></h3>"
+  +"<div class='fxtabs'>"+tabs+"</div>"
+  +"<div class='fxchart'>"+chartSvg(pts,cur)+"</div>"
+  +stats
+  +"<div class='fxrows'>"+rows+"</div>"
+  +"<div class='fxnote'>현재값은 네이버 금융(하나은행 고시) 기준, 그래프는 ECB 일별 환율(Frankfurter) 최근 30일입니다. BTC 그래프는 업비트 최근 24시간 시간봉입니다.</div>";
+ pop.querySelectorAll("[data-cur]").forEach(function(el){el.addEventListener("click",function(e){e.stopPropagation();cur=el.getAttribute("data-cur");renderPop();});});
+}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function loadSeries(){
+ if(loaded||loading)return;loading=true;
+ var end=new Date(),start=new Date(Date.now()-35*864e5);
+ var pFx=fetch("https://api.frankfurter.dev/v1/"+iso(start)+".."+iso(end)+"?base=USD&symbols=KRW,CNY,JPY,EUR")
+  .then(function(r){return r.json();}).then(function(j){
+   var dates=Object.keys(j.rates||{}).sort().slice(-30);
+   series={USD:[],CNY:[],JPY:[],EUR:[]};
+   dates.forEach(function(dt){var r=j.rates[dt];if(!r||!r.KRW)return;
+    series.USD.push({t:dt.slice(5),v:r.KRW});
+    if(r.CNY)series.CNY.push({t:dt.slice(5),v:r.KRW/r.CNY});
+    if(r.JPY)series.JPY.push({t:dt.slice(5),v:r.KRW/r.JPY*100});
+    if(r.EUR)series.EUR.push({t:dt.slice(5),v:r.KRW/r.EUR});
+   });
+  }).catch(function(){});
+ var pBtc=fetch("https://api.upbit.com/v1/candles/minutes/60?market=KRW-BTC&count=24")
+  .then(function(r){return r.json();}).then(function(j){
+   btcSeries=j.slice().reverse().map(function(c){return{t:c.candle_date_time_kst.slice(5,10)+" "+c.candle_date_time_kst.slice(11,16),v:c.trade_price};});
+  }).catch(function(){});
+ Promise.all([pFx,pBtc]).then(function(){loaded=true;loading=false;renderPop();});
+}
+function setOpen(o){box.classList.toggle("open",o);box.setAttribute("aria-expanded",o?"true":"false");if(o)loadSeries();}
+box.addEventListener("mouseenter",loadSeries);
+box.addEventListener("focus",loadSeries);
+box.addEventListener("click",function(e){if(e.target.closest(".fxpop"))return;setOpen(!box.classList.contains("open"));});
+box.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();setOpen(!box.classList.contains("open"));}if(e.key==="Escape")setOpen(false);});
+document.addEventListener("click",function(e){if(!box.contains(e.target))setOpen(false);});
+if(/[?&]fx=open/.test(location.search))setOpen(true);
+
+fetch("../heatmap/fx.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+ window.__fx=j;
+ function f(v){return v==null?"--":Number(v).toLocaleString("ko-KR",{minimumFractionDigits:2,maximumFractionDigits:2});}
+ document.getElementById("fxgrid").innerHTML="<div><span>USD</span><b>"+f(j.usd)+"</b></div><div><span>CNY</span><b>"+f(j.cny)+"</b></div><div><span>JPY 100</span><b>"+f(j.jpy)+"</b></div><div><span>EUR</span><b>"+f(j.eur)+"</b></div><div class=\"btc\"><span>BTC <small>업비트·CoinGecko</small></span><b id=\"btcprice\">--</b></div>";
+ loadBtc();if(j.updated)document.getElementById("fxupd").textContent=j.updated+" 기준";
+ if(loaded)renderPop();
+}).catch(function(){document.getElementById("fxupd").textContent="환율 미확인";loadBtc();});
+})();
 document.getElementById("grid").addEventListener("pointermove",function(e){var c=e.target.closest(".card");if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");c.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%");});var q=document.getElementById("q");q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();document.querySelectorAll(".card").forEach(function(c){c.style.visibility=!v||c.textContent.toLowerCase().includes(v)?"":"hidden";});});document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeElement!==q){e.preventDefault();q.focus();}if(e.key==="Escape"){q.value="";q.dispatchEvent(new Event("input"));q.blur();}});</script>
 
 <script>(function(){var QUOTES=[["How's it going?", "어떻게 지내세요?", "가벼운 안부 인사"], ["Long time no see.", "오랜만이에요.", "오랜만에 만났을 때"], ["Take your time.", "천천히 하세요.", "서두르지 않아도 될 때"], ["No worries.", "걱정 마세요 / 괜찮아요.", "사과·걱정에 답할 때"], ["Sounds good.", "좋아요 / 그거 좋네요.", "제안에 동의할 때"], ["That makes sense.", "이해가 돼요.", "설명을 납득했을 때"], ["I'm on my way.", "지금 가는 중이에요.", "이동 중일 때"], ["Let me check.", "확인해 볼게요.", "바로 답하기 어려울 때"], ["I'll get back to you.", "다시 연락드릴게요.", "나중에 답할 때"], ["Just a moment, please.", "잠시만 기다려 주세요.", "잠깐 기다리게 할 때"], ["Could you say that again?", "다시 한 번 말씀해 주시겠어요?", "못 들었을 때"], ["I didn't catch that.", "잘 못 들었어요.", "말을 놓쳤을 때"], ["What do you mean?", "무슨 뜻이에요?", "의미를 물을 때"], ["It depends.", "상황에 따라 달라요.", "단정하기 어려울 때"], ["I'm not sure yet.", "아직 잘 모르겠어요.", "결정 전일 때"], ["Let me think about it.", "생각해 볼게요.", "고민이 필요할 때"], ["That sounds like a plan.", "좋은 계획이네요.", "계획에 찬성할 때"], ["I'm running late.", "늦을 것 같아요.", "지각할 때"], ["Sorry about that.", "그 점 죄송해요.", "가볍게 사과할 때"], ["Thanks for your help.", "도와주셔서 감사해요.", "도움받았을 때"], ["I really appreciate it.", "정말 감사해요.", "진심으로 고마울 때"], ["Have a good one.", "좋은 하루 보내세요.", "헤어질 때 인사"], ["See you around.", "또 봐요.", "가볍게 작별할 때"], ["Keep in touch.", "연락하고 지내요.", "계속 연락하자고 할 때"], ["Good luck with that.", "행운을 빌어요.", "일을 앞둔 사람에게"], ["Fingers crossed.", "잘되길 바라요.", "좋은 결과를 바랄 때"], ["It's up to you.", "당신 마음이에요.", "선택을 맡길 때"], ["Either way is fine.", "어느 쪽이든 괜찮아요.", "선택지가 모두 좋을 때"], ["I'm just looking, thanks.", "그냥 둘러보는 중이에요.", "매장에서 점원에게"], ["Could I get the check, please?", "계산서 주시겠어요?", "식당에서 계산할 때"], ["That was delicious.", "정말 맛있었어요.", "식사 후 칭찬할 때"], ["How have you been?", "그동안 어떻게 지냈어요?", "안부 인사"], ["Nice to meet you.", "만나서 반가워요.", "첫 만남 인사"], ["Same here.", "저도 그래요.", "공감할 때"], ["Me too.", "저도요.", "동의할 때"], ["Not really.", "그렇지는 않아요.", "부드럽게 부정할 때"], ["Kind of.", "어느 정도는요.", "애매하게 답할 때"], ["Pretty much.", "거의 그래요.", "대체로 맞을 때"], ["Of course.", "물론이죠.", "흔쾌히 답할 때"], ["Absolutely.", "물론이죠 / 정말 그래요.", "강하게 동의할 때"], ["Exactly.", "맞아요 / 바로 그거예요.", "정확히 공감할 때"], ["I agree with you.", "당신 말에 동의해요.", "의견에 동의할 때"], ["I see what you mean.", "무슨 말인지 알겠어요.", "이해했을 때"], ["That works for me.", "저는 그게 좋아요.", "일정·제안이 맞을 때"], ["Works for me.", "저는 괜찮아요.", "짧게 동의할 때"], ["I'm fine with that.", "그걸로 괜찮아요.", "동의할 때"], ["No problem.", "문제없어요.", "부탁에 답할 때"], ["Anytime.", "언제든지요.", "감사 인사에 답할 때"], ["You're welcome.", "천만에요.", "감사 인사에 답할 때"], ["My pleasure.", "제가 기쁘죠.", "감사 인사에 정중히 답할 때"], ["Excuse me.", "실례합니다.", "주의를 끌 때"], ["Pardon me.", "실례합니다 / 죄송해요.", "지나갈 때"], ["After you.", "먼저 가세요.", "양보할 때"], ["Go ahead.", "먼저 하세요.", "순서를 양보할 때"], ["Be my guest.", "그러세요 / 마음껏 하세요.", "허락할 때"], ["Help yourself.", "마음껏 드세요 / 쓰세요.", "권할 때"], ["Make yourself at home.", "편하게 계세요.", "손님을 맞을 때"], ["Come on in.", "들어오세요.", "초대할 때"], ["Have a seat.", "앉으세요.", "자리를 권할 때"], ["Would you like some coffee?", "커피 드시겠어요?", "음료를 권할 때"], ["I'm good, thanks.", "괜찮아요, 감사해요.", "권유를 거절할 때"], ["Maybe later.", "나중에요.", "미룰 때"], ["Not today.", "오늘은 아니에요.", "거절할 때"], ["I can't make it.", "갈 수 없을 것 같아요.", "약속을 취소할 때"], ["Something came up.", "일이 생겼어요.", "갑자기 못 갈 때"], ["Let's reschedule.", "일정을 다시 잡아요.", "약속 변경할 때"], ["When works for you?", "언제가 편하세요?", "일정을 물을 때"], ["Are you free tomorrow?", "내일 시간 있어요?", "약속을 잡을 때"], ["Let's grab coffee sometime.", "언제 커피 한잔해요.", "가볍게 제안할 때"], ["We should catch up.", "밀린 얘기 나눠요.", "오랜만에 만날 때"], ["What's new?", "새로운 소식 있어요?", "안부를 물을 때"], ["Not much.", "별일 없어요.", "안부에 답할 때"], ["Same old, same old.", "늘 똑같죠.", "일상이 같을 때"], ["I've been busy.", "바빴어요.", "근황을 말할 때"], ["I'm a little tired.", "좀 피곤해요.", "상태를 말할 때"], ["I'm starving.", "배고파 죽겠어요.", "몹시 배고플 때"], ["I'm full.", "배불러요.", "식사 후"], ["That looks great.", "정말 좋아 보여요.", "칭찬할 때"], ["You look great today.", "오늘 멋져 보여요.", "외모 칭찬"], ["Nice job.", "잘했어요.", "성과를 칭찬할 때"], ["Well done.", "잘하셨어요.", "칭찬할 때"], ["Keep up the good work.", "계속 잘해 주세요.", "격려할 때"], ["You can do it.", "할 수 있어요.", "응원할 때"], ["Hang in there.", "힘내세요 / 버티세요.", "힘든 사람에게"], ["Take care.", "몸조심하세요.", "작별 인사"], ["Get well soon.", "빨리 나으세요.", "아픈 사람에게"], ["Congratulations!", "축하해요!", "축하할 때"], ["Happy birthday!", "생일 축하해요!", "생일 인사"], ["All the best.", "행운을 빌어요.", "좋은 일을 바랄 때"], ["Cheers!", "건배!", "술잔을 들 때"], ["How much is this?", "이거 얼마예요?", "가격을 물을 때"], ["Do you take cards?", "카드 되나요?", "결제 수단을 물을 때"], ["Can I try this on?", "입어 봐도 될까요?", "옷 매장에서"], ["What size do you wear?", "사이즈가 어떻게 되세요?", "옷 사이즈를 물을 때"], ["It's a bit expensive.", "좀 비싸네요.", "가격이 부담될 때"], ["Is this on sale?", "이거 세일 중인가요?", "할인을 물을 때"], ["I'll take it.", "이걸로 할게요.", "구매를 결정할 때"], ["Where is the restroom?", "화장실이 어디예요?", "길을 물을 때"], ["How do I get there?", "거기 어떻게 가요?", "교통편을 물을 때"], ["Is it far from here?", "여기서 멀어요?", "거리를 물을 때"], ["Turn left at the corner.", "모퉁이에서 왼쪽으로 도세요.", "길을 안내할 때"], ["It's just around the corner.", "바로 모퉁이 돌면 있어요.", "가까운 위치"], ["I'd like a table for two.", "두 명 자리 부탁해요.", "식당에서"], ["Can we sit by the window?", "창가 자리 앉을 수 있나요?", "식당에서"], ["What do you recommend?", "뭐 추천하세요?", "메뉴를 물을 때"], ["I'll have the same.", "저도 같은 걸로 할게요.", "주문할 때"], ["No ice, please.", "얼음 빼 주세요.", "음료 주문할 때"], ["For here or to go?", "드시고 가세요, 포장이세요?", "주문받을 때"], ["To go, please.", "포장해 주세요.", "테이크아웃할 때"], ["Could we get some water?", "물 좀 주시겠어요?", "식당에서"]];var n=new Date(),start=new Date(n.getFullYear(),0,0),day=Math.floor((n-start)/864e5),todayIdx=day%QUOTES.length,qidx=todayIdx,item=QUOTES[qidx];var box=document.getElementById("quote"),play=document.getElementById("qplay"),todayBtn=document.getElementById("qtoday"),speaking=false,audio=null;
