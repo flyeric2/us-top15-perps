@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>미국시총 Top 20</title>
 <meta name="description" content="미국시총 Top 20 대시보드 — 현재가, 24시간 등락률, 거래대금, 고가·저가.">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23421d24'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23d4c7ff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -417,6 +417,51 @@ h1{font-size:22px}
 .spark-wait{font-size:11px}
 footer{margin-top:12px;font-size:11.5px;line-height:1.55}
 footer .note{max-width:720px}
+
+/* 검은 테마 (다크) — 2026-12-22 */
+:root{--bg:#0b0d12;--panel:#171a21;--panel-2:#1e222c;--line:#2a2f3a;--line-soft:#232833;--text:#f4f4f6;--muted:#a7adba;--muted-2:#7d8595;--up:#2ee6a8;--down:#ff6b74;--accent:#a78bfa;--parchment:#0b0d12;--ink:#f4f4f6;--wine:#714cb6;--violet:#a78bfa;--lilac:#3b2d63;--paper:#171a21;--mist:#2a2f3a;color-scheme:dark}
+::selection{background:#3b2d63;color:#fff}
+body{background:radial-gradient(1100px 520px at 12% -10%,rgba(113,76,182,.16),transparent 60%),radial-gradient(900px 460px at 88% -6%,rgba(22,199,132,.07),transparent 60%),#0b0d12;color:var(--text)}
+.mark{background:#241b3a;border-color:#3b2d63}
+.conn{background:#171a21;border-color:var(--line);color:var(--muted)}
+.conn.live{color:#5fe3ad;background:rgba(22,199,132,.10)}
+.conn.connecting,.conn.slow{color:#f4cf6a;background:rgba(240,185,11,.10)}
+.conn.down{color:#ff8d94;background:rgba(234,57,67,.12)}
+.btn{background:#171a21;border-color:var(--line);color:var(--text)}
+.btn:hover{background:#1e222c;border-color:#3b2d63;color:#fff}
+.stat{background:#171a21;border-color:var(--line)}
+#s-up{color:#2ee6a8!important}#s-down{color:#ff6b74!important}
+.sorts{background:#171a21;border-color:var(--line)}
+.sorts button{color:var(--muted)}
+.sorts button:hover{color:#fff}
+.sorts button[aria-pressed="true"]{background:#714cb6;color:#fff}
+.board{background:#12151c;border-color:var(--line)}
+.head{background:#1a1e27;color:var(--muted-2)}
+.row{color:var(--text)}
+.row:hover{background:#1a1e27}
+.row:hover .nm b{color:#fff}
+.mcap,.vol{color:#c7cedb}
+.price{color:#f4f4f6}
+.pill.up{color:#2ee6a8;background:rgba(22,199,132,.13)}
+.pill.down{color:#ff6b74;background:rgba(234,57,67,.14)}
+.pill.flat{color:var(--muted);background:rgba(255,255,255,.06)}
+.range .track{background:#2a2f3a}
+.spark-ph{background:#1e222c}
+.spark-ph::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent)}
+.spark-wrap.nodata .spark-ph{background:rgba(255,255,255,.02);border-color:#2a2f3a}
+.spark-tip{background:#1e222c;border-color:var(--line);color:var(--text);box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.banner{background:rgba(234,57,67,.12);border-color:rgba(234,57,67,.35);color:#ffb3b7}
+footer{color:var(--muted-2)}
+footer a{color:var(--muted);border-bottom-color:#3a4152}
+footer a:hover{color:var(--accent)}
+.hm-tabs{background:#171a21;border-color:var(--line)}
+.hm-tabs button[aria-pressed="true"]{background:#714cb6;color:#fff}
+.hm-box{background:#12151c;border-color:var(--line)}
+.hm-tile{border-color:#0b0d12}
+.hm-fs-btn{background:#171a21;border-color:var(--line);color:var(--text)}
+.hm-fs-btn:hover{border-color:#3b2d63;color:var(--accent)}
+.hm-box.is-fs{background:#0b0d12}
+.row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b,.row[data-sym="SAMSUNGUSDT"] .nm b,.row[data-sym="SKHYNIXUSDT"] .nm b{color:#60a5fa}
 </style>
 </head>
 <body>
@@ -1575,8 +1620,8 @@ footer .note{max-width:720px}
 var modes=[{k:'일일',i:'30m',l:48},{k:'주별',i:'4h',l:42},{k:'월별',i:'1d',l:30}];
 var cur=0,sym='';
 var ov=document.createElement('div');
-ov.style.cssText='position:fixed;inset:0;background:rgba(41,40,39,.55);display:none;align-items:center;justify-content:center;z-index:9999';
-ov.innerHTML='<div style="background:#ffffff;color:#292827;border:1px solid #e3e3e2;box-shadow:0 18px 44px rgba(66,29,36,.18);padding:16px;border-radius:16px;width:min(92vw,720px);font-family:Inter,-apple-system,BlinkMacSystemFont,Pretendard,sans-serif"><div id="ct" style="font-weight:700;margin-bottom:8px"></div><canvas id="cc" width="680" height="320" style="width:100%;cursor:pointer"></canvas><div style="font-size:12px;opacity:.7">그래프를 누르면 일일→주별→월별 · 바깥을 누르면 닫기</div></div>';
+ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:9999';
+ov.innerHTML='<div style="background:#171a21;color:#f4f4f6;border:1px solid #2a2f3a;box-shadow:0 18px 44px rgba(0,0,0,.55);padding:16px;border-radius:16px;width:min(92vw,720px);font-family:Inter,-apple-system,BlinkMacSystemFont,Pretendard,sans-serif"><div id="ct" style="font-weight:700;margin-bottom:8px"></div><canvas id="cc" width="680" height="320" style="width:100%;cursor:pointer"></canvas><div style="font-size:12px;opacity:.7">그래프를 누르면 일일→주별→월별 · 바깥을 누르면 닫기</div></div>';
 document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
