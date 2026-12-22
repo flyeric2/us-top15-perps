@@ -49,3 +49,12 @@ body:not(.ui-full)>header:not(.ui-topbar),body:not(.ui-full) .topbar{top:66px}
 .ui-home{width:64px;justify-content:center}
 .ui-topbar .theme-seg{width:115px}
 .ui-topbar .theme-seg button{flex:1;justify-content:center}
+
+/* Hub top cleanup (2026-12-22): no duplicate date/title/search row; radio lives in the common topbar */
+body.ui-hub .content>#radioBox,body.ui-hub .content>.theme-seg{position:absolute;visibility:hidden;pointer-events:none}
+.ui-topbar .radio{display:flex;align-items:center;gap:6px;margin:0!important}
+.ui-topbar .radio button{height:32px;box-sizing:border-box;display:inline-flex;align-items:center;padding:0 12px!important;font-size:12.5px;font-weight:700;border:0;border-radius:999px;white-space:nowrap;cursor:pointer}
+.ui-topbar .radio .rstop{display:none;padding:0 10px!important}
+.ui-topbar .radio.playing .rstop{display:inline-flex}
+.ui-topbar .radio .rname{font-size:12.5px;max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:640px){body.ui-hub .ui-title{display:none}.ui-topbar .radio button{padding:0 9px!important;font-size:12px}}
