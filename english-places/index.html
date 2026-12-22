@@ -120,41 +120,62 @@ function playNext(){
     autoIdx++;
     setTimeout(()=>{if(autoOn&&seq===autoSeq)playNext();},450);
   };
-  // onend가 안 불리는 브라우저 대비: 문장 길이 기반 타이머 폴백 (먼저 오는 쪽이 진행)
-  const words=d.en.trim().split(/\s+/).length;
-  const estMs=Math.max(2800,words/(2.4*rate)*1000+1800);
-  autoTimer=setTimeout(()=>{
-    if('speechSynthesis' in window)speechSynthesis.cancel();
-    advance();
-  },estMs);
   if(!('speechSynthesis' in window))return;
-  const u=new SpeechSynthesisUtterance(d.en);
-  u.lang='en-US';u.rate=rate;
-  const v=pickVoice();if(v)u.voice=v;
-  u.onend=advance;
-  u.onerror=advance;
-  speechSynthesis.speak(u);
-  // Chrome에서 speechSynthesis가 멈추는 버그 대비
-  autoWatch=setInterval(()=>{
-    if(!autoOn||seq!==autoSeq){clearAutoTimers();return;}
-    if(speechSynthesis.paused)speechSynthesis.resume();
-  },1000);
+  ensureEnglishVoice(()=>{
+    if(!autoOn||seq!==autoSeq||advanced)return;
+    const words=d.en.trim().split(/\s+/).length;
+    const estMs=Math.max(2800,words/(2.4*rate)*1000+1800);
+    autoTimer=setTimeout(()=>{
+      if('speechSynthesis' in window)speechSynthesis.cancel();
+      advance();
+    },estMs);
+    const u=new SpeechSynthesisUtterance(d.en);
+    u.lang='en-US';u.rate=rate;
+    const v=pickVoice();if(v)u.voice=v;
+    u.onend=advance;
+    u.onerror=advance;
+    speechSynthesis.speak(u);
+    autoWatch=setInterval(()=>{
+      if(!autoOn||seq!==autoSeq){clearAutoTimers();return;}
+      if(speechSynthesis.paused)speechSynthesis.resume();
+    },1000);
+  });
 }
+let cachedVoice=null;
 function pickVoice(){
-  const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.startsWith('en'));
-  const male=vs.find(v=>/Andrew|David|Guy|Christopher|Eric|Roger|Steffan|Brian|male/i.test(v.name)&&/US|en[-_]US/i.test(v.lang+v.name));
-  return male||vs.find(v=>v.lang==='en-US')||vs[0]||null;
+  if(cachedVoice)return cachedVoice;
+  const all=speechSynthesis.getVoices()||[];
+  const norm=v=>(v.lang||'').replace('_','-').toLowerCase();
+  const en=all.filter(v=>norm(v).startsWith('en'));
+  const us=en.filter(v=>norm(v)==='en-us');
+  const pool=us.length?us:en;
+  const male=pool.find(v=>/Andrew|Guy|Christopher|Eric|Roger|Steffan|David|Daniel|Alex|Brian/i.test(v.name));
+  cachedVoice=male||pool[0]||null;
+  return cachedVoice;
 }
-if('speechSynthesis' in window)speechSynthesis.onvoiceschanged=()=>{};
+function ensureEnglishVoice(cb){
+  if(!('speechSynthesis' in window)){cb();return;}
+  if(pickVoice()){cb();return;}
+  let done=false;
+  const finish=()=>{if(done)return;done=true;cb();};
+  const prev=speechSynthesis.onvoiceschanged;
+  speechSynthesis.onvoiceschanged=()=>{cachedVoice=null;if(prev)prev();if(pickVoice())finish();};
+  let tries=0;
+  const iv=setInterval(()=>{cachedVoice=null;if(pickVoice()||++tries>20){clearInterval(iv);finish();}},100);
+}
+if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{cachedVoice=null;pickVoice();};}
+window.__englishVoiceName=()=>{const v=pickVoice();return v?v.name+'|'+v.lang:null;};
 function speak(text,card){
   if(!('speechSynthesis' in window))return;
   speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);
-  u.lang='en-US';u.rate=rate;
-  const v=pickVoice();if(v)u.voice=v;
-  document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
-  if(card){card.classList.add('playing');u.onend=u.onerror=()=>card.classList.remove('playing');}
-  speechSynthesis.speak(u);
+  ensureEnglishVoice(()=>{
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang='en-US';u.rate=rate;
+    const v=pickVoice();if(v)u.voice=v;
+    document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
+    if(card){card.classList.add('playing');u.onend=u.onerror=()=>card.classList.remove('playing');}
+    speechSynthesis.speak(u);
+  });
 }
 function render(){
   const list=data.filter(d=>(cur==="전체"||d.place===cur)&&(!q||d.en.toLowerCase().includes(q)||d.ko.includes(q)));
