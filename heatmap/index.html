@@ -42,31 +42,7 @@
   #ticker .item .chg.up { color: #2ee6a8; }
   #ticker .item .chg.down { color: #ff8d94; }
   #ticker .sep { color: #33445f; font-size: 13px; }
-  #news {
-    position: absolute; bottom: 0; left: 0; right: 0; height: 40px;
-    background: #0e1420; border-top: 1px solid #22304a;
-    overflow: hidden; z-index: 15;
-    display: flex; align-items: center;
-  }
-  #news .label {
-    flex: none; height: 100%; display: flex; align-items: center;
-    padding: 0 16px; background: #b91c1c; color: #fff;
-    font-size: 16px; font-weight: 800; white-space: nowrap; z-index: 2;
-  }
-  #news .viewport { flex: 1; overflow: hidden; display: flex; align-items: center; }
-  #news .track {
-    display: inline-flex; white-space: nowrap; will-change: transform;
-    animation: ticker-scroll 120s linear infinite;
-  }
-  #news:hover .track { animation-play-state: paused; }
-  #news .seq { display: inline-flex; align-items: center; }
-  #news .item {
-    display: inline-flex; align-items: baseline; gap: 8px;
-    padding: 0 26px; font-size: 16px; color: #dbe6f4; font-weight: 600;
-  }
-  #news .item .src { color: #7f93ad; font-size: 13px; font-weight: 700; }
-  #news .sep { color: #b91c1c; font-size: 12px; }
-  #map { position: absolute; inset: 40px 0 40px 0; }
+  #map { position: absolute; inset: 40px 0 0 0; }
   .tile {
     position: absolute;
     border: none;
@@ -99,7 +75,7 @@
   }
   .sector-label .avg { font-variant-numeric: tabular-nums; font-weight: 700; }
   #bar {
-    position: absolute; left: 0; right: 0; bottom: 40px;
+    position: absolute; left: 0; right: 0; bottom: 0;
     display: flex; align-items: center; gap: 14px;
     padding: 8px 16px;
     background: rgba(11,14,20,.82);
@@ -150,9 +126,6 @@ html[data-theme="white"] #ticker .item .val{color:#101828}
 html[data-theme="white"] #ticker .item .chg.up{color:#0a8a5f}
 html[data-theme="white"] #ticker .item .chg.down{color:#d92d20}
 html[data-theme="white"] #ticker .sep{color:#c3cedd}
-html[data-theme="white"] #news{background:#ffffff;border-top-color:#dbe2ec}
-html[data-theme="white"] #news .item{color:#24344a}
-html[data-theme="white"] #news .item .src{color:#71839a}
 html[data-theme="white"] #map{background:#eef2f7}
 html[data-theme="white"] .sector-label{background:#e8edf4;color:#33465e}
 html[data-theme="white"] #bar{background:rgba(255,255,255,.92);color:#5a6b80}
@@ -163,13 +136,10 @@ html[data-theme="white"] #chartTip{background:rgba(255,255,255,.98);border-color
 html[data-theme="white"] #chartTip .ct-title{color:#101828}
 html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .ct-foot{color:#5a6b80}
 </style>
-<link rel="stylesheet" href="../common-ui.css?v=202612221320"><script defer src="../common-ui.js?v=202612221320" data-mode="full" data-hub="../hub/"></script></head>
+<link rel="stylesheet" href="../common-ui.css?v=202612221620"><script defer src="../common-ui.js?v=202612221620" data-mode="full" data-hub="../hub/"></script></head>
 <body>
 <div id="ticker"><div class="track" id="tickerTrack"></div></div>
 <div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div id="map"></div>
-<div id="news">
-  <div class="viewport"><div class="track" id="newsTrack"></div></div>
-</div>
 
 <div id="chartTip">
   <div class="ct-title"></div>
@@ -348,99 +318,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
       updateBtcTicker();
     }).catch(function () {
       setTickerText('[data-fx="date"]', "환율을 불러오지 못했습니다");
-    });
-  }
-
-  // ---------- 하단 미국 증시 속보 스크롤 ----------
-  var newsSignature = "";
-  function renderNews(items) {
-    // items: [{title, src}]
-    var clean = [];
-    var seen = {};
-    (items || []).forEach(function (it) {
-      var title = String((it && it.title) || "")
-        .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
-        .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, " ").trim();
-      if (!title || seen[title]) return;
-      seen[title] = true;
-      clean.push({ title: title, src: String((it && it.src) || "").trim() });
-    });
-    clean = clean.slice(0, 15);
-    if (!clean.length) return false;
-    var sig = clean.map(function (i) { return i.title; }).join("|");
-    if (sig === newsSignature) return true;
-    newsSignature = sig;
-    var track = document.getElementById("newsTrack");
-    track.innerHTML = "";
-    for (var copy = 0; copy < 2; copy++) {
-      var seq = document.createElement("span");
-      seq.className = "seq";
-      clean.forEach(function (it) {
-        var el = document.createElement("span");
-        el.className = "item";
-        var t = document.createElement("span");
-        t.textContent = it.title;
-        el.appendChild(t);
-        if (it.src) {
-          var s = document.createElement("span");
-          s.className = "src";
-          s.textContent = it.src;
-          el.appendChild(s);
-        }
-        var sep = document.createElement("span");
-        sep.className = "sep";
-        sep.textContent = "●";
-        el.appendChild(sep);
-        seq.appendChild(el);
-      });
-      track.appendChild(seq);
-    }
-    var chars = clean.reduce(function (n, i) { return n + i.title.length + 12; }, 0);
-    track.style.animationDuration = Math.max(70, Math.min(220, chars * 0.22)) + "s";
-    return true;
-  }
-
-  function loadNews() {
-    var cnbc = function (id) {
-      return "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(
-        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=" + id);
-    };
-    var gdelt = "https://api.gdeltproject.org/api/v2/doc/doc?query=" +
-      encodeURIComponent('("Wall Street" OR "stock market" OR Nasdaq OR "S&P 500") sourcelang:eng sourcecountry:US') +
-      "&mode=ArtList&maxrecords=20&sort=DateDesc&timespan=12h&format=json";
-    var sources = [
-      function () {
-        return fetchJSON(cnbc("10000664"), 12000).then(function (data) {
-          var items = ((data && data.items) || []).map(function (i) {
-            return { title: i.title, src: "CNBC" };
-          });
-          if (!renderNews(items)) throw new Error("no cnbc items");
-        });
-      },
-      function () {
-        return fetchJSON(cnbc("100003114"), 12000).then(function (data) {
-          var items = ((data && data.items) || []).map(function (i) {
-            return { title: i.title, src: "CNBC" };
-          });
-          if (!renderNews(items)) throw new Error("no cnbc items");
-        });
-      },
-      function () {
-        return fetchJSON(gdelt, 15000).then(function (data) {
-          var items = ((data && data.articles) || []).map(function (a) {
-            return { title: a.title, src: a.domain || "" };
-          });
-          if (!renderNews(items)) throw new Error("no gdelt items");
-        });
-      }
-    ];
-    var chain = Promise.reject(new Error("start"));
-    sources.forEach(function (fn) { chain = chain.catch(fn); });
-    chain.catch(function () {
-      if (!newsSignature) {
-        renderNews([{ title: "미국 증시 속보를 불러오는 중입니다…", src: "" }]);
-        newsSignature = "";
-      }
     });
   }
 
@@ -910,8 +787,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
   buildTicker();
   loadFx();
   setInterval(loadFx, 60 * 60 * 1000);
-  loadNews();
-  setInterval(loadNews, 5 * 60 * 1000);
   render();
   restLoad()
     .then(function () { connectWS(); })

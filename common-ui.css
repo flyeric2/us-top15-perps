@@ -23,9 +23,8 @@ body.ui-full .ui-topbar{box-sizing:border-box}
 body.ui-full .ui-bottombar{box-sizing:border-box}
 /* US heatmap absolute layers sit below/above the reserved bars */
 body.ui-full #ticker{top:var(--ui-top-reserve)}
-body.ui-full:has(#ticker) #map{inset:calc(var(--ui-top-reserve) + 40px) 0 calc(var(--ui-bottom-reserve) + 40px) 0}
-body.ui-full #news{bottom:var(--ui-bottom-reserve)}
-body.ui-full #bar{bottom:calc(var(--ui-bottom-reserve) + 40px)}
+body.ui-full:has(#ticker) #map{inset:calc(var(--ui-top-reserve) + 40px) 0 var(--ui-bottom-reserve) 0}
+body.ui-full #bar{bottom:var(--ui-bottom-reserve)}
 body.ui-full #err{top:calc(var(--ui-top-reserve) + 56px)}
 /* Rail map toolbar below the common top bar */
 body.ui-full .top-bar{top:var(--ui-top-reserve)}
