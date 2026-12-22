@@ -516,7 +516,7 @@ html[data-theme="white"] .hm-fs-btn:hover{border-color:rgba(113,76,182,.45);colo
 html[data-theme="white"] .hm-box.is-fs{background:#f5f5f7}
 html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"] .row[data-sym="ANTUSDT"] .nm b,html[data-theme="white"] .row[data-sym="SAMSUNGUSDT"] .nm b,html[data-theme="white"] .row[data-sym="SKHYNIXUSDT"] .nm b{color:#2563eb}
 </style>
-<link rel="stylesheet" href="./common-ui.css"><script defer src="./common-ui.js" data-mode="full" data-hub="./hub/"></script></head>
+<link rel="stylesheet" href="./common-ui.css?v=202612221140"><script defer src="./common-ui.js?v=202612221140" data-mode="full" data-hub="./hub/"></script></head>
 <body>
 <div class="app">
 
@@ -1685,7 +1685,7 @@ ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none'
   var W=1000;
   function fit(){
     var vw=document.documentElement.clientWidth||window.innerWidth||W;
-    var vh=document.documentElement.clientHeight||window.innerHeight||0;
+    var vh=Math.max(0,(document.documentElement.clientHeight||window.innerHeight||0)-128);
     var h=app.offsetHeight||1;
     var scale=Math.min(1.5,Math.max(0,vw-16)/W,vh?Math.max(0,vh-16)/h:1.5);
     app.style.zoom=scale;
