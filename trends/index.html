@@ -267,8 +267,9 @@
     .heat-tile:hover{filter:brightness(1.18);z-index:60;outline:2px solid #fff;outline-offset:-2px}
     .heat-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
     .heat-rank{font-family:'JetBrains Mono',monospace;font-weight:800;background:rgba(0,0,0,.34);border-radius:999px;padding:2px 8px;line-height:1.35}
-    .heat-kw{font-weight:900;line-height:1.18;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;text-shadow:0 1px 3px rgba(0,0,0,.35)}
-    .heat-src{font-size:11.5px;font-weight:700;opacity:.88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .heat-tile,.heat-tile .heat-kw,.heat-tile .heat-src,.heat-tile .heat-rank{color:#fff!important}
+    .heat-kw{font-weight:900;line-height:1.18;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;text-shadow:0 1px 3px rgba(0,0,0,.45),0 0 6px rgba(0,0,0,.25)}
+    .heat-src{font-size:11.5px;font-weight:700;opacity:.95;text-shadow:0 1px 3px rgba(0,0,0,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .heat-tile.small{padding:7px 8px}
     .heat-tile.small .heat-src{display:none}
     .heat-tile.tiny{padding:5px 6px}
@@ -489,7 +490,6 @@ html[data-theme="dark"] #briefTip .bt-summary{color:#d6dae2}
         el.style.left=(box.x+gap/2)+"px"; el.style.top=(box.y+gap/2)+"px";
         el.style.width=Math.max(0,box.w-gap)+"px"; el.style.height=Math.max(0,box.h-gap)+"px";
         el.style.background=heatColor(box.rank,sorted.length);
-        if(box.rank>=11&&box.rank<=15) el.style.color="#102018";
         const len=box.keyword.replace(/\s/g,"").length;
         let fs=Math.sqrt(area)/Math.max(4.2,len*0.62);
         fs=Math.max(12,Math.min(box.rank<=3?42:34,fs));
