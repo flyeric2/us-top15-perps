@@ -114,7 +114,7 @@
   .board{width:664px;min-width:664px;max-width:664px;background:linear-gradient(180deg,rgba(18,23,32,.75),rgba(12,15,21,.75));border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
   .head,.row{
     display:grid;
-    grid-template-columns:120px 50px 110px 96px 100px 100px;
+    grid-template-columns:84px 50px 110px 96px 72px 72px;
     align-items:center;gap:10px;
     padding:0 18px;
   }
@@ -401,7 +401,7 @@ h1{font-size:22px}
 .sorts button{font-size:14px;padding:8px 15px}
 .updated{font-size:13.5px}
 .board{width:960px;min-width:960px;max-width:960px}
-.head,.row{grid-template-columns:220px 115px 180px 140px 229px;gap:10px;padding:0 18px}
+.head,.row{grid-template-columns:149px 115px 180px 140px 145px 145px;gap:10px;padding:0 18px}
 .head{height:42px;font-size:14.5px}
 .row{height:54px}
 .row::before{top:9px;bottom:9px}
@@ -414,7 +414,7 @@ h1{font-size:22px}
 .pill{min-width:104px;padding:7px 10px;font-size:15.5px}
 .vol{font-size:14.5px}
 .vol small{font-size:11px;margin-top:3px}
-.spark-wrap,.spark{width:229px;min-width:229px;max-width:229px;height:42px}
+.spark-wrap,.spark{width:145px;min-width:145px;max-width:145px;height:42px}
 .spark-wait{font-size:11px}
 footer{margin-top:8px;font-size:11.5px;line-height:1.55}
 footer .note{max-width:720px}
@@ -568,6 +568,7 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
       <div role="columnheader">24h 추이</div>
+      <div role="columnheader">30일 추이</div>
     </div>
     <div id="rows"></div>
   </div>
@@ -905,6 +906,38 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
     sparkClass(sym);
   }
 
+
+  // 30일 미니 그래프: klines.json data30(바이낸스 선물 일봉 30개), 24h와 같은 크기
+  function drawSpark30(sym, rows) {
+    var n = nodes[sym];
+    if (!n || !n.svg30 || !rows || rows.length < 2) return;
+    var closes = rows.map(function(r){return r[1];});
+    var W = 100, H = 32, padX = 5, padY = 4;
+    var lo = Math.min.apply(null, closes), hi = Math.max.apply(null, closes), span = hi - lo;
+    var xs = [], ys = [], i;
+    for (i = 0; i < closes.length; i++) {
+      xs[i] = padX + (W - padX * 2) * (i / (closes.length - 1));
+      ys[i] = span > 0 ? padY + (H - padY * 2) * (1 - (closes[i] - lo) / span) : H / 2;
+    }
+    var d = "M" + xs[0].toFixed(1) + " " + ys[0].toFixed(1);
+    for (i = 1; i < xs.length; i++) d += "L" + xs[i].toFixed(1) + " " + ys[i].toFixed(1);
+    var col = closes[closes.length-1] > closes[0] ? "#16c784" : (closes[closes.length-1] < closes[0] ? "#ea3943" : "#8a8478");
+    n.svg30.setAttribute("viewBox", "0 0 " + W + " " + H);
+    n.svg30.setAttribute("width", W); n.svg30.setAttribute("height", H);
+    n.svg30.setAttribute("class", "spark" + (col === "#16c784" ? " up" : col === "#ea3943" ? " down" : " flat"));
+    n.line30.setAttribute("d", d); n.line30.style.stroke = col;
+    n.area30.setAttribute("d", d + "L" + xs[xs.length-1].toFixed(1) + " " + H + "L" + xs[0].toFixed(1) + " " + H + "Z");
+    var stops = n.svg30.querySelectorAll("stop");
+    for (i = 0; i < stops.length; i++) stops[i].setAttribute("stop-color", col);
+    n.base30.setAttribute("x1", padX); n.base30.setAttribute("x2", W - padX);
+    n.base30.setAttribute("y1", ys[0].toFixed(1)); n.base30.setAttribute("y2", ys[0].toFixed(1));
+    n.base30.style.stroke = col;
+    n.dot30.setAttribute("cx", xs[xs.length-1].toFixed(1));
+    n.dot30.setAttribute("cy", ys[ys.length-1].toFixed(1));
+    n.dot30.style.fill = col;
+    if (n.wrap30) n.wrap30.classList.add("ready");
+  }
+
   var dirty = {}, sparkTimer = null;
   function scheduleSpark(sym) {
     dirty[sym] = true;
@@ -1123,6 +1156,21 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
             '<circle class="edge" r="2.6" data-f="sparkdot"/>' +
           '</svg>' +
           '<div class="spark-tip" data-f="sparktip"><i>–</i><b>–</b></div>' +
+        '</div>' +
+        '<div class="spark-wrap" data-f="sparkwrap30" data-sym="' + a.sym + '">' +
+          '<div class="spark-ph"></div>' +
+          '<svg class="spark empty" data-f="spark30" role="img" preserveAspectRatio="none" focusable="false"' +
+            ' aria-label="' + a.name + ' 최근 30일 가격 추이 그래프">' +
+            '<defs><linearGradient id="sg30-' + a.sym + '" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0" stop-color="#8a8478" stop-opacity=".34"/>' +
+              '<stop offset=".7" stop-color="#8a8478" stop-opacity=".08"/>' +
+              '<stop offset="1" stop-color="#8a8478" stop-opacity="0"/>' +
+            '</linearGradient></defs>' +
+            '<path class="area" data-f="sparkarea30" fill="url(#sg30-' + a.sym + ')"/>' +
+            '<line class="base" data-f="sparkbase30"/>' +
+            '<path class="line" data-f="sparkline30"/>' +
+            '<circle class="edge" r="2.6" data-f="sparkdot30"/>' +
+          '</svg>' +
         '</div>';
 
       var q = function (sel) { return row.querySelector('[data-f="' + sel + '"]'); };
@@ -1132,7 +1180,8 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
         wrap: wrap, svg: svg,
         area: q("sparkarea"), line: q("sparkline"), base: q("sparkbase"),
         dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip"),
-        wait: q("sparkwait"), stops: svg.querySelectorAll("stop")
+        wait: q("sparkwait"), stops: svg.querySelectorAll("stop"),
+        wrap30: q("sparkwrap30"), svg30: q("spark30"), area30: q("sparkarea30"), line30: q("sparkline30"), base30: q("sparkbase30"), dot30: q("sparkdot30")
       };
       bindSpark(a.sym, wrap);
 
@@ -1645,6 +1694,8 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
       var n=nodes[sym]; if(n){n.failed=false;setSparkState(sym);}
       drawSpark(sym);
     });
+    var d30=(j&&j.data30)||{};
+    Object.keys(d30).forEach(function(sym){ drawSpark30(sym, d30[sym]); });
   }).catch(function(){}).then(function(){ loadAllHistory(); });
   setInterval(function () { loadAllHistory(true); }, HIST_REFRESH);
   // 초기에 그래프가 그려질 수 있도록 한 프레임 뒤 한 번 더 시도(구형 사파리 첫 페인트 대비)
