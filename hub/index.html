@@ -514,6 +514,19 @@ html[data-theme="white"] .up{color:#d70015}html[data-theme="white"] .dn{color:#0
 .grid{width:min(100%,calc((100dvh - 292px)*2.3333))}
 @media(max-width:640px){.eng-card{padding:14px 15px;min-height:92px;gap:12px;margin-bottom:10px}.eng-thumb{width:46px;height:46px}.eng-card .qtext{font-size:20px;margin-top:4px}.eng-card .issue-sum,.eng-card .qen{font-size:14px;margin-top:4px}.grid{width:100%}}
 @media(min-width:641px) and (max-height:700px){.eng-card{padding:12px 18px;min-height:88px}.eng-card .qtext{font-size:23px}.grid{width:100%}}
+
+/* Widgets taller, less cramped (2026-12-22) */
+.widgets{gap:14px;margin-bottom:12px}
+.widget{padding:16px 20px;border-radius:20px;min-height:98px}
+.wlabel{font-size:12.5px}
+.wbig{font-size:31px;margin-top:6px}
+.wbig .unit{font-size:16px}
+.wsub{font-size:13.5px;margin-top:4px}
+.fxgrid{margin-top:7px;font-size:13.5px;gap:3px 16px}
+.fxgrid .btc{font-size:12.5px}
+.grid{width:min(100%,calc((100dvh - 322px)*2.3333))}
+@media(max-width:640px){.widgets{gap:10px;margin-bottom:10px}.widget{padding:13px 14px;min-height:86px}.wbig{font-size:25px;margin-top:4px}.wsub{font-size:12.5px}.fxgrid{font-size:12.5px;margin-top:5px}.grid{width:100%}}
+@media(min-width:641px) and (max-height:700px){.widget{padding:12px 16px;min-height:82px}.wbig{font-size:27px}.grid{width:100%}}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
