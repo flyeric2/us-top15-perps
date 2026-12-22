@@ -527,6 +527,26 @@ html[data-theme="white"] .up{color:#d70015}html[data-theme="white"] .dn{color:#0
 .grid{width:min(100%,calc((100dvh - 322px)*2.3333))}
 @media(max-width:640px){.widgets{gap:10px;margin-bottom:10px}.widget{padding:13px 14px;min-height:86px}.wbig{font-size:25px;margin-top:4px}.wsub{font-size:12.5px}.fxgrid{font-size:12.5px;margin-top:5px}.grid{width:100%}}
 @media(min-width:641px) and (max-height:700px){.widget{padding:12px 16px;min-height:82px}.wbig{font-size:27px}.grid{width:100%}}
+</style><style id="hub-fit">
+/* Balanced 3-zone layout: uniform gaps, grid fills remaining screen (2026-12-22) */
+.content{gap:12px}
+.head,.widgets,.eng-card{margin-bottom:0!important}
+.head h1,.head .search,.head .radio,.head .theme-seg{margin-bottom:0!important}
+.grid{flex:1 1 auto;min-height:0;width:100%!important;align-self:stretch;align-content:stretch;justify-content:stretch}
+.grid a.card{aspect-ratio:auto;width:auto;height:100%}
+.grid.compact a.card{padding:5px 3px;border-radius:14px}
+.grid.compact a.card .icon{width:33px;height:33px;border-radius:11px;margin-bottom:4px}
+.grid.compact a.card .icon svg{width:19px;height:19px}
+.grid.compact a.card .icon .glyph{font-size:15px}
+.grid.compact a.card .t{font-size:11px;line-height:1.15}
+.grid.compact a.card .s{display:none}
+.grid.large a.card .icon{width:56px;height:56px;border-radius:17px}
+.grid.large a.card .icon svg{width:33px;height:33px}
+.grid.large a.card .icon .glyph{font-size:30px}
+.grid.large a.card .t{font-size:18px}
+.grid.large a.card .s{font-size:13px}
+footer{margin-top:0}
+@media(max-width:640px){.widget{min-width:0;overflow:hidden}.fxgrid{font-size:11px;gap:2px 8px}.fxgrid .btc{font-size:10.5px;white-space:normal}.wbig{font-size:22px}}
 </style></head><body>
 <div class="window">
 <div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
@@ -820,4 +840,31 @@ document.addEventListener("click",function(e){if(!box.contains(e.target))setOpen
 if(/[?&]clock=open/.test(location.search))setOpen(true);
 })();
 </script>
-</body></html>
+<script id="hub-fit-js">(function(){
+var grid=document.getElementById('grid');if(!grid)return;
+function fit(){
+ var n=grid.children.length,W=grid.clientWidth,H=grid.clientHeight;
+ if(!n||W<50||H<50)return;
+ var gap=parseFloat(getComputedStyle(grid).columnGap)||8,best=null;
+ for(var cols=3;cols<=10;cols++){
+  var rows=Math.ceil(n/cols);
+  var cw=(W-gap*(cols-1))/cols,ch=(H-gap*(rows-1))/rows;
+  if(cw<60||ch<60)continue;
+  var score=Math.abs(Math.log(cw/ch))+(cols*rows-n)*0.03;
+  if(!best||score<best.score)best={cols:cols,rows:rows,cw:cw,ch:ch,score:score};
+ }
+ if(!best)return;
+ grid.style.gridTemplateColumns='repeat('+best.cols+',minmax(0,1fr))';
+ grid.style.gridTemplateRows='repeat('+best.rows+',minmax(0,1fr))';
+ var cell=Math.min(best.cw,best.ch);
+ grid.classList.toggle('compact',cell<120);
+ grid.classList.toggle('large',cell>185);
+}
+var raf=0;function queue(){cancelAnimationFrame(raf);raf=requestAnimationFrame(fit);}
+window.addEventListener('resize',queue);
+window.addEventListener('orientationchange',queue);
+if(window.ResizeObserver){new ResizeObserver(queue).observe(grid);}
+document.addEventListener('DOMContentLoaded',queue);
+window.addEventListener('load',queue);
+queue();setTimeout(queue,300);setTimeout(queue,1000);
+})();</script></body></html>
