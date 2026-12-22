@@ -578,7 +578,7 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-22 08:00 KST 확인 · 미국 12/21 마감 / KRX 12/21 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
+  /* ── 대상 종목 (2026-12-22 11:47 KST 확인 · 미국 12/21 마감 / KRX 12/22 장중 시총 큰 순서, CompaniesMarketCap 기준) ───
      미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 20종목. (존슨앤드존슨·엑슨모빌 제외, 2026-12-21~22)      */
   var ASSETS = [
     { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.970 },
@@ -595,12 +595,12 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
     { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.227 },
     { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.170 },
     { rank: 14, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.96336 },
-    { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.90657 },
-    { rank: 16, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.90452 },
+    { rank: 15, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.90452 },
+    { rank: 16, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.88221 },
     { rank: 17, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.83570 },
     { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.81243 },
     { rank: 19, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.80668 },
-    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.65959 }
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.63037 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
@@ -1102,7 +1102,7 @@ html[data-theme="white"] .row[data-sym="TSLAUSDT"] .nm b,html[data-theme="white"
         '<div class="name">' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
-        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-22 02:47 KST 기준">' + fCap(a.cap) + "</div>" +
+        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-22 11:47 KST 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
         '<div class="spark-wrap" data-f="sparkwrap" data-sym="' + a.sym + '">' +
