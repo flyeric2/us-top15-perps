@@ -75,8 +75,15 @@ html[data-theme="dark"] .speak{color:#7fd1c8}
 </div>
 <script>
 const PLACES=["공항","버스","지하철","택시","호텔","식당","백화점","관광지","병원·약국","길 묻기·긴급상황"];
-let data=[],cur="전체",q="",rate=0.92,autoOn=false,autoIdx=0,currentList=[],cardEls=[],autoTimer=null,autoWatch=null,autoSeq=0;
+const AUDIO_V="20261222a";
+let data=[],cur="전체",q="",rate=1.0,autoOn=false,autoIdx=0,currentList=[],cardEls=[],autoTimer=null,autoSeq=0;
 const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),count=document.getElementById('count');
+const player=new Audio();
+player.preload='auto';
+try{player.preservesPitch=true;}catch(e){}
+const preloader=new Audio();
+preloader.preload='auto';
+function audioSrc(d){return 'audio/'+String(d.idx).padStart(4,'0')+'.mp3?v='+AUDIO_V;}
 ["전체",...PLACES].forEach(p=>{
   const b=document.createElement('button');b.className='tab'+(p==="전체"?' on':'');b.textContent=p;
   b.onclick=()=>{stopAuto();cur=p;document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.textContent===p));render();};
@@ -84,8 +91,8 @@ const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),
 });
 document.getElementById('search').addEventListener('input',e=>{stopAuto();q=e.target.value.trim().toLowerCase();render();});
 const autoBtn=document.getElementById('autoBtn'),slowBtn=document.getElementById('slowBtn'),normalBtn=document.getElementById('normalBtn');
-slowBtn.onclick=()=>{rate=0.72;slowBtn.classList.add('on');normalBtn.classList.remove('on');};
-normalBtn.onclick=()=>{rate=0.92;normalBtn.classList.add('on');slowBtn.classList.remove('on');};
+slowBtn.onclick=()=>{rate=0.78;player.playbackRate=rate;slowBtn.classList.add('on');normalBtn.classList.remove('on');};
+normalBtn.onclick=()=>{rate=1.0;player.playbackRate=rate;normalBtn.classList.add('on');slowBtn.classList.remove('on');};
 autoBtn.onclick=()=>{autoOn?stopAuto():startAuto();};
 function startAuto(){
   if(!currentList.length)return;
@@ -95,13 +102,13 @@ function startAuto(){
 }
 function clearAutoTimers(){
   if(autoTimer){clearTimeout(autoTimer);autoTimer=null;}
-  if(autoWatch){clearInterval(autoWatch);autoWatch=null;}
 }
 function stopAuto(){
   autoSeq++;clearAutoTimers();
+  player.onended=null;player.onerror=null;
+  player.pause();
   if(!autoOn)return;
   autoOn=false;
-  if('speechSynthesis' in window)speechSynthesis.cancel();
   autoBtn.textContent='▶ 자동 재생';autoBtn.classList.remove('playing');
   document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
 }
@@ -120,62 +127,27 @@ function playNext(){
     autoIdx++;
     setTimeout(()=>{if(autoOn&&seq===autoSeq)playNext();},450);
   };
-  if(!('speechSynthesis' in window))return;
-  ensureEnglishVoice(()=>{
-    if(!autoOn||seq!==autoSeq||advanced)return;
-    const words=d.en.trim().split(/\s+/).length;
-    const estMs=Math.max(2800,words/(2.4*rate)*1000+1800);
-    autoTimer=setTimeout(()=>{
-      if('speechSynthesis' in window)speechSynthesis.cancel();
-      advance();
-    },estMs);
-    const u=new SpeechSynthesisUtterance(d.en);
-    u.lang='en-US';u.rate=rate;
-    const v=pickVoice();if(v)u.voice=v;
-    u.onend=advance;
-    u.onerror=advance;
-    speechSynthesis.speak(u);
-    autoWatch=setInterval(()=>{
-      if(!autoOn||seq!==autoSeq){clearAutoTimers();return;}
-      if(speechSynthesis.paused)speechSynthesis.resume();
-    },1000);
-  });
+  const next=currentList[autoIdx+1];
+  if(next){preloader.src=audioSrc(next);}
+  player.onended=advance;
+  player.onerror=()=>{setTimeout(advance,600);};
+  player.src=audioSrc(d);
+  player.playbackRate=rate;
+  const words=d.en.trim().split(/\s+/).length;
+  const estMs=Math.max(3500,words/(2.2*rate)*1000+2500);
+  autoTimer=setTimeout(advance,estMs);
+  const pr=player.play();
+  if(pr&&pr.catch)pr.catch(()=>{setTimeout(advance,600);});
 }
-let cachedVoice=null;
-function pickVoice(){
-  if(cachedVoice)return cachedVoice;
-  const all=speechSynthesis.getVoices()||[];
-  const norm=v=>(v.lang||'').replace('_','-').toLowerCase();
-  const en=all.filter(v=>norm(v).startsWith('en'));
-  const us=en.filter(v=>norm(v)==='en-us');
-  const pool=us.length?us:en;
-  const male=pool.find(v=>/Andrew|Guy|Christopher|Eric|Roger|Steffan|David|Daniel|Alex|Brian/i.test(v.name));
-  cachedVoice=male||pool[0]||null;
-  return cachedVoice;
-}
-function ensureEnglishVoice(cb){
-  if(!('speechSynthesis' in window)){cb();return;}
-  if(pickVoice()){cb();return;}
-  let done=false;
-  const finish=()=>{if(done)return;done=true;cb();};
-  const prev=speechSynthesis.onvoiceschanged;
-  speechSynthesis.onvoiceschanged=()=>{cachedVoice=null;if(prev)prev();if(pickVoice())finish();};
-  let tries=0;
-  const iv=setInterval(()=>{cachedVoice=null;if(pickVoice()||++tries>20){clearInterval(iv);finish();}},100);
-}
-if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{cachedVoice=null;pickVoice();};}
-window.__englishVoiceName=()=>{const v=pickVoice();return v?v.name+'|'+v.lang:null;};
-function speak(text,card){
-  if(!('speechSynthesis' in window))return;
-  speechSynthesis.cancel();
-  ensureEnglishVoice(()=>{
-    const u=new SpeechSynthesisUtterance(text);
-    u.lang='en-US';u.rate=rate;
-    const v=pickVoice();if(v)u.voice=v;
-    document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
-    if(card){card.classList.add('playing');u.onend=u.onerror=()=>card.classList.remove('playing');}
-    speechSynthesis.speak(u);
-  });
+function speak(d,card){
+  autoSeq++;clearAutoTimers();
+  document.querySelectorAll('.card.playing').forEach(c=>c.classList.remove('playing'));
+  if(card)card.classList.add('playing');
+  player.onended=player.onerror=()=>{if(card)card.classList.remove('playing');};
+  player.src=audioSrc(d);
+  player.playbackRate=rate;
+  const pr=player.play();
+  if(pr&&pr.catch)pr.catch(()=>{if(card)card.classList.remove('playing');});
 }
 function render(){
   const list=data.filter(d=>(cur==="전체"||d.place===cur)&&(!q||d.en.toLowerCase().includes(q)||d.ko.includes(q)));
@@ -188,13 +160,13 @@ function render(){
     c.innerHTML='<span class="place">('+d.place+')</span><div class="en"></div><div class="ko"></div><div class="speak">🔊 눌러서 듣기</div>';
     c.querySelector('.en').textContent=d.en;
     c.querySelector('.ko').textContent=d.ko;
-    c.onclick=()=>{stopAuto();speak(d.en,c);};
+    c.onclick=()=>{stopAuto();speak(d,c);};
     cardEls.push(c);
     frag.appendChild(c);
   });
   grid.appendChild(frag);
 }
-fetch('expressions.json?v='+Date.now()).then(r=>r.json()).then(j=>{data=j;render();})
+fetch('expressions.json?v='+Date.now()).then(r=>r.json()).then(j=>{data=j.map((d,i)=>Object.assign({idx:i},d));render();})
 .catch(()=>{count.textContent='데이터를 불러오지 못했습니다.';});
 </script>
 </body>
