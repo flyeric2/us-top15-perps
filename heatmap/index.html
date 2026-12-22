@@ -13,36 +13,7 @@
     cursor: default;
   }
   body.idle { cursor: none; }
-  #ticker {
-    position: absolute; top: 0; left: 0; right: 0; height: 40px;
-    background: #0e1420; border-bottom: 1px solid #22304a;
-    overflow: hidden; z-index: 15;
-    display: flex; align-items: center;
-  }
-  #ticker .track {
-    display: inline-flex; white-space: nowrap; will-change: transform;
-    animation: ticker-scroll 45s linear infinite;
-  }
-  #ticker:hover .track { animation-play-state: paused; }
-  @keyframes ticker-scroll {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-  #ticker .seq { display: inline-flex; align-items: center; }
-  #ticker .item {
-    display: inline-flex; align-items: baseline; gap: 7px;
-    padding: 0 22px; font-size: 17px; color: #9fb0c6; font-weight: 700;
-  }
-  #ticker .item .val { color: #f2f6fc; font-variant-numeric: tabular-nums; }
-  /* BTC 값이 바뀔 때 트랙 너비가 변해 환율 글자가 튀지 않도록 고정폭 */
-  #ticker [data-btc="price"] { display: inline-block; min-width: 8ch; }
-  #ticker [data-btc="chg"] { display: inline-block; min-width: 7.5ch; }
-  #ticker [data-btc="krw"] { display: inline-block; min-width: 10ch; }
-  #ticker .item .chg { font-size: 15px; font-variant-numeric: tabular-nums; }
-  #ticker .item .chg.up { color: #2ee6a8; }
-  #ticker .item .chg.down { color: #ff8d94; }
-  #ticker .sep { color: #33445f; font-size: 13px; }
-  #map { position: absolute; inset: 40px 0 0 0; }
+  #map { position: absolute; inset: 0; }
   .tile {
     position: absolute;
     border: none;
@@ -120,12 +91,6 @@ html{--seg-bg:#1a2130;--seg-line:#2a3448;--seg-text:#9fb0c6;--seg-on-bg:#e9eef6;
 html[data-theme="white"]{color-scheme:light;--seg-bg:#ffffff;--seg-line:#dbe2ec;--seg-text:#5a6b80;--seg-on-bg:#16202e;--seg-on-text:#ffffff}
 html[data-theme="white"],html[data-theme="white"] body{background:#f5f7fa}
 html[data-theme="white"] body{color:#16202e}
-html[data-theme="white"] #ticker{background:#ffffff;border-bottom-color:#dbe2ec}
-html[data-theme="white"] #ticker .item{color:#5a6b80}
-html[data-theme="white"] #ticker .item .val{color:#101828}
-html[data-theme="white"] #ticker .item .chg.up{color:#0a8a5f}
-html[data-theme="white"] #ticker .item .chg.down{color:#d92d20}
-html[data-theme="white"] #ticker .sep{color:#c3cedd}
 html[data-theme="white"] #map{background:#eef2f7}
 html[data-theme="white"] .sector-label{background:#e8edf4;color:#33465e}
 html[data-theme="white"] #bar{background:rgba(255,255,255,.92);color:#5a6b80}
@@ -136,9 +101,8 @@ html[data-theme="white"] #chartTip{background:rgba(255,255,255,.98);border-color
 html[data-theme="white"] #chartTip .ct-title{color:#101828}
 html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .ct-foot{color:#5a6b80}
 </style>
-<link rel="stylesheet" href="../common-ui.css?v=202612221620"><script defer src="../common-ui.js?v=202612221620" data-mode="full" data-hub="../hub/"></script></head>
+<link rel="stylesheet" href="../common-ui.css?v=202612230440"><script defer src="../common-ui.js?v=202612230440" data-mode="full" data-hub="../hub/"></script></head>
 <body>
-<div id="ticker"><div class="track" id="tickerTrack"></div></div>
 <div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div id="map"></div>
 
 <div id="chartTip">
@@ -220,106 +184,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     MRKUSDT: "헬스케어", UNHUSDT: "헬스케어", AMGNUSDT: "헬스케어",
     CATUSDT: "에너지·산업재", GSUSDT: "금융", MCDUSDT: "경기소비재"
   };
-
-  // ---------- 상단 환율·비트코인 스크롤 티커 (우 → 좌) ----------
-  // 환율은 원화 기준. unit: 표시 단위 (일본 100엔, 베트남 100동)
-  var FX_ITEMS = [
-    { key: "usd", label: "🇺🇸 미국 달러", unit: 1,   digits: 1 },
-    { key: "cny", label: "🇨🇳 중국 위안", unit: 1,   digits: 1 },
-    { key: "jpy", label: "🇯🇵 일본 100엔", unit: 100, digits: 1 },
-    { key: "twd", label: "🇹🇼 대만 달러", unit: 1,   digits: 2 },
-    { key: "thb", label: "🇹🇭 태국 바트", unit: 1,   digits: 2 },
-    { key: "vnd", label: "🇻🇳 베트남 100동", unit: 100, digits: 2 },
-    { key: "aud", label: "🇦🇺 호주 달러", unit: 1,   digits: 1 },
-    { key: "cad", label: "🇨🇦 캐나다 달러", unit: 1, digits: 1 },
-    { key: "eur", label: "🇪🇺 유럽 유로", unit: 1,   digits: 1 }
-  ];
-  var fxKrwPerUsd = null;   // USD/KRW (비트코인 원화 환산용)
-  var btcState = null;      // {price, chg} 바이낸스 BTCUSDT 실시간
-
-  function buildTicker() {
-    var track = document.getElementById("tickerTrack");
-    if (!track || track.children.length) return;
-    for (var copy = 0; copy < 2; copy++) {
-      var seq = document.createElement("span");
-      seq.className = "seq";
-      FX_ITEMS.forEach(function (it) {
-        var el = document.createElement("span");
-        el.className = "item";
-        el.innerHTML = '<span class="lab"></span><span class="val" data-fx="' + it.key + '">—</span><span class="sep">●</span>';
-        el.children[0].textContent = it.label;
-        seq.appendChild(el);
-      });
-      var btc = document.createElement("span");
-      btc.className = "item";
-      btc.innerHTML = '<span class="lab">₿ 비트코인</span><span class="val" data-btc="price">—</span>' +
-        '<span class="chg" data-btc="chg"></span><span class="val" data-btc="krw"></span><span class="sep">●</span>';
-      seq.appendChild(btc);
-      var note = document.createElement("span");
-      note.className = "item";
-      note.innerHTML = '<span class="lab" data-fx="date">환율 불러오는 중…</span><span class="sep">●</span>';
-      seq.appendChild(note);
-      track.appendChild(seq);
-    }
-  }
-
-  function setTickerText(selector, text) {
-    var els = document.querySelectorAll(selector);
-    for (var i = 0; i < els.length; i++) if(els[i].textContent!==text) els[i].textContent = text;
-  }
-
-  var lastBtcUpd=0; function updateBtcTicker() { if(Date.now()-lastBtcUpd<5000) return; lastBtcUpd=Date.now();
-    if (!btcState || isNaN(btcState.price)) return;
-    setTickerText('[data-btc="price"]',
-      "$" + Math.round(btcState.price).toLocaleString("en-US"));
-    var chgText = isNaN(btcState.chg) ? ""
-      : (btcState.chg >= 0 ? "+" : "") + btcState.chg.toFixed(2) + "%";
-    setTickerText('[data-btc="chg"]', chgText);
-    var chgEls = document.querySelectorAll('[data-btc="chg"]');
-    for (var i = 0; i < chgEls.length; i++) {
-      chgEls[i].className = "chg " + (btcState.chg >= 0 ? "up" : "down");
-    }
-    if (fxKrwPerUsd) {
-      var krw = btcState.price * fxKrwPerUsd;
-      setTickerText('[data-btc="krw"]',
-        "약 " + (krw / 10000).toLocaleString("ko-KR", { maximumFractionDigits: 0 }) + "만원");
-    }
-  }
-
-  function applyFx(rates, dateText) {
-    // rates: 1 USD = rates[통화] (예: krw 1325, jpy 161)
-    if (!rates || !rates.krw) return false;
-    fxKrwPerUsd = rates.krw;
-    FX_ITEMS.forEach(function (it) {
-      var perUsd = it.key === "usd" ? 1 : rates[it.key];
-      if (!perUsd) return;
-      var krw = (rates.krw / perUsd) * it.unit;
-      setTickerText('[data-fx="' + it.key + '"]',
-        krw.toLocaleString("ko-KR", {
-          minimumFractionDigits: it.digits, maximumFractionDigits: it.digits
-        }) + "원");
-    });
-    if (dateText) setTickerText('[data-fx="date"]', "환율 " + dateText + " 기준");
-    updateBtcTicker();
-    return true;
-  }
-
-  function loadFx() {
-    // 국내 소스 통일: 네이버 금융(하나은행 고시) 시간당 수집 fx.json
-    fetchJSON("fx.json?t=" + Date.now(), 8000).then(function (d) {
-      if (!d || !d.usd) throw new Error("bad fx");
-      fxKrwPerUsd = d.usd;
-      FX_ITEMS.forEach(function (it) {
-        if (!d[it.key]) return;
-        setTickerText('[data-fx="' + it.key + '"]',
-          d[it.key].toLocaleString("ko-KR", { minimumFractionDigits: it.digits, maximumFractionDigits: it.digits }) + "원");
-      });
-      setTickerText('[data-fx="date"]', "환율 네이버 금융 " + (d.updated || "") + " 기준");
-      updateBtcTicker();
-    }).catch(function () {
-      setTickerText('[data-fx="date"]', "환율을 불러오지 못했습니다");
-    });
-  }
 
   // www.binance.com도 같은 /fapi/v1 경로를 제공한다 (fapi 호스트가 막힌 환경 대비, 기존 대시보드와 동일)
   var HOSTS = ["https://fapi.binance.com", "https://www.binance.com", "https://fapi1.binance.com", "https://fapi2.binance.com", "https://fapi4.binance.com"];
@@ -527,7 +391,7 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     });
   }
 
-  // 틱마다 전체 타일을 다시 그리면 메인 스레드가 막혀 상단 환율 티커가 깜박인다.
+  // 틱마다 전체 타일을 다시 그리면 메인 스레드가 막힌다.
   // 0.2초에 한 번으로 합쳐서 그린다 (시세 표시는 그대로 실시간에 가깝다).
   var renderQueued = false;
   function scheduleRender() {
@@ -537,11 +401,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
   }
 
   function applyTick(sym, price, chg) {
-    if (sym === "BTCUSDT") {
-      btcState = { price: price, chg: chg };
-      updateBtcTicker();
-      return;
-    }
     var prev = state[sym];
     state[sym] = { price: price, chg: chg };
     lastUpdate = Date.now();
@@ -596,13 +455,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
           got++;
         }
       });
-      if (idx.BTCUSDT) {
-        btcState = {
-          price: parseFloat(idx.BTCUSDT.lastPrice),
-          chg: parseFloat(idx.BTCUSDT.priceChangePercent)
-        };
-        updateBtcTicker();
-      }
       if (got) { lastUpdate = Date.now(); render(); }
       return got;
     });
@@ -614,7 +466,7 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     // 상장 확인된 종목만 구독한다 (없는 심볼이 섞이면 연결 전체가 끊길 수 있음)
     var syms = ((validSyms && validSyms.length)
       ? validSyms
-      : ASSETS.map(function (a) { return a.sym; })).concat(["BTCUSDT"]);
+      : ASSETS.map(function (a) { return a.sym; }));
     var streams = syms.map(function (s) { return s.toLowerCase() + "@ticker"; }).join("/");
     var base = WS_HOSTS[wsTryIdx % WS_HOSTS.length];
     try { ws = new WebSocket(base + streams); }
@@ -784,9 +636,6 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
 
   window.addEventListener("resize", render);
 
-  buildTicker();
-  loadFx();
-  setInterval(loadFx, 60 * 60 * 1000);
   render();
   restLoad()
     .then(function () { connectWS(); })
