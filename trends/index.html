@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
+<html lang="ko" data-theme="white">
+<head><script>(function(){var K="theme-trends",D="white";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light" />
@@ -304,6 +304,32 @@ h1{font-weight:600;letter-spacing:-.02em}
 #briefTip .bt-loading{color:var(--muted)}
 .heat-legend{border-radius:16px}
 
+
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;flex:none;gap:2px;padding:2px;border:1px solid var(--seg-line,var(--line,#d8d8de));border-radius:999px;background:var(--seg-bg,var(--card,#fff))}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:var(--seg-text,var(--sub,#6e6e73));cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--seg-on-bg,var(--text,#1d1d1f));color:var(--seg-on-text,var(--bg,#fff))}
+.theme-seg button:focus-visible{outline:3px solid rgba(124,58,237,.45);outline-offset:1px}
+
+html[data-theme="dark"],html[data-theme="dark"] body{color-scheme:dark;--bg:#0b0d12;--surface:#171a21;--surface-2:#1e222b;--text:#f4f4f6;--muted:#a7adb8;--line:#2a2f3a;--accent:#a78bfa;--stage-bg:#0b0d12;--parchment:#12151c;--ink:#f4f4f6;--wine:#7f1d2d;--violet:#a78bfa;--lilac:#3b2f5e;--lagoon:#2dd4bf;--paper:#171a21;--mist:#2a2f3a}
+html[data-theme="dark"] ::selection{background:#4c1d95;color:#fff}
+html[data-theme="dark"] .badge{background:#7f1d2d;color:#fff}
+html[data-theme="dark"] .btn,html[data-theme="dark"] .select-theme{background:#171a21;border-color:var(--line);color:var(--text)}
+html[data-theme="dark"] .btn:hover,html[data-theme="dark"] .select-theme:hover{border-color:rgba(167,139,250,.55)}
+html[data-theme="dark"] .hub-back:hover{color:#c4b5fd}
+html[data-theme="dark"] .btn.active{background:#2e1065;border-color:#8b5cf6;color:#c4b5fd}
+html[data-theme="dark"] .btn.primary{background:#7f1d2d;border-color:#7f1d2d;color:#fff}
+html[data-theme="dark"] .btn.primary:hover{background:#881337;border-color:#881337}
+html[data-theme="dark"] .cloud-card{box-shadow:0 12px 36px rgba(0,0,0,.45)}
+html[data-theme="dark"] .cloud-stage{background:#0b0d12}
+html[data-theme="dark"] .fs-overlay-bar{background:rgba(23,26,33,.94);border-color:var(--line)}
+html[data-theme="dark"] .fs-overlay-title{background:rgba(23,26,33,.94);color:var(--text);border-color:var(--line)}
+html[data-theme="dark"] .rank-num{background:#242936;border-color:var(--line);color:var(--text)}
+html[data-theme="dark"] .rank-num.top3{background:#7f1d2d;color:#fff;border-color:#7f1d2d}
+html[data-theme="dark"] #briefTip{background:#1b1f28;border-color:#333947;color:var(--text);box-shadow:0 18px 44px rgba(0,0,0,.55)}
+html[data-theme="dark"] #briefTip .bt-meta,html[data-theme="dark"] #briefTip .bt-src,html[data-theme="dark"] #briefTip .bt-loading{color:var(--muted)}
+html[data-theme="dark"] #briefTip .bt-item{border-top-color:#2c323f}
+html[data-theme="dark"] #briefTip .bt-summary{color:#d6dae2}
 </style>
 </head>
 <body>
@@ -315,7 +341,7 @@ h1{font-weight:600;letter-spacing:-.02em}
         <h1>실시간 인기 검색어 히트맵</h1>
       </div>
       <div class="controls">
-        <select class="select-theme" id="themeSelect" aria-label="색감 테마">
+        <div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><select class="select-theme" id="themeSelect" aria-label="색감 테마">
           <option value="vivid">🌈 블랙 · 컬러풀 (기본)</option>
           <option value="aurora">🌌 네온 오로라</option>
           <option value="sunset">🌅 선셋·코랄</option>

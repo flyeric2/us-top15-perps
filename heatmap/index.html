@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
+<html lang="ko" data-theme="dark">
+<head><script>(function(){var K="theme-heatmap",D="dark";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>시총 TOP 40 히트맵 · 바이낸스 선물 실시간</title>
@@ -132,11 +132,41 @@
   #chartTip .ct-sub { font-size: 12px; color: #8fa2bb; margin: 2px 0 8px; font-variant-numeric: tabular-nums; }
   #chartTip canvas { display: block; width: 276px; height: 110px; }
   #chartTip .ct-foot { display: flex; justify-content: space-between; font-size: 12px; color: #8fa2bb; margin-top: 6px; font-variant-numeric: tabular-nums; }
+
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;flex:none;gap:2px;padding:2px;border:1px solid var(--seg-line,var(--line,#d8d8de));border-radius:999px;background:var(--seg-bg,var(--card,#fff))}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:var(--seg-text,var(--sub,#6e6e73));cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--seg-on-bg,var(--text,#1d1d1f));color:var(--seg-on-text,var(--bg,#fff))}
+.theme-seg button:focus-visible{outline:3px solid rgba(124,58,237,.45);outline-offset:1px}
+
+html{--seg-bg:#1a2130;--seg-line:#2a3448;--seg-text:#9fb0c6;--seg-on-bg:#e9eef6;--seg-on-text:#0b0e14}
+.theme-seg{position:absolute;top:6px;right:10px;z-index:16}
+html[data-theme="white"]{color-scheme:light;--seg-bg:#ffffff;--seg-line:#dbe2ec;--seg-text:#5a6b80;--seg-on-bg:#16202e;--seg-on-text:#ffffff}
+html[data-theme="white"],html[data-theme="white"] body{background:#f5f7fa}
+html[data-theme="white"] body{color:#16202e}
+html[data-theme="white"] #ticker{background:#ffffff;border-bottom-color:#dbe2ec}
+html[data-theme="white"] #ticker .item{color:#5a6b80}
+html[data-theme="white"] #ticker .item .val{color:#101828}
+html[data-theme="white"] #ticker .item .chg.up{color:#0a8a5f}
+html[data-theme="white"] #ticker .item .chg.down{color:#d92d20}
+html[data-theme="white"] #ticker .sep{color:#c3cedd}
+html[data-theme="white"] #news{background:#ffffff;border-top-color:#dbe2ec}
+html[data-theme="white"] #news .item{color:#24344a}
+html[data-theme="white"] #news .item .src{color:#71839a}
+html[data-theme="white"] #map{background:#eef2f7}
+html[data-theme="white"] .sector-label{background:#e8edf4;color:#33465e}
+html[data-theme="white"] #bar{background:rgba(255,255,255,.92);color:#5a6b80}
+html[data-theme="white"] #bar .title{color:#101828}
+html[data-theme="white"] #bar button{background:#ffffff;color:#16202e;border-color:#dbe2ec}
+html[data-theme="white"] .hub-back{background:#ffffff!important;color:#16202e!important;border-color:#dbe2ec!important}
+html[data-theme="white"] #chartTip{background:rgba(255,255,255,.98);border-color:#dbe2ec;box-shadow:0 12px 32px rgba(16,24,40,.18)}
+html[data-theme="white"] #chartTip .ct-title{color:#101828}
+html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .ct-foot{color:#5a6b80}
 </style>
 </head>
 <body>
 <div id="ticker"><div class="track" id="tickerTrack"></div></div>
-<div id="map"></div>
+<div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div id="map"></div>
 <div id="news">
   <div class="viewport"><div class="track" id="newsTrack"></div></div>
 </div>

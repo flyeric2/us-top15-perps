@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko" data-theme="white"><head><meta charset="utf-8"><script>(function(){var K='theme-dividend';try{var t=localStorage.getItem(K);if(t==='dark'||t==='white')document.documentElement.setAttribute('data-theme',t);}catch(e){}document.addEventListener('DOMContentLoaded',function(){var btns=document.querySelectorAll('.theme-toggle button[data-theme-set]');function sync(v){btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-set')===v?'true':'false');});}sync(document.documentElement.getAttribute('data-theme')||'white');btns.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-set');document.documentElement.setAttribute('data-theme',v);sync(v);try{localStorage.setItem(K,v);}catch(e){}});});});})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>배당 대시보드</title>
 <style>
@@ -45,8 +45,34 @@ tr.after td{font-weight:700;border-bottom:none}
 .tax p{font-size:14.5px;line-height:1.75;margin-bottom:10px}
 .note{color:#6f6a63;font-size:12.5px;line-height:1.7}
 @media(max-width:760px){h1{font-size:27px}.panel{padding:16px}}
+
+/* Dark/White theme toggle */
+.theme-toggle{float:right;display:inline-flex;gap:2px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:3px;margin:0 0 14px 12px}
+.theme-toggle button{font:inherit;font-size:13px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme-toggle button[aria-pressed="true"]{background:#fff;color:#292827;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] .theme-toggle{background:#26262b;border-color:#3a3a42}
+html[data-theme="dark"] .theme-toggle button{color:#a7a29a}
+html[data-theme="dark"] .theme-toggle button[aria-pressed="true"]{background:#3d3d46;color:#f2f0eb;box-shadow:none}
+
+html[data-theme="dark"] body{background:#17171b;color:#ece9e2}
+html[data-theme="dark"] a.hub{color:#b79ced}
+html[data-theme="dark"] .sub,html[data-theme="dark"] .card .desc,html[data-theme="dark"] .stat .l,html[data-theme="dark"] th,html[data-theme="dark"] .bar .bv,html[data-theme="dark"] .bar .bl,html[data-theme="dark"] .note{color:#a7a29a}
+html[data-theme="dark"] .card,html[data-theme="dark"] .panel{background:#212127;border-color:#33333c;box-shadow:none}
+html[data-theme="dark"] .stat{border-bottom-color:#2e2e36}
+html[data-theme="dark"] .stat.hl .l{color:#ece9e2}
+html[data-theme="dark"] th,html[data-theme="dark"] td{border-bottom-color:#2e2e36}
+html[data-theme="dark"] thead th{background:#2c2547;color:#cfc4f5}
+html[data-theme="dark"] tbody td:first-child{background:#262040}
+html[data-theme="dark"] tr.total td{border-top-color:#ece9e2}
+html[data-theme="dark"] tr.tax td{color:#e08a94}
+html[data-theme="dark"] .mut{color:#7d786f}
+html[data-theme="dark"] .ynav button{color:#b79ced;background:#262040;border-color:#3d3466}
+html[data-theme="dark"] .ynav button:hover:not(:disabled){background:#322a52}
+html[data-theme="dark"] .ynav button:disabled{color:#7d786f;background:#222228;border-color:#33333c}
 </style></head><body><div class="wrap">
 <a class="hub" href="../hub/">← 허브</a>
+<div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>
 <h1>배당 대시보드</h1>
 <div class="sub">삼성전자 · SK하이닉스 · KODEX 200타겟위클리커버드콜 · TSLL — 2026년 월별 배당과 세액 · 주당 세전 기준 · <span id="updated"></span> 기준 · 매일 아침 갱신</div>
 <div class="cards" id="cards"></div>

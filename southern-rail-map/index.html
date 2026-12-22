@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<script>/* theme-init */(function(){var K='theme-southern-rail-map';var t='light';try{var s=localStorage.getItem(K);if(s==='dark'||s==='light')t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){var bs=document.querySelectorAll('[data-theme-btn]');function sync(){var c=document.documentElement.getAttribute('data-theme');bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-btn')===c?'true':'false');});}bs.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-btn');document.documentElement.setAttribute('data-theme',v);try{localStorage.setItem(K,v);}catch(e){}sync();});});sync();});})();</script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>경기남부광역철도 공청회 노선도 (추정 선형 · Google 지도)</title>
@@ -245,6 +247,38 @@
     .leaflet-popup-tip{background:var(--paper)}
     @media (max-width:640px){.btn-group{border-radius:16px}}
 </style>
+<style>/* theme-toggle */
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
+.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.theme-seg button[aria-pressed="true"]{background:#714cb6;color:#fff}
+.theme-seg button:focus-visible{outline:2px solid #714cb6;outline-offset:1px}
+
+html[data-theme="dark"]{color-scheme:dark;--parchment:#17141a;--ink:#f2efe9;--wine:#e3b7c2;--violet:#b79cff;--paper:#221e26;--line:#3a3440;--sub:#b3a99f;--mac-text:#f2efe9;--mac-secondary:rgba(235,230,240,.65);--mac-material:rgba(34,30,38,.85);--mac-border:rgba(255,255,255,.14)}
+html[data-theme="dark"] body{background:var(--parchment);color:var(--ink)}
+html[data-theme="dark"] .panel,html[data-theme="dark"] .btn-group{background:rgba(34,30,38,.94);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .title-box h1{color:var(--ink)}
+html[data-theme="dark"] .title-box p{color:var(--sub)}
+html[data-theme="dark"] .badge-warn{background:#2d2440;color:#e3b7c2}
+html[data-theme="dark"] .btn{color:var(--ink)}
+html[data-theme="dark"] .btn:hover{background:rgba(255,255,255,.09)}
+html[data-theme="dark"] .btn:active{background:rgba(255,255,255,.15)}
+html[data-theme="dark"] .btn.primary{background:#714cb6;color:#fff}
+html[data-theme="dark"] .btn.primary:hover{background:#8160c4}
+html[data-theme="dark"] .btn.tunnel{background:rgba(167,139,250,.2);color:#cdb9ff}
+html[data-theme="dark"] .btn.tunnel:hover{background:rgba(167,139,250,.32)}
+html[data-theme="dark"] .legend{color:var(--ink)}
+html[data-theme="dark"] .leaflet-bar{border-color:var(--line)!important}
+html[data-theme="dark"] .leaflet-bar a{background:rgba(34,30,38,.96)!important;color:var(--ink)!important}
+html[data-theme="dark"] .leaflet-bar a:hover{background:#2e2933!important}
+html[data-theme="dark"] .leaflet-bar a.leaflet-disabled{color:#6f6875!important}
+html[data-theme="dark"] .leaflet-control-layers{background:rgba(34,30,38,.96)!important;border-color:var(--line)!important;color:var(--ink)}
+html[data-theme="dark"] .leaflet-control-attribution{background:rgba(23,20,26,.85)!important;color:var(--sub)!important}
+html[data-theme="dark"] .leaflet-control-attribution a{color:var(--sub)!important}
+html[data-theme="dark"] .leaflet-popup-content-wrapper{background:#221e26;border:1px solid var(--line)}
+html[data-theme="dark"] .leaflet-popup-content{color:var(--ink)}
+html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
+</style>
 </head>
 <body>
   <div class="top-bar">
@@ -254,6 +288,7 @@
       <button class="btn tunnel" onclick="focusSuji()">수지·성복 확대</button>
       <button class="btn" onclick="focusPangyo()">서판교·대장</button>
       <button class="btn" onclick="focusSuwon()">광교·봉담</button>
+      <span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span>
     </div>
   </div>
 

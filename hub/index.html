@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko" data-theme="dark"><head><script>(function(){var K="theme-hub",D="dark";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark"><title>허브</title>
 <style>
@@ -421,9 +421,87 @@ h1{font-size:22px;margin:2px 0 8px}
 footer{margin-top:6px;font-size:11px}
 @media(max-width:640px){.content{padding:8px 6px 6px}.eng-card{padding:7px 11px;min-height:64px}.eng-thumb{width:38px;height:38px}.eng-card .qtext{font-size:18px}.grid{width:100%;gap:5px}}
 @media(min-width:641px) and (max-height:700px){.grid{grid-template-columns:repeat(8,minmax(0,1fr));width:100%}}
+
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;flex:none;gap:2px;padding:2px;border:1px solid var(--seg-line,var(--line,#d8d8de));border-radius:999px;background:var(--seg-bg,var(--card,#fff))}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:var(--seg-text,var(--sub,#6e6e73));cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--seg-on-bg,var(--text,#1d1d1f));color:var(--seg-on-text,var(--bg,#fff))}
+.theme-seg button:focus-visible{outline:3px solid rgba(124,58,237,.45);outline-offset:1px}
+
+.theme-seg{margin-bottom:8px}
+@media(max-width:640px){.head{gap:6px}.theme-seg button{padding:5px 6px;font-size:10.5px}.search{padding:6px 8px}.search input{width:38px}.radio button{padding:7px 8px;font-size:12px}}
+html[data-theme="white"]{color-scheme:light;--bg:#f5f5f7;--card:#ffffff;--card-hover:#ffffff;--text:#1d1d1f;--sub:#6e6e73;--accent:#007aff;--line:#e8e8ed;--line-strong:rgba(0,122,255,.4);--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--parchment:#f2f0eb}
+html[data-theme="white"] body{background:radial-gradient(120% 90% at 50% -10%,#ffffff 0%,var(--bg) 58%)}
+html[data-theme="white"] ::selection{background:var(--lilac);color:var(--text)}
+html[data-theme="white"] .date{color:#5e5ce6}
+html[data-theme="white"] .search{background:#ffffff;border-color:var(--line);color:var(--sub);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+html[data-theme="white"] .search input{color:var(--text)}
+html[data-theme="white"] .search input::placeholder{color:#aeaeb2}
+html[data-theme="white"] .search:focus-within{background:#fff;border-color:var(--line-strong);outline-color:rgba(0,122,255,.18)}
+html[data-theme="white"] .radio button{background:var(--wine);color:#fff}
+html[data-theme="white"] .radio .rstop{background:var(--lagoon)}
+html[data-theme="white"] .wpop{background:rgba(255,255,255,.98);color:var(--text);border-color:rgba(0,0,0,.06);box-shadow:0 24px 60px rgba(40,40,110,.22)}
+html[data-theme="white"] .wnow div{background:#f2f6ff}
+html[data-theme="white"] .whours div{background:#f7f7fa}
+html[data-theme="white"] .whours .rain,html[data-theme="white"] .wdays .r{color:#0a84ff}
+html[data-theme="white"] .wdays div{border-top-color:rgba(0,0,0,.05)}
+html[data-theme="white"] .wdays .c{color:#3a3a3c}
+html[data-theme="white"] .wair div{background:#f2f6ff}
+html[data-theme="white"] .g-good{color:#15803d}html[data-theme="white"] .g-mid{color:#a16207}html[data-theme="white"] .g-bad{color:#c2410c}html[data-theme="white"] .g-vbad{color:#b91c1c}
+html[data-theme="white"] .wchart{background:#f7f7fa}
+html[data-theme="white"] .wchart svg text[fill="#fbbf24"]{fill:#b45309}
+html[data-theme="white"] .wchart svg text[fill="#93c5fd"]{fill:#2563eb}
+html[data-theme="white"] .wchart svg text[fill="#9aa3b2"]{fill:#6e6e73}
+html[data-theme="white"] .clockpop{background:radial-gradient(120% 90% at 50% -10%,#f3efff 0%,#ffffff 62%)}
+html[data-theme="white"] .clockpop .cdate{color:#5e5ce6}
+html[data-theme="white"] .clockpop svg>circle{fill:#f5f5f7;stroke:#d8d8de}
+html[data-theme="white"] .clockpop svg line{stroke:#c7c7cc}
+html[data-theme="white"] #chour{stroke:#1d1d1f}html[data-theme="white"] #cmin{stroke:#7c3aed}html[data-theme="white"] #csec{stroke:#e11d48}
+html[data-theme="white"] .clockpop svg text{fill:#3a3a3c}
+html[data-theme="white"] .calgrid .sun,html[data-theme="white"] .calgrid .hol{color:#e11d48}
+html[data-theme="white"] .calgrid .sat{color:#2563eb}
+html[data-theme="white"] .quote{background:#ffffff;color:var(--text);border-color:var(--line);border-left-color:var(--wine);box-shadow:none}
+html[data-theme="white"] .quote .qlabel{color:var(--violet)}
+html[data-theme="white"] .quote .qen{color:#5c574f}
+html[data-theme="white"] .quote .qauthor{color:var(--wine)}
+html[data-theme="white"] .quote .qplay,html[data-theme="white"] .quote .qnav,html[data-theme="white"] .quote .qtoday{color:var(--wine);background:var(--parchment);border-color:var(--line)}
+html[data-theme="white"] .quote .qplay:hover,html[data-theme="white"] .quote .qnav:hover,html[data-theme="white"] .quote .qtoday:hover{background:var(--lilac)}
+html[data-theme="white"] .quote.playing .qplay{background:var(--wine);color:#fff}
+html[data-theme="white"] .issue-card{background:linear-gradient(#ffffff,#ffffff) padding-box,linear-gradient(92deg,rgba(56,189,248,.85),rgba(167,139,250,.9)) border-box;box-shadow:0 12px 30px rgba(40,40,110,.14)}
+html[data-theme="white"] .issue-sum{color:#555555}
+html[data-theme="white"] .issue-sum b{color:#777777}
+html[data-theme="white"] .issue-btn{background:#ffffff;border-color:var(--line);color:var(--text)}
+html[data-theme="white"] .issue-btn:hover{background:#efeaff}
+html[data-theme="white"] .issue-list{background:#ffffff;border-color:var(--line);box-shadow:0 28px 64px rgba(40,40,110,.22)}
+html[data-theme="white"] .issue-list-head b{color:var(--violet)}
+html[data-theme="white"] .issue-item:hover,html[data-theme="white"] .issue-item.active{background:#f5f5f7}
+html[data-theme="white"] .issue-item-sum{color:#666666}
+html[data-theme="white"] .issue-item a{color:#6d28d9}
+html[data-theme="white"] .eng-card .qlabel{color:#555555}
+html[data-theme="white"] .eng-card .qen{color:#555555}
+html[data-theme="white"] .eng-card .qauthor{color:#777777}
+html[data-theme="white"] .eng-card .qplay,html[data-theme="white"] .eng-card .qtoday{background:var(--parchment);border-color:var(--line);color:var(--wine)}
+html[data-theme="white"] .eng-card .qplay:hover,html[data-theme="white"] .eng-card .qtoday:hover{background:var(--lilac)}
+html[data-theme="white"] .eng-card.playing .qplay{background:var(--wine);color:#fff}
+html[data-theme="white"] .newsbar{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .newsbar a{color:var(--text)}
+html[data-theme="white"] .newsbar a:hover{color:var(--violet)}
+html[data-theme="white"] a.card{background:var(--card);border-color:var(--line);box-shadow:0 6px 18px rgba(0,0,0,.05)}
+html[data-theme="white"] a.card:hover{background:var(--card-hover);border-color:#d8d8de;box-shadow:0 14px 32px rgba(0,0,0,.10)}
+html[data-theme="white"] .g-x{border-color:#d8d8de}
+html[data-theme="white"] footer{color:var(--sub)}
+html[data-theme="white"] .fxmini,html[data-theme="white"] .fxchart{background:#ffffff;border-color:var(--line)}
+html[data-theme="white"] .fxchart svg text{fill:#6e6e73}
+html[data-theme="white"] .fxtabs button{color:#555555;background:var(--parchment);border-color:var(--line)}
+html[data-theme="white"] .fxtabs button:hover{background:#efeaff}
+html[data-theme="white"] .fxtabs button.on{background:#6d28d9;border-color:#6d28d9;color:#fff}
+html[data-theme="white"] .fxstats div{background:#f5f5f7}
+html[data-theme="white"] .fxrows div{border-top-color:var(--line)}
+html[data-theme="white"] .fxrows div:hover{background:#f5f5f7}
+html[data-theme="white"] .up{color:#d70015}html[data-theme="white"] .dn{color:#0066d6}
 </style></head><body>
 <div class="window">
-<div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
+<div class="content"><div class="head"><div><div class="date" id="date"></div><h1>허브</h1></div><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="카드 검색"></label></div><div class="widgets">
 <div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>

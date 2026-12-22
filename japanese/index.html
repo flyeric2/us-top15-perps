@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko" data-theme="white"><head><script>(function(){var k="theme-japanese",root=document.documentElement;try{var t=localStorage.getItem(k);if(t==="dark"||t==="white")root.setAttribute("data-theme",t);}catch(e){}function sync(){var cur=root.getAttribute("data-theme")==="dark"?"dark":"white";document.querySelectorAll(".theme-toggle button[data-theme-value]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-theme-value")===cur?"true":"false");});}document.addEventListener("DOMContentLoaded",function(){sync();document.querySelectorAll(".theme-toggle button[data-theme-value]").forEach(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");root.setAttribute("data-theme",v);try{localStorage.setItem(k,v);}catch(e){}sync();});});});})();</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>일본어 단어 대시보드</title>
 <style>
@@ -73,11 +73,34 @@ footer{color:var(--sub)}
 .kana-cell:hover{border-color:rgba(113,76,182,.45);box-shadow:0 10px 26px rgba(66,29,36,.10)}
 .kana-cell.playing{border-color:var(--violet);box-shadow:0 0 0 3px rgba(113,76,182,.28)}
 .kana-read{color:var(--sub)}
+
+/* Dark/White theme toggle */
+html[data-theme="white"]{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+.theme-toggle{display:inline-flex;flex:none;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.theme-toggle button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;padding:6px 12px;border-radius:999px;font:inherit;font-size:13px;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;filter:none}
+.theme-toggle button:hover{background:rgba(127,127,127,.16);filter:none}
+.theme-toggle button[aria-pressed="true"]{background:#292827;color:#fff}
+.theme-toggle button:focus-visible{outline:3px solid rgba(157,127,240,.55);outline-offset:2px}
+html[data-theme="dark"] .theme-toggle button[aria-pressed="true"]{background:#f2efe9;color:#171412}
+@media print{.theme-toggle{display:none}}
+
+html[data-theme="dark"]{--parchment:#171412;--ink:#f2efe9;--wine:#7a2e3d;--violet:#9d7ff0;--lilac:#3a2f5c;--lagoon:#0f4f4e;--paper:#24201d;--line:#3d3833;--sub:#b8b0a6}
+html[data-theme="dark"] header{background:rgba(23,20,18,.88)}
+html[data-theme="dark"] .controls a{color:#b79cff !important}
+html[data-theme="dark"] input[type=search]::placeholder{color:#8a8378}
+html[data-theme="dark"] .card:hover,html[data-theme="dark"] .kana-cell:hover{box-shadow:0 10px 26px rgba(0,0,0,.45)}
+html[data-theme="dark"] .badge{color:#f0c6cd}
+html[data-theme="dark"] .num{color:#8a8378}
+html[data-theme="dark"] .meaning{color:#d8d2c9}
+html[data-theme="dark"] .meaning.hidden{color:#6f6860}
+html[data-theme="dark"] .kana-panel.kata .kana-cell{background:#2d2647;border-color:#4a3d75}
+html[data-theme="dark"] ::selection{background:#4a3d75;color:#f2efe9}
 </style></head><body>
 <header><h1>일본어 단어</h1><div class="sub">기초 일본어 · 총 500개 · 히라가나 + 한자 병기</div>
 <div class="controls"><input type="search" id="q" placeholder="단어, 한자 또는 뜻 검색">
 <button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>
-<a href="../hub/" style="align-self:center;color:#714cb6;text-decoration:none;font-weight:600">← 허브</a></div></header>
+<a href="../hub/" style="align-self:center;color:#714cb6;text-decoration:none;font-weight:600">← 허브</a><div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div></div></header>
 <main><section class="kana-wrap" aria-label="히라가나 가타카나 표">
 <div class="kana-panel"><h2 class="kana-title">히라가나 46자</h2><div class="kana-sub">글자를 누르면 발음이 나옵니다</div><div class="kana-grid" id="kanaHira"></div></div>
 <div class="kana-panel kata"><h2 class="kana-title">가타카나 46자</h2><div class="kana-sub">글자를 누르면 발음이 나옵니다</div><div class="kana-grid" id="kanaKata"></div></div>

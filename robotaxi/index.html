@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko" data-theme="white"><head><script>(function(){var K="theme-robotaxi",D="white";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tesla 인도량 · 로보택시 등록량 대시보드</title>
 <style>
@@ -97,9 +97,40 @@ h1{font-weight:500;letter-spacing:-.028em;color:var(--ink)}
 .chart-title{font-weight:600;color:var(--ink)}
 .notes{color:var(--sub)}
 .notes a{color:var(--violet)}
+
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;flex:none;gap:2px;padding:2px;border:1px solid var(--seg-line,var(--line,#d8d8de));border-radius:999px;background:var(--seg-bg,var(--card,#fff))}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:var(--seg-text,var(--sub,#6e6e73));cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--seg-on-bg,var(--text,#1d1d1f));color:var(--seg-on-text,var(--bg,#fff))}
+.theme-seg button:focus-visible{outline:3px solid rgba(124,58,237,.45);outline-offset:1px}
+
+.theme-seg{--seg-bg:var(--paper);--seg-line:var(--mist);--seg-text:var(--sub);--seg-on-bg:var(--ink);--seg-on-text:var(--parchment)}
+html[data-theme="dark"]{color-scheme:dark;--parchment:#0b0d12;--ink:#f4f4f6;--wine:#7f1d2d;--violet:#a78bfa;--lilac:#3b2f5e;--lagoon:#0f766e;--paper:#171a21;--mist:#2a2f3a;--sub:#a7adb8}
+html[data-theme="dark"] ::selection{background:#4c1d95;color:#fff}
+html[data-theme="dark"] body{background:var(--parchment);color:var(--ink)}
+html[data-theme="dark"] .hub-back,html[data-theme="dark"] .topbar button{background:var(--paper);border-color:var(--mist);color:#fda4af}
+html[data-theme="dark"] .hub-back:hover,html[data-theme="dark"] .topbar button:hover{background:#1e222b;border-color:rgba(167,139,250,.55)}
+html[data-theme="dark"] .card{background:var(--paper);border-color:var(--mist)}
+html[data-theme="dark"] .badge{background:var(--lilac);color:#c4b5fd}
+html[data-theme="dark"] .badge.official{background:rgba(45,212,191,.15);color:#5eead4}
+html[data-theme="dark"] .w-purple{background:#6d28d9}
+html[data-theme="dark"] .w-blue{background:#0f766e}
+html[data-theme="dark"] .w-green{background:#166534}
+html[data-theme="dark"] .w-red{background:#7f1d2d}
+html[data-theme="dark"] .total-box{background:linear-gradient(135deg,#4c0519,#881337)}
+html[data-theme="dark"] .state tr.sum td{background:#2e1065}
+html[data-theme="dark"] .key{background:#12151c;border-color:var(--mist)}
+html[data-theme="dark"] .key h3{color:#fda4af}
+html[data-theme="dark"] .legend .line::after{background:var(--paper)}
+html[data-theme="dark"] .up{color:#fb7185}html[data-theme="dark"] .down{color:#60a5fa}
+html[data-theme="dark"] .err{color:#fb7185}
+html[data-theme="dark"] svg text{fill:#c9ced8}
+html[data-theme="dark"] svg text[fill="#fff"]{fill:#ffffff}
+html[data-theme="dark"] svg text[fill="#5e5ce6"]{fill:#a5b4fc}
+html[data-theme="dark"] svg line{stroke:#2a2f3a}
 </style></head><body>
 <div class="page">
-<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><button id="reload" type="button">↻ 최신 스냅샷</button></div>
+<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><button id="reload" type="button">↻ 최신 스냅샷</button></div>
 <h1>Tesla 인도량 · 로보택시 등록량</h1>
 <div class="subtitle" id="subtitle">분기별 인도량(공식 발표)과 로보택시 등록량을 한 화면에서 봅니다.</div>
 <div id="app"><div class="err" style="color:#8a8f98">불러오는 중…</div></div>

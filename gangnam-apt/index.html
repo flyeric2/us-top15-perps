@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="ko" data-theme="white"><head><meta charset="utf-8"><script>(function(){var K='theme-gangnam-apt';try{var t=localStorage.getItem(K);if(t==='dark'||t==='white')document.documentElement.setAttribute('data-theme',t);}catch(e){}document.addEventListener('DOMContentLoaded',function(){var btns=document.querySelectorAll('.theme-toggle button[data-theme-set]');function sync(v){btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-set')===v?'true':'false');});}sync(document.documentElement.getAttribute('data-theme')||'white');btns.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-set');document.documentElement.setAttribute('data-theme',v);sync(v);try{localStorage.setItem(K,v);}catch(e){}});});});})();</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>고가아파트 급매 현황</title>
 <style>body{font-family:-apple-system,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;line-height:1.6}h1{font-size:22px}h2{font-size:17px;margin-top:28px;border-bottom:2px solid #2563eb;padding-bottom:4px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left}.down{color:#dc2626;font-weight:bold}.note{color:#666;font-size:13px}
 /* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
@@ -17,7 +17,21 @@ tr:last-child td{border-bottom:0}
 .note{color:var(--sub)}
 ul{background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:14px 14px 14px 34px}
 a{color:var(--violet)}
+
+/* Dark/White theme toggle */
+.theme-toggle{float:right;display:inline-flex;gap:2px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:3px;margin:0 0 14px 12px}
+.theme-toggle button{font:inherit;font-size:13px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme-toggle button[aria-pressed="true"]{background:#fff;color:#292827;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] .theme-toggle{background:#26262b;border-color:#3a3a42}
+html[data-theme="dark"] .theme-toggle button{color:#a7a29a}
+html[data-theme="dark"] .theme-toggle button[aria-pressed="true"]{background:#3d3d46;color:#f2f0eb;box-shadow:none}
+
+html[data-theme="dark"]{color-scheme:dark;--parchment:#17171b;--ink:#ece9e2;--wine:#e8b4bc;--violet:#b79ced;--lilac:#6b5ca8;--lagoon:#5fc4c6;--paper:#212127;--mist:#33333c;--sub:#a7a29a}
+html[data-theme="dark"] .hub-back:hover{background:#26262e!important}
+html[data-theme="dark"] .down{color:#ff7a85}
 </style></head><body>
+<div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>
 <p><a class="hub-back" href="../hub/" style="display:inline-block;padding:7px 14px;border:1px solid #ddd;border-radius:10px;text-decoration:none;color:#111;font-weight:700;font-size:14px">← 허브</a></p>
 <h1>고가아파트 급매 현황</h1>
 <p class="note">업데이트: 2026-12-21 · 15억원 이상만 표시 · 주간 변동률 한국부동산원 12월 둘째 주(12월 14일 기준, 12월 17일 발표) · 매물수 아실 기준 · 가격은 최고가 대비 최근 실거래/호가</p>

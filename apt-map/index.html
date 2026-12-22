@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<script>/* theme-init */(function(){var K='theme-apt-map';var t='light';try{var s=localStorage.getItem(K);if(s==='dark'||s==='light')t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){var bs=document.querySelectorAll('[data-theme-btn]');function sync(){var c=document.documentElement.getAttribute('data-theme');bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-btn')===c?'true':'false');});}bs.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-btn');document.documentElement.setAttribute('data-theme',v);try{localStorage.setItem(K,v);}catch(e){}sync();});});sync();});})();</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>서울·경기남부 아파트 가격 지도</title>
@@ -81,9 +83,31 @@ th,td{border-bottom-color:var(--mist)}
 #tip .tp{color:var(--violet)}
 #tip .ts,#tip .tf{color:var(--muted)}
 </style>
+<style>/* theme-toggle */
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
+.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.theme-seg button[aria-pressed="true"]{background:#714cb6;color:#fff}
+.theme-seg button:focus-visible{outline:2px solid #714cb6;outline-offset:1px}
+
+.menubar{align-items:center}
+html[data-theme="dark"]{color-scheme:dark;--bg:#0b0e14;--win:#151b28;--text:#e9eef6;--muted:#9fb0c6;--border:#2a364e;--accent:#a78bfa;--parchment:#0b0e14;--ink:#e9eef6;--wine:#e3b7c2;--violet:#a78bfa;--paper:#151b28;--mist:#2a364e;--sub:#9fb0c6}
+html[data-theme="dark"] body{background:var(--parchment);color:var(--ink)}
+html[data-theme="dark"] .menubar,html[data-theme="dark"] .window{background:var(--paper);border-color:var(--mist);color:var(--ink)}
+html[data-theme="dark"] .menubar .hub-back{background:var(--paper)}
+html[data-theme="dark"] .menubar .hub-back:hover{background:#1c2536}
+html[data-theme="dark"] .seg{background:#0e1420;border-color:var(--mist)}
+html[data-theme="dark"] .seg button{color:var(--muted)}
+html[data-theme="dark"] .seg button.on{background:#714cb6;color:#fff}
+html[data-theme="dark"] .mapwrap{background:#0e1420}
+html[data-theme="dark"] .ctx{fill:#1a2233;stroke:#2a364e}
+html[data-theme="dark"] .region{stroke:#0b0e14}
+html[data-theme="dark"] .rlabel{stroke:rgba(0,0,0,.6)}
+html[data-theme="dark"] #tip{background:var(--paper);border-color:var(--mist);color:var(--ink)}
+</style>
 </head>
 <body>
-<div class="menubar"><span>아파트 가격 지도</span><a class="hub-back" href="../hub/" style="color:inherit;text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:3px 10px">← 허브</a><span id="clock"></span></div>
+<div class="menubar"><span>아파트 가격 지도</span><a class="hub-back" href="../hub/" style="color:inherit;text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:3px 10px">← 허브</a><span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span><span id="clock"></span></div>
 <div class="window">
 <div class="toolbar"><div class="dots"><i></i><i></i><i></i></div>
 <div><h1>서울·경기남부 아파트 가격 지도</h1><div class="sub">구별 매매가 · 전주 대비 상승가 · 상승률 — 주식 히트맵 방식</div></div>

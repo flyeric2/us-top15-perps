@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<script>/* theme-init */(function(){var K='theme-transfer';var t='light';try{var s=localStorage.getItem(K);if(s==='dark'||s==='light')t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){var bs=document.querySelectorAll('[data-theme-btn]');function sync(){var c=document.documentElement.getAttribute('data-theme');bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-btn')===c?'true':'false');});}bs.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-btn');document.documentElement.setAttribute('data-theme',v);try{localStorage.setItem(K,v);}catch(e){}sync();});});sync();});})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2027학년도 심리학과 일반편입 모집 현황</title>
@@ -548,6 +550,44 @@ footer a{color:var(--lilac)}
   .hero{background:var(--wine)!important}
 }
 </style>
+<style>/* theme-toggle */
+/* Dark/White theme toggle */
+.theme-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
+.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.theme-seg button[aria-pressed="true"]{background:#714cb6;color:#fff}
+.theme-seg button:focus-visible{outline:2px solid #714cb6;outline-offset:1px}
+
+html[data-theme="dark"]{color-scheme:dark;--bg:#141118;--surface:#1e1b22;--ink:#f2efe9;--ink-2:#d8d2c8;--muted:#a89f96;--line:#38323e;--line-2:#2b2730;--navy:#d9c9d4;--navy-2:#c9b3c4;--brand:#b79cff;--brand-soft:#2d2440;--ok:#5ec8b8;--ok-soft:#173330;--ok-line:#2c5a52;--wait:#e0aa54;--wait-soft:#382a14;--wait-line:#6b5226;--stop:#f08a8d;--stop-soft:#3a1d20;--stop-line:#6e3538;--ref:#a89f96;--ref-soft:#26222b;--wine:#e3b7c2;--violet:#b79cff;--lagoon:#5ec8b8;--parchment:#26222b;--shadow-sm:0 1px 2px rgba(0,0,0,.4);--shadow:0 8px 24px rgba(0,0,0,.45);--shadow-lg:0 16px 40px rgba(0,0,0,.55)}
+html[data-theme="dark"] body{background:#141118;color:var(--ink)}
+html[data-theme="dark"] .hero{background:#241016}
+html[data-theme="dark"] footer{background:#1d0d12}
+html[data-theme="dark"] .cd-card,html[data-theme="dark"] .kpi,html[data-theme="dark"] .conclusion,html[data-theme="dark"] .chip,html[data-theme="dark"] .card,html[data-theme="dark"] .ap-card,html[data-theme="dark"] .tablecard,html[data-theme="dark"] .tl,html[data-theme="dark"] .checkcard,html[data-theme="dark"] .no-results,html[data-theme="dark"] .lnk.secondary{background:#1e1b22;border-color:var(--line)}
+html[data-theme="dark"] .cd-side,html[data-theme="dark"] .ap-foot,html[data-theme="dark"] .fact,html[data-theme="dark"] .cd-facts li{background:#23202a}
+html[data-theme="dark"] .chip[aria-pressed="true"]{background:#714cb6;border-color:#714cb6;color:#fff}
+html[data-theme="dark"] .sec-title .num{background:#714cb6;color:#fff}
+html[data-theme="dark"] .count .unit{background:#0f4a4b}
+html[data-theme="dark"] .chk input:checked + .box{background:#0f766e;border-color:#0f766e}
+html[data-theme="dark"] thead th{background:#26222b;color:var(--ink-2)}
+html[data-theme="dark"] tbody tr:hover td,html[data-theme="dark"] .chk:hover{background:#26222b}
+html[data-theme="dark"] .tag{background:#26222b;color:#cfc8bd;border-color:var(--line-2)}
+html[data-theme="dark"] .tag--info,html[data-theme="dark"] .tag--go{background:var(--brand-soft);color:var(--violet)}
+html[data-theme="dark"] .tag--warn{background:var(--wait-soft);color:var(--wait)}
+html[data-theme="dark"] .tag--no{background:var(--stop-soft);color:var(--stop)}
+html[data-theme="dark"] .warnbox{background:#33270f;color:#e8c98a;border-color:var(--wait-line)}
+html[data-theme="dark"] .exam-date{background:#3a1d20;color:#f0a3a6;border-color:var(--stop-line)}
+html[data-theme="dark"] .lnk{background:#2d2440}
+html[data-theme="dark"] .lnk:hover{background:#3a2d54;color:#e6dcff}
+html[data-theme="dark"] .chk .box{background:#26222b;border-color:#4a4352}
+html[data-theme="dark"] .chk input:checked ~ .txt .t{color:#8a8178}
+html[data-theme="dark"] .tl-item::before{background:#1e1b22;box-shadow:0 0 0 3px #1e1b22}
+html[data-theme="dark"] .hl-uni{color:#421d24 !important}
+html[data-theme="dark"] .ap-card--focus,html[data-theme="dark"] .card--focus{background:#2a2140 !important;border-color:#8b6fd8 !important}
+html[data-theme="dark"] .ap-card--focus .ap-foot{background:rgba(255,255,255,.06) !important;border-top-color:#453a63 !important}
+html[data-theme="dark"] .ap-card--focus .ap-rows li{border-top-color:#453a63}
+html[data-theme="dark"] .card--focus .fact{background:rgba(255,255,255,.06) !important}
+html[data-theme="dark"] .card--focus .facts{background:#453a63 !important}
+@media (max-width:760px){html[data-theme="dark"] td:first-child{background:#26222b}}
+</style>
 </head>
 <body>
 
@@ -562,6 +602,7 @@ footer a{color:var(--lilac)}
         <a href="#timeline">타임라인</a>
         <a href="#checklist">체크리스트</a>
       </nav>
+      <span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span>
     </div>
     <p class="eyebrow">2027학년도 일반편입 · PSYCHOLOGY</p>
     <h1>2027학년도 <span class="accent">심리학과</span> 일반편입<br>모집 현황 대시보드</h1>
