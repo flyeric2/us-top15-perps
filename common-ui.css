@@ -62,3 +62,7 @@ body.ui-hub .content>#radioBox,body.ui-hub .content>.theme-seg{position:absolute
 html[data-theme="white"] .ui-topbar .radio button{background:#421d24}
 html[data-theme="white"] .ui-topbar .radio .rstop{background:#0c4243}
 @media(max-width:640px){.ui-title{display:none}.ui-topbar .radio .rname{display:none}.ui-topbar .radio button{padding:0 9px!important;font-size:12px}}
+
+/* Hub: bottom navigation bar removed (2026-12-23) */
+body.ui-full.ui-hub{padding-bottom:0}
+body.ui-hub .ui-bottombar{display:none!important}
