@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-23 14:23 KST",
+  "updated_at": "2026-12-23 15:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "2차 공공기관 이전 지역 불균형 해소",
+      "keyword": "장병들과 이 대통령 인사",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%EC%A7%80%EC%97%AD%20%EB%B6%88%EA%B7%A0%ED%98%95%20%ED%95%B4%EC%86%8C"
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%B3%91%EB%93%A4%EA%B3%BC%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9D%B8%EC%82%AC"
     },
     {
       "rank": 2,
-      "keyword": "이재명, GOP 소통",
+      "keyword": "헌재 대법관 재제청 각하",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%2C%20GOP%20%EC%86%8C%ED%86%B5"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EB%8C%80%EB%B2%95%EA%B4%80%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EA%B0%81%ED%95%98"
     },
     {
       "rank": 3,
-      "keyword": "앤트로픽 AI 자기개선",
+      "keyword": "NC 김주원 10년 310억 계약",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20AI%20%EC%9E%90%EA%B8%B0%EA%B0%9C%EC%84%A0"
+      "url": "https://search.naver.com/search.naver?query=NC%20%EA%B9%80%EC%A3%BC%EC%9B%90%2010%EB%85%84%20310%EC%96%B5%20%EA%B3%84%EC%95%BD"
     },
     {
       "rank": 4,
-      "keyword": "클린트 이스트우드 별세 96세",
+      "keyword": "민주당 국민의힘 규탄",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C%20%EB%B3%84%EC%84%B8%2096%EC%84%B8"
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%BC%EC%A3%BC%EB%8B%B9%20%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%EA%B7%9C%ED%83%84"
     },
     {
       "rank": 5,
-      "keyword": "전남대",
+      "keyword": "김용빈",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%82%A8%EB%8C%80"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9A%A9%EB%B9%88"
     },
     {
       "rank": 6,
-      "keyword": "국민의힘 필리버스터",
+      "keyword": "주현영, 건강 문제로 라디오 중단",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%A3%BC%ED%98%84%EC%98%81%2C%20%EA%B1%B4%EA%B0%95%20%EB%AC%B8%EC%A0%9C%EB%A1%9C%20%EB%9D%BC%EB%94%94%EC%98%A4%20%EC%A4%91%EB%8B%A8"
     },
     {
       "rank": 7,
-      "keyword": "조희대 탄핵 판사 사직",
+      "keyword": "최시훈과 에일리의 멘탈 역대급",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%ED%8C%90%EC%82%AC%20%EC%82%AC%EC%A7%81"
+      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%ED%9B%88%EA%B3%BC%20%EC%97%90%EC%9D%BC%EB%A6%AC%EC%9D%98%20%EB%A9%98%ED%83%88%20%EC%97%AD%EB%8C%80%EA%B8%89"
     },
     {
       "rank": 8,
-      "keyword": "강유정 이부진 위원장",
+      "keyword": "충남혁신도시",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9C%A0%EC%A0%95%20%EC%9D%B4%EB%B6%80%EC%A7%84%20%EC%9C%84%EC%9B%90%EC%9E%A5"
+      "url": "https://search.naver.com/search.naver?query=%EC%B6%A9%EB%82%A8%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
     },
     {
       "rank": 9,
-      "keyword": "뮤즈",
+      "keyword": "요나단 페라 자",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AE%A4%EC%A6%88"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%94%EB%82%98%EB%8B%A8%20%ED%8E%98%EB%9D%BC%20%EC%9E%90"
     },
     {
       "rank": 10,
-      "keyword": "트럼프 칩통제법 딜레마",
+      "keyword": "조희대 탄핵 판사 사직",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%B9%A9%ED%86%B5%EC%A0%9C%EB%B2%95%20%EB%94%9C%EB%A0%88%EB%A7%88"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%ED%8C%90%EC%82%AC%20%EC%82%AC%EC%A7%81"
     },
     {
       "rank": 11,
@@ -77,105 +77,105 @@
     },
     {
       "rank": 13,
-      "keyword": "NC, 김주원 10년 310억 계약",
+      "keyword": "헌재, 권한쟁의 각하",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=NC%2C%20%EA%B9%80%EC%A3%BC%EC%9B%90%2010%EB%85%84%20310%EC%96%B5%20%EA%B3%84%EC%95%BD"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%2C%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
     },
     {
       "rank": 14,
-      "keyword": "주현영, 건강 문제로 라디오 잠시 중단.",
+      "keyword": "NC 김주원 10년 310억",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A3%BC%ED%98%84%EC%98%81%2C%20%EA%B1%B4%EA%B0%95%20%EB%AC%B8%EC%A0%9C%EB%A1%9C%20%EB%9D%BC%EB%94%94%EC%98%A4%20%EC%9E%A0%EC%8B%9C%20%EC%A4%91%EB%8B%A8."
+      "url": "https://search.naver.com/search.naver?query=NC%20%EA%B9%80%EC%A3%BC%EC%9B%90%2010%EB%85%84%20310%EC%96%B5"
     },
     {
       "rank": 15,
-      "keyword": "행복한 흑비양들",
+      "keyword": "정은경 장관 정신건강 현장 방문",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%96%89%EB%B3%B5%ED%95%9C%20%ED%9D%91%EB%B9%84%EC%96%91%EB%93%A4"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EA%B2%BD%20%EC%9E%A5%EA%B4%80%20%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%20%ED%98%84%EC%9E%A5%20%EB%B0%A9%EB%AC%B8"
     },
     {
       "rank": 16,
-      "keyword": "농협본사 강제이전 규탄 집회",
+      "keyword": "행복한 흑비양 가족 나들이",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EB%B3%B8%EC%82%AC%20%EA%B0%95%EC%A0%9C%EC%9D%B4%EC%A0%84%20%EA%B7%9C%ED%83%84%20%EC%A7%91%ED%9A%8C"
+      "url": "https://search.naver.com/search.naver?query=%ED%96%89%EB%B3%B5%ED%95%9C%20%ED%9D%91%EB%B9%84%EC%96%91%20%EA%B0%80%EC%A1%B1%20%EB%82%98%EB%93%A4%EC%9D%B4"
     },
     {
       "rank": 17,
-      "keyword": "클린트 이스트우드의 영화 인생",
+      "keyword": "농협본사 이전 규탄 집회",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C%EC%9D%98%20%EC%98%81%ED%99%94%20%EC%9D%B8%EC%83%9D"
+      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EB%B3%B8%EC%82%AC%20%EC%9D%B4%EC%A0%84%20%EA%B7%9C%ED%83%84%20%EC%A7%91%ED%9A%8C"
     },
     {
       "rank": 18,
-      "keyword": "강진과 광주 고속도로 개통",
+      "keyword": "서울중수청 마약 수사 결과",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%A7%84%EA%B3%BC%20%EA%B4%91%EC%A3%BC%20%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%20%EA%B0%9C%ED%86%B5"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EC%A4%91%EC%88%98%EC%B2%AD%20%EB%A7%88%EC%95%BD%20%EC%88%98%EC%82%AC%20%EA%B2%B0%EA%B3%BC"
     },
     {
       "rank": 19,
-      "keyword": "문재인 측, 재판지연 원치 않아",
+      "keyword": "발언하는 한병도 원내대표",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AC%B8%EC%9E%AC%EC%9D%B8%20%EC%B8%A1%2C%20%EC%9E%AC%ED%8C%90%EC%A7%80%EC%97%B0%20%EC%9B%90%EC%B9%98%20%EC%95%8A%EC%95%84"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%9C%EC%96%B8%ED%95%98%EB%8A%94%20%ED%95%9C%EB%B3%91%EB%8F%84%20%EC%9B%90%EB%82%B4%EB%8C%80%ED%91%9C"
     },
     {
       "rank": 20,
-      "keyword": "의료용 마약 처방 확인 의무화",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%98%EB%A3%8C%EC%9A%A9%20%EB%A7%88%EC%95%BD%20%EC%B2%98%EB%B0%A9%20%ED%99%95%EC%9D%B8%20%EC%9D%98%EB%AC%B4%ED%99%94"
+      "keyword": "대전광역시",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
     },
     {
       "rank": 21,
+      "keyword": "헌혈",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%ED%98%88"
+    },
+    {
+      "rank": 22,
+      "keyword": "warriors vs mavericks",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=warriors%20vs%20mavericks"
+    },
+    {
+      "rank": 23,
       "keyword": "김주원",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%9B%90"
     },
     {
-      "rank": 22,
-      "keyword": "경남신문",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
-    },
-    {
-      "rank": 23,
+      "rank": 24,
       "keyword": "에어서울",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8"
     },
     {
-      "rank": 24,
+      "rank": 25,
+      "keyword": "경남신문",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
+    },
+    {
+      "rank": 26,
       "keyword": "범죄",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%B2%94%EC%A3%84"
     },
     {
-      "rank": 25,
-      "keyword": "김문수",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AC%B8%EC%88%98"
-    },
-    {
-      "rank": 26,
-      "keyword": "트로트",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%A1%9C%ED%8A%B8"
-    },
-    {
       "rank": 27,
-      "keyword": "신상진",
+      "keyword": "yg",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%83%81%EC%A7%84"
+      "url": "https://search.naver.com/search.naver?query=yg"
     },
     {
       "rank": 28,
-      "keyword": "토트넘 홋스퍼 fc",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%86%A0%ED%8A%B8%EB%84%98%20%ED%99%8B%EC%8A%A4%ED%8D%BC%20fc"
+      "keyword": "'규탄안 가결' 11개 대학으로 늘어…총회 이어져",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%27%EA%B7%9C%ED%83%84%EC%95%88%20%EA%B0%80%EA%B2%B0%27%2011%EA%B0%9C%20%EB%8C%80%ED%95%99%EC%9C%BC%EB%A1%9C%20%EB%8A%98%EC%96%B4%E2%80%A6%EC%B4%9D%ED%9A%8C%20%EC%9D%B4%EC%96%B4%EC%A0%B8"
     },
     {
       "rank": 29,
-      "keyword": "'규탄안 가결' 10개 대학으로 늘어…총회 이어져",
+      "keyword": "[속보] '대법관 재제청 요구 무효' 국힘 권한쟁의 각하",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%27%EA%B7%9C%ED%83%84%EC%95%88%20%EA%B0%80%EA%B2%B0%27%2010%EA%B0%9C%20%EB%8C%80%ED%95%99%EC%9C%BC%EB%A1%9C%20%EB%8A%98%EC%96%B4%E2%80%A6%EC%B4%9D%ED%9A%8C%20%EC%9D%B4%EC%96%B4%EC%A0%B8"
+      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%27%EB%8C%80%EB%B2%95%EA%B4%80%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%27%20%EA%B5%AD%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
     },
     {
       "rank": 30,
