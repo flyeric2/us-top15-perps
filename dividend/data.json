@@ -20,8 +20,8 @@
     "미정"
    ],
    "name": "삼성전자",
-   "price": 178900,
-   "priceNote": "12/22 종가",
+   "price": 180800,
+   "priceNote": "12/23 종가",
    "taxLabel": "세액 15.4%",
    "taxRate": 0.154,
    "unit": "원",
@@ -105,8 +105,8 @@
     null
    ],
    "name": "SK하이닉스",
-   "price": 1182000,
-   "priceNote": "12/22 종가",
+   "price": 1177000,
+   "priceNote": "12/23 종가",
    "taxLabel": "세액 15.4%",
    "taxRate": 0.154,
    "unit": "원",
@@ -190,12 +190,12 @@
     312
    ],
    "name": "KODEX 200타겟위클리커버드콜",
-   "price": 14185,
-   "priceNote": "12/22 종가",
+   "price": 14320,
+   "priceNote": "12/23 종가",
    "taxLabel": "세액 추정 약 1%",
    "taxRate": 0.0103,
    "unit": "원",
-   "yieldNote": "24.12%",
+   "yieldNote": "23.89%",
    "monthlyByYear": {
     "2023": [
      null,
@@ -275,8 +275,8 @@
     "미발표"
    ],
    "name": "TSLL",
-   "price": 9.9,
-   "priceNote": "12/22 종가",
+   "price": 9.97,
+   "priceNote": "12/23 종가",
    "taxLabel": "세액 15%",
    "taxRate": 0.15,
    "unit": "$",
@@ -341,7 +341,7 @@
    }
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "year": 2026,
  "years": [
   2023,
