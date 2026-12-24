@@ -10,19 +10,19 @@
 :root{--bg:#0b0e14;--win:rgba(19,25,38,.92);--text:#e9eef6;--muted:#9fb0c6;--border:#22304a;--accent:#2f7bff;--up:#ff4d55;--down:#4d9fff}
 
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo",sans-serif;background:#0b0e14;color:var(--text);min-height:100vh;padding:18px 12px 40px}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo",sans-serif;background:#0b0e14;color:var(--text);min-height:100vh;padding:16px 12px 40px}
 
-.menubar{max-width:1180px;margin:0 auto 14px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;padding:8px 14px;background:var(--win);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:12px}
+.menubar{max-width:1180px;margin:0 auto 12px;display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:8px 12px;background:var(--win);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:12px}
 .window{max-width:1180px;margin:0 auto;background:var(--win);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.18);overflow:hidden}
-.toolbar{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.toolbar{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);flex-wrap:wrap}
 .dots{display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;display:block}
 .dots i:nth-child(1){background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
-h1{font-size:19px;letter-spacing:-.02em}
-.sub{font-size:12px;color:var(--muted);margin-top:2px}
-.seg{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;background:#1a2130;border-radius:10px;padding:2px;max-width:100%}
-.seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+h1{font-size:20px;letter-spacing:-.02em}
+.sub{font-size:12px;color:var(--muted);margin-top:4px}
+.seg{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;background:#1a2130;border-radius:8px;padding:4px;max-width:100%}
+.seg button{border:0;background:transparent;color:var(--text);font:inherit;font-size:12px;font-weight:600;padding:4px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
 .seg button.on{background:#2a3448;box-shadow:0 1px 4px rgba(0,0,0,.4)}
-.legend{display:flex;gap:16px;padding:10px 18px;font-size:12px;color:var(--muted);flex-wrap:wrap;border-bottom:1px solid var(--border)}
+.legend{display:flex;gap:16px;padding:8px 16px;font-size:12px;color:var(--muted);flex-wrap:wrap;border-bottom:1px solid var(--border)}
 .legend b{color:var(--up)}.legend b.d{color:var(--down)}
 .mapwrap{background:#0b0e14;padding:8px 12px 4px}
 .mapwrap svg{display:block;width:100%;height:auto;max-height:150vh;margin:0 auto}
@@ -30,25 +30,25 @@ h1{font-size:19px;letter-spacing:-.02em}
 .region{stroke:rgba(6,8,12,.85);stroke-width:1.6;cursor:pointer;transition:filter .12s}
 .region:hover{filter:brightness(1.22)}
 .rlabel{pointer-events:none;text-anchor:middle;fill:#fff;font-family:inherit;paint-order:stroke;stroke:rgba(6,8,12,.55);stroke-width:3px;stroke-linejoin:round}
-.rlabel .n{font-size:17px;font-weight:800;letter-spacing:-.02em}
+.rlabel .n{font-size:16px;font-weight:800;letter-spacing:-.02em}
 .rlabel .p{font-size:16px;font-weight:800}
-.rlabel .c{font-size:12.5px;font-weight:700}
-section{padding:6px 18px 18px}
-h2{font-size:15px;margin:10px 0}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:right}
+.rlabel .c{font-size:12px;font-weight:700}
+section{padding:4px 16px 16px}
+h2{font-size:14px;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--border);text-align:right}
 th:first-child,td:first-child{text-align:left}
 th{color:var(--muted);font-weight:600}
 .up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
-.note{font-size:12px;color:var(--muted);line-height:1.7;padding:0 18px 20px}
-#tip{position:fixed;z-index:50;width:280px;background:var(--win);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.28);padding:12px 14px;display:none;pointer-events:none;color:var(--text)}
+.note{font-size:12px;color:var(--muted);line-height:1.7;padding:0 16px 20px}
+#tip{position:fixed;z-index:50;width:280px;background:var(--win);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.28);padding:12px 12px;display:none;pointer-events:none;color:var(--text)}
 #tip .th{display:flex;justify-content:space-between;align-items:baseline}
-#tip .tn{font-size:15px;font-weight:800}
+#tip .tn{font-size:14px;font-weight:800}
 #tip .tp{font-size:12px;font-weight:700;color:var(--accent)}
-#tip .ts{font-size:12px;color:var(--muted);margin:2px 0 6px}
+#tip .ts{font-size:12px;color:var(--muted);margin:4px 0 4px}
 #tip canvas{width:100%;height:110px;display:block}
-#tip .tf{font-size:11px;color:var(--muted);margin-top:6px}
-@media(max-width:760px){.mapwrap{padding:4px 2px}.rlabel .n{font-size:19px}.rlabel .p{font-size:18px}.rlabel .c{font-size:14px}}
+#tip .tf{font-size:12px;color:var(--muted);margin-top:4px}
+@media(max-width:839px){.mapwrap{padding:4px 4px}.rlabel .n{font-size:20px}.rlabel .p{font-size:16px}.rlabel .c{font-size:14px}}
 
 /* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
 :root{color-scheme:light;--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--mist:#e3e3e2;--sub:#716c64;--font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard",sans-serif}
@@ -85,8 +85,8 @@ th,td{border-bottom-color:var(--mist)}
 </style>
 <style>/* theme-toggle */
 /* Dark/White theme toggle */
-.theme-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
-.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.theme-seg{display:inline-flex;align-items:center;gap:4px;padding:4px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
+.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:4px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .theme-seg button[aria-pressed="true"]{background:#714cb6;color:#fff}
 .theme-seg button:focus-visible{outline:2px solid #714cb6;outline-offset:1px}
 
@@ -105,9 +105,9 @@ html[data-theme="dark"] .region{stroke:#0b0e14}
 html[data-theme="dark"] .rlabel{stroke:rgba(0,0,0,.6)}
 html[data-theme="dark"] #tip{background:var(--paper);border-color:var(--mist);color:var(--ink)}
 </style>
-<link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="full" data-hub="../hub/"></script></head>
+<link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="full" data-hub="../hub/"></script></head>
 <body>
-<div class="menubar"><span>아파트 가격 지도</span><a class="hub-back" href="../hub/" style="color:inherit;text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:3px 10px">← 허브</a><span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span><span id="clock"></span></div>
+<div class="menubar"><span>아파트 가격 지도</span><a class="hub-back" href="../hub/" style="color:inherit;text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:4px 8px">← 허브</a><span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span><span id="clock"></span></div>
 <div class="window">
 <div class="toolbar"><div class="dots"><i></i><i></i><i></i></div>
 <div><h1>서울·경기남부 아파트 가격 지도</h1><div class="sub">구별 매매가 · 전주 대비 상승가 · 상승률 — 주식 히트맵 방식</div></div>

@@ -32,27 +32,27 @@
       border: 1px solid rgba(15, 23, 42, 0.12);
       border-radius: 12px;
       box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14);
-      padding: 10px 14px;
+      padding: 8px 12px;
     }
     .title-box h1 {
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 700;
       color: #0f172a;
       line-height: 1.3;
     }
     .title-box p {
-      font-size: 11.5px;
+      font-size: 12px;
       color: #475569;
-      margin-top: 2px;
+      margin-top: 4px;
     }
     .badge-warn {
       display: inline-block;
       background: #fef3c7;
       color: #92400e;
       font-weight: 600;
-      font-size: 10.5px;
-      padding: 1px 6px;
-      border-radius: 5px;
+      font-size: 12px;
+      padding: 4px 4px;
+      border-radius: 8px;
       margin-left: 4px;
       vertical-align: middle;
     }
@@ -61,7 +61,7 @@
       pointer-events: auto;
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 4px;
     }
     .btn {
       border: 1px solid rgba(15, 23, 42, 0.14);
@@ -69,8 +69,8 @@
       color: #1e293b;
       font-size: 12px;
       font-weight: 600;
-      padding: 8px 11px;
-      border-radius: 10px;
+      padding: 8px 12px;
+      border-radius: 8px;
       cursor: pointer;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
       transition: all 0.15s ease;
@@ -95,7 +95,7 @@
       left: 12px;
       z-index: 1000;
       max-width: 310px;
-      font-size: 11.5px;
+      font-size: 12px;
       line-height: 1.5;
     }
     .legend-row {
@@ -108,7 +108,7 @@
     .line-sample {
       width: 22px;
       height: 4px;
-      border-radius: 2px;
+      border-radius: 8px;
       flex-shrink: 0;
     }
     .line-sample.dashed {
@@ -127,9 +127,9 @@
     .station-label {
       background: rgba(255, 255, 255, 0.94);
       border: 1px solid rgba(37, 99, 235, 0.45);
-      border-radius: 6px;
-      padding: 2px 6px;
-      font-size: 11px;
+      border-radius: 8px;
+      padding: 4px 4px;
+      font-size: 12px;
       font-weight: 700;
       color: #1e3a8a;
       white-space: nowrap;
@@ -138,9 +138,9 @@
     .tunnel-label {
       background: #7c3aed;
       border: 1.5px solid #fff;
-      border-radius: 6px;
-      padding: 3px 7px;
-      font-size: 11.5px;
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 12px;
       font-weight: 700;
       color: #fff;
       white-space: nowrap;
@@ -149,9 +149,9 @@
     .sub-label {
       background: rgba(255, 255, 255, 0.95);
       border: 1px solid rgba(147, 51, 234, 0.45);
-      border-radius: 6px;
-      padding: 2px 6px;
-      font-size: 13px;
+      border-radius: 8px;
+      padding: 4px 4px;
+      font-size: 12px;
       font-weight: 800;
       color: #111827;
       white-space: nowrap;
@@ -161,13 +161,13 @@
       top: 76px;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 599px) {
       .top-bar { top: 8px; left: 8px; right: 8px; }
-      .panel { padding: 8px 10px; }
-      .title-box h1 { font-size: 13.5px; }
-      .title-box p { font-size: 10.5px; }
-      .btn { padding: 6px 9px; font-size: 11px; }
-      .legend { bottom: 10px; left: 8px; max-width: 250px; font-size: 10.5px; }
+      .panel { padding: 8px 8px; }
+      .title-box h1 { font-size: 14px; }
+      .title-box p { font-size: 12px; }
+      .btn { padding: 4px 8px; font-size: 12px; }
+      .legend { bottom: 10px; left: 8px; max-width: 250px; font-size: 12px; }
       .leaflet-top.leaflet-right { top: 108px; }
     }
 
@@ -175,27 +175,27 @@
     :root{--mac-accent:#007aff;--mac-text:#1d1d1f;--mac-secondary:rgba(60,60,67,.6);--mac-material:rgba(246,246,246,.72);--mac-border:rgba(0,0,0,.1);--mac-shadow:0 12px 40px rgba(0,0,0,.22),0 2px 10px rgba(0,0,0,.12)}
     html,body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Helvetica Neue",sans-serif;color:var(--mac-text);-webkit-font-smoothing:antialiased}
     .top-bar{top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;justify-content:center}
-    .btn-group{align-items:center;background:var(--mac-material);backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);border:.5px solid var(--mac-border);border-radius:14px;padding:5px 8px;box-shadow:var(--mac-shadow),inset 0 .5px 0 rgba(255,255,255,.9);gap:2px;justify-content:center}
+    .btn-group{align-items:center;background:var(--mac-material);backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);border:.5px solid var(--mac-border);border-radius:12px;padding:4px 8px;box-shadow:var(--mac-shadow),inset 0 .5px 0 rgba(255,255,255,.9);gap:4px;justify-content:center}
     .traffic{display:flex;gap:8px;padding:0 8px 0 4px;align-items:center}
     .traffic i{width:12px;height:12px;border-radius:50%;display:block;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.12)}
     .traffic i:nth-child(1){background:#ff5f57}.traffic i:nth-child(2){background:#febc2e}.traffic i:nth-child(3){background:#28c840}
-    .btn{border:none;background:transparent;color:var(--mac-text);font-family:inherit;font-size:13px;font-weight:500;letter-spacing:-.01em;padding:6px 12px;border-radius:8px;box-shadow:none;transition:background .15s ease,color .15s ease,transform .1s ease;-webkit-tap-highlight-color:transparent;cursor:pointer}
+    .btn{border:none;background:transparent;color:var(--mac-text);font-family:inherit;font-size:12px;font-weight:500;letter-spacing:-.01em;padding:4px 12px;border-radius:8px;box-shadow:none;transition:background .15s ease,color .15s ease,transform .1s ease;-webkit-tap-highlight-color:transparent;cursor:pointer}
     .btn:hover{background:rgba(0,0,0,.06)}
     .btn:active{background:rgba(0,0,0,.1);transform:scale(.97)}
     .btn.primary{background:var(--mac-accent);color:#fff;font-weight:600;box-shadow:0 1px 4px rgba(0,122,255,.35)}
     .btn.primary:hover{background:#0066d6}
     .btn.tunnel{background:rgba(175,82,222,.14);color:#8944ab;font-weight:600}
     .btn.tunnel:hover{background:rgba(175,82,222,.22)}
-    .leaflet-bar{border:.5px solid var(--mac-border)!important;border-radius:10px!important;overflow:hidden;box-shadow:var(--mac-shadow)!important}
-    .leaflet-bar a{background:var(--mac-material)!important;backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);color:var(--mac-text)!important;border:none!important;width:34px!important;height:34px!important;line-height:34px!important;font-size:16px;font-weight:400}
+    .leaflet-bar{border:.5px solid var(--mac-border)!important;border-radius:8px!important;overflow:hidden;box-shadow:var(--mac-shadow)!important}
+    .leaflet-bar a{background:var(--mac-material)!important;backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);color:var(--mac-text)!important;border:none!important;width:34px!important;height:34px!important;line-height:32px!important;font-size:16px;font-weight:400}
     .leaflet-bar a:hover{background:rgba(255,255,255,.92)!important}
     .leaflet-bar a.leaflet-disabled{color:rgba(60,60,67,.3)!important}
-    .leaflet-control-layers{border:.5px solid var(--mac-border)!important;border-radius:12px!important;background:var(--mac-material)!important;backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);box-shadow:var(--mac-shadow)!important;font-family:inherit;font-size:13px;color:var(--mac-text);padding:8px 10px}
-    .leaflet-control-layers label{padding:2px 0;cursor:pointer}
-    .leaflet-control-attribution{background:rgba(246,246,246,.6)!important;backdrop-filter:blur(16px);color:var(--mac-secondary)!important;font-size:10px;border-radius:8px 0 0 0;padding:2px 6px}
+    .leaflet-control-layers{border:.5px solid var(--mac-border)!important;border-radius:12px!important;background:var(--mac-material)!important;backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);box-shadow:var(--mac-shadow)!important;font-family:inherit;font-size:12px;color:var(--mac-text);padding:8px 8px}
+    .leaflet-control-layers label{padding:4px 0;cursor:pointer}
+    .leaflet-control-attribution{background:rgba(246,246,246,.6)!important;backdrop-filter:blur(16px);color:var(--mac-secondary)!important;font-size:12px;border-radius:8px 0 0 0;padding:4px 4px}
     .leaflet-control-attribution a{color:var(--mac-secondary)!important}
     .leaflet-popup-content-wrapper{border-radius:12px;box-shadow:0 16px 48px rgba(0,0,0,.28);font-family:inherit;background:rgba(255,255,255,.94);backdrop-filter:blur(24px)}
-    .leaflet-popup-content{font-size:13px;color:var(--mac-text);line-height:1.55}
+    .leaflet-popup-content{font-size:12px;color:var(--mac-text);line-height:1.55}
     .leaflet-popup-tip{background:rgba(255,255,255,.94)}
     @media (prefers-color-scheme:dark){
       :root{--mac-text:#f5f5f7;--mac-secondary:rgba(235,235,245,.6);--mac-material:rgba(40,40,42,.72);--mac-border:rgba(255,255,255,.14);--mac-shadow:0 12px 40px rgba(0,0,0,.55),0 2px 10px rgba(0,0,0,.4)}
@@ -208,7 +208,7 @@
       .leaflet-popup-content-wrapper{background:rgba(44,44,46,.94)}
       .leaflet-popup-tip{background:rgba(44,44,46,.94)}
     }
-    @media (max-width:640px){.btn{padding:6px 9px;font-size:12px}.traffic{display:none}.btn-group{border-radius:12px}}
+    @media (max-width:599px){.btn{padding:4px 8px;font-size:12px}.traffic{display:none}.btn-group{border-radius:12px}}
     .mid-tone-tiles { filter: brightness(0.86) contrast(1.18) saturate(1.25); }
     .google-tone-tiles { filter: saturate(0.52) brightness(1.07) contrast(0.92); }
   
@@ -245,12 +245,12 @@
     .leaflet-popup-content-wrapper{border-radius:16px;box-shadow:0 18px 44px rgba(66,29,36,.16);font-family:inherit;background:var(--paper);border:1px solid var(--line)}
     .leaflet-popup-content{color:var(--ink)}
     .leaflet-popup-tip{background:var(--paper)}
-    @media (max-width:640px){.btn-group{border-radius:16px}}
+    @media (max-width:599px){.btn-group{border-radius:16px}}
 </style>
 <style>/* theme-toggle */
 /* Dark/White theme toggle */
-.theme-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
-.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.theme-seg{display:inline-flex;align-items:center;gap:4px;padding:4px;border:1px solid rgba(127,127,127,.45);border-radius:999px;background:rgba(127,127,127,.14);font-size:12px;line-height:1;vertical-align:middle}
+.theme-seg button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;padding:4px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .theme-seg button[aria-pressed="true"]{background:#714cb6;color:#fff}
 .theme-seg button:focus-visible{outline:2px solid #714cb6;outline-offset:1px}
 
@@ -279,7 +279,7 @@ html[data-theme="dark"] .leaflet-popup-content-wrapper{background:#221e26;border
 html[data-theme="dark"] .leaflet-popup-content{color:var(--ink)}
 html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
 </style>
-<link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="full" data-hub="../hub/"></script></head>
+<link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="full" data-hub="../hub/"></script></head>
 <body>
   <div class="top-bar">
     <div class="btn-group"><span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>

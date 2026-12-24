@@ -4,36 +4,36 @@
 <title>한국 수출 그래프</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:24px 20px 48px;letter-spacing:-.01em}
 .wrap{max-width:1120px;margin:0 auto}
-a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:12px}
 h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
-.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px}
-.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:18px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
-.card .l{color:#6f6a63;font-size:12.5px;font-weight:600}
-.card .v{font-size:27px;font-weight:800;letter-spacing:-.02em;margin:6px 0 4px;font-variant-numeric:tabular-nums}
-.card .d{color:#6f6a63;font-size:12.5px;line-height:1.5}
-.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
-.panel h3{font-size:17px;font-weight:650;margin-bottom:6px}
-.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#6f6a63;margin:8px 0 4px}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.legend .ln{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.sub{color:#6f6a63;font-size:14px;margin:4px 0 20px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:16px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
+.card .l{color:#6f6a63;font-size:12px;font-weight:600}
+.card .v{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:4px 0 4px;font-variant-numeric:tabular-nums}
+.card .d{color:#6f6a63;font-size:12px;line-height:1.5}
+.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
+.panel h3{font-size:16px;font-weight:650;margin-bottom:4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#6f6a63;margin:8px 0 4px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:8px;margin-right:4px;vertical-align:-1px}
+.legend .ln{display:inline-block;width:18px;height:3px;border-radius:8px;margin-right:4px;vertical-align:middle}
 svg.chart{width:100%;min-width:760px;height:auto;display:block}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13.5px;min-width:760px}
-th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
-th{color:#6f6a63;font-weight:600;font-size:12.5px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:760px}
+th,td{padding:8px 8px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
+th{color:#6f6a63;font-weight:600;font-size:12px}
 th:first-child,td:first-child{text-align:left}
 thead th{background:#ece4fa}
 tbody td:first-child{background:#f5f1fc;font-weight:600}
 tr.prov td{background:#fdf6e3}
 .pos{color:#0c7a5c;font-weight:700}.neg{color:#b4232e;font-weight:700}
-.note{color:#6f6a63;font-size:12.5px;line-height:1.7}
+.note{color:#6f6a63;font-size:12px;line-height:1.7}
 .note a{color:#714cb6}
 
 /* Dark/White theme toggle */
-.theme-toggle{float:right;display:inline-flex;gap:2px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:3px;margin:0 0 14px 12px}
-.theme-toggle button{font:inherit;font-size:13px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme-toggle{float:right;display:inline-flex;gap:4px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:4px;margin:0 0 12px 12px}
+.theme-toggle button{font:inherit;font-size:12px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:4px 12px;cursor:pointer}
 .theme-toggle button[aria-pressed="true"]{background:#fff;color:#292827;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="dark"] .theme-toggle{background:#26262b;border-color:#3a3a42}
@@ -60,7 +60,7 @@ html[data-theme="dark"] svg.chart text[fill="#9a7414"]{fill:#e0b95c}
 html[data-theme="dark"] svg.chart [stroke="#0c7a5c"]{stroke:#2fbf9b}
 html[data-theme="dark"] svg.chart circle[fill="#fff"]{fill:#212127}
 html[data-theme="dark"] svg.chart rect[fill="#421d24"]{fill:#8a4a56}
-</style><link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="normal" data-hub="../hub/"></script></head><body>
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head><body>
 <div class="wrap">
 <a class="hub" href="../hub/">← 허브</a>
 <div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>

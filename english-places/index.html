@@ -7,43 +7,43 @@
 <style>
 :root{--bg:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--card:#fff;--border:#e3e3e2;--muted:#6f6a66}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;padding:24px 16px 60px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;padding:24px 16px 64px}
 .wrap{max-width:1080px;margin:0 auto}
-.hub{display:inline-block;margin-bottom:14px;color:var(--violet);text-decoration:none;font-weight:600;font-size:14px}
-h1{font-size:30px;font-weight:600;letter-spacing:-.028em;color:var(--wine)}
-.sub{color:var(--muted);margin:6px 0 18px;font-size:14px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.tab{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.hub{display:inline-block;margin-bottom:12px;color:var(--violet);text-decoration:none;font-weight:600;font-size:14px}
+h1{font-size:28px;font-weight:600;letter-spacing:-.028em;color:var(--wine)}
+.sub{color:var(--muted);margin:4px 0 16px;font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tab{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:8px 12px;font-size:14px;cursor:pointer;color:var(--ink)}
 .tab.on{background:var(--violet);color:#fff;border-color:var(--violet);font-weight:700}
-.search{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:14px;font-size:15px;margin-bottom:8px;background:var(--card)}
-.count{color:var(--muted);font-size:13px;margin:8px 2px 14px}
-.controls{display:flex;gap:8px;align-items:center;margin:4px 0 6px;flex-wrap:wrap}
-.auto{border:none;background:var(--lagoon);color:#fff;border-radius:999px;padding:10px 20px;font-size:15px;font-weight:700;cursor:pointer}
+.search{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;font-size:14px;margin-bottom:8px;background:var(--card)}
+.count{color:var(--muted);font-size:12px;margin:8px 4px 12px}
+.controls{display:flex;gap:8px;align-items:center;margin:4px 0 4px;flex-wrap:wrap}
+.auto{border:none;background:var(--lagoon);color:#fff;border-radius:999px;padding:8px 20px;font-size:14px;font-weight:700;cursor:pointer}
 .auto.playing{background:var(--wine)}
-.speed{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:9px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.speed{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:8px 12px;font-size:14px;cursor:pointer;color:var(--ink)}
 .speed.on{background:var(--lilac);font-weight:700;border-color:var(--violet)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;cursor:pointer;transition:box-shadow .15s,transform .15s}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 16px;cursor:pointer;transition:box-shadow .15s,transform .15s}
 .card:hover{box-shadow:0 6px 20px rgba(66,29,36,.10);transform:translateY(-1px)}
-.place{display:inline-block;background:#efe9fb;color:var(--violet);font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:9px}
-.en{font-size:17px;font-weight:600;line-height:1.45}
-.ko{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.5}
-.speak{color:var(--lagoon);font-size:12px;margin-top:10px;font-weight:600}
+.place{display:inline-block;background:#efe9fb;color:var(--violet);font-size:12px;font-weight:700;border-radius:999px;padding:4px 8px;margin-bottom:8px}
+.en{font-size:16px;font-weight:600;line-height:1.45}
+.ko{color:var(--muted);font-size:14px;margin-top:4px;line-height:1.5}
+.speak{color:var(--lagoon);font-size:12px;margin-top:8px;font-weight:600}
 .card.playing{border-color:var(--violet);box-shadow:0 0 0 2px var(--lilac)}
-@media(max-width:640px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
+@media(max-width:599px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
 
 /* Dark/White theme toggle */
 html[data-theme="white"]{color-scheme:light}
 html[data-theme="dark"]{color-scheme:dark}
-.theme-toggle{display:inline-flex;flex:none;align-items:center;gap:2px;padding:3px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
-.theme-toggle button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;padding:6px 12px;border-radius:999px;font:inherit;font-size:13px;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;filter:none}
+.theme-toggle{display:inline-flex;flex:none;align-items:center;gap:4px;padding:4px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
+.theme-toggle button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;padding:4px 12px;border-radius:999px;font:inherit;font-size:12px;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;filter:none}
 .theme-toggle button:hover{background:rgba(127,127,127,.16);filter:none}
 .theme-toggle button[aria-pressed="true"]{background:#292827;color:#fff}
 .theme-toggle button:focus-visible{outline:3px solid rgba(157,127,240,.55);outline-offset:2px}
 html[data-theme="dark"] .theme-toggle button[aria-pressed="true"]{background:#f2efe9;color:#171412}
 @media print{.theme-toggle{display:none}}
 
-.theme-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.theme-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .theme-bar .hub{margin-bottom:0}
 html[data-theme="dark"]{--bg:#171412;--ink:#f2efe9;--wine:#a84a5c;--violet:#9d7ff0;--lilac:#4a3d75;--lagoon:#14665f;--card:#24201d;--border:#3d3833;--muted:#b8b0a6}
 html[data-theme="dark"] h1{color:#f0c6cd}
@@ -57,7 +57,7 @@ html[data-theme="dark"] .card:hover{box-shadow:0 6px 20px rgba(0,0,0,.45)}
 html[data-theme="dark"] .place{background:#342a52;color:#cdb8ff}
 html[data-theme="dark"] .speak{color:#7fd1c8}
 </style>
-<link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="normal" data-hub="../hub/"></script></head>
+<link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head>
 <body>
 <div class="wrap">
 <div class="theme-bar"><a class="hub" href="../hub/">← 허브</a><div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div></div>

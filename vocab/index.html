@@ -4,26 +4,26 @@
 <title>여행 영어 단어 200</title>
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo",sans-serif;background:#f5f5f7;color:#1d1d1f}
-header{position:sticky;top:0;z-index:10;background:rgba(245,245,247,.88);backdrop-filter:blur(14px);padding:18px 20px 12px;border-bottom:1px solid #e3e3e8}
+header{position:sticky;top:0;z-index:10;background:rgba(245,245,247,.88);backdrop-filter:blur(14px);padding:16px 20px 12px;border-bottom:1px solid #e3e3e8}
 h1{margin:0;font-size:28px;letter-spacing:-.5px} .sub{color:#6e6e73;font-size:14px;margin-top:4px}
-.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-input[type=search]{flex:1;min-width:180px;padding:11px 16px;border:1px solid #d8d8de;border-radius:999px;font-size:16px;background:#fff;outline:none}
-button{padding:10px 16px;border:0;border-radius:999px;background:#0071e3;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+input[type=search]{flex:1;min-width:180px;padding:12px 16px;border:1px solid #d8d8de;border-radius:999px;font-size:16px;background:#fff;outline:none}
+button{padding:8px 16px;border:0;border-radius:999px;background:#0071e3;color:#fff;font-size:14px;font-weight:600;cursor:pointer}
 button.secondary{background:#e8e8ed;color:#1d1d1f} button:active{transform:scale(.97)}
-main{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
+main{max-width:1180px;margin:0 auto;padding:16px 16px 40px}
 .hint{background:linear-gradient(120deg,#5e5ce6,#bf5af2);color:#fff;border-radius:20px;padding:16px 20px;font-size:16px;font-weight:600;margin-bottom:16px;box-shadow:0 10px 26px rgba(94,92,230,.28)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.card{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:18px;cursor:pointer;min-height:104px;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
+.card{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:16px;cursor:pointer;min-height:104px;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
 .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
 .card.hl{border-color:#7dd3e8;background:linear-gradient(180deg,#f0fbff,#fff)}
 .card.playing{border-color:#0071e3;box-shadow:0 0 0 3px rgba(0,113,227,.25)}
-.word{font-size:23px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
-.badge{font-size:11px;font-weight:700;color:#0369a1;background:#e0f2fe;border-radius:999px;padding:3px 8px}
+.word{font-size:24px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
+.badge{font-size:12px;font-weight:700;color:#0369a1;background:#e0f2fe;border-radius:999px;padding:4px 8px}
 .num{color:#aeaeb2;font-size:12px;font-weight:600}
-.meaning{margin-top:10px;font-size:16px;line-height:1.45;color:#333;min-height:23px}
+.meaning{margin-top:8px;font-size:16px;line-height:1.45;color:#333;min-height:23px}
 .meaning.hidden{color:#c7c7cc} .state{margin-top:8px;font-size:12px;color:#86868b}
-footer{text-align:center;color:#86868b;font-size:13px;padding:0 16px 28px}
-@media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))} .word{font-size:19px} h1{font-size:24px}}
+footer{text-align:center;color:#86868b;font-size:12px;padding:0 16px 24px}
+@media(max-width:599px){.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))} .word{font-size:20px} h1{font-size:24px}}
 
 /* Refero · Superhuman (golden hour editorial) — https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62 */
 :root{--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#ffffff;--line:#e3e3e2;--sub:#716c64}
@@ -51,13 +51,13 @@ button:focus-visible,input[type=search]:focus-visible{outline:3px solid rgba(113
 .meaning.hidden{color:#c4beb2}
 .state{color:var(--sub)}
 footer{color:var(--sub)}
-.example{margin-top:10px;font-size:14px;line-height:1.5;color:#4a4642;border-top:1px solid var(--line);padding-top:10px}.example .en{font-weight:600;color:var(--ink)}.cat{font-size:11px;font-weight:700;color:var(--wine);background:var(--lilac);border-radius:999px;padding:3px 8px}
+.example{margin-top:8px;font-size:14px;line-height:1.5;color:#4a4642;border-top:1px solid var(--line);padding-top:8px}.example .en{font-weight:600;color:var(--ink)}.cat{font-size:12px;font-weight:700;color:var(--wine);background:var(--lilac);border-radius:999px;padding:4px 8px}
 
 /* Dark/White theme toggle */
 html[data-theme="white"]{color-scheme:light}
 html[data-theme="dark"]{color-scheme:dark}
-.theme-toggle{display:inline-flex;flex:none;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
-.theme-toggle button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;padding:6px 12px;border-radius:999px;font:inherit;font-size:13px;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;filter:none}
+.theme-toggle{display:inline-flex;flex:none;align-items:center;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.theme-toggle button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;padding:4px 12px;border-radius:999px;font:inherit;font-size:12px;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;filter:none}
 .theme-toggle button:hover{background:rgba(127,127,127,.16);filter:none}
 .theme-toggle button[aria-pressed="true"]{background:#292827;color:#fff}
 .theme-toggle button:focus-visible{outline:3px solid rgba(157,127,240,.55);outline-offset:2px}
@@ -75,7 +75,7 @@ html[data-theme="dark"] .num{color:#8a8378}
 html[data-theme="dark"] .meaning,html[data-theme="dark"] .example{color:#d8d2c9}
 html[data-theme="dark"] .meaning.hidden{color:#6f6860}
 html[data-theme="dark"] ::selection{background:#4a3d75;color:#f2efe9}
-</style><link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="normal" data-hub="../hub/"></script></head><body>
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head><body>
 <header><h1>여행 영어 단어</h1><div class="sub">여행 중 많이 쓰는 중급 이상 · 총 200개 · 공항·교통·호텔·식당·쇼핑·관광·긴급·일상 각 25개</div>
 <div class="controls"><input type="search" id="q" placeholder="단어 또는 뜻 검색">
 <button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>

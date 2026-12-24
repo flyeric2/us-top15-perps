@@ -4,50 +4,50 @@
 <title>철도 진행상황 모니터링</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:24px 20px 48px;letter-spacing:-.01em}
 .wrap{max-width:1120px;margin:0 auto}
-a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:12px}
 h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
-.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
+.sub{color:#6f6a63;font-size:14px;margin:4px 0 20px;line-height:1.6}
 .sub a{color:#714cb6;font-weight:600;text-decoration:none}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-@media(max-width:720px){.cards{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:839px){.cards{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid #e3e3e2;border-top:5px solid #714cb6;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
 .card h2{font-size:20px;font-weight:700}
-.route{color:#6f6a63;font-size:12.5px;margin:4px 0 12px;line-height:1.5}
-.stage{display:inline-block;font-size:13px;font-weight:750;color:#fff;border-radius:999px;padding:5px 13px;margin-bottom:14px}
-.prog{display:flex;align-items:flex-start;margin:6px 0 16px}
+.route{color:#6f6a63;font-size:12px;margin:4px 0 12px;line-height:1.5}
+.stage{display:inline-block;font-size:12px;font-weight:750;color:#fff;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.prog{display:flex;align-items:flex-start;margin:4px 0 16px}
 .step{flex:1;text-align:center;position:relative}
-.step .dot{width:14px;height:14px;border-radius:50%;background:#e3e3e2;margin:0 auto 5px;position:relative;z-index:1;border:2px solid #fff}
+.step .dot{width:14px;height:14px;border-radius:50%;background:#e3e3e2;margin:0 auto 4px;position:relative;z-index:1;border:2px solid #fff}
 .step::before{content:"";position:absolute;top:7px;left:-50%;width:100%;height:3px;background:#e3e3e2}
 .step:first-child::before{display:none}
 .step.done .dot{background:var(--c)}
 .step.done::before{background:var(--c)}
-.step.cur .dot{background:#fff;border:4px solid var(--c);width:16px;height:16px;margin-top:-1px}
-.step .lb{font-size:11px;color:#9a948a;font-weight:600}
+.step.cur .dot{background:#fff;border:4px solid var(--c);width:16px;height:16px;margin-top:-4px}
+.step .lb{font-size:12px;color:#9a948a;font-weight:600}
 .step.cur .lb{color:#292827;font-weight:800}
-.summary{font-size:13.5px;line-height:1.65;margin-bottom:14px}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:14px}
-td{padding:6px 4px;border-bottom:1px solid #efede8;vertical-align:top;line-height:1.45}
+.summary{font-size:14px;line-height:1.65;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:12px}
+td{padding:4px 4px;border-bottom:1px solid #efede8;vertical-align:top;line-height:1.45}
 td:first-child{color:#6f6a63;font-weight:600;white-space:nowrap;width:86px}
 td:last-child{font-weight:650;text-align:right}
-h4{font-size:13px;font-weight:750;margin:14px 0 8px;color:#421d24}
-.tl{list-style:none;font-size:13px;line-height:1.55}
-.tl li{padding:4px 0 4px 14px;position:relative}
+h4{font-size:12px;font-weight:750;margin:12px 0 8px;color:#421d24}
+.tl{list-style:none;font-size:12px;line-height:1.55}
+.tl li{padding:4px 0 4px 12px;position:relative}
 .tl li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--c)}
-.tl .d{font-weight:750;margin-right:6px;font-variant-numeric:tabular-nums}
-.news{list-style:none;font-size:13px;line-height:1.55}
+.tl .d{font-weight:750;margin-right:4px;font-variant-numeric:tabular-nums}
+.news{list-style:none;font-size:12px;line-height:1.55}
 .news li{padding:4px 0}
 .news a{color:#292827;text-decoration:none}
 .news a:hover{color:#714cb6;text-decoration:underline}
-.news .d{color:#9a948a;font-weight:650;margin-right:6px;font-variant-numeric:tabular-nums}
-.next{background:#f5f1fc;border:1px solid #e3d9f7;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;margin-top:14px}
+.news .d{color:#9a948a;font-weight:650;margin-right:4px;font-variant-numeric:tabular-nums}
+.next{background:#f5f1fc;border:1px solid #e3d9f7;border-radius:12px;padding:12px 12px;font-size:12px;line-height:1.6;margin-top:12px}
 .next b{color:#714cb6}
-.foot{color:#9a948a;font-size:12px;margin-top:18px;line-height:1.7}
+.foot{color:#9a948a;font-size:12px;margin-top:16px;line-height:1.7}
 
 /* Dark/White theme toggle */
-.theme-toggle{float:right;display:inline-flex;gap:2px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:3px;margin:0 0 14px 12px}
-.theme-toggle button{font:inherit;font-size:13px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme-toggle{float:right;display:inline-flex;gap:4px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:4px;margin:0 0 12px 12px}
+.theme-toggle button{font:inherit;font-size:12px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:4px 12px;cursor:pointer}
 .theme-toggle button[aria-pressed="true"]{background:#fff;color:#292827;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="dark"] .theme-toggle{background:#26262b;border-color:#3a3a42}
@@ -72,7 +72,7 @@ html[data-theme="dark"] .news a:hover{color:#b79ced}
 html[data-theme="dark"] .news .d,html[data-theme="dark"] .foot{color:#7d786f}
 html[data-theme="dark"] .next{background:#262040;border-color:#3d3466}
 html[data-theme="dark"] .next b{color:#b79ced}
-</style><link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="normal" data-hub="../hub/"></script></head>
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head>
 <body><div class="wrap">
 <a class="hub" href="../hub/">← 허브</a>
 <div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>

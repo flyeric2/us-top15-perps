@@ -4,26 +4,26 @@
 <title>배당 대시보드</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:28px 20px 48px;letter-spacing:-.01em}
+body{background:#f2f0eb;color:#292827;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:24px 20px 48px;letter-spacing:-.01em}
 .wrap{max-width:1120px;margin:0 auto}
-a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:14px}
+a.hub{display:inline-block;color:#714cb6;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:12px}
 h1{font-size:34px;font-weight:500;letter-spacing:-.028em}
-.sub{color:#6f6a63;font-size:14px;margin:6px 0 22px;line-height:1.6}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:14px;margin-bottom:16px}
-.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:18px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
-.card h2{font-size:17px;font-weight:650;line-height:1.3}
-.card .desc{color:#6f6a63;font-size:12px;margin:3px 0 14px;min-height:28px}
-.stat{display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;border-bottom:1px solid #efede8;font-size:13px}
+.sub{color:#6f6a63;font-size:14px;margin:4px 0 20px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e3e3e2;border-top:4px solid #714cb6;border-radius:16px;padding:16px;box-shadow:0 1px 3px rgba(41,40,39,.05)}
+.card h2{font-size:16px;font-weight:650;line-height:1.3}
+.card .desc{color:#6f6a63;font-size:12px;margin:4px 0 12px;min-height:28px}
+.stat{display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;border-bottom:1px solid #efede8;font-size:12px}
 .stat:last-child{border-bottom:none}
 .stat .l{color:#6f6a63}
 .stat .v{font-weight:700;font-variant-numeric:tabular-nums}
 .stat.hl .l{font-weight:700;color:#292827}
-.stat.hl .v{font-size:16.5px;font-weight:800}
-.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
-.panel h3{font-size:17px;font-weight:650;margin-bottom:14px}
+.stat.hl .v{font-size:16px;font-weight:800}
+.panel{background:#fff;border:1px solid #e3e3e2;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(41,40,39,.05);overflow-x:auto}
+.panel h3{font-size:16px;font-weight:650;margin-bottom:12px}
 table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:640px}
-th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
-th{color:#6f6a63;font-weight:600;font-size:12.5px;white-space:normal;word-break:keep-all}
+th,td{padding:8px 8px;text-align:right;border-bottom:1px solid #efede8;white-space:nowrap}
+th{color:#6f6a63;font-weight:600;font-size:12px;white-space:normal;word-break:keep-all}
 th:first-child,td:first-child{text-align:left}
 thead th{background:#ece4fa}
 tbody td:first-child{background:#f5f1fc;font-weight:600}
@@ -31,24 +31,24 @@ tr.total td{font-weight:750;border-top:2px solid #292827}
 tr.tax td{color:#8c3b47}
 tr.after td{font-weight:700;border-bottom:none}
 .mut{color:#b3aca1}
-.ynav{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.ynav button{font:inherit;font-size:13.5px;font-weight:650;color:#714cb6;background:#f5f1fc;border:1px solid #e3d9f7;border-radius:999px;padding:7px 16px;cursor:pointer}
+.ynav{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.ynav button{font:inherit;font-size:14px;font-weight:650;color:#714cb6;background:#f5f1fc;border:1px solid #e3d9f7;border-radius:999px;padding:8px 16px;cursor:pointer}
 .ynav button:hover:not(:disabled){background:#ece4fa}
 .ynav button:disabled{color:#b3aca1;background:#f7f5f1;border-color:#e9e6df;cursor:default}
-.ynav .yy{font-size:15px;font-weight:750;min-width:64px;text-align:center}
+.ynav .yy{font-size:14px;font-weight:750;min-width:64px;text-align:center}
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
 .bars{display:flex;align-items:flex-end;gap:4px;height:160px;padding-top:16px}
 .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;min-width:0}
-.bar i{display:block;width:100%;border-radius:4px 4px 2px 2px;min-height:2px}
-.bar .bv{font-size:9px;color:#6f6a63;font-variant-numeric:tabular-nums;white-space:nowrap}
-.bar .bl{font-size:10.5px;color:#6f6a63}
-.tax p{font-size:14.5px;line-height:1.75;margin-bottom:10px}
-.note{color:#6f6a63;font-size:12.5px;line-height:1.7}
-@media(max-width:760px){h1{font-size:27px}.panel{padding:16px}}
+.bar i{display:block;width:100%;border-radius:8px 8px 8px 8px;min-height:2px}
+.bar .bv{font-size:12px;color:#6f6a63;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .bl{font-size:12px;color:#6f6a63}
+.tax p{font-size:14px;line-height:1.75;margin-bottom:8px}
+.note{color:#6f6a63;font-size:12px;line-height:1.7}
+@media(max-width:839px){h1{font-size:28px}.panel{padding:16px}}
 
 /* Dark/White theme toggle */
-.theme-toggle{float:right;display:inline-flex;gap:2px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:3px;margin:0 0 14px 12px}
-.theme-toggle button{font:inherit;font-size:13px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme-toggle{float:right;display:inline-flex;gap:4px;background:#e9e6df;border:1px solid #d8d2c4;border-radius:999px;padding:4px;margin:0 0 12px 12px}
+.theme-toggle button{font:inherit;font-size:12px;font-weight:650;color:#6f6a63;background:transparent;border:0;border-radius:999px;padding:4px 12px;cursor:pointer}
 .theme-toggle button[aria-pressed="true"]{background:#fff;color:#292827;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="dark"] .theme-toggle{background:#26262b;border-color:#3a3a42}
@@ -70,7 +70,7 @@ html[data-theme="dark"] .mut{color:#7d786f}
 html[data-theme="dark"] .ynav button{color:#b79ced;background:#262040;border-color:#3d3466}
 html[data-theme="dark"] .ynav button:hover:not(:disabled){background:#322a52}
 html[data-theme="dark"] .ynav button:disabled{color:#7d786f;background:#222228;border-color:#33333c}
-</style><link rel="stylesheet" href="../common-ui.css?v=202612241405"><script defer src="../common-ui.js?v=202612241405" data-mode="normal" data-hub="../hub/"></script></head><body><div class="wrap">
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head><body><div class="wrap">
 <a class="hub" href="../hub/">← 허브</a>
 <div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>
 <h1>배당 대시보드</h1>
