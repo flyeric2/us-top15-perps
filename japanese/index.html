@@ -11,9 +11,9 @@ input[type=search]{flex:1;min-width:180px;padding:12px 16px;border:1px solid #d8
 button{padding:8px 16px;border:0;border-radius:999px;background:#e60023;color:#fff;font-size:14px;font-weight:600;cursor:pointer}
 button.secondary{background:#e8e8ed;color:#1d1d1f} button:active{transform:scale(.97)}
 main{max-width:1180px;margin:0 auto;padding:16px 16px 40px}
-.hint{background:linear-gradient(120deg,#ff5f6d,#ff9966);color:#fff;border-radius:20px;padding:16px 20px;font-size:16px;font-weight:600;margin-bottom:16px;box-shadow:0 10px 26px rgba(255,95,109,.28)}
+.hint{background:linear-gradient(120deg,#ff5f6d,#ff9966);color:#fff;border-radius:16px;padding:16px 20px;font-size:16px;font-weight:600;margin-bottom:16px;box-shadow:0 10px 26px rgba(255,95,109,.28)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.card{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:16px;cursor:pointer;min-height:118px;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
+.card{background:#fff;border:1px solid #e8e8ed;border-radius:16px;padding:16px;cursor:pointer;min-height:118px;transition:transform .15s,box-shadow .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
 .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
 .card.playing{border-color:#e60023;box-shadow:0 0 0 3px rgba(230,0,35,.22)}
 .word{font-size:24px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -25,7 +25,7 @@ main{max-width:1180px;margin:0 auto;padding:16px 16px 40px}
 footer{text-align:center;color:#86868b;font-size:12px;padding:0 16px 24px}
 
 .kana-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
-.kana-panel{background:#fff;border:1px solid #e8e8ed;border-radius:20px;padding:16px}
+.kana-panel{background:#fff;border:1px solid #e8e8ed;border-radius:16px;padding:16px}
 .kana-title{font-size:20px;font-weight:800;margin:0 0 4px}
 .kana-sub{color:#86868b;font-size:12px;margin-bottom:12px}
 .kana-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
@@ -96,7 +96,7 @@ html[data-theme="dark"] .meaning{color:#d8d2c9}
 html[data-theme="dark"] .meaning.hidden{color:#6f6860}
 html[data-theme="dark"] .kana-panel.kata .kana-cell{background:#2d2647;border-color:#4a3d75}
 html[data-theme="dark"] ::selection{background:#4a3d75;color:#f2efe9}
-</style><link rel="stylesheet" href="../common-ui.css?v=202612242000"><script defer src="../common-ui.js?v=202612242000" data-mode="normal" data-hub="../hub/"></script></head><body>
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242010"><script defer src="../common-ui.js?v=202612242010" data-mode="normal" data-hub="../hub/"></script></head><body>
 <header><h1>일본어 단어</h1><div class="sub">기초 일본어 · 총 500개 · 히라가나 + 한자 병기</div>
 <div class="controls"><input type="search" id="q" placeholder="단어, 한자 또는 뜻 검색">
 <button id="shuffle" class="secondary">섞기</button><button id="showAll" class="secondary">뜻 모두 보기</button><button id="hideAll" class="secondary">뜻 숨기기</button>
