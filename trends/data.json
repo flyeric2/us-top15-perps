@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24 16:23 KST",
+  "updated_at": "2026-12-24 17:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "김명수 1심 무죄",
+      "keyword": "김명수 전 합참의장 1심 무죄",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AA%85%EC%88%98%201%EC%8B%AC%20%EB%AC%B4%EC%A3%84"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AA%85%EC%88%98%20%EC%A0%84%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%201%EC%8B%AC%20%EB%AC%B4%EC%A3%84"
     },
     {
       "rank": 2,
@@ -17,171 +17,171 @@
     },
     {
       "rank": 3,
-      "keyword": "미중 무역휴전 연장",
+      "keyword": "코스피 상승 마감",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5"
+      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90"
     },
     {
       "rank": 4,
-      "keyword": "국군장병 위문 이형일 부총리",
+      "keyword": "스파이더맨",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%EA%B5%B0%EC%9E%A5%EB%B3%91%20%EC%9C%84%EB%AC%B8%20%EC%9D%B4%ED%98%95%EC%9D%BC%20%EB%B6%80%EC%B4%9D%EB%A6%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
     },
     {
       "rank": 5,
-      "keyword": "오세훈 서울시장 활동",
+      "keyword": "우리은행 베트남 금융사고",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%84%B8%ED%9B%88%20%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%9E%A5%20%ED%99%9C%EB%8F%99"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%EC%9D%80%ED%96%89%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EA%B8%88%EC%9C%B5%EC%82%AC%EA%B3%A0"
     },
     {
       "rank": 6,
-      "keyword": "나 홀로 집에",
+      "keyword": "신민아 2억 기부",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%AF%BC%EC%95%84%202%EC%96%B5%20%EA%B8%B0%EB%B6%80"
     },
     {
       "rank": 7,
-      "keyword": "대법원 재판소원 배당",
+      "keyword": "한학자 항소심 징역 2년4개월",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%20%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9B%90%20%EB%B0%B0%EB%8B%B9"
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%95%99%EC%9E%90%20%ED%95%AD%EC%86%8C%EC%8B%AC%20%EC%A7%95%EC%97%AD%202%EB%85%844%EA%B0%9C%EC%9B%94"
     },
     {
       "rank": 8,
-      "keyword": "김지민",
+      "keyword": "두산 곽빈, 연봉 10억 계약",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A7%80%EB%AF%BC"
+      "url": "https://search.naver.com/search.naver?query=%EB%91%90%EC%82%B0%20%EA%B3%BD%EB%B9%88%2C%20%EC%97%B0%EB%B4%89%2010%EC%96%B5%20%EA%B3%84%EC%95%BD"
     },
     {
       "rank": 9,
-      "keyword": "곽빈 연봉 10억 계약 체결",
+      "keyword": "조석래 명예회장 살해 의혹",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B3%BD%EB%B9%88%20%EC%97%B0%EB%B4%89%2010%EC%96%B5%20%EA%B3%84%EC%95%BD%20%EC%B2%B4%EA%B2%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%9D%EB%9E%98%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5%20%EC%82%B4%ED%95%B4%20%EC%9D%98%ED%98%B9"
     },
     {
       "rank": 10,
-      "keyword": "경국대",
+      "keyword": "김연아",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B5%AD%EB%8C%80"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%97%B0%EC%95%84"
     },
     {
       "rank": 11,
+      "keyword": "김명수 1심 무죄",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AA%85%EC%88%98%201%EC%8B%AC%20%EB%AC%B4%EC%A3%84"
+    },
+    {
+      "rank": 12,
+      "keyword": "코스피 성탄 앞 0.44% 상승 마감",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%84%B1%ED%83%84%20%EC%95%9E%200.44%25%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90"
+    },
+    {
+      "rank": 13,
+      "keyword": "엘레나 리바키나 질문 답변",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98%20%EC%A7%88%EB%AC%B8%20%EB%8B%B5%EB%B3%80"
+    },
+    {
+      "rank": 14,
+      "keyword": "신민아, 2억 기부 17년째",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%AF%BC%EC%95%84%2C%202%EC%96%B5%20%EA%B8%B0%EB%B6%80%2017%EB%85%84%EC%A7%B8"
+    },
+    {
+      "rank": 15,
+      "keyword": "동백림사건 윤이상 재심 무죄",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%8F%99%EB%B0%B1%EB%A6%BC%EC%82%AC%EA%B1%B4%20%EC%9C%A4%EC%9D%B4%EC%83%81%20%EC%9E%AC%EC%8B%AC%20%EB%AC%B4%EC%A3%84"
+    },
+    {
+      "rank": 16,
+      "keyword": "조석래 회장 사망 의혹 수사 중",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%9D%EB%9E%98%20%ED%9A%8C%EC%9E%A5%20%EC%82%AC%EB%A7%9D%20%EC%9D%98%ED%98%B9%20%EC%88%98%EC%82%AC%20%EC%A4%91"
+    },
+    {
+      "rank": 17,
+      "keyword": "미라 안드레예바 한국 나들이",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EB%9D%BC%20%EC%95%88%EB%93%9C%EB%A0%88%EC%98%88%EB%B0%94%20%ED%95%9C%EA%B5%AD%20%EB%82%98%EB%93%A4%EC%9D%B4"
+    },
+    {
+      "rank": 18,
+      "keyword": "정은경 장관 발언",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EA%B2%BD%20%EC%9E%A5%EA%B4%80%20%EB%B0%9C%EC%96%B8"
+    },
+    {
+      "rank": 19,
       "keyword": "서울 아파트값 4주 하락",
       "source": "네이트(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92%204%EC%A3%BC%20%ED%95%98%EB%9D%BD"
     },
     {
-      "rank": 12,
-      "keyword": "현대모비스 김건하 진출",
+      "rank": 20,
+      "keyword": "여자 테니스 최정상 한자리에",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EA%B9%80%EA%B1%B4%ED%95%98%20%EC%A7%84%EC%B6%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%9E%90%20%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%B5%9C%EC%A0%95%EC%83%81%20%ED%95%9C%EC%9E%90%EB%A6%AC%EC%97%90"
     },
     {
-      "rank": 13,
-      "keyword": "독립성 소재지 따라 결정되는 것 아냐",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8F%85%EB%A6%BD%EC%84%B1%20%EC%86%8C%EC%9E%AC%EC%A7%80%20%EB%94%B0%EB%9D%BC%20%EA%B2%B0%EC%A0%95%EB%90%98%EB%8A%94%20%EA%B2%83%20%EC%95%84%EB%83%90"
+      "rank": 21,
+      "keyword": "sbs 가요대전",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=sbs%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
     },
     {
-      "rank": 14,
-      "keyword": "코스피 소폭 상승 마감",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90"
+      "rank": 22,
+      "keyword": "울진군",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%B8%EC%A7%84%EA%B5%B0"
     },
     {
-      "rank": 15,
-      "keyword": "홍익표 장관 여명학교 방문",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%8D%EC%9D%B5%ED%91%9C%20%EC%9E%A5%EA%B4%80%20%EC%97%AC%EB%AA%85%ED%95%99%EA%B5%90%20%EB%B0%A9%EB%AC%B8"
+      "rank": 23,
+      "keyword": "권고",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%EA%B3%A0"
     },
     {
-      "rank": 16,
-      "keyword": "공공기관 이전 문제 재조명",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%EB%AC%B8%EC%A0%9C%20%EC%9E%AC%EC%A1%B0%EB%AA%85"
+      "rank": 24,
+      "keyword": "여수시",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%88%98%EC%8B%9C"
     },
     {
-      "rank": 17,
-      "keyword": "친부 3개월 방치 긴급체포",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%B9%9C%EB%B6%80%203%EA%B0%9C%EC%9B%94%20%EB%B0%A9%EC%B9%98%20%EA%B8%B4%EA%B8%89%EC%B2%B4%ED%8F%AC"
+      "rank": 25,
+      "keyword": "sbs",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=sbs"
     },
     {
-      "rank": 18,
-      "keyword": "신민아 2억 기부",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%AF%BC%EC%95%84%202%EC%96%B5%20%EA%B8%B0%EB%B6%80"
+      "rank": 26,
+      "keyword": "패션",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%ED%8C%A8%EC%85%98"
     },
     {
-      "rank": 19,
+      "rank": 27,
+      "keyword": "스테픈 커리",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
+    },
+    {
+      "rank": 28,
       "keyword": "조석래",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%9D%EB%9E%98"
     },
     {
-      "rank": 20,
-      "keyword": "더중앙플러스",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4"
-    },
-    {
-      "rank": 21,
-      "keyword": "압구정 현대아파트",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
-    },
-    {
-      "rank": 22,
-      "keyword": "처방전",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%B2%98%EB%B0%A9%EC%A0%84"
-    },
-    {
-      "rank": 23,
-      "keyword": "명태균",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%AA%85%ED%83%9C%EA%B7%A0"
-    },
-    {
-      "rank": 24,
-      "keyword": "손해배상",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%90%ED%95%B4%EB%B0%B0%EC%83%81"
-    },
-    {
-      "rank": 25,
-      "keyword": "위례신도시",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9C%84%EB%A1%80%EC%8B%A0%EB%8F%84%EC%8B%9C"
-    },
-    {
-      "rank": 26,
+      "rank": 29,
       "keyword": "서울대병원 압수수색…효성 조석래 사망 관련 의혹",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%EB%B3%91%EC%9B%90%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89%E2%80%A6%ED%9A%A8%EC%84%B1%20%EC%A1%B0%EC%84%9D%EB%9E%98%20%EC%82%AC%EB%A7%9D%20%EA%B4%80%EB%A0%A8%20%EC%9D%98%ED%98%B9"
     },
     {
-      "rank": 27,
-      "keyword": "[속보] '내란 가담' 김명수 전 합참의장 1심 무죄",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%27%EB%82%B4%EB%9E%80%20%EA%B0%80%EB%8B%B4%27%20%EA%B9%80%EB%AA%85%EC%88%98%20%EC%A0%84%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%201%EC%8B%AC%20%EB%AC%B4%EC%A3%84"
-    },
-    {
-      "rank": 28,
-      "keyword": "[속보] '정교유착' 한학자 통일교 총재 2심 징역 2년4개월…형량 늘어",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%27%EC%A0%95%EA%B5%90%EC%9C%A0%EC%B0%A9%27%20%ED%95%9C%ED%95%99%EC%9E%90%20%ED%86%B5%EC%9D%BC%EA%B5%90%20%EC%B4%9D%EC%9E%AC%202%EC%8B%AC%20%EC%A7%95%EC%97%AD%202%EB%85%844%EA%B0%9C%EC%9B%94%E2%80%A6%ED%98%95%EB%9F%89%20%EB%8A%98%EC%96%B4"
-    },
-    {
-      "rank": 29,
-      "keyword": "최태원 9,440억 재산분할 확정…尹 여조 무죄도",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%ED%83%9C%EC%9B%90%209%2C440%EC%96%B5%20%EC%9E%AC%EC%82%B0%EB%B6%84%ED%95%A0%20%ED%99%95%EC%A0%95%E2%80%A6%E5%B0%B9%20%EC%97%AC%EC%A1%B0%20%EB%AC%B4%EC%A3%84%EB%8F%84"
-    },
-    {
       "rank": 30,
-      "keyword": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
+      "keyword": "여야, '한은 이전' 입법 공방…\"주소지 세종으로\" vs \"이전 제외\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%200.44%25%20%EC%98%A4%EB%A5%B8%205%2C246.43%EC%97%90%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%200.45%25%20%ED%95%98%EB%9D%BD"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%2C%20%27%ED%95%9C%EC%9D%80%20%EC%9D%B4%EC%A0%84%27%20%EC%9E%85%EB%B2%95%20%EA%B3%B5%EB%B0%A9%E2%80%A6%22%EC%A3%BC%EC%86%8C%EC%A7%80%20%EC%84%B8%EC%A2%85%EC%9C%BC%EB%A1%9C%22%20vs%20%22%EC%9D%B4%EC%A0%84%20%EC%A0%9C%EC%99%B8%22"
     }
   ]
 }
