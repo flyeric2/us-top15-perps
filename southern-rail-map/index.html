@@ -589,10 +589,8 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
     L.polyline(smoothCurve(line8ext), { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
 
 
-    // 유스페이스 광장 강조 (지도 중심)
+    // 지도 중심 좌표 (유스페이스 광장)
     var uspace = [37.401685, 127.107791];
-    L.circle(uspace, { radius: 130, color: "#ff9500", weight: 3, fillColor: "#ff9500", fillOpacity: 0.35 }).addTo(map).bindTooltip("유스페이스 광장");
-    L.circleMarker(uspace, { radius: 7, stroke: false, fillColor: "#ff3b30", fillOpacity: 1 }).addTo(map).bindTooltip("유스페이스 광장");
 
 
     // 성복 힐스테이트3차 레드 스타
