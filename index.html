@@ -523,7 +523,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
 .one-screen body{display:block}
 .app{width:100%;min-width:0;max-width:none;margin:0;padding:8px 16px 24px;box-sizing:border-box}
 .board{width:100%;min-width:0;max-width:none;box-sizing:border-box}
-.head,.row{grid-template-columns:minmax(150px,1.05fr) minmax(112px,.72fr) minmax(160px,.92fr) minmax(122px,.72fr) minmax(172px,1.15fr) minmax(96px,.95fr) minmax(96px,.95fr);gap:12px;padding:0 20px}
+.head,.row{grid-template-columns:40px minmax(140px,1.05fr) minmax(104px,.72fr) minmax(152px,.92fr) minmax(116px,.72fr) minmax(172px,1.15fr) minmax(96px,.95fr) minmax(96px,.95fr);gap:12px;padding:0 20px}
 .spark-wrap,.spark{width:100%;min-width:0;max-width:none}
 footer .note{max-width:none}
 @media (max-width:839px){
@@ -532,7 +532,7 @@ footer .note{max-width:none}
   .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
   .stat{padding:8px 8px}.stat .v{font-size:16px}
   .toolbar{flex-wrap:wrap}
-  .head,.row{grid-template-columns:minmax(92px,1.15fr) 76px 94px 78px 112px minmax(40px,.65fr) minmax(40px,.65fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:32px minmax(84px,1.15fr) 72px 88px 72px 112px minmax(40px,.65fr) minmax(40px,.65fr);gap:4px;padding:0 8px}
   .head{font-size:12px}.row{height:52px}
   .nm b{font-size:14px}.nm i{font-size:12px}
   .row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b,.row[data-sym="SAMSUNGUSDT"] .nm b,.row[data-sym="SKHYNIXUSDT"] .nm b{font-size:16px}
@@ -541,7 +541,7 @@ footer .note{max-width:none}
 }
 @media (max-width:599px){
   .stat{padding:8px 8px}.stat .k{font-size:12px}.stat .v{font-size:14px}
-  .head,.row{grid-template-columns:minmax(64px,1.1fr) 58px 68px 58px 80px minmax(30px,.55fr) minmax(30px,.55fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:28px minmax(52px,1.1fr) 52px 60px 52px 80px minmax(30px,.55fr) minmax(30px,.55fr);gap:4px;padding:0 8px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nm b{font-size:12px}.mcap{font-size:12px}.price{font-size:12px}.pill{min-width:54px;padding:4px 4px;font-size:12px}
 }
@@ -648,6 +648,12 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
   .rsi-act{font-size:11px;line-height:16px}
   .rsi-bar{width:72px}
 }
+/* 순위 열 — 2026-12-26 */
+.rank{text-align:center;font-size:14px;line-height:20px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.rank.top{color:var(--text);font-weight:700}
+.head .rank-h{text-align:center}
+@media (max-width:839px){.rank{font-size:13px}}
+@media (max-width:599px){.rank{font-size:12px}.pill{min-width:48px}}
 @media (max-width:599px){.spark-wait{font-size:11px;line-height:16px;white-space:nowrap;overflow:hidden}}
 </style>
 <link rel="stylesheet" href="./common-ui.css?v=202612242010"><script defer src="./common-ui.js?v=202612242010" data-mode="full" data-hub="./hub/"></script></head>
@@ -699,6 +705,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
 
   <div class="board" role="table" aria-label="미국시총 Top 30 선물 시세">
     <div class="head" role="row">
+      <div class="rank-h" role="columnheader">순위</div>
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">시가총액</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
@@ -1346,8 +1353,9 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       row.target = "_blank";
       row.rel = "noopener noreferrer";
       row.setAttribute("data-sym", a.sym);
-      row.setAttribute("aria-label", a.name + " " + a.tick + " 선물 시세 — 바이낸스에서 열기");
+      row.setAttribute("aria-label", "시가총액 " + a.rank + "위 " + a.name + " " + a.tick + " 선물 시세 — 바이낸스에서 열기");
       row.innerHTML =
+        '<div class="rank' + (a.rank <= 3 ? " top" : "") + '" role="cell" aria-label="시가총액 ' + a.rank + '위">' + a.rank + "</div>" +
         '<div class="name">' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
