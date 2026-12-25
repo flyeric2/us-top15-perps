@@ -655,6 +655,27 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
 @media (max-width:839px){.rank{font-size:13px}}
 @media (max-width:599px){.rank{font-size:12px}.pill{min-width:48px}}
 @media (max-width:599px){.spark-wait{font-size:11px;line-height:16px;white-space:nowrap;overflow:hidden}}
+/* 종목 로고 — 2026-12-26 종목명 앞 로고 (흰색 칩이라 다크/화이트 모두 보임) */
+.name{gap:10px}
+.logo{position:relative;flex:0 0 36px;width:36px;height:36px;border-radius:9px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.logo-fb{position:absolute;font:700 15px/1 var(--sans);color:#555}
+.logo img{position:relative;width:100%;height:100%;padding:4px;box-sizing:border-box;background:#fff;object-fit:contain;display:block}
+.head,.row{grid-template-columns:40px minmax(186px,1.25fr) minmax(96px,.72fr) minmax(136px,.92fr) minmax(108px,.72fr) minmax(172px,1.15fr) minmax(76px,.9fr) minmax(76px,.9fr)}
+@media (max-width:839px){
+  .name{gap:8px}
+  .logo{flex-basis:32px;width:32px;height:32px;border-radius:8px}
+  .logo img{padding:3px}
+  .head,.row{grid-template-columns:32px minmax(110px,1.25fr) 68px 80px 64px 112px minmax(36px,.6fr) minmax(36px,.6fr)}
+}
+@media (max-width:599px){
+  .name{gap:6px}
+  .logo{flex-basis:26px;width:26px;height:26px;border-radius:7px}
+  .logo img{padding:2px}
+  .logo-fb{font-size:12px}
+  .head,.row{grid-template-columns:28px minmax(78px,1.2fr) 48px 54px 48px 76px minmax(26px,.5fr) minmax(26px,.5fr)}
+  .head{font-size:11px;letter-spacing:0}
+  .head>div{overflow:hidden;text-overflow:ellipsis}
+}
 </style>
 <link rel="stylesheet" href="./common-ui.css?v=202612242010"><script defer src="./common-ui.js?v=202612242010" data-mode="full" data-hub="./hub/"></script></head>
 <body>
@@ -1357,6 +1378,8 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       row.innerHTML =
         '<div class="rank' + (a.rank <= 3 ? " top" : "") + '" role="cell" aria-label="시가총액 ' + a.rank + '위">' + a.rank + "</div>" +
         '<div class="name">' +
+          '<span class="logo" aria-hidden="true"><span class="logo-fb">' + a.name.charAt(0) + '</span>' +
+            '<img src="assets/logos/' + a.sym.replace(/USDT$/, "") + '.png" alt="" loading="lazy" onerror="this.remove()"></span>' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
         '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-26 01:50 KST 확인 · 미국 12/24 마감 기준">' + fCap(a.cap) + "</div>" +
