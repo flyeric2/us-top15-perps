@@ -4,14 +4,26 @@ subprocess.run(["git","pull","-q"])
 syms=["AAPLUSDT","GOOGLUSDT","MSFTUSDT","NVDAUSDT","AMZNUSDT","SPCXUSDT","ANTUSDT","AVGOUSDT","METAUSDT","TSLAUSDT","LLYUSDT","BRKBUSDT","WMTUSDT","MUUSDT","SAMSUNGUSDT","VUSDT","JPMUSDT","AMDUSDT","SKHYNIXUSDT","TSMUSDT","ORCLUSDT"]
 out={}
 out30={}
+rsi={}
+def calc_rsi(closes,period=14):
+    if len(closes)<=period: return None
+    ag=sum(max(closes[i]-closes[i-1],0) for i in range(1,period+1))/period
+    al=sum(max(closes[i-1]-closes[i],0) for i in range(1,period+1))/period
+    for i in range(period+1,len(closes)):
+        d=closes[i]-closes[i-1]
+        ag=(ag*(period-1)+max(d,0))/period
+        al=(al*(period-1)+max(-d,0))/period
+    return 100.0 if al==0 else 100-100/(1+ag/al)
 for s in syms:
     try:
         req=urllib.request.Request(f"https://fapi.binance.com/fapi/v1/klines?symbol={s}&interval=30m&limit=48",headers={"User-Agent":"Mozilla/5.0"})
         rows=json.load(urllib.request.urlopen(req,timeout=15))
         out[s]=[[r[0],float(r[4])] for r in rows]
-        req=urllib.request.Request(f"https://fapi.binance.com/fapi/v1/klines?symbol={s}&interval=1d&limit=30",headers={"User-Agent":"Mozilla/5.0"})
+        req=urllib.request.Request(f"https://fapi.binance.com/fapi/v1/klines?symbol={s}&interval=1d&limit=120",headers={"User-Agent":"Mozilla/5.0"})
         rows=json.load(urllib.request.urlopen(req,timeout=15))
-        out30[s]=[[r[0],float(r[4])] for r in rows]
+        out30[s]=[[r[0],float(r[4])] for r in rows[-30:]]
+        v=calc_rsi([float(r[4]) for r in rows])
+        if v is not None: rsi[s]=round(v,2)
     except Exception as e:
         print(s,"fail",e)
     time.sleep(0.3)
@@ -25,7 +37,7 @@ except Exception as e:
     print("MAUSDT fail",e)
 
 if len(out)>=15:
-    json.dump({"updated":int(time.time()*1000),"data":out,"data30":out30},open("klines.json","w"))
+    json.dump({"updated":int(time.time()*1000),"data":out,"data30":out30,"rsi":rsi},open("klines.json","w"))
     subprocess.run(["git","add","klines.json"])
     subprocess.run(["git","commit","-qm","data: klines 갱신"])
     subprocess.run(["git","push","-q"])

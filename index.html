@@ -88,7 +88,7 @@
   @keyframes rot{to{transform:rotate(360deg)}}
 
   /* ── stats ────────────────────────────── */
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
   .stat{
     background:linear-gradient(180deg,rgba(20,25,35,.9),rgba(15,19,26,.9));
     border:1px solid var(--line-soft);border-radius:12px;padding:12px 16px;min-width:0;
@@ -522,16 +522,16 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
 .one-screen body{display:block}
 .app{width:100%;min-width:0;max-width:none;margin:0;padding:8px 16px 24px;box-sizing:border-box}
 .board{width:100%;min-width:0;max-width:none;box-sizing:border-box}
-.head,.row{grid-template-columns:minmax(150px,1.05fr) minmax(112px,.72fr) minmax(160px,.92fr) minmax(122px,.72fr) minmax(145px,1.45fr) minmax(145px,1.45fr);gap:12px;padding:0 20px}
+.head,.row{grid-template-columns:minmax(150px,1.05fr) minmax(112px,.72fr) minmax(160px,.92fr) minmax(122px,.72fr) minmax(92px,.58fr) minmax(145px,1.35fr) minmax(145px,1.35fr);gap:12px;padding:0 20px}
 .spark-wrap,.spark{width:100%;min-width:0;max-width:none}
 footer .note{max-width:none}
 @media (max-width:839px){
   .app{padding:8px 8px 24px}
   header.top{flex-wrap:wrap}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
   .stat{padding:8px 8px}.stat .v{font-size:16px}
   .toolbar{flex-wrap:wrap}
-  .head,.row{grid-template-columns:minmax(92px,1.15fr) 76px 94px 78px minmax(68px,1fr) minmax(68px,1fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:minmax(92px,1.15fr) 76px 94px 78px 64px minmax(68px,1fr) minmax(68px,1fr);gap:4px;padding:0 8px}
   .head{font-size:12px}.row{height:52px}
   .nm b{font-size:14px}.nm i{font-size:12px}
   .row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b,.row[data-sym="SAMSUNGUSDT"] .nm b,.row[data-sym="SKHYNIXUSDT"] .nm b{font-size:16px}
@@ -540,9 +540,28 @@ footer .note{max-width:none}
 }
 @media (max-width:599px){
   .stat{padding:8px 8px}.stat .k{font-size:12px}.stat .v{font-size:14px}
-  .head,.row{grid-template-columns:minmax(70px,1.1fr) 58px 72px 62px minmax(38px,.8fr) minmax(38px,.8fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:minmax(70px,1.1fr) 58px 72px 62px 52px minmax(38px,.8fr) minmax(38px,.8fr);gap:4px;padding:0 8px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nm b{font-size:12px}.mcap{font-size:12px}.price{font-size:12px}.pill{min-width:54px;padding:4px 4px;font-size:12px}
 }
+
+/* RSI(14) · 50 기준선 — 2026-12-25 */
+.rsi{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0}
+.rsi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:64px;padding:5px 8px;border-radius:8px;font:700 15px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted);background:rgba(255,255,255,.05)}
+.rsi-pill.below{color:#ff8d94;background:rgba(234,57,67,.16);box-shadow:inset 0 0 0 1px rgba(234,57,67,.45)}
+.rsi-pill.above{color:#5fe3ad;background:rgba(22,199,132,.10)}
+.rsi-bar{position:relative;width:64px;height:4px;border-radius:8px;background:#2a2f3a;overflow:visible}
+.rsi-bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;background:var(--muted-2);transition:width .3s}
+.rsi-bar.below i{background:#ea3943}
+.rsi-bar.above i{background:#16c784}
+.rsi-bar em{position:absolute;left:50%;top:-3px;width:2px;height:10px;margin-left:-1px;background:#f4f4f6;opacity:.85;border-radius:2px}
+html[data-theme="white"] .rsi-pill{background:#f5f5f7}
+html[data-theme="white"] .rsi-pill.below{color:#c92a33;background:rgba(234,57,67,.12);box-shadow:inset 0 0 0 1px rgba(217,45,57,.40)}
+html[data-theme="white"] .rsi-pill.above{color:#0a8a5f;background:rgba(22,199,132,.12)}
+html[data-theme="white"] .rsi-bar{background:#e5e5ea}
+html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
+@media (max-width:839px){.rsi-pill{min-width:52px;font-size:13px;padding:4px 4px}.rsi-bar{width:52px}}
+@media (max-width:599px){.rsi-pill{min-width:44px;font-size:12px}.rsi-bar{width:44px}}
 </style>
 <link rel="stylesheet" href="./common-ui.css?v=202612242010"><script defer src="./common-ui.js?v=202612242010" data-mode="full" data-hub="./hub/"></script></head>
 <body>
@@ -573,6 +592,7 @@ footer .note{max-width:none}
     <div class="stat"><div class="k">상승 종목</div><div class="v" id="s-up" style="color:var(--up)">—</div></div>
     <div class="stat"><div class="k">하락 종목</div><div class="v" id="s-down" style="color:var(--down)">—</div></div>
     <div class="stat"><div class="k">평균 등락률 (24h)</div><div class="v" id="s-avg">—</div></div>
+    <div class="stat"><div class="k">RSI 50 미만</div><div class="v" id="s-rsi" style="color:#ff6b74">—</div></div>
   </section>
 
   <div class="banner" id="banner">
@@ -585,6 +605,7 @@ footer .note{max-width:none}
       <button type="button" data-sort="rank" aria-pressed="true">시총순</button>
       <button type="button" data-sort="gain" aria-pressed="false">상승률순</button>
       <button type="button" data-sort="lose" aria-pressed="false">하락률순</button>
+      <button type="button" data-sort="rsi" aria-pressed="false">RSI 낮은순</button>
     </div>
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
@@ -595,6 +616,7 @@ footer .note{max-width:none}
       <div class="r" role="columnheader">시가총액</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
+      <div role="columnheader" style="text-align:center" title="일봉 RSI(14) · 50 미만은 빨간색">RSI(14)</div>
       <div role="columnheader">24h 추이</div>
       <div role="columnheader">30일 추이</div>
     </div>
@@ -1147,6 +1169,49 @@ footer .note{max-width:none}
     n.tip.classList.remove("on");
   }
 
+
+  /* ── RSI(14) 일봉 · 50 기준 ─────────────────────────── */
+  var rsiState = {};
+  function calcRSI(closes, period) {
+    period = period || 14;
+    if (!closes || closes.length <= period) return null;
+    var ag = 0, al = 0, i, d;
+    for (i = 1; i <= period; i++) { d = closes[i] - closes[i-1]; ag += Math.max(d,0); al += Math.max(-d,0); }
+    ag /= period; al /= period;
+    for (i = period + 1; i < closes.length; i++) {
+      d = closes[i] - closes[i-1];
+      ag = (ag * (period - 1) + Math.max(d,0)) / period;
+      al = (al * (period - 1) + Math.max(-d,0)) / period;
+    }
+    if (al === 0) return 100;
+    return 100 - 100 / (1 + ag / al);
+  }
+  function paintRSI(sym, val) {
+    if (!isFinite(val)) return;
+    rsiState[sym] = val;
+    var n = nodes[sym];
+    if (n && n.rsi) {
+      var below = val < 50;
+      n.rsi.textContent = val.toFixed(1);
+      n.rsi.className = "rsi-pill " + (below ? "below" : "above");
+      n.rsi.title = "일봉 RSI(14) " + val.toFixed(1) + (below ? " · 50 미만 (빨간 구간)" : " · 50 이상");
+      if (n.rsibar) n.rsibar.className = "rsi-bar " + (below ? "below" : "above");
+      if (n.rsifill) n.rsifill.style.width = Math.max(0, Math.min(100, val)) + "%";
+    }
+    paintRSIStats();
+    if (sortMode === "rsi") applyOrder();
+  }
+  function paintRSIStats() {
+    var el = document.getElementById("s-rsi");
+    if (!el) return;
+    var cnt = 0, below = 0;
+    ASSETS.forEach(function (a) {
+      var v = rsiState[a.sym];
+      if (isFinite(v)) { cnt++; if (v < 50) below++; }
+    });
+    el.textContent = cnt ? below + " / " + ASSETS.length : "—";
+  }
+
   /* ── build rows once ────────────────────────────────── */
   function buildRows() {
     var frag = document.createDocumentFragment();
@@ -1166,6 +1231,8 @@ footer .note{max-width:none}
         '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-25 08:00 KST 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
+        '<div class="rsi"><span class="rsi-pill" data-f="rsi" title="일봉 RSI(14) 불러오는 중">—</span>' +
+          '<span class="rsi-bar" data-f="rsibar" aria-hidden="true"><i data-f="rsifill"></i><em></em></span></div>' +
         '<div class="spark-wrap" data-f="sparkwrap" data-sym="' + a.sym + '">' +
           '<div class="spark-ph"></div>' +
           '<span class="spark-wait" data-f="sparkwait">차트 대기</span>' +
@@ -1204,7 +1271,7 @@ footer .note{max-width:none}
       var q = function (sel) { return row.querySelector('[data-f="' + sel + '"]'); };
       var wrap = q("sparkwrap"), svg = q("spark");
       nodes[a.sym] = {
-        row: row, price: q("price"), chg: q("chg"),
+        row: row, price: q("price"), chg: q("chg"), rsi: q("rsi"), rsibar: q("rsibar"), rsifill: q("rsifill"),
         wrap: wrap, svg: svg,
         area: q("sparkarea"), line: q("sparkline"), base: q("sparkbase"),
         dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip"),
@@ -1324,6 +1391,8 @@ footer .note{max-width:none}
     var list = ASSETS.slice();
     if (sortMode === "gain") {
       list.sort(function (a, b) { return (state[b.sym] ? state[b.sym].pct : -1e9) - (state[a.sym] ? state[a.sym].pct : -1e9); });
+    } else if (sortMode === "rsi") {
+      list.sort(function (a, b) { return (isFinite(rsiState[a.sym]) ? rsiState[a.sym] : 1e9) - (isFinite(rsiState[b.sym]) ? rsiState[b.sym] : 1e9); });
     } else if (sortMode === "lose") {
       list.sort(function (a, b) { return (state[a.sym] ? state[a.sym].pct : 1e9) - (state[b.sym] ? state[b.sym].pct : 1e9); });
     } else {
@@ -1724,7 +1793,21 @@ footer .note{max-width:none}
     });
     var d30=(j&&j.data30)||{};
     Object.keys(d30).forEach(function(sym){ drawSpark30(sym, d30[sym]); });
+    var rsi=(j&&j.rsi)||{};
+    ASSETS.forEach(function(a){
+      if (isFinite(rsi[a.sym])) paintRSI(a.sym, rsi[a.sym]);
+      else if (d30[a.sym]) { var v=calcRSI(d30[a.sym].map(function(r){return r[1];})); if (v!=null) paintRSI(a.sym, v); }
+    });
   }).catch(function(){}).then(function(){ loadAllHistory(); });
+  // RSI·30일 그래프는 klines.json 갱신 주기(10분)에 맞춰 다시 읽는다
+  setInterval(function(){
+    if (document.visibilityState === "hidden") return;
+    fetch("klines.json?v=" + Math.floor(Date.now()/600000), {cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+      var d30=(j&&j.data30)||{}, rsi=(j&&j.rsi)||{};
+      Object.keys(d30).forEach(function(sym){ drawSpark30(sym, d30[sym]); });
+      ASSETS.forEach(function(a){ if (isFinite(rsi[a.sym])) paintRSI(a.sym, rsi[a.sym]); });
+    }).catch(function(){});
+  }, 10*60*1000);
   setInterval(function () { loadAllHistory(true); }, HIST_REFRESH);
   // 초기에 그래프가 그려질 수 있도록 한 프레임 뒤 한 번 더 시도(구형 사파리 첫 페인트 대비)
   setTimeout(function () { ASSETS.forEach(function (a) { drawSpark(a.sym); }); }, 400);
