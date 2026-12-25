@@ -546,10 +546,19 @@ footer .note{max-width:none}
 }
 
 /* RSI(14) · 50 기준선 — 2026-12-25 */
-.rsi{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0}
+.rsi{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0}
 .rsi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:64px;padding:5px 8px;border-radius:8px;font:700 15px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted);background:rgba(255,255,255,.05)}
 .rsi-pill.below{color:#ff8d94;background:rgba(234,57,67,.16);box-shadow:inset 0 0 0 1px rgba(234,57,67,.45)}
 .rsi-pill.above{color:#5fe3ad;background:rgba(22,199,132,.10)}
+.rsi-act{font:700 12px/1 var(--sans);letter-spacing:.2px;color:var(--muted);white-space:nowrap}
+.rsi-act.below{color:#ff8d94}
+.rsi-act.above{color:#5fe3ad}
+html[data-theme="white"] .rsi-act.below{color:#c92a33}
+html[data-theme="white"] .rsi-act.above{color:#0a8a5f}
+.rsi-note{margin-top:8px;font-size:12px;color:var(--muted-2);line-height:1.5}
+.rsi-note b.below{color:#ff8d94}.rsi-note b.above{color:#5fe3ad}
+html[data-theme="white"] .rsi-note b.below{color:#c92a33}
+html[data-theme="white"] .rsi-note b.above{color:#0a8a5f}
 .rsi-bar{position:relative;width:64px;height:4px;border-radius:8px;background:#2a2f3a;overflow:visible}
 .rsi-bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;background:var(--muted-2);transition:width .3s}
 .rsi-bar.below i{background:#ea3943}
@@ -592,7 +601,7 @@ html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
     <div class="stat"><div class="k">상승 종목</div><div class="v" id="s-up" style="color:var(--up)">—</div></div>
     <div class="stat"><div class="k">하락 종목</div><div class="v" id="s-down" style="color:var(--down)">—</div></div>
     <div class="stat"><div class="k">평균 등락률 (24h)</div><div class="v" id="s-avg">—</div></div>
-    <div class="stat"><div class="k">RSI 50 미만</div><div class="v" id="s-rsi" style="color:#ff6b74">—</div></div>
+    <div class="stat"><div class="k">분할매수 구간 (RSI&lt;50)</div><div class="v" id="s-rsi" style="color:#ff6b74">—</div></div>
   </section>
 
   <div class="banner" id="banner">
@@ -616,12 +625,13 @@ html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
       <div class="r" role="columnheader">시가총액</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
-      <div role="columnheader" style="text-align:center" title="일봉 RSI(14) · 50 미만은 빨간색">RSI(14)</div>
+      <div role="columnheader" style="text-align:center" title="일봉 RSI(14) · 50 미만 분할매수 구간 · 50 이상 분할매도 구간">RSI(14)</div>
       <div role="columnheader">24h 추이</div>
       <div role="columnheader">30일 추이</div>
     </div>
     <div id="rows"></div>
   </div>
+  <p class="rsi-note">RSI(14) 일봉 기준 · <b class="below">50 미만 = 분할매수 구간</b> · <b class="above">50 이상 = 분할매도 구간</b>으로 단순 표시합니다. 실적·악재로 하락한 종목은 RSI만으로 판단하지 마십시오.</p>
 
 </div>
 
@@ -1194,7 +1204,8 @@ html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
       var below = val < 50;
       n.rsi.textContent = val.toFixed(1);
       n.rsi.className = "rsi-pill " + (below ? "below" : "above");
-      n.rsi.title = "일봉 RSI(14) " + val.toFixed(1) + (below ? " · 50 미만 (빨간 구간)" : " · 50 이상");
+      n.rsi.title = "일봉 RSI(14) " + val.toFixed(1) + (below ? " · 50 미만 · 분할매수 구간" : " · 50 이상 · 분할매도 구간");
+      if (n.rsiact) { n.rsiact.textContent = below ? "분할매수" : "분할매도"; n.rsiact.className = "rsi-act " + (below ? "below" : "above"); }
       if (n.rsibar) n.rsibar.className = "rsi-bar " + (below ? "below" : "above");
       if (n.rsifill) n.rsifill.style.width = Math.max(0, Math.min(100, val)) + "%";
     }
@@ -1232,6 +1243,7 @@ html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
         '<div class="rsi"><span class="rsi-pill" data-f="rsi" title="일봉 RSI(14) 불러오는 중">—</span>' +
+          '<span class="rsi-act" data-f="rsiact">—</span>' +
           '<span class="rsi-bar" data-f="rsibar" aria-hidden="true"><i data-f="rsifill"></i><em></em></span></div>' +
         '<div class="spark-wrap" data-f="sparkwrap" data-sym="' + a.sym + '">' +
           '<div class="spark-ph"></div>' +
@@ -1271,7 +1283,7 @@ html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
       var q = function (sel) { return row.querySelector('[data-f="' + sel + '"]'); };
       var wrap = q("sparkwrap"), svg = q("spark");
       nodes[a.sym] = {
-        row: row, price: q("price"), chg: q("chg"), rsi: q("rsi"), rsibar: q("rsibar"), rsifill: q("rsifill"),
+        row: row, price: q("price"), chg: q("chg"), rsi: q("rsi"), rsiact: q("rsiact"), rsibar: q("rsibar"), rsifill: q("rsifill"),
         wrap: wrap, svg: svg,
         area: q("sparkarea"), line: q("sparkline"), base: q("sparkbase"),
         dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip"),
