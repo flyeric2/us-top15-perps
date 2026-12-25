@@ -848,7 +848,7 @@ function ttsUrl(d){
  var q=new URLSearchParams({code:d.code,temp:d.temp,feels:d.feels,high:d.high,low:d.low,hum:d.hum,wind:d.wind,wdir:d.wdir});
  if(d.precip!=null)q.set("precip",d.precip);
  if(window.__wxAirData){q.set("pm10",window.__wxAirData.pm10);q.set("pm25",window.__wxAirData.pm25);}
- return "https://macmini.taild5b271.ts.net:10000/api/weather-tts?"+q.toString();
+ return "https://macmini.taild5b271.ts.net:10000/api/weather-tts?v=2&"+q.toString();
 }
 var prefetched=false;
 function prefetch(){
