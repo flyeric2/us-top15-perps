@@ -745,7 +745,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-26 01:50 KST Top 30 확대 · 미국 12/24 마감 / KRX 12/24 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
+  /* ── 대상 종목 (2026-12-26 08:00 KST 확인 · Top 30 · 미국 12/24 마감 / KRX 12/24 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
      미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 30종목. (마스터카드·존슨앤드존슨·엑슨모빌 제외 유지)
      셰브런(CVX)은 바이낸스·바이비트 주식선물이 없어 제외하고 차순위로 채움. PG·GE는 바이낸스 미상장이라 바이비트 선물 사용. */
   var ASSETS = [
@@ -763,12 +763,12 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
     { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.248 },
     { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.202 },
     { rank: 14, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.98751 },
-    { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.89722 },
+    { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.89327 },
     { rank: 16, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.85951 },
     { rank: 17, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.83410 },
     { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.82722 },
     { rank: 19, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.79625 },
-    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62305 },
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62030 },
     { rank: 21, sym: "CSCOUSDT",    name: "시스코",          tick: "CSCO",         c: "#1ba0d7", cap: 0.52525 },
     { rank: 22, sym: "ABBVUSDT",    name: "애브비",          tick: "ABBV",         c: "#3b82c4", cap: 0.51723 },
     { rank: 23, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.50156 },
@@ -1382,7 +1382,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
             '<img src="assets/logos/' + a.sym.replace(/USDT$/, "") + '.png" alt="" loading="lazy" onerror="this.remove()"></span>' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
-        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-26 01:50 KST 확인 · 미국 12/24 마감 기준">' + fCap(a.cap) + "</div>" +
+        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-26 08:00 KST 확인 · 미국 12/24 마감 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
         '<div class="rsi"><span class="rsi-pill" data-f="rsi" title="일봉 RSI(14) 불러오는 중">—</span>' +
