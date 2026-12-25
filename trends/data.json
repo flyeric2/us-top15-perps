@@ -1,187 +1,187 @@
 {
-  "updated_at": "2026-12-25 11:23 KST",
+  "updated_at": "2026-12-25 12:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "트럼프 반도체 수출통제법 서명",
+      "keyword": "진도 해상 벙커C유 유출",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%EC%84%9C%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%EB%B2%99%EC%BB%A4C%EC%9C%A0%20%EC%9C%A0%EC%B6%9C"
     },
     {
       "rank": 2,
-      "keyword": "진도 선박 충돌 사고 발생",
+      "keyword": "트럼프 패트리엇 우크라이나 지원",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%EC%84%A0%EB%B0%95%20%EC%B6%A9%EB%8F%8C%20%EC%82%AC%EA%B3%A0%20%EB%B0%9C%EC%83%9D"
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%ED%8C%A8%ED%8A%B8%EB%A6%AC%EC%97%87%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%A7%80%EC%9B%90"
     },
     {
       "rank": 3,
-      "keyword": "오현규 시즌 9호골 터졌다",
+      "keyword": "리사 결혼하고 싶다 고백",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C%20%EC%8B%9C%EC%A6%8C%209%ED%98%B8%EA%B3%A8%20%ED%84%B0%EC%A1%8C%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%82%AC%20%EA%B2%B0%ED%98%BC%ED%95%98%EA%B3%A0%20%EC%8B%B6%EB%8B%A4%20%EA%B3%A0%EB%B0%B1"
     },
     {
       "rank": 4,
-      "keyword": "허경환 예비신부 공개",
+      "keyword": "조희대 탄핵심판 집중심리",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EC%A7%91%EC%A4%91%EC%8B%AC%EB%A6%AC"
     },
     {
       "rank": 5,
-      "keyword": "해군 부사관",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%B4%EA%B5%B0%20%EB%B6%80%EC%82%AC%EA%B4%80"
-    },
-    {
-      "rank": 6,
-      "keyword": "이재명 대통령 성탄절 메시지",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%84%B1%ED%83%84%EC%A0%88%20%EB%A9%94%EC%8B%9C%EC%A7%80"
-    },
-    {
-      "rank": 7,
-      "keyword": "운석",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%B4%EC%84%9D"
-    },
-    {
-      "rank": 8,
-      "keyword": "농협 조합장 뇌물 징역 확정",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%20%EC%A1%B0%ED%95%A9%EC%9E%A5%20%EB%87%8C%EB%AC%BC%20%EC%A7%95%EC%97%AD%20%ED%99%95%EC%A0%95"
-    },
-    {
-      "rank": 9,
-      "keyword": "내년 넷째 출산",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%B4%EB%85%84%20%EB%84%B7%EC%A7%B8%20%EC%B6%9C%EC%82%B0"
-    },
-    {
-      "rank": 10,
-      "keyword": "이규한",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B7%9C%ED%95%9C"
-    },
-    {
-      "rank": 11,
-      "keyword": "진도 선박 충돌 사고",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%EC%84%A0%EB%B0%95%20%EC%B6%A9%EB%8F%8C%20%EC%82%AC%EA%B3%A0"
-    },
-    {
-      "rank": 12,
-      "keyword": "오현규 시즌 9호골 폭발!",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C%20%EC%8B%9C%EC%A6%8C%209%ED%98%B8%EA%B3%A8%20%ED%8F%AD%EB%B0%9C%21"
-    },
-    {
-      "rank": 13,
-      "keyword": "내년 출산 예정",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%B4%EB%85%84%20%EC%B6%9C%EC%82%B0%20%EC%98%88%EC%A0%95"
-    },
-    {
-      "rank": 14,
-      "keyword": "농협 조합장 징역 5년 확정",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%20%EC%A1%B0%ED%95%A9%EC%9E%A5%20%EC%A7%95%EC%97%AD%205%EB%85%84%20%ED%99%95%EC%A0%95"
-    },
-    {
-      "rank": 15,
       "keyword": "포항 황서웅과 재계약",
-      "source": "네이트(실검)",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%8F%AC%ED%95%AD%20%ED%99%A9%EC%84%9C%EC%9B%85%EA%B3%BC%20%EC%9E%AC%EA%B3%84%EC%95%BD"
     },
     {
-      "rank": 16,
-      "keyword": "보아, 18년 만의 가요대전 귀환",
+      "rank": 6,
+      "keyword": "성탄절에 사랑과 책임 다짐",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%EC%97%90%20%EC%82%AC%EB%9E%91%EA%B3%BC%20%EC%B1%85%EC%9E%84%20%EB%8B%A4%EC%A7%90"
+    },
+    {
+      "rank": 7,
+      "keyword": "오현규, 시즌 9호골 기록!",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C%2C%20%EC%8B%9C%EC%A6%8C%209%ED%98%B8%EA%B3%A8%20%EA%B8%B0%EB%A1%9D%21"
+    },
+    {
+      "rank": 8,
+      "keyword": "차승원",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%B0%A8%EC%8A%B9%EC%9B%90"
+    },
+    {
+      "rank": 9,
+      "keyword": "내년 출산 예정",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%82%B4%EB%85%84%20%EC%B6%9C%EC%82%B0%20%EC%98%88%EC%A0%95"
+    },
+    {
+      "rank": 10,
+      "keyword": "마산해양신도시",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%82%B0%ED%95%B4%EC%96%91%EC%8B%A0%EB%8F%84%EC%8B%9C"
+    },
+    {
+      "rank": 11,
+      "keyword": "대법원장 탄핵 변론 준비 나흘",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%95%84%2C%2018%EB%85%84%20%EB%A7%8C%EC%9D%98%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EA%B7%80%ED%99%98"
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%B3%80%EB%A1%A0%20%EC%A4%80%EB%B9%84%20%EB%82%98%ED%9D%98"
+    },
+    {
+      "rank": 12,
+      "keyword": "KCM 넷째 임신 소식",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=KCM%20%EB%84%B7%EC%A7%B8%20%EC%9E%84%EC%8B%A0%20%EC%86%8C%EC%8B%9D"
+    },
+    {
+      "rank": 13,
+      "keyword": "성골 유스 재계약",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%84%B1%EA%B3%A8%20%EC%9C%A0%EC%8A%A4%20%EC%9E%AC%EA%B3%84%EC%95%BD"
+    },
+    {
+      "rank": 14,
+      "keyword": "나침반 국민께 성과로",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%82%98%EC%B9%A8%EB%B0%98%20%EA%B5%AD%EB%AF%BC%EA%BB%98%20%EC%84%B1%EA%B3%BC%EB%A1%9C"
+    },
+    {
+      "rank": 15,
+      "keyword": "임성한 작가 뒷모습 공개",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%84%B1%ED%95%9C%20%EC%9E%91%EA%B0%80%20%EB%92%B7%EB%AA%A8%EC%8A%B5%20%EA%B3%B5%EA%B0%9C"
+    },
+    {
+      "rank": 16,
+      "keyword": "랜섬웨어 조직원 송환",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4%20%EC%A1%B0%EC%A7%81%EC%9B%90%20%EC%86%A1%ED%99%98"
     },
     {
       "rank": 17,
-      "keyword": "트럼프 반도체 수출통제 서명",
+      "keyword": "블랙핑크 리사 결혼 원해요",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EC%84%9C%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EB%A6%AC%EC%82%AC%20%EA%B2%B0%ED%98%BC%20%EC%9B%90%ED%95%B4%EC%9A%94"
     },
     {
       "rank": 18,
-      "keyword": "리사 결혼하고 싶다 의미심장 고백",
+      "keyword": "비타민D 부족 성인 43%",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%82%AC%20%EA%B2%B0%ED%98%BC%ED%95%98%EA%B3%A0%20%EC%8B%B6%EB%8B%A4%20%EC%9D%98%EB%AF%B8%EC%8B%AC%EC%9E%A5%20%EA%B3%A0%EB%B0%B1"
+      "url": "https://search.naver.com/search.naver?query=%EB%B9%84%ED%83%80%EB%AF%BCD%20%EB%B6%80%EC%A1%B1%20%EC%84%B1%EC%9D%B8%2043%25"
     },
     {
       "rank": 19,
-      "keyword": "장기려 박사",
+      "keyword": "박시환, 배달로 생계 해결",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EA%B8%B0%EB%A0%A4%20%EB%B0%95%EC%82%AC"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%8B%9C%ED%99%98%2C%20%EB%B0%B0%EB%8B%AC%EB%A1%9C%20%EC%83%9D%EA%B3%84%20%ED%95%B4%EA%B2%B0"
     },
     {
       "rank": 20,
-      "keyword": "미스터 트롯4",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4"
+      "keyword": "안도 미키",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%95%88%EB%8F%84%20%EB%AF%B8%ED%82%A4"
     },
     {
       "rank": 21,
+      "keyword": "주일 미군",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%A3%BC%EC%9D%BC%20%EB%AF%B8%EA%B5%B0"
+    },
+    {
+      "rank": 22,
+      "keyword": "주거",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%A3%BC%EA%B1%B0"
+    },
+    {
+      "rank": 23,
+      "keyword": "세종경찰청",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%84%B8%EC%A2%85%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+    },
+    {
+      "rank": 24,
+      "keyword": "수수료",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%88%98%EC%88%98%EB%A3%8C"
+    },
+    {
+      "rank": 25,
+      "keyword": "탁구",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%ED%83%81%EA%B5%AC"
+    },
+    {
+      "rank": 26,
       "keyword": "개",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B0%9C"
     },
     {
-      "rank": 22,
-      "keyword": "독도 방어훈련",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%8F%85%EB%8F%84%20%EB%B0%A9%EC%96%B4%ED%9B%88%EB%A0%A8"
-    },
-    {
-      "rank": 23,
-      "keyword": "한국교직원공제회",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EA%B5%90%EC%A7%81%EC%9B%90%EA%B3%B5%EC%A0%9C%ED%9A%8C"
-    },
-    {
-      "rank": 24,
-      "keyword": "안민석",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%95%88%EB%AF%BC%EC%84%9D"
-    },
-    {
-      "rank": 25,
-      "keyword": "연차",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%B0%A8"
-    },
-    {
-      "rank": 26,
-      "keyword": "김민재",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%9E%AC"
-    },
-    {
       "rank": 27,
-      "keyword": "소방청",
+      "keyword": "해군 부사관",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%8C%EB%B0%A9%EC%B2%AD"
+      "url": "https://search.naver.com/search.naver?query=%ED%95%B4%EA%B5%B0%20%EB%B6%80%EC%82%AC%EA%B4%80"
     },
     {
       "rank": 28,
-      "keyword": "\"이제 정치권이 답해야\"…연말까지 '탄핵규탄' 학생총회 줄줄이 예고",
+      "keyword": "[속보] 성탄절 매서운 한파…오후부터 강한 찬 바람",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%22%EC%9D%B4%EC%A0%9C%20%EC%A0%95%EC%B9%98%EA%B6%8C%EC%9D%B4%20%EB%8B%B5%ED%95%B4%EC%95%BC%22%E2%80%A6%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%27%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84%27%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EC%A4%84%EC%A4%84%EC%9D%B4%20%EC%98%88%EA%B3%A0"
+      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EC%84%B1%ED%83%84%EC%A0%88%20%EB%A7%A4%EC%84%9C%EC%9A%B4%20%ED%95%9C%ED%8C%8C%E2%80%A6%EC%98%A4%ED%9B%84%EB%B6%80%ED%84%B0%20%EA%B0%95%ED%95%9C%20%EC%B0%AC%20%EB%B0%94%EB%9E%8C"
     },
     {
       "rank": 29,
-      "keyword": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\"",
+      "keyword": "진도 앞바다서 운반선 2척 충돌…벙커C유 유출에 긴급 방제",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%22%EB%8C%80%EC%A4%91%EA%B5%AD%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%EC%95%88%EC%97%90%20%EA%B1%B0%EB%B6%80%EA%B6%8C%20%ED%96%89%EC%82%AC%20%EC%95%88%ED%95%98%EA%B3%A0%20%EC%84%9C%EB%AA%85%ED%95%A0%20%EA%B2%83%22"
+      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%EC%95%9E%EB%B0%94%EB%8B%A4%EC%84%9C%20%EC%9A%B4%EB%B0%98%EC%84%A0%202%EC%B2%99%20%EC%B6%A9%EB%8F%8C%E2%80%A6%EB%B2%99%EC%BB%A4C%EC%9C%A0%20%EC%9C%A0%EC%B6%9C%EC%97%90%20%EA%B8%B4%EA%B8%89%20%EB%B0%A9%EC%A0%9C"
     },
     {
       "rank": 30,
-      "keyword": "진도 해상 화학물 운반선 충돌…벙커C유 유출로 긴급 방제작업",
+      "keyword": "이 대통령, 성탄절 메시지…\"평화로 충만한 세상 만드는 건 정치의 책임\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%ED%99%94%ED%95%99%EB%AC%BC%20%EC%9A%B4%EB%B0%98%EC%84%A0%20%EC%B6%A9%EB%8F%8C%E2%80%A6%EB%B2%99%EC%BB%A4C%EC%9C%A0%20%EC%9C%A0%EC%B6%9C%EB%A1%9C%20%EA%B8%B4%EA%B8%89%20%EB%B0%A9%EC%A0%9C%EC%9E%91%EC%97%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EB%A9%94%EC%8B%9C%EC%A7%80%E2%80%A6%22%ED%8F%89%ED%99%94%EB%A1%9C%20%EC%B6%A9%EB%A7%8C%ED%95%9C%20%EC%84%B8%EC%83%81%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EA%B1%B4%20%EC%A0%95%EC%B9%98%EC%9D%98%20%EC%B1%85%EC%9E%84%22"
     }
   ]
 }
