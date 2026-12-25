@@ -577,17 +577,6 @@ footer{margin-top:0}
 .widget.open,.widget:hover,.widget:focus-within{z-index:510}
 .wpop{z-index:1000}
 .eng-card,.grid{position:relative;z-index:0}
-</style><style id="hub-weather-listen-css">
-.wsrcwrap{display:inline-flex;align-items:center;gap:6px}
-#wlisten{font:inherit;font-size:12px;font-weight:700;line-height:1;color:#fff;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 10px;cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease),transform .15s var(--ease)}
-#wlisten:hover{background:rgba(255,255,255,.38)}
-#wlisten:active{transform:scale(.96)}
-#wlisten:focus-visible{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
-#wlisten.playing{background:rgba(0,0,0,.32)}
-#wlisten:disabled{opacity:.6;cursor:wait}
-html[data-theme="white"] #wlisten{color:#1d1d1f;background:rgba(255,255,255,.55);border-color:rgba(0,0,0,.14)}
-html[data-theme="white"] #wlisten:hover{background:rgba(255,255,255,.85)}
-html[data-theme="white"] #wlisten.playing{background:#881337;color:#fff}
 </style></head><body>
 <style id="hub-gate-style">
 #hub-gate{position:fixed;inset:0;z-index:20000;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(120% 120% at 50% 0%,#2a2140 0%,#141821 55%,#0b0d12 100%);color:#f4f4f6;font-family:var(--font)}
@@ -630,7 +619,7 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 <div class="window">
 <div class="content"><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div class="widgets">
 <div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
-<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="wsrcwrap"><span class="src">ECMWF</span><button id="wlisten" type="button" aria-pressed="false" aria-label="오늘 날씨 브리핑 듣기">▶ 듣기</button></span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
+<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="듣기 버튼을 누르면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
@@ -658,7 +647,6 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후",hh=h%12||12,mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("wclock").textContent=ap+" "+hh+":"+mm+":"+ss;document.getElementById("wdate").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일";document.getElementById("wday").textContent=w+"요일";}tick();setInterval(tick,1000);
 (function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};var icons={0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌧️",56:"🌧️",57:"🌧️",61:"🌦️",63:"🌧️",65:"🌧️",66:"🌧️",67:"🌧️",71:"🌨️",73:"❄️",75:"❄️",77:"🌨️",80:"🌦️",81:"🌧️",82:"⛈️",85:"🌨️",86:"❄️",95:"⛈️",96:"⛈️",99:"⛈️"};function wxClass(c){if(c===0)return"wx-sun";if(c===1||c===2)return"wx-partly";if(c===3)return"wx-cloud";if(c===45||c===48)return"wx-fog";if(c>=51&&c<=57)return"wx-drizzle";if(c===82||c>=95)return"wx-storm";if((c>=71&&c<=77)||c===85||c===86)return"wx-snow";if((c>=61&&c<=67)||c===80||c===81)return"wx-rain";return"wx-partly";}
 fetch("https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=6&timezone=Asia%2FSeoul&models=ecmwf_ifs025").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML='<span class="wicon '+wxClass(c.weather_code)+'" role="img" aria-label="'+(codes[c.weather_code]||"날씨")+'" title="'+(codes[c.weather_code]||"날씨")+'">'+(icons[c.weather_code]||"🌡️")+'</span>'+c.temperature_2m.toFixed(1)+'<span class="unit">°C</span>';document.getElementById("wcond").textContent=(codes[c.weather_code]||"")+" · 최고 "+Math.round(dy.temperature_2m_max[0])+"° 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";
-window.__wxData={code:c.weather_code,temp:Math.round(c.temperature_2m),feels:Math.round(c.apparent_temperature),high:Math.round(dy.temperature_2m_max[0]),low:Math.round(dy.temperature_2m_min[0]),hum:Math.round(c.relative_humidity_2m),wind:Math.round(c.wind_speed_10m||0),wdir:Math.round((c.wind_direction_10m||0)/45)%8,precip:(dy.precipitation_probability_max&&dy.precipitation_probability_max[0]!=null?Math.round(dy.precipitation_probability_max[0]):null)};
 
 var dirs=["북","북동","동","남동","남","남서","서","북서"],dir=dirs[Math.round((c.wind_direction_10m||0)/45)%8];
 var nowH=new Date().getHours(),hours="";
@@ -671,7 +659,7 @@ document.getElementById("wpop").innerHTML="<h3>용인 날씨 <span>Open-Meteo EC
 +"<div class='wair' id='wair'><div><span class='lab'>미세먼지 PM10</span><b>--</b></div><div><span class='lab'>초미세먼지 PM2.5</span><b>--</b></div></div>"
 +chart
 +"<div class='whours'>"+hours+"</div><div class='wdays'>"+days+"</div>";
-fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(a){function grade(v,t){return v<=t[0]?["좋음","g-good"]:v<=t[1]?["보통","g-mid"]:v<=t[2]?["나쁨","g-bad"]:["매우나쁨","g-vbad"];}var g10=grade(a.current.pm10,[30,80,150]),g25=grade(a.current.pm2_5,[15,35,75]);window.__wxAirData={pm10:["좋음","보통","나쁨","매우나쁨"].indexOf(g10[0]),pm25:["좋음","보통","나쁨","매우나쁨"].indexOf(g25[0])};document.getElementById("wair").innerHTML="<div><span class='lab'>미세먼지 PM10</span><b>"+Math.round(a.current.pm10)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g10[1]+"'>"+g10[0]+"</span></div><div><span class='lab'>초미세먼지 PM2.5</span><b>"+Math.round(a.current.pm2_5)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g25[1]+"'>"+g25[0]+"</span></div>";}).catch(function(){});}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
+fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(a){function grade(v,t){return v<=t[0]?["좋음","g-good"]:v<=t[1]?["보통","g-mid"]:v<=t[2]?["나쁨","g-bad"]:["매우나쁨","g-vbad"];}var g10=grade(a.current.pm10,[30,80,150]),g25=grade(a.current.pm2_5,[15,35,75]);document.getElementById("wair").innerHTML="<div><span class='lab'>미세먼지 PM10</span><b>"+Math.round(a.current.pm10)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g10[1]+"'>"+g10[0]+"</span></div><div><span class='lab'>초미세먼지 PM2.5</span><b>"+Math.round(a.current.pm2_5)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g25[1]+"'>"+g25[0]+"</span></div>";}).catch(function(){});}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
 
 (function(){var w=document.getElementById("weather");function set(o){w.classList.toggle("open",o);w.setAttribute("aria-expanded",o?"true":"false");}
 w.addEventListener("click",function(e){if(e.target.closest(".wpop"))return;set(!w.classList.contains("open"));});
@@ -836,45 +824,6 @@ box.addEventListener("click",function(e){if(e.target.closest(".clockpop"))return
 box.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();setOpen(!box.classList.contains("open"));}if(e.key==="Escape")setOpen(false);});
 document.addEventListener("click",function(e){if(!box.contains(e.target))setOpen(false);});
 if(/[?&]clock=open/.test(location.search))setOpen(true);
-})();
-</script>
-<script id="hub-weather-listen-js">
-(function(){
-var btn=document.getElementById("wlisten");if(!btn)return;
-var audio=null,playing=false;
-function setState(on,label){playing=on;btn.classList.toggle("playing",on);btn.setAttribute("aria-pressed",on?"true":"false");btn.textContent=label||(on?"■ 중단":"▶ 듣기");}
-function stop(){if(audio){try{audio.pause();audio.removeAttribute("src");audio.load();}catch(e){}audio=null;}setState(false);}
-function ttsUrl(d){
- var q=new URLSearchParams({code:d.code,temp:d.temp,feels:d.feels,high:d.high,low:d.low,hum:d.hum,wind:d.wind,wdir:d.wdir});
- if(d.precip!=null)q.set("precip",d.precip);
- if(window.__wxAirData){q.set("pm10",window.__wxAirData.pm10);q.set("pm25",window.__wxAirData.pm25);}
- return "https://macmini.taild5b271.ts.net:10000/api/weather-tts?v=2&"+q.toString();
-}
-var prefetched=false;
-function prefetch(){
- if(prefetched||!window.__wxData)return;prefetched=true;
- try{var a=new Audio(ttsUrl(window.__wxData));a.preload="auto";a.load();}catch(e){}
-}
-btn.addEventListener("pointerenter",prefetch,{passive:true});
-btn.addEventListener("focus",prefetch);
-setTimeout(prefetch,3000);
-btn.addEventListener("keydown",function(e){e.stopPropagation();});
-btn.addEventListener("click",function(e){
- e.stopPropagation();e.preventDefault();
- if(playing){stop();return;}
- var d=window.__wxData;
- if(!d){btn.textContent="날씨 불러오는 중";setTimeout(function(){if(!playing)btn.textContent="▶ 듣기";},1600);return;}
- setState(true,"… 준비 중");
- audio=new Audio(ttsUrl(d));
- audio.preload="auto";
- audio.onplaying=function(){setState(true,"■ 중단");};
- audio.onended=stop;
- audio.onerror=function(){stop();btn.textContent="재생 실패";setTimeout(function(){if(!playing)btn.textContent="▶ 듣기";},2000);};
- var pr=audio.play();
- if(pr&&pr.catch)pr.catch(function(){if(audio)audio.onerror();});
-});
-document.addEventListener("visibilitychange",function(){if(document.hidden&&playing)stop();});
-window.addEventListener("pagehide",stop);
 })();
 </script>
 <script id="hub-fit-js">(function(){
