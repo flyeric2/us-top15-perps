@@ -523,7 +523,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
 .one-screen body{display:block}
 .app{width:100%;min-width:0;max-width:none;margin:0;padding:8px 16px 24px;box-sizing:border-box}
 .board{width:100%;min-width:0;max-width:none;box-sizing:border-box}
-.head,.row{grid-template-columns:minmax(150px,1.05fr) minmax(112px,.72fr) minmax(160px,.92fr) minmax(122px,.72fr) minmax(128px,.80fr) minmax(145px,1.24fr) minmax(145px,1.24fr);gap:12px;padding:0 20px}
+.head,.row{grid-template-columns:minmax(150px,1.05fr) minmax(112px,.72fr) minmax(160px,.92fr) minmax(122px,.72fr) minmax(140px,.92fr) minmax(116px,1.18fr) minmax(116px,1.18fr);gap:12px;padding:0 20px}
 .spark-wrap,.spark{width:100%;min-width:0;max-width:none}
 footer .note{max-width:none}
 @media (max-width:839px){
@@ -532,7 +532,7 @@ footer .note{max-width:none}
   .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
   .stat{padding:8px 8px}.stat .v{font-size:16px}
   .toolbar{flex-wrap:wrap}
-  .head,.row{grid-template-columns:minmax(92px,1.15fr) 76px 94px 78px 84px minmax(58px,1fr) minmax(58px,1fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:minmax(92px,1.15fr) 76px 94px 78px 92px minmax(48px,.85fr) minmax(48px,.85fr);gap:4px;padding:0 8px}
   .head{font-size:12px}.row{height:52px}
   .nm b{font-size:14px}.nm i{font-size:12px}
   .row[data-sym="TSLAUSDT"] .nm b,.row[data-sym="ANTUSDT"] .nm b,.row[data-sym="SAMSUNGUSDT"] .nm b,.row[data-sym="SKHYNIXUSDT"] .nm b{font-size:16px}
@@ -541,14 +541,14 @@ footer .note{max-width:none}
 }
 @media (max-width:599px){
   .stat{padding:8px 8px}.stat .k{font-size:12px}.stat .v{font-size:14px}
-  .head,.row{grid-template-columns:minmax(64px,1.1fr) 58px 68px 58px 68px minmax(38px,.8fr) minmax(38px,.8fr);gap:4px;padding:0 8px}
+  .head,.row{grid-template-columns:minmax(64px,1.1fr) 58px 68px 58px 72px minmax(32px,.65fr) minmax(32px,.65fr);gap:4px;padding:0 8px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nm b{font-size:12px}.mcap{font-size:12px}.price{font-size:12px}.pill{min-width:54px;padding:4px 4px;font-size:12px}
 }
 
 /* RSI(14) · 50 기준선 — 2026-12-25 · RSI 필드 폭 확대 */
 .rsi{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0}
-.rsi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:108px;padding:5px 8px;border-radius:8px;font:700 15px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted);background:rgba(255,255,255,.05)}
+.rsi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:120px;padding:5px 8px;border-radius:8px;font:700 15px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted);background:rgba(255,255,255,.05)}
 .rsi-pill.below{color:#ff8d94;background:rgba(234,57,67,.16);box-shadow:inset 0 0 0 1px rgba(234,57,67,.45)}
 .rsi-pill.above{color:#5fe3ad;background:rgba(22,199,132,.10)}
 .rsi-act{font:700 12px/1 var(--sans);letter-spacing:.2px;color:var(--muted);white-space:nowrap}
@@ -560,7 +560,7 @@ html[data-theme="white"] .rsi-act.above{color:#0a8a5f}
 .rsi-note b.below{color:#ff8d94}.rsi-note b.above{color:#5fe3ad}
 html[data-theme="white"] .rsi-note b.below{color:#c92a33}
 html[data-theme="white"] .rsi-note b.above{color:#0a8a5f}
-.rsi-bar{position:relative;width:108px;height:4px;border-radius:8px;background:#2a2f3a;overflow:visible}
+.rsi-bar{position:relative;width:120px;height:4px;border-radius:8px;background:#2a2f3a;overflow:visible}
 .rsi-bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;background:var(--muted-2);transition:width .3s}
 .rsi-bar.below i{background:#ea3943}
 .rsi-bar.above i{background:#16c784}
@@ -570,8 +570,8 @@ html[data-theme="white"] .rsi-pill.below{color:#c92a33;background:rgba(234,57,67
 html[data-theme="white"] .rsi-pill.above{color:#0a8a5f;background:rgba(22,199,132,.12)}
 html[data-theme="white"] .rsi-bar{background:#e5e5ea}
 html[data-theme="white"] .rsi-bar em{background:#1d1d1f}
-@media (max-width:839px){.rsi-pill{min-width:72px;font-size:13px;padding:4px 4px}.rsi-bar{width:72px}}
-@media (max-width:599px){.rsi-pill{min-width:60px;font-size:12px}.rsi-bar{width:60px}}
+@media (max-width:839px){.rsi-pill{min-width:80px;font-size:13px;padding:4px 4px}.rsi-bar{width:80px}}
+@media (max-width:599px){.rsi-pill{min-width:64px;font-size:12px}.rsi-bar{width:64px}}
 </style>
 <link rel="stylesheet" href="./common-ui.css?v=202612242010"><script defer src="./common-ui.js?v=202612242010" data-mode="full" data-hub="./hub/"></script></head>
 <body>
