@@ -592,7 +592,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
     // 유스페이스 광장 강조 (지도 중심)
     var uspace = [37.401685, 127.107791];
     L.circle(uspace, { radius: 130, color: "#ff9500", weight: 3, fillColor: "#ff9500", fillOpacity: 0.35 }).addTo(map).bindTooltip("유스페이스 광장");
-    L.circleMarker(uspace, { radius: 7, color: "#ffffff", weight: 2.5, fillColor: "#ff3b30", fillOpacity: 1 }).addTo(map).bindTooltip("유스페이스 광장");
+    L.circleMarker(uspace, { radius: 7, stroke: false, fillColor: "#ff3b30", fillOpacity: 1 }).addTo(map).bindTooltip("유스페이스 광장");
 
 
     // 성복 힐스테이트3차 레드 스타
@@ -629,7 +629,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       var k = c[0].toFixed(4) + "," + c[1].toFixed(4);
       if (seenStation[k]) return;
       seenStation[k] = true;
-      L.circleMarker(c, { radius: 3, color: "#ffffff", weight: 1.5, fillColor: col, fillOpacity: 1 }).addTo(map);
+      L.circleMarker(c, { radius: 3, stroke: false, fillColor: col, fillOpacity: 1 }).addTo(map);
       stationLabel(c, stationNames[i]);
     });
 
@@ -640,7 +640,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       var k = c[0].toFixed(4) + "," + c[1].toFixed(4);
       if (seenStation[k]) return;
       seenStation[k] = true;
-      L.circleMarker(c, { radius: 3, color: "#ffffff", weight: 1.5, fillColor: "#56AD2D", fillOpacity: 1 }).addTo(map);
+      L.circleMarker(c, { radius: 3, stroke: false, fillColor: "#56AD2D", fillOpacity: 1 }).addTo(map);
       stationLabel(c, gwanggyoNewNames[i]);
     });
 
@@ -651,7 +651,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       var k = c[0].toFixed(4) + "," + c[1].toFixed(4);
       if (seenStation[k]) return;
       seenStation[k] = true;
-      L.circleMarker(c, { radius: 3, color: "#ffffff", weight: 1.5, fillColor: "#56AD2D", fillOpacity: 1 }).addTo(map);
+      L.circleMarker(c, { radius: 3, stroke: false, fillColor: "#56AD2D", fillOpacity: 1 }).addTo(map);
       stationLabel(c, dongbaekNames[i]);
     });
 
@@ -663,7 +663,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       var k = c[0].toFixed(4) + "," + c[1].toFixed(4);
       if (seenStation[k]) return;
       seenStation[k] = true;
-      L.circleMarker(c, { radius: 3, color: "#ffffff", weight: 1.5, fillColor: "#dc2626", fillOpacity: 1 }).addTo(map);
+      L.circleMarker(c, { radius: 3, stroke: false, fillColor: "#dc2626", fillOpacity: 1 }).addTo(map);
       stationLabel(c, sbdNewNames[i]);
     });
 
