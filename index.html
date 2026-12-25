@@ -3,8 +3,8 @@
 <head><script src="./password-gate.js?v=20261226"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>미국시총 Top 20</title>
-<meta name="description" content="미국시총 Top 20 대시보드 — 현재가, 24시간 등락률, 고가·저가.">
+<title>미국시총 Top 30</title>
+<meta name="description" content="미국시총 Top 30 대시보드 — 현재가, 24시간 등락률, 고가·저가.">
 <meta name="color-scheme" content="dark">
 <script>(function(){try{var t=localStorage.getItem("us-top20-theme");document.documentElement.dataset.theme=(t==="white"?"white":"dark");}catch(e){document.documentElement.dataset.theme="dark";}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23421d24'/%3E%3Cpath d='M8 21l5-6 4 4 7-9' stroke='%23d4c7ff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -660,8 +660,8 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
         <svg viewBox="0 0 32 32" fill="none"><path d="M5 22l6.5-7.5 4.5 4.5L26 8" stroke="#d4c7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8h6v6" stroke="#d4c7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div>
-        <h1>미국시총 Top 20</h1>
-        <p>TradFi Perps · 20개 종목 24시간 실시간 시세</p>
+        <h1>미국시총 Top 30</h1>
+        <p>TradFi Perps · 30개 종목 24시간 실시간 시세</p>
       </div>
     </div>
     <div class="top-right">
@@ -697,7 +697,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
 
-  <div class="board" role="table" aria-label="미국시총 Top 20 선물 시세">
+  <div class="board" role="table" aria-label="미국시총 Top 30 선물 시세">
     <div class="head" role="row">
       <div role="columnheader">종목</div>
       <div class="r" role="columnheader">시가총액</div>
@@ -717,8 +717,9 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-25 08:00 KST 확인 · 미국 12/24 마감 / KRX 12/24 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
-     미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 20종목. (존슨앤드존슨·엑슨모빌 제외, 2026-12-21~22)      */
+  /* ── 대상 종목 (2026-12-26 01:50 KST Top 30 확대 · 미국 12/24 마감 / KRX 12/24 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
+     미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 30종목. (마스터카드·존슨앤드존슨·엑슨모빌 제외 유지)
+     셰브런(CVX)은 바이낸스·바이비트 주식선물이 없어 제외하고 차순위로 채움. PG·GE는 바이낸스 미상장이라 바이비트 선물 사용. */
   var ASSETS = [
     { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 5.023 },
     { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.555 },
@@ -739,7 +740,17 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
     { rank: 17, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.83410 },
     { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.82722 },
     { rank: 19, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.79625 },
-    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62305 }
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62305 },
+    { rank: 21, sym: "CSCOUSDT",    name: "시스코",          tick: "CSCO",         c: "#1ba0d7", cap: 0.52525 },
+    { rank: 22, sym: "ABBVUSDT",    name: "애브비",          tick: "ABBV",         c: "#3b82c4", cap: 0.51723 },
+    { rank: 23, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.50156 },
+    { rank: 24, sym: "COSTUSDT",    name: "코스트코",        tick: "COST",         c: "#e31837", cap: 0.46676 },
+    { rank: 25, sym: "PANWUSDT",    name: "팔로알토 네트웍스", tick: "PANW",       c: "#fa582d", cap: 0.41127 },
+    { rank: 26, sym: "PGUSDT",      name: "프록터앤갬블",    tick: "PG",           c: "#003da5", cap: 0.40906, src: "bybit" },
+    { rank: 27, sym: "KOUSDT",      name: "코카콜라",        tick: "KO",           c: "#f40009", cap: 0.40467 },
+    { rank: 28, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.37685 },
+    { rank: 29, sym: "GEUSDT",      name: "GE 에어로스페이스", tick: "GE",         c: "#0870d8", cap: 0.37213, src: "bybit" },
+    { rank: 30, sym: "MRKUSDT",     name: "머크",            tick: "MRK",          c: "#00857c", cap: 0.34232 }
   ];
 
   /* ── REST 호스트 / 요청 유틸 ──────────────────────────
@@ -1186,7 +1197,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
     });
   }
 
-  // 17개 klines를 4개씩 배치로 순차 요청한다(한꺼번에 17개 → 모바일 연결 포화·429).
+  // 30개 klines를 3개씩 배치로 순차 요청한다(한꺼번에 17개 → 모바일 연결 포화·429).
   var histBusy = null, histFailTimer = null;
   function loadAllHistory(force) {
     if (histBusy) return histBusy;
@@ -1340,7 +1351,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
         '<div class="name">' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
-        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-25 08:00 KST 기준">' + fCap(a.cap) + "</div>" +
+        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-26 01:50 KST 확인 · 미국 12/24 마감 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
         '<div class="rsi"><span class="rsi-pill" data-f="rsi" title="일봉 RSI(14) 불러오는 중">—</span>' +
@@ -1942,7 +1953,7 @@ document.body.appendChild(ov);
 function draw(){
  var m=modes[cur];
  document.getElementById('ct').textContent=sym+' '+m.k+' 그래프';
- (cur===0?(sym==="MAUSDT"?fetch("https://api.bybit.com/v5/market/kline?category=linear&symbol=MAUSDT&interval=5&limit=288").then(function(r){return r.json()}).then(function(j){return {binance:((j.result&&j.result.list)||[]).slice().reverse().map(function(k){return [parseInt(k[0],10),0,0,0,k[4]]})}}):fetch("https://fapi.binance.com/fapi/v1/klines?symbol="+sym+"&interval=5m&limit=288").then(function(r){return r.json()}).then(function(rows){return {binance:rows}})):fetch("heatmap/history.json")).then(function(r){return r.json()}).then(function(h){var d=h.binance?h.binance.map(function(k){return [k[0],+k[4]]}):(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
+ (cur===0?(["MAUSDT","PGUSDT","GEUSDT"].indexOf(sym)>=0?fetch("https://api.bybit.com/v5/market/kline?category=linear&symbol="+sym+"&interval=5&limit=288").then(function(r){return r.json()}).then(function(j){return {binance:((j.result&&j.result.list)||[]).slice().reverse().map(function(k){return [parseInt(k[0],10),0,0,0,k[4]]})}}):fetch("https://fapi.binance.com/fapi/v1/klines?symbol="+sym+"&interval=5m&limit=288").then(function(r){return r.json()}).then(function(rows){return {binance:rows}})):fetch("heatmap/history.json")).then(function(r){return r.json()}).then(function(h){var d=h.binance?h.binance.map(function(k){return [k[0],+k[4]]}):(h[sym.replace("USDT","")]||{})[["1d","ytd","5y"][cur]]||[];
   var c=document.getElementById('cc'),x=c.getContext('2d');
   var dpr=Math.min(3,window.devicePixelRatio||1);
   c.width=680*dpr;c.height=320*dpr;x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,680,320);
