@@ -320,7 +320,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
     });
 
     var map = L.map("map", {
-      center: [37.401685, 127.107791],
+      center: [37.319200, 127.065900], // 서성복역
       zoom: 13,
       layers: [googleRoad],
       zoomControl: false
@@ -589,8 +589,8 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
     L.polyline(smoothCurve(line8ext), { color: "#d81b7a", weight: 4, opacity: 0.9 }).addTo(map);
 
 
-    // 지도 중심 좌표 (유스페이스 광장)
-    var uspace = [37.401685, 127.107791];
+    // 지도 중심 좌표 (서성복역)
+    var mapCenter = [37.319200, 127.065900];
 
 
     // 성복 힐스테이트3차 레드 스타
@@ -678,8 +678,8 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       map.setView([37.2600, 127.0200], 12);
     }
 
-    // 초기 뷰: 유스페이스 광장 중심
-    map.setView(uspace, 13);
+    // 초기 뷰: 서성복역 중심
+    map.setView(mapCenter, 13);
   </script>
 </body>
 </html>
