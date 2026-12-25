@@ -83,7 +83,7 @@ html[data-theme="dark"] .next b{color:#b79ced}
 </div>
 <script>
 fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
- document.getElementById('sub').innerHTML='8호선 판교 연장 · 동백신봉선 · 기흥광교선 · 경기남부광역철도 — 기준일 '+d.updated+' · <a href="../southern-rail-map/">남부 철도 지도 보기 →</a>';
+ document.getElementById('sub').innerHTML='8호선 판교 연장 · 동백신봉선 · 기흥광교선 · 경기남부광역철도 — 기준일 '+d.updated+' · <a href="../southern-rail-map/">경기도 주요 철도 보기 →</a>';
  document.getElementById('cards').innerHTML=d.lines.map(L=>{
   const prog=d.stages.map((s,i)=>'<div class="step '+(i<L.stageIndex?'done':i===L.stageIndex?'cur':'')+'"><div class="dot"></div><div class="lb">'+s+'</div></div>').join('');
   const metrics=L.metrics.map(m=>'<tr><td>'+m[0]+'</td><td>'+m[1]+'</td></tr>').join('');
