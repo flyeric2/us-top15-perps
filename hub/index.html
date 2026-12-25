@@ -828,11 +828,13 @@ if(/[?&]clock=open/.test(location.search))setOpen(true);
 </script>
 <script id="hub-widget-voice-js">
 (function(){
-var PREF=["yuna","heami","sora","sunhi","google 한국","narae","여성","female"];
+var PREF=["minsu","hyunjun","jinho","injoon","hyunsu","minho","male","남성"];
+var AVOID=["yuna","heami","sora","sunhi","narae","female","여성"];
 function pickKoVoice(){
  var vs=[];try{vs=speechSynthesis.getVoices()||[];}catch(e){}
  var ko=vs.filter(function(v){return v&&v.lang&&v.lang.toLowerCase().indexOf("ko")===0;});
  for(var i=0;i<PREF.length;i++){for(var j=0;j<ko.length;j++){if((ko[j].name||"").toLowerCase().indexOf(PREF[i])>=0)return ko[j];}}
+ for(var k=0;k<ko.length;k++){var n=(ko[k].name||"").toLowerCase(),bad=false;for(var a=0;a<AVOID.length;a++){if(n.indexOf(AVOID[a])>=0){bad=true;break;}}if(!bad)return ko[k];}
  return ko[0]||null;
 }
 function cancelSpeech(){if("speechSynthesis" in window){try{speechSynthesis.cancel();}catch(e){}}}
