@@ -836,7 +836,17 @@ if(/[?&]clock=open/.test(location.search))setOpen(true);
 </script>
 <script id="hub-weather-audio-js">
 (function(){
-var SRC="audio/weather-today.mp3?v=20261226";
+function pad2(n){return String(n).padStart(2,"0");}
+function slotSrcs(){
+ var n=new Date(),h=n.getHours(),d=new Date(n),slot,other;
+ if(h>=7&&h<12){slot="am";other="pm";}
+ else{slot="pm";other="am";if(h<7)d.setDate(d.getDate()-1);}
+ var key=d.getFullYear()+pad2(d.getMonth()+1)+pad2(d.getDate());
+ var today=n.getFullYear()+pad2(n.getMonth()+1)+pad2(n.getDate());
+ return ["audio/weather-"+slot+".mp3?v="+key+"-"+slot,
+         "audio/weather-"+other+".mp3?v="+today+"-"+other,
+         "audio/weather-today.mp3?v="+key];
+}
 var wx=document.getElementById("weather");if(!wx)return;
 var audio=null;
 function stopAudio(){
@@ -848,14 +858,20 @@ function stopAudio(){
 }
 function playAudio(){
  stopAudio();
- try{
-  var a=new Audio(SRC);
-  audio=a;a.preload="auto";
-  a.onended=function(){if(audio===a)audio=null;};
-  a.onerror=function(){if(audio!==a)return;console.warn("[hub] 날씨 음성 브리핑을 불러오지 못했습니다:",SRC);stopAudio();};
-  var p=a.play();
-  if(p&&p.catch)p.catch(function(err){if(audio!==a)return;console.warn("[hub] 날씨 음성 브리핑 재생 실패:",err);stopAudio();});
- }catch(e){console.warn("[hub] 날씨 음성 브리핑 재생 실패:",e);stopAudio();}
+ var srcs=slotSrcs(),idx=0;
+ function attempt(){
+  if(idx>=srcs.length){console.warn("[hub] 날씨 음성 브리핑을 불러오지 못했습니다:",srcs);return;}
+  var src=srcs[idx++];
+  try{
+   var a=new Audio(src);
+   audio=a;a.preload="auto";
+   a.onended=function(){if(audio===a)audio=null;};
+   a.onerror=function(){if(audio!==a)return;audio=null;attempt();};
+   var p=a.play();
+   if(p&&p.catch)p.catch(function(err){if(audio!==a)return;audio=null;attempt();});
+  }catch(e){attempt();}
+ }
+ attempt();
 }
 if(window.MutationObserver){
  var was=wx.classList.contains("open");
