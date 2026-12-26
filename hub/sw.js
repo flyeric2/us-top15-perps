@@ -4,7 +4,7 @@
  * 범위: ./ (/us-top15-perps/hub/) — 같은 origin이면서 scope 안의 GET 요청만 처리.
  * 비-GET 요청과 cross-origin 요청(외부 날씨·환율 API, 폰트 등)은 건드리지 않는다.
  */
-const CACHE = "hub-pwa-v1";
+const CACHE = "hub-pwa-v2";
 const PRECACHE = [
   "./",
   "./manifest.webmanifest",

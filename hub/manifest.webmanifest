@@ -4,7 +4,7 @@
   "description": "날씨·환율·뉴스·도구 모음 허브",
   "id": "/us-top15-perps/hub/",
   "start_url": "./",
-  "scope": "./",
+  "scope": "/",
   "display": "standalone",
   "orientation": "any",
   "lang": "ko",
