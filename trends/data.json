@@ -1,175 +1,175 @@
 {
-  "updated_at": "2026-12-26 10:23 KST",
+  "updated_at": "2026-12-26 11:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "북한 삼지연시 스키휴양지",
+      "keyword": "시흥 공장 화재",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EC%82%BC%EC%A7%80%EC%97%B0%EC%8B%9C%20%EC%8A%A4%ED%82%A4%ED%9C%B4%EC%96%91%EC%A7%80"
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%9C%ED%9D%A5%20%EA%B3%B5%EC%9E%A5%20%ED%99%94%EC%9E%AC"
     },
     {
       "rank": 2,
-      "keyword": "30주년 노브레인 인터뷰",
+      "keyword": "서울 영하 20도 한파",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=30%EC%A3%BC%EB%85%84%20%EB%85%B8%EB%B8%8C%EB%A0%88%EC%9D%B8%20%EC%9D%B8%ED%84%B0%EB%B7%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%98%81%ED%95%98%2020%EB%8F%84%20%ED%95%9C%ED%8C%8C"
     },
     {
       "rank": 3,
-      "keyword": "올겨울 최강 한파",
+      "keyword": "김정은 백두산 기념촬영",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%AC%EA%B2%A8%EC%9A%B8%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%B0%B1%EB%91%90%EC%82%B0%20%EA%B8%B0%EB%85%90%EC%B4%AC%EC%98%81"
     },
     {
       "rank": 4,
-      "keyword": "푸틴 징집령 서명",
+      "keyword": "어벤져스 400만 돌파",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%91%B8%ED%8B%B4%20%EC%A7%95%EC%A7%91%EB%A0%B9%20%EC%84%9C%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20400%EB%A7%8C%20%EB%8F%8C%ED%8C%8C"
     },
     {
       "rank": 5,
-      "keyword": "송혜교·공유 강렬하게 전편 공개",
+      "keyword": "서인영 오늘 재혼",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%98%9C%EA%B5%90%C2%B7%EA%B3%B5%EC%9C%A0%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%EC%A0%84%ED%8E%B8%20%EA%B3%B5%EA%B0%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%20%EC%98%A4%EB%8A%98%20%EC%9E%AC%ED%98%BC"
     },
     {
       "rank": 6,
-      "keyword": "대한민국 축구 국가대표팀",
+      "keyword": "김태희 동생 이보미 임신 소식",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%83%9C%ED%9D%AC%20%EB%8F%99%EC%83%9D%20%EC%9D%B4%EB%B3%B4%EB%AF%B8%20%EC%9E%84%EC%8B%A0%20%EC%86%8C%EC%8B%9D"
     },
     {
       "rank": 7,
-      "keyword": "핀란드 러시아 미사일 격추",
+      "keyword": "세종특별자치시",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%80%EB%9E%80%EB%93%9C%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B2%A9%EC%B6%94"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C"
     },
     {
       "rank": 8,
-      "keyword": "삼수군 종합봉사소 준공",
+      "keyword": "노로바이러스 환자 증가",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%88%98%EA%B5%B0%20%EC%A2%85%ED%95%A9%EB%B4%89%EC%82%AC%EC%86%8C%20%EC%A4%80%EA%B3%B5"
+      "url": "https://search.naver.com/search.naver?query=%EB%85%B8%EB%A1%9C%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%20%ED%99%98%EC%9E%90%20%EC%A6%9D%EA%B0%80"
     },
     {
       "rank": 9,
-      "keyword": "대전광역시",
+      "keyword": "대전 날씨",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%20%EB%82%A0%EC%94%A8"
     },
     {
       "rank": 10,
-      "keyword": "제주 강풍 항공편 결항",
+      "keyword": "중국 우주비행사 최장 체류",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EA%B0%95%ED%92%8D%20%ED%95%AD%EA%B3%B5%ED%8E%B8%20%EA%B2%B0%ED%95%AD"
+      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EC%9A%B0%EC%A3%BC%EB%B9%84%ED%96%89%EC%82%AC%20%EC%B5%9C%EC%9E%A5%20%EC%B2%B4%EB%A5%98"
     },
     {
       "rank": 11,
-      "keyword": "서울 체감 영하 20도 추위",
+      "keyword": "서인영, 오늘 재혼식 진행",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%B2%B4%EA%B0%90%20%EC%98%81%ED%95%98%2020%EB%8F%84%20%EC%B6%94%EC%9C%84"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%2C%20%EC%98%A4%EB%8A%98%20%EC%9E%AC%ED%98%BC%EC%8B%9D%20%EC%A7%84%ED%96%89"
     },
     {
       "rank": 12,
-      "keyword": "서인영, 오늘 재혼 시작",
+      "keyword": "스페인 매체 이강인",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%2C%20%EC%98%A4%EB%8A%98%20%EC%9E%AC%ED%98%BC%20%EC%8B%9C%EC%9E%91"
+      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B8%20%EB%A7%A4%EC%B2%B4%20%EC%9D%B4%EA%B0%95%EC%9D%B8"
     },
     {
       "rank": 13,
-      "keyword": "김정은 북포태산 시찰",
+      "keyword": "둠스데이 400만 관객 돌파",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%B6%81%ED%8F%AC%ED%83%9C%EC%82%B0%20%EC%8B%9C%EC%B0%B0"
+      "url": "https://search.naver.com/search.naver?query=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20400%EB%A7%8C%20%EA%B4%80%EA%B0%9D%20%EB%8F%8C%ED%8C%8C"
     },
     {
       "rank": 14,
-      "keyword": "김태희 동생 이완, 만삭 이보미와 함께",
+      "keyword": "서울 체감 영하 20도 한파",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%83%9C%ED%9D%AC%20%EB%8F%99%EC%83%9D%20%EC%9D%B4%EC%99%84%2C%20%EB%A7%8C%EC%82%AD%20%EC%9D%B4%EB%B3%B4%EB%AF%B8%EC%99%80%20%ED%95%A8%EA%BB%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%B2%B4%EA%B0%90%20%EC%98%81%ED%95%98%2020%EB%8F%84%20%ED%95%9C%ED%8C%8C"
     },
     {
       "rank": 15,
-      "keyword": "이지영 인강 공식 사과 논의중",
+      "keyword": "나현, 루머 법적 대응",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A7%80%EC%98%81%20%EC%9D%B8%EA%B0%95%20%EA%B3%B5%EC%8B%9D%20%EC%82%AC%EA%B3%BC%20%EB%85%BC%EC%9D%98%EC%A4%91"
+      "url": "https://search.naver.com/search.naver?query=%EB%82%98%ED%98%84%2C%20%EB%A3%A8%EB%A8%B8%20%EB%B2%95%EC%A0%81%20%EB%8C%80%EC%9D%91"
     },
     {
       "rank": 16,
-      "keyword": "김원효 영정사진 셀카논란 해명",
+      "keyword": "시흥 화재 대응 1단계",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9B%90%ED%9A%A8%20%EC%98%81%EC%A0%95%EC%82%AC%EC%A7%84%20%EC%85%80%EC%B9%B4%EB%85%BC%EB%9E%80%20%ED%95%B4%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%9C%ED%9D%A5%20%ED%99%94%EC%9E%AC%20%EB%8C%80%EC%9D%91%201%EB%8B%A8%EA%B3%84"
     },
     {
       "rank": 17,
-      "keyword": "노브레인 30주년 인터뷰",
+      "keyword": "김원효, 영정사진 셀카 논란 해명",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%85%B8%EB%B8%8C%EB%A0%88%EC%9D%B8%2030%EC%A3%BC%EB%85%84%20%EC%9D%B8%ED%84%B0%EB%B7%B0"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9B%90%ED%9A%A8%2C%20%EC%98%81%EC%A0%95%EC%82%AC%EC%A7%84%20%EC%85%80%EC%B9%B4%20%EB%85%BC%EB%9E%80%20%ED%95%B4%EB%AA%85"
     },
     {
       "rank": 18,
-      "keyword": "모발 이식 후 자신감 생겨",
+      "keyword": "내년 경비 민간 외주화",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%B0%9C%20%EC%9D%B4%EC%8B%9D%20%ED%9B%84%20%EC%9E%90%EC%8B%A0%EA%B0%90%20%EC%83%9D%EA%B2%A8"
+      "url": "https://search.naver.com/search.naver?query=%EB%82%B4%EB%85%84%20%EA%B2%BD%EB%B9%84%20%EB%AF%BC%EA%B0%84%20%EC%99%B8%EC%A3%BC%ED%99%94"
     },
     {
       "rank": 19,
-      "keyword": "감독 전사 필요하다",
+      "keyword": "김민재, 이선균과 연극 약속",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B0%90%EB%8F%85%20%EC%A0%84%EC%82%AC%20%ED%95%84%EC%9A%94%ED%95%98%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%9E%AC%2C%20%EC%9D%B4%EC%84%A0%EA%B7%A0%EA%B3%BC%20%EC%97%B0%EA%B7%B9%20%EC%95%BD%EC%86%8D"
     },
     {
       "rank": 20,
-      "keyword": "제주 폭설로 도로 통제",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%ED%8F%AD%EC%84%A4%EB%A1%9C%20%EB%8F%84%EB%A1%9C%20%ED%86%B5%EC%A0%9C"
+      "keyword": "이투스교육",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%88%AC%EC%8A%A4%EA%B5%90%EC%9C%A1"
     },
     {
       "rank": 21,
+      "keyword": "금융감독원",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
+    },
+    {
+      "rank": 22,
+      "keyword": "대한민국 기후에너지환경부 장관",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+    },
+    {
+      "rank": 23,
+      "keyword": "용인서울고속도로",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%9A%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+    },
+    {
+      "rank": 24,
       "keyword": "정철원",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%B2%A0%EC%9B%90"
     },
     {
-      "rank": 22,
+      "rank": 25,
       "keyword": "김포시",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%8F%AC%EC%8B%9C"
     },
     {
-      "rank": 23,
+      "rank": 26,
       "keyword": "음악회",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%8C%EC%95%85%ED%9A%8C"
     },
     {
-      "rank": 24,
+      "rank": 27,
       "keyword": "야구",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%95%BC%EA%B5%AC"
     },
     {
-      "rank": 25,
-      "keyword": "인공지능",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
-    },
-    {
-      "rank": 26,
-      "keyword": "신동엽",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%8F%99%EC%97%BD"
-    },
-    {
-      "rank": 27,
-      "keyword": "오은영",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%9D%80%EC%98%81"
-    },
-    {
       "rank": 28,
-      "keyword": "드라마",
+      "keyword": "대전광역시",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%9D%BC%EB%A7%88"
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
     },
     {
       "rank": 29,
