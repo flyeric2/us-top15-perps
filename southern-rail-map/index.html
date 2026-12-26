@@ -288,6 +288,7 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       <button class="btn tunnel" onclick="focusSuji()">수지·성복 확대</button>
       <button class="btn" onclick="focusPangyo()">서판교·대장</button>
       <button class="btn" onclick="focusSuwon()">광교·봉담</button>
+      <button class="btn" onclick="focusBus()">수지↔판교 버스</button>
       <span class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button><button type="button" data-theme-btn="light" aria-pressed="true">White</button></span>
     </div>
   </div>
@@ -668,6 +669,45 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       stationLabel(c, sbdNewNames[i]);
     });
 
+
+    // 수지↔판교 경유 정류장 버스 라인 (성복역~판교제2테크노밸리, 정류장 좌표 공공데이터 기준)
+    var busStops = [
+      [37.312036, 127.081198, "성복역.롯데몰.두산기술원"],
+      [37.318399, 127.083151, "이마트"],
+      [37.325771, 127.090101, "삼성1차.보원.건영아파트"],
+      [37.328223, 127.091454, "동문아파트.삼성2차아파트.동부아파트"],
+      [37.330575, 127.092971, "수지고등학교.삼성4차아파트"],
+      [37.332490, 127.093749, "수지중학교.더샵동천이스트포레"],
+      [37.333046, 127.096801, "초입마을.삼익풍림동아아파트"],
+      [37.335755, 127.097768, "신명아파트.손곡초등학교"],
+      [37.337733, 127.097766, "동천동현대홈타운2차아파트"],
+      [37.339119, 127.099301, "동천동현대홈타운1차아파트"],
+      [37.339040, 127.100850, "동천역.배송단지"],
+      [37.341983, 127.102867, "머내기업은행"],
+      [37.357497, 127.101718, "보바스병원"],
+      [37.377567, 127.102133, "성남외고입구"],
+      [37.387600, 127.102033, "낙생고등학교"],
+      [37.396904, 127.107251, "화랑공원동편"],
+      [37.401300, 127.106033, "금토천교"],
+      [37.404133, 127.104783, "삼평교"],
+      [37.411699, 127.099301, "판교제2테크노밸리"]
+    ];
+    // 도로 흐름용 경유점(점 표시 없음): 머내~보바스, 보바스~성남외고, 낙생~화랑공원 구간
+    var busPath = busStops.slice(0, 12).map(function (c) { return [c[0], c[1]]; })
+      .concat([[37.3475, 127.1045], [37.3525, 127.1030], [37.357497, 127.101718],
+               [37.3650, 127.1000], [37.3720, 127.1010], [37.377567, 127.102133],
+               [37.387600, 127.102033], [37.3920, 127.1035], [37.396904, 127.107251],
+               [37.401300, 127.106033], [37.404133, 127.104783], [37.411699, 127.099301]]);
+    L.polyline(smoothCurve(busPath), { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    L.polyline(smoothCurve(busPath), { color: "#f97316", weight: 4, opacity: 0.95 }).addTo(map)
+      .bindTooltip("수지↔판교 경유 정류장 버스 라인", { sticky: true });
+    busStops.forEach(function (c) {
+      L.circleMarker([c[0], c[1]], { radius: 3.5, color: "#f97316", weight: 2, fillColor: "#ffffff", fillOpacity: 1 })
+        .addTo(map).bindTooltip(c[2]).bindPopup(c[2]);
+    });
+    stationLabel([busStops[0][0], busStops[0][1]], "성복역 버스");
+    stationLabel([busStops[18][0], busStops[18][1]], "판교제2테크노밸리");
+
     function fitAll() {
       map.fitBounds(mainLine.getBounds(), { padding: [70, 50] });
     }
@@ -679,6 +719,9 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
     }
     function focusSuwon() {
       map.setView([37.2600, 127.0200], 12);
+    }
+    function focusBus() {
+      map.fitBounds(L.latLngBounds(busPath), { padding: [70, 50] });
     }
 
     // 초기 뷰: 서성복역 중심
