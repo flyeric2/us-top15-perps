@@ -826,6 +826,43 @@ document.addEventListener("click",function(e){if(!box.contains(e.target))setOpen
 if(/[?&]clock=open/.test(location.search))setOpen(true);
 })();
 </script>
+<script id="hub-weather-audio-js">
+(function(){
+var SRC="audio/weather-today.mp3?v=20261226";
+var wx=document.getElementById("weather");if(!wx)return;
+var audio=null;
+function stopAudio(){
+ var a=audio;audio=null;
+ if(!a)return;
+ a.onended=null;a.onerror=null;
+ try{a.pause();}catch(e){}
+ try{a.currentTime=0;}catch(e){}
+}
+function playAudio(){
+ stopAudio();
+ try{
+  var a=new Audio(SRC);
+  audio=a;a.preload="auto";
+  a.onended=function(){if(audio===a)audio=null;};
+  a.onerror=function(){if(audio!==a)return;console.warn("[hub] 날씨 음성 브리핑을 불러오지 못했습니다:",SRC);stopAudio();};
+  var p=a.play();
+  if(p&&p.catch)p.catch(function(err){if(audio!==a)return;console.warn("[hub] 날씨 음성 브리핑 재생 실패:",err);stopAudio();});
+ }catch(e){console.warn("[hub] 날씨 음성 브리핑 재생 실패:",e);stopAudio();}
+}
+if(window.MutationObserver){
+ var was=wx.classList.contains("open");
+ new MutationObserver(function(){
+  var is=wx.classList.contains("open");
+  if(is===was)return;
+  was=is;
+  if(is)playAudio();else stopAudio();
+ }).observe(wx,{attributes:true,attributeFilter:["class"]});
+}
+["clockwidget","fxwidget"].forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener("click",stopAudio);});
+window.addEventListener("pagehide",stopAudio);
+document.addEventListener("visibilitychange",function(){if(document.hidden)stopAudio();});
+})();
+</script>
 <script id="hub-fit-js">(function(){
 var grid=document.getElementById('grid');if(!grid)return;
 function fit(){
