@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 28일 00:17",
+  "updated_at": "12월 28일 01:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "트럼프의 갑작스러운 '미주 방패' 만찬 소집…정상 3명만 참석",
+          "url": "https://www.yna.co.kr/view/AKR20261228000300009",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000300009_01_i_P2.jpg"
+        },
+        {
+          "title": "美, 쿠바 군사개입 가능성 저울질…의회서 초당적 반대 확산",
+          "url": "https://www.yna.co.kr/view/AKR20261228000600071",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000600071_01_i_P2.jpg"
+        },
+        {
+          "title": "교통대 학생총회서 대법원장 탄핵소추 규탄결의 가결…반대 0표",
+          "url": "https://www.yna.co.kr/view/AKR20261228000700064",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000700064_01_i_P2.jpg"
+        },
+        {
+          "title": "[컬처&레저] 재주는 K-팝이 부리고 돈은 사무라이가 번다?",
+          "url": "https://www.yna.co.kr/view/AKR20261226000600805",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226000600805_01_i_P2.jpg"
+        },
+        {
+          "title": "횡성 등 강원 3곳 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261228000500527",
+          "thumb": ""
+        },
         {
           "title": "제주도산지 등 3곳 28일 0시 대설주의보 해제",
           "url": "https://www.yna.co.kr/view/AKR20261228000200527",
@@ -16,31 +41,6 @@
           "title": "[알림] 연합뉴스 콘텐츠 저작권 고지",
           "url": "https://www.yna.co.kr/view/AKR20261228000100011",
           "thumb": ""
-        },
-        {
-          "title": "아르헨서 연어 24t 실은 트럭 전복…주민 500여명 몰려 약탈",
-          "url": "https://www.yna.co.kr/view/AKR20261227062700009",
-          "thumb": "https://img.yna.co.kr/photo/etc/ta/2026/11/29/PTA20261129007601009_P2.jpg"
-        },
-        {
-          "title": "이스라엘 3주째 새정부 반대 토요시위…폭력 사태 속 100명 체포",
-          "url": "https://www.yna.co.kr/view/AKR20261227064600099",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227061301009_P2.jpg"
-        },
-        {
-          "title": "강원 고성산지에 대설주의보…춘천 등 7곳 대설주의보 유지",
-          "url": "https://www.yna.co.kr/view/AKR20261227064300527",
-          "thumb": ""
-        },
-        {
-          "title": "아르헨 취약·빈곤 청년들, 러-우크라 전쟁터로…인신매매 논란",
-          "url": "https://www.yna.co.kr/view/AKR20261227061100009",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/01/05/PAP20260105000601009_P2.jpg"
-        },
-        {
-          "title": "영국 집권 노동당 지지율 반등…\"지금 총선 하면 과반의석 근접\"",
-          "url": "https://www.yna.co.kr/view/AKR20261227063500085",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/22/PAP20261222147001009_P2.jpg"
         }
       ]
     },
@@ -94,6 +94,11 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
+          "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1293877.html",
+          "thumb": ""
+        },
+        {
           "title": "약물중독 위험 청소년, 절반이 “자살 생각해봤다”",
           "url": "https://www.hani.co.kr/arti/society/schooling/1293876.html",
           "thumb": ""
@@ -122,11 +127,6 @@
           "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
           "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
           "thumb": ""
-        },
-        {
-          "title": "미친 척하고 또 벌어봐? [그림판]",
-          "url": "https://www.hani.co.kr/arti/cartoon/hanicartoon/1293870.html",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "[사설] 궁지 몰린 민주당, 탄핵 심판에 음모론까지 끌어들였다",
-          "url": "https://www.chosun.com/opinion/editorial/2026/12/28/VC5NZYX3DFE65BMCXDMIM5J7ZM/",
-          "thumb": "https://www.chosun.com/resizer/v2/O7DLX3RAFFJVNIL4NSZ63KCPRI.jpg?auth=b48f201b095f844db3ed9db79b53d7d832c08d5c2d9a792ebfaea98956601a37&smart=true&width=2754&height=1800"
+          "title": "유니폼 벗으니 이런 매력이…日 여자배구 에이스, 이탈리아 거리서 뽐낸 모델급 미모에 팬들 감탄",
+          "url": "https://www.chosun.com/sports/volleyball/2026/12/28/GMZDANRWMQ3DGMBZHAYDQODCMI/",
+          "thumb": "https://www.chosun.com/resizer/v2/HE4TMNBSGVSTGNJXMEZTSMLGHA.jpg?auth=bb6194bf342d3f28efeb86fb5abc515b243931b0fbcfd8550635054a5b59c700&smart=true&width=482&height=626"
         },
         {
-          "title": "[팔면봉] 李 “권한은 의사에 반해 강제할 수 있는 힘”. 외",
-          "url": "https://www.chosun.com/opinion/palmyeonbong/2026/12/28/EFGRDORMNRAF5C6GCUIQCBCCUM/",
-          "thumb": ""
+          "title": "얼굴이 얼마나 작길래 10등신 같아…고준희, 상해 접수한 '비현실적 비율'",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GA2DMODEMJRTMMZVMI3DKMRQGA/",
+          "thumb": "https://www.chosun.com/resizer/v2/MM3GMZJQGJTDSMLBMRRGCZLFHA.png?auth=806ab7d5598e18ffc80abead06d80ddf95e4d97833def2aedf80638632dc36aa&smart=true&width=530&height=690"
         },
         {
-          "title": "“KIM, 다저스 자격 증명해야” 여론도 물음표, 경쟁자는 대거 합류…점점 김혜성 설 자리가 사라진다",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/28/GMZDMYJUGA3DIOBWGM4WMZBQMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/MM2DGZDGGM3TSOBXGI3DCYZZHE.jpg?auth=17b16c185a8842b175b0308a248c08196288fe2cace5ca864c0bcd77af717a8c&smart=true&width=650&height=437"
+          "title": "박보검, 또 드러난 인성..크리스마스 이브 '연탄봉사'에 션도 감탄",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/ME2TSMJWHFSTOYRWHFTDQOBUGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/MJSGGM3DMFRDSNRQG42TKMJTGY.png?auth=fcebd0b8dcf990ec68c5324d407ebe57cf19c25a0ccfd1e9af684420afaa370b&smart=true&width=650&height=458"
         },
         {
-          "title": "'♥백종원' 소유진, 첫눈에 신난 삼남매 공개…눈 뭉치며 겨울 만끽한 아이들 '흐뭇'",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MJQTMZLGGU3TQMBUGY4GKZJVGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/ME2WMNTDGBTDOMJZGY3DCOBQGE.jpg?auth=5a33615905d5e03b7a913a5eed2abcd3e69660d8d3a80e9e7d9e507c1543ebc9&smart=true&width=650&height=385"
+          "title": "티아라 지연, 데뷔 초 ‘미모’ 그대로..군살 하나 없는 자태까지",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MM2WEMRSHFRTMYRRGEZDINZQME/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQ2DGYLDGQ3TEYZVG5TGINBTGA.png?auth=a64e57889aef10044d4ba7fbd4cff7f564e5580cea154ee5c8c95e21a0ea0a85&smart=true&width=346&height=468"
         },
         {
-          "title": "허경환 먼저 대시했다!..\"♥예비신부 모임에서 첫 만남\" 러브스토리 '최초공개'",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GFRWEOBXGAZGKNZZGU2TAMDEHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GRRGCNZTHA2DCMLDMQZGCOJZMY.png?auth=a5bd712f782686dddcbcc0fc422262227f208d767cdcb88f5a4435216e7b9d16&smart=true&width=650&height=444"
+          "title": "42세 나이가 믿기지 않네…윤은혜, 미니 눈사람 옆 '초동안 미모'",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MJQWMMZSGAZTMM3FGYZDMMRWMM/",
+          "thumb": "https://www.chosun.com/resizer/v2/HA4DIMBXGVSDKOJVGQ2DEMJXMM.png?auth=115344b9ceb37db664cc89f80e5056c1ff05ae634c3e158c6d4b41ba0bd661a2&smart=true&width=650&height=433"
         },
         {
-          "title": "\"LG에서 잊지 못할 시간, 아내도 많이 울고 채이는 이해 못해\"...눈물 펑펑 우승 포수의 진심, LG 향한 마지막 작별 인사",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/28/GQ3GGMZUHFSWMOBYGY2DCMZRGE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MMYGCZJRGA2DGYZVMJSTQZTBMM.png?auth=3c4d26333e8389bd1cde009c4097ed21c49555f2467cf66ebc23c0238adcc484&smart=true&width=650&height=364"
+          "title": "'혼전임신' 허경환, 상견례도 안 했다..母 \"사돈 얼굴도 몰라\" [순간포착]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GQ4GMZLDG42DQZJTGUYGMMZXGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GFTDMOLFG5RTKNJQMQYDMOLCMY.png?auth=7403fa5e89eb9ebd043e0cc1b02f26dfdc0bf6dc62b7092ab7d82d8f57beaa3e&smart=true&width=650&height=446"
         },
         {
-          "title": "수도권 대설주의보... 오늘 출근길 전철 13회 증편",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/27/EXZYBTM2IFEM3CZUKDWLLEXELY/",
-          "thumb": "https://www.chosun.com/resizer/v2/JU64FICRLNCMHD2A735FN2M4XY.jpg?auth=463352d3a7a12721e93f8b1d9430c3ff96857191b8874927b66c3056a3cf6d3d&smart=true&width=4848&height=3252"
+          "title": "한은·예보 등 6곳 노조, 지방 이전 공동대응",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/28/GBM76A7D65DHVBGBTBRWDDQQDI/",
+          "thumb": "https://www.chosun.com/resizer/v2/MZSGMMRQGU3DKNZRGY4DQNLBGY.jpg?auth=180dde1d682f948a44b688db357d15ecf4e092491cb1a254cad4ce26e47b6341&smart=true&width=6000&height=4000"
         }
       ]
     },
@@ -309,6 +309,16 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "문세윤, 허경환 '이것' 때문에 장가 못갈까봐 걱정…무슨 일?",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122800344361421",
+          "thumb": ""
+        },
+        {
+          "title": "\"통영이 난리 났다\" 허경환 母, 결혼·임신 겹경사에 '활짝'",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122800135524660",
+          "thumb": ""
+        },
+        {
           "title": "\"여친아 나 졌어 흑흑!\" 턱 맞고 기절한 제이크 폴, '빙속 여제' 위로받으며 눈물... \"우리 둘 합쳐 우승 7회\" 셀프 디스도",
           "url": "https://www.mt.co.kr/sports/2026/12/28/2026122717295553140",
           "thumb": ""
@@ -332,16 +342,6 @@
           "title": "주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출",
           "url": "https://www.mt.co.kr/living/2026/12/27/2026122721320255027",
           "thumb": ""
-        },
-        {
-          "title": "'제2의 샤라포바' 안드레예바의 롤모델은 따로 있었다... 7살 때부터 페더러 존경 \"앞으로도 변하지 않을 것\" [인천 현장]",
-          "url": "https://www.mt.co.kr/sports/2026/12/27/2026122716050573453",
-          "thumb": ""
-        },
-        {
-          "title": "李대통령, 한은 노조 겨냥 \"선비 정신 제대로 발휘해 달라\"",
-          "url": "https://www.mt.co.kr/politics/2026/12/27/2026122720354416054",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "李대통령, 공공기관 이전 비판에 \"국민의힘, 독재 말하기 전에 반성부터\"",
+          "title": "李대통령, 공공기관 이전 놓고 \"국힘, 독재 말하기 전에 반성부터\"",
           "url": "https://www.fnnews.com/news/202612280003167987",
           "thumb": ""
         },
         {
-          "title": "中 대신 日기업 사들이는 글로벌 큰손들..올해 67조원 몰렸다",
-          "url": "https://www.fnnews.com/news/202612271211238233",
+          "title": "눈발·한파 속 밤늦게까지 버틴 고려대 세종캠…'曺탄핵 규탄안' 98.4% 찬성 가결",
+          "url": "https://www.fnnews.com/news/202612280045252957",
           "thumb": ""
         },
         {
-          "title": "갤러리 유피, 워커힐 호텔 기획전 'Fall in line' 성료",
-          "url": "https://www.fnnews.com/news/202612271219419222",
+          "title": "장동혁·한동훈, 李 권한 행사 발언에  \"독재 선언\"",
+          "url": "https://www.fnnews.com/news/202612271308453840",
           "thumb": ""
         },
         {
-          "title": "삼성D, 초당 1100번 화면 갱신…CES서 QD-OLED 공개",
-          "url": "https://www.fnnews.com/news/202612271133133036",
+          "title": "\"반발해도 꼭 해내야\" 李대통령, 공공기관 이전 놓고 '폭풍 SNS'",
+          "url": "https://www.fnnews.com/news/202612271245184320",
           "thumb": ""
         },
         {
-          "title": "장애인 선수 21명에 일자리...CJ대한통운, 서울시장 표창",
-          "url": "https://www.fnnews.com/news/202612271222273125",
+          "title": "오세훈 \"대통령의 침묵은 무책임·오만\"[초유의 대법원장 탄핵]",
+          "url": "https://www.fnnews.com/news/202612271317436484",
           "thumb": ""
         },
         {
-          "title": "오리온, 협력사 포털·내부 시스템 해킹.. 개인정보 2440건 유출",
-          "url": "https://www.fnnews.com/news/202612271239218479",
+          "title": "\"은행 2층이 갤러리 카페로\"...하나금융, 발달장애 청년 일자리 창출",
+          "url": "https://www.fnnews.com/news/202612252119204725",
           "thumb": ""
         },
         {
-          "title": "HD건설기계, 재난 현장 누빈 운전자에 '착한 굴착기' 훈장",
-          "url": "https://www.fnnews.com/news/202612271219349556",
+          "title": "반도체는 투자 확대하는데…제조업 10곳 중 7곳은 '수비·비상 경영'",
+          "url": "https://www.fnnews.com/news/202612271303137800",
           "thumb": ""
         }
       ]
