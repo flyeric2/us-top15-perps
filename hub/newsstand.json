@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 28일 02:17",
+  "updated_at": "12월 28일 03:18",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,16 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "영국서 잇단 사이버공격…최대이동통신업체 보다폰도 피해",
+          "url": "https://www.yna.co.kr/view/AKR20261228001600085",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/28/PAP20261228001601009_P2.jpg"
+        },
+        {
+          "title": "강원 횡성에 대설주의보 해제…춘천 등 10곳 대설주의보 유지",
+          "url": "https://www.yna.co.kr/view/AKR20261228001400527",
+          "thumb": ""
+        },
         {
           "title": "전북 순창 대설주의보 해제",
           "url": "https://www.yna.co.kr/view/AKR20261228001200527",
@@ -31,16 +41,6 @@
           "title": "기상청 \"제주 제주 서쪽 바다서 규모 2.4 지진…피해 없을 듯\"",
           "url": "https://www.yna.co.kr/view/AKR20261228000800530",
           "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000800530_01_i_P2.jpg"
-        },
-        {
-          "title": "트럼프의 갑작스러운 '미주 방패' 만찬 소집…정상 3명만 참석",
-          "url": "https://www.yna.co.kr/view/AKR20261228000300009",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000300009_01_i_P2.jpg"
-        },
-        {
-          "title": "美, 쿠바 군사개입 가능성 저울질…의회서 초당적 반대 확산",
-          "url": "https://www.yna.co.kr/view/AKR20261228000600071",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000600071_01_i_P2.jpg"
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "우크라이나, 자국산 미사일로 첫 러시아 타격",
-          "url": "https://www.chosun.com/international/international_general/2026/12/28/GNRGGZJWGFQTSMZRMZSTKMDDGU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GA4TONJYGNQWKMRUGEZDGZDCHE.gif?auth=110428abdfa429114d240c324b9f22d8ced8b295c849c2738d63f139cc38ea2d&smart=true&width=800&height=450"
+          "title": "시청률 30%… 일본을 울고 웃게 하는 217㎞ 달리기",
+          "url": "https://www.chosun.com/international/japan/2026/12/28/RZC2QN5MWNHVZDV6TCAKCHRMHI/",
+          "thumb": "https://www.chosun.com/resizer/v2/444VFQ45KJHYXE6DR7IAFKFO7E.jpg?auth=61752941bd9ad492f3aa645373e2af7b570bdf24ea61f2d723909f8f6379bf52&smart=true&width=1280&height=853"
         },
         {
-          "title": "1시간내 2408명 출석, 4815명 돼야 투표... 인하대 학총 ‘역대급 허들’",
-          "url": "https://www.chosun.com/national/national_general/2026/12/27/CUMZ3BWADBGODLCUV5DACW2DOQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/GM2DKMBXGE4DQMZZMI3GMZLFMM.jpg?auth=7e0fc99e3e60a162eb24de49ab661db7175a0fb780d983545f3389ae4d03f085&smart=true&width=6532&height=3924"
+          "title": "은퇴 10년 앞둔 50대… 연금 수익률 8%를 노리는 법",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/28/ZHUDIUN6GFGNPO4OQPVFWYMRXM/",
+          "thumb": "https://www.chosun.com/resizer/v2/BY7KJRJPUBDTDFS5VZF3QOYV64.png?auth=833b332d7ebf45a3ba61b8babc67d0d3bbfb845c21e5eca8b65dab30a54ad8e5&smart=true&width=2000&height=1334"
         },
         {
-          "title": "ハーランド、ソン・フンミンを184試合少なく超えPL得点16位",
-          "url": "https://www.chosun.com/jp/sports-jp/2026/12/28/6WTQCKLBWBEK7EWKVUOONAYGVY/",
-          "thumb": "https://www.chosun.com/resizer/v2/MNTDIYZRHAZWCMJXMQYTEMLDGA.jpg?auth=8c16d7236f73a0a03b083dd6f178bbfddbd8745677eb3d8196ab3c2acdb1fc65&smart=true&width=650&height=448"
+          "title": "김정은 앞에서 현송월에게 입 다물라 한 여자",
+          "url": "https://www.chosun.com/politics/2026/12/28/7YTFNP6DXZFSHFXFD27SJC5WRQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/NLQJXGWSTNBE5EO2NFPQHYF5LY.png?auth=8fcefc5e999a29503d9ed5d333c1cba4404996e0e41cd044437aedd5d505154c&smart=true&width=2000&height=1000"
         },
         {
-          "title": "'손흥민이 10년 걸렸는데...' 홀란은 5년도 안 걸렸다! 무려 184경기 덜 뛰고 SON 추월→PL 역대 득점 16위 등극",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/28/MI4GEOJQGZQTMZRYMNSTMYTFG4/",
-          "thumb": "https://www.chosun.com/resizer/v2/MNTDIYZRHAZWCMJXMQYTEMLDGA.jpg?auth=8c16d7236f73a0a03b083dd6f178bbfddbd8745677eb3d8196ab3c2acdb1fc65&smart=true&width=650&height=448"
+          "title": "[굿모닝 멤버십] 스탈린 강제 수용소 생존자의 목소리",
+          "url": "https://www.chosun.com/national/2026/12/28/MNYPSJMV5JFMJPODZ6W2EPBCVM/",
+          "thumb": "https://www.chosun.com/resizer/v2/XUBOUIMKPVH5VP2NF3FDPLVN2E.png?auth=147ab3e4f09f06fd9ec6024520cd71c206dd32387778af3b96a3abd68a688d05&smart=true&width=1600&height=1200"
         },
         {
-          "title": "서하얀, ♥임창정과 신혼각.. \"임착한, 몰래 마중\" 꿀 뚝뚝",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GI4GGZBXGUZGKNBYMQ4GMM3BGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/GBRDSNLDMMZTKOLDMRTDEZJRGM.jpg?auth=0c7171c3d8390c6ed8ead95080977f8da9915a21e11d22ea219d3a495619ac7e&smart=true&width=600&height=500"
+          "title": "32개 대학 시국선언… 소통 강조하던 대통령 왜 침묵하나",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/28/67Q3C4EPBBCETIJ7ZZSEEBAYUE/",
+          "thumb": "https://www.chosun.com/resizer/v2/E3KEUQPNFJDB3AQW7GJSD67NYA.jpg?auth=414e85cc38daf8102695a37b69a5ee654dcd77f4534cb2471ded5f1227d6c9c9&smart=true&width=1920&height=1080"
         },
         {
-          "title": "ソ・ハヤン、夫イム・チャンジョンと新婚気分…「イムチャッカンをこっそり迎えに」甘々",
-          "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/28/5RJCW5IGSVHYZGMJXQHHYMJNXQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/GBRDSNLDMMZTKOLDMRTDEZJRGM.jpg?auth=0c7171c3d8390c6ed8ead95080977f8da9915a21e11d22ea219d3a495619ac7e&smart=true&width=600&height=500"
+          "title": "철의 장막을 뚫은 위대한 선율",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/28/DR5NLOTIWNF7NFTWNNZHWNOGGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/KRBEHECJ7NCBLJLKDAE27AWOGA.png?auth=6aa45f471e9a4228583b1948b206ee9afef7d7f6250a00bf13076ebdea2b519a&smart=true&width=1920&height=1080"
         },
         {
-          "title": "사실상 주전, 박지훈 도대체 왜 25인에서 풀렸나...마지막 투수 1명과 운명 갈렸다",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/28/GE4TEMBVGZTDGZBTGIZDANRSG4/",
-          "thumb": "https://www.chosun.com/resizer/v2/HEZDGYZQGE3TIOJYMIZDENBRGI.jpg?auth=8bb3f7f68076b579652160609d4c27c4fee74dea439d45736e596ef96c6c5854&smart=true&width=699&height=886"
+          "title": "1박 200만원 넘어도 줄 선다… 천 년의 교토를 담은 호텔",
+          "url": "https://www.chosun.com/culture-life/travel/2026/12/28/U5LAPQZ7O5DOFNLMZA3QNJVQH4/",
+          "thumb": "https://www.chosun.com/resizer/v2/VMIDG3IN75AMFA32SJL7NRJ674.png?auth=6abe96c40dad7a0f293af20d614f76bc8c9e6abf63163e12bd123e44a6244e14&smart=true&width=2000&height=1000"
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "\"배우 이세희 닮았다\" 허경환 예비신부 미모에 서장훈 '감탄'",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122801130263084",
+          "title": "SK하이닉스, HBM4E 8단 조기양산",
+          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122718572763819",
           "thumb": ""
         },
         {
-          "title": "정보전의 핵심 수단을 허용하라[MT시평/배정석]",
-          "url": "https://www.mt.co.kr/opinion/2026/12/28/2026122109280688222",
+          "title": "韓銀 \"물가 오름세\"… 내년 상반기도 긴축",
+          "url": "https://www.mt.co.kr/economy/2026/12/28/2026122719041946034",
           "thumb": ""
         },
         {
-          "title": "AI시대 교사 권위는 학습-AI 연계 능력 [청계광장/배상훈]",
-          "url": "https://www.mt.co.kr/opinion/2026/12/28/2026122713045199095",
+          "title": "\"의사·변호사 집안에 나만 짝 없어\" 이원석, 5대 종손의 반전 가계도",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122802534966736",
           "thumb": ""
         },
         {
-          "title": "\"이 복근이 말랑말랑하다고?\" 日 가라데 여신, 벤치 62kg 들고 '11자 복근' 시선 집중... '시간차 하이킥'도 화제",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122716382052499",
+          "title": "식사에 돌봄까지… 햇빛으로 모은 돈, 온 마을이 함께 쓴다",
+          "url": "https://www.mt.co.kr/policy/2026/12/28/2026122719412441103",
           "thumb": ""
         },
         {
-          "title": "'오타니·스넬보다 더' 김혜성 벼랑 끝 몰렸다 \"다저스 남고 싶다면 무조건 증명하라\" 2027년 LAD서 압박감 느낄 선수 4위",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122717374052457",
+          "title": "\"비싸도 사더라\" 기업들 배짱장사… 美 '고물가' 굳어진다",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122719411131393",
           "thumb": ""
         },
         {
-          "title": "문세윤, 허경환 '이것' 때문에 장가 못갈까봐 걱정…무슨 일?",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122800344361421",
+          "title": "남녀 다른 신혼부부 공제액… 내년부터 격차 해소",
+          "url": "https://www.mt.co.kr/policy/2026/12/28/2026122719412919540",
           "thumb": ""
         },
         {
-          "title": "\"통영이 난리 났다\" 허경환 母, 결혼·임신 겹경사에 '활짝'",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122800135524660",
+          "title": "내년 항로는 바닷속… '30조' 잠수함 시장 정조준",
+          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719412023506",
           "thumb": ""
         }
       ]
@@ -362,28 +362,28 @@
           "thumb": ""
         },
         {
-          "title": "박동원 떠난 자리에 '4할 잠재력·도루왕' 품었다… LG, 두산 '전천후 유틸리티' 박지훈 전격 지명",
-          "url": "https://www.fnnews.com/news/202612271413541489",
+          "title": "[르포] 교복 차림으로 국회 찾은 중고생들…\"중대한 결정일수록 충분한 토론이 먼저\" [초유의 대법원장 탄핵]",
+          "url": "https://www.fnnews.com/news/202612271500486172",
           "thumb": ""
         },
         {
-          "title": "교복 위 패딩 입고 국회 앞에 모인 청소년들…'조희대 탄핵소추 규탄' 집회 [초유의 대법원장 탄핵]",
-          "url": "https://www.fnnews.com/news/202612271409352663",
+          "title": "나토·日, 방위산업 첫 협정 추진",
+          "url": "https://www.fnnews.com/news/202612271432542685",
           "thumb": ""
         },
         {
-          "title": "\"유명 전문점의 딤섬을 집에서 간편하게\"...동원F&B 딤섬, 올해 매출 30% 성장 전망",
-          "url": "https://www.fnnews.com/news/202612241024042790",
+          "title": "설 연휴에도 산업재해 현장으로…조인선 YK 변호사가 말하는 '안전경영' [인터뷰]",
+          "url": "https://www.fnnews.com/news/202612250131324380",
           "thumb": ""
         },
         {
-          "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-          "url": "https://www.fnnews.com/news/202612270200071488",
+          "title": "장동혁, 중고생 교복 행진에 \"나머지는 어른들의 몫\"",
+          "url": "https://www.fnnews.com/news/202612271518367808",
           "thumb": ""
         },
         {
-          "title": "정점식 \"민주당, 탄핵소추 취소결의안 자유투표 보장하라\"",
-          "url": "https://www.fnnews.com/news/202612271426097001",
+          "title": "\"비과세 1억 만들기\" 저축 아닌 생보사 '종신보험'이었다...금감원 '경보'",
+          "url": "https://www.fnnews.com/news/202612271511072013",
           "thumb": ""
         }
       ]
