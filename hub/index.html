@@ -590,10 +590,79 @@ footer{margin-top:0}
 .fxwidget .fxgrid .btc small{font-size:11.5px !important;opacity:.82 !important}
 .ns-backdrop{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
 .ns-backdrop.open{display:flex}
-.ns-box{width:min(760px,100%);background:#1c1e26;color:#f4f5f7;border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.5);overflow:hidden}
-html[data-theme="white"] .ns-box{background:#fff;color:#111214;border-color:rgba(0,0,0,.08);box-shadow:0 20px 50px rgba(0,0,0,.18)}
-.ns-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);gap:10px}
+.ns-box{width:min(840px,100%);max-height:92vh;display:flex;flex-direction:column;background:#1c1e26;color:#f4f5f7;border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.5);overflow:hidden}
+html[data-theme="white"] .ns-box{background:#fff;color:#111214;border-color:rgba(0,0,0,.09);box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.ns-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);gap:10px;flex-wrap:wrap}
 html[data-theme="white"] .ns-head{border-bottom-color:rgba(0,0,0,.08)}
+.ns-tabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ns-tab{border:0;background:transparent;color:#9ea5b3;font-size:14px;font-weight:700;padding:4px 8px;border-radius:8px;cursor:pointer;letter-spacing:-.02em}
+html[data-theme="white"] .ns-tab{color:#666}
+.ns-tab.active{color:#fff;font-size:15px}
+html[data-theme="white"] .ns-tab.active{color:#111214}
+.ns-tab:hover{background:rgba(255,255,255,.08)}
+html[data-theme="white"] .ns-tab:hover{background:#f3f4f6}
+.ns-ticker{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 14px 0;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.05);font-size:13px;overflow:hidden}
+html[data-theme="white"] .ns-ticker{background:#f5f7f9}
+.ns-ticker-main{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit;text-decoration:none}
+.ns-ticker-main b{font-weight:800;margin-right:6px;color:#8ea6ff}
+html[data-theme="white"] .ns-ticker-main b{color:#2f4fd8}
+.ns-ticker-links{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:12px;font-weight:700}
+.ns-ticker-links a{color:#b5bac6;text-decoration:none}
+html[data-theme="white"] .ns-ticker-links a{color:#555}
+.ns-ticker-links a:hover{text-decoration:underline}
+.ns-list-view{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:12px 14px;min-height:260px;overflow-y:auto}
+.ns-sidebar{border:1px solid rgba(255,255,255,.09);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;max-height:286px}
+html[data-theme="white"] .ns-sidebar{border-color:rgba(0,0,0,.09)}
+.ns-side-list{flex:1;overflow-y:auto}
+.ns-side-btn{width:100%;border:0;background:transparent;color:inherit;text-align:left;padding:10px 12px;font-size:13.5px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.05)}
+html[data-theme="white"] .ns-side-btn{border-bottom-color:rgba(0,0,0,.05)}
+.ns-side-btn:hover{background:rgba(255,255,255,.06)}
+html[data-theme="white"] .ns-side-btn:hover{background:#f3f5f8}
+.ns-side-btn.active{background:#3b5bdb;color:#fff}
+.ns-side-foot{padding:8px 12px;font-size:12px;font-weight:700;color:#9ea5b3;border-top:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between}
+html[data-theme="white"] .ns-side-foot{color:#555;border-top-color:rgba(0,0,0,.08);background:#fafbfc}
+.ns-side-foot b{color:#7da0ff}
+html[data-theme="white"] .ns-side-foot b{color:#3b5bdb}
+.ns-content{display:flex;flex-direction:column;gap:10px;min-width:0}
+.ns-press-head{display:flex;align-items:center;gap:8px;font-size:13.5px}
+.ns-press-head a{font-weight:800;font-size:15px;color:inherit;text-decoration:none}
+.ns-press-head a:hover{text-decoration:underline}
+.ns-press-time{font-size:12px;color:#8e95a3}
+.ns-article-wrap{display:grid;grid-template-columns:188px 1fr;gap:14px;align-items:start}
+.ns-feat{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+.ns-feat-img{width:100%;aspect-ratio:16/10;border-radius:10px;object-fit:cover;background:rgba(255,255,255,.06);display:block}
+.ns-feat-ph{width:100%;aspect-ratio:16/10;border-radius:10px;background:linear-gradient(135deg,#2a3558,#1e2438);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:#dbe4ff;letter-spacing:-.04em}
+html[data-theme="white"] .ns-feat-ph{background:linear-gradient(135deg,#eef2ff,#e0e7ff);color:#3b5bdb}
+.ns-feat-t{font-size:14px;font-weight:800;line-height:1.38;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ns-feat:hover .ns-feat-t{text-decoration:underline}
+.ns-headlines{display:flex;flex-direction:column;gap:9px;min-width:0}
+.ns-hl{font-size:13.5px;line-height:1.35;color:inherit;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.ns-hl:hover{text-decoration:underline;color:#8ea6ff}
+html[data-theme="white"] .ns-hl:hover{color:#3b5bdb}
+.ns-foot{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-top:1px solid rgba(255,255,255,.08);gap:10px}
+html[data-theme="white"] .ns-foot{border-top-color:rgba(0,0,0,.08)}
+.ns-pager{display:flex;align-items:center;gap:10px;margin:0 auto;font-size:13px;font-weight:700}
+.ns-pager button{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:transparent;color:inherit;font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+html[data-theme="white"] .ns-pager button{border-color:rgba(0,0,0,.14)}
+.ns-pager button:hover{background:rgba(255,255,255,.1)}
+html[data-theme="white"] .ns-pager button:hover{background:#f3f4f6}
+.ns-pager b{color:#7da0ff}
+html[data-theme="white"] .ns-pager b{color:#3b5bdb}
+.ns-view-toggle{display:flex;align-items:center;gap:4px}
+.ns-view-toggle button{border:0;background:transparent;color:#8e95a3;width:28px;height:28px;border-radius:6px;cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center}
+.ns-view-toggle button.active{color:#fff;background:rgba(255,255,255,.12)}
+html[data-theme="white"] .ns-view-toggle button.active{color:#111214;background:#e9ecef}
+@media(max-width:679px){
+  .ns-list-view{grid-template-columns:1fr;gap:10px;padding:10px}
+  .ns-sidebar{max-height:none}
+  .ns-side-list{display:flex;overflow-x:auto}
+  .ns-side-btn{white-space:nowrap;border-bottom:0;border-right:1px solid rgba(255,255,255,.06);padding:8px 12px;width:auto}
+  .ns-side-foot{display:none}
+  .ns-article-wrap{grid-template-columns:1fr;gap:10px}
+  .ns-feat{flex-direction:row;align-items:center}
+  .ns-feat-img,.ns-feat-ph{width:108px;flex-shrink:0}
+  .ns-ticker-links{display:none}
+}
 .ns-title{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:800}
 .ns-badge{background:#03c75a;color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:-.02em}
 .ns-actions{display:flex;align-items:center;gap:8px}
@@ -1023,13 +1092,46 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
 <div class="ns-backdrop" id="nsModal" role="dialog" aria-modal="true" aria-label="네이버 뉴스스탠드">
   <div class="ns-box">
     <div class="ns-head">
-      <div class="ns-title"><span class="ns-badge">N</span>뉴스스탠드</div>
+      <div class="ns-tabs" id="nsTabs">
+        <button class="ns-tab active" type="button" data-cat="all">뉴스스탠드</button>
+        <button class="ns-tab" type="button" data-cat="종합">종합</button>
+        <button class="ns-tab" type="button" data-cat="경제">경제</button>
+        <button class="ns-tab" type="button" data-cat="방송">방송</button>
+        <button class="ns-tab" type="button" data-cat="IT">IT</button>
+      </div>
       <div class="ns-actions">
-        <a class="ns-all" href="https://newsstand.naver.com/" target="_blank" rel="noopener">전체 보기 ↗</a>
+        <a class="ns-all" href="https://newsstand.naver.com/" target="_blank" rel="noopener">뉴스홈 ↗</a>
         <button class="ns-close" id="nsClose" type="button" aria-label="닫기">✕</button>
       </div>
     </div>
-    <div class="ns-grid">
+    <div class="ns-ticker">
+      <a class="ns-ticker-main" id="nsTicker" href="https://newsstand.naver.com/" target="_blank" rel="noopener">헤드라인 불러오는 중…</a>
+      <div class="ns-ticker-links">
+        <a href="https://newsstand.naver.com/" target="_blank" rel="noopener">뉴스스탠드</a>
+        <span style="opacity:.35">|</span>
+        <a href="https://news.naver.com/" target="_blank" rel="noopener">뉴스홈</a>
+      </div>
+    </div>
+    <div class="ns-list-view" id="nsListView">
+      <div class="ns-sidebar">
+        <div class="ns-side-list" id="nsSideList"></div>
+        <div class="ns-side-foot"><span>언론사</span><b id="nsCount">0</b></div>
+      </div>
+      <div class="ns-content">
+        <div class="ns-press-head">
+          <a id="nsPressName" href="https://newsstand.naver.com/" target="_blank" rel="noopener">-</a>
+          <span class="ns-press-time" id="nsPressTime"></span>
+        </div>
+        <div class="ns-article-wrap">
+          <a class="ns-feat" id="nsFeat" href="https://newsstand.naver.com/" target="_blank" rel="noopener">
+            <div class="ns-feat-ph" id="nsFeatPh">NEWS</div>
+            <div class="ns-feat-t" id="nsFeatTitle">기사를 불러오는 중…</div>
+          </a>
+          <div class="ns-headlines" id="nsHeadlines"></div>
+        </div>
+      </div>
+    </div>
+    <div class="ns-grid" id="nsGridView" style="display:none">
       <a href="https://media.naver.com/press/001" target="_blank" rel="noopener">연합뉴스<span class="ns-cat">통신</span></a>
       <a href="https://media.naver.com/press/023" target="_blank" rel="noopener">조선일보<span class="ns-cat">종합</span></a>
       <a href="https://media.naver.com/press/025" target="_blank" rel="noopener">중앙일보<span class="ns-cat">종합</span></a>
@@ -1055,15 +1157,94 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
       <a href="https://media.naver.com/press/030" target="_blank" rel="noopener">전자신문<span class="ns-cat">IT</span></a>
       <a href="https://media.naver.com/press/029" target="_blank" rel="noopener">디지털타임스<span class="ns-cat">IT</span></a>
     </div>
+    <div class="ns-foot">
+      <div class="ns-pager">
+        <button id="nsPrev" type="button" aria-label="이전 언론사">‹</button>
+        <span><b>다른 언론사</b> 뉴스 더보기 <span id="nsPage">1/1</span></span>
+        <button id="nsNext" type="button" aria-label="다음 언론사">›</button>
+      </div>
+      <div class="ns-view-toggle">
+        <button id="nsModeList" class="active" type="button" title="리스트형" aria-label="리스트형">≡</button>
+        <button id="nsModeGrid" type="button" title="바둑판형" aria-label="바둑판형">⊞</button>
+      </div>
+    </div>
   </div>
 </div>
 <script>(function(){
   var m=document.getElementById('nsModal'),c=document.getElementById('nsClose');
   if(!m)return;
+  var side=document.getElementById('nsSideList'),cnt=document.getElementById('nsCount'),
+      pName=document.getElementById('nsPressName'),pTime=document.getElementById('nsPressTime'),
+      feat=document.getElementById('nsFeat'),featTitle=document.getElementById('nsFeatTitle'),
+      hls=document.getElementById('nsHeadlines'),ticker=document.getElementById('nsTicker'),
+      pageEl=document.getElementById('nsPage'),listView=document.getElementById('nsListView'),
+      gridView=document.getElementById('nsGridView'),btnList=document.getElementById('nsModeList'),
+      btnGrid=document.getElementById('nsModeGrid');
+  var data=null,cat='all',idx=0,filtered=[];
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch];});}
+  function filter(){
+    var all=(data&&data.outlets)||[];
+    filtered=(cat==='all')?all:all.filter(function(o){return o.cat===cat;});
+    if(!filtered.length)filtered=all;
+    if(idx>=filtered.length)idx=0;
+  }
+  function render(){
+    filter();
+    cnt.textContent=filtered.length;
+    side.innerHTML=filtered.map(function(o,i){
+      return '<button type="button" class="ns-side-btn'+(i===idx?' active':'')+'" data-i="'+i+'"><span>'+esc(o.name)+'</span>'+(i===idx?'<span>›</span>':'')+'</button>';
+    }).join('');
+    Array.prototype.forEach.call(side.querySelectorAll('.ns-side-btn'),function(b){
+      b.addEventListener('click',function(){idx=parseInt(b.getAttribute('data-i'),10)||0;render();});
+    });
+    var o=filtered[idx];
+    if(!o)return;
+    pageEl.textContent=(idx+1)+'/'+filtered.length;
+    pName.textContent=o.name;
+    pName.href=o.press_url||'https://newsstand.naver.com/';
+    pTime.textContent=(data&&data.updated_at)?(data.updated_at+' 기준'):'';
+    var items=o.items||[];
+    var first=items[0];
+    if(first){
+      feat.href=first.url;
+      featTitle.textContent=first.title;
+      var oldImg=feat.querySelector('.ns-feat-img,.ns-feat-ph');
+      if(first.thumb){
+        var img=document.createElement('img');
+        img.className='ns-feat-img';img.src=first.thumb;img.alt='';img.loading='lazy';
+        img.onerror=function(){var d=document.createElement('div');d.className='ns-feat-ph';d.textContent=o.name;img.replaceWith(d);};
+        if(oldImg)oldImg.replaceWith(img);
+      }else{
+        var ph=document.createElement('div');ph.className='ns-feat-ph';ph.textContent=o.name;
+        if(oldImg)oldImg.replaceWith(ph);
+      }
+      ticker.innerHTML='<b>'+esc(o.name)+'</b> '+esc(first.title);
+      ticker.href=first.url;
+    }
+    hls.innerHTML=items.slice(1,7).map(function(it){
+      return '<a class="ns-hl" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a>';
+    }).join('');
+  }
+  function load(){
+    if(data){render();return;}
+    fetch('newsstand.json?t='+Date.now()).then(function(r){return r.json();}).then(function(j){data=j;render();}).catch(function(){
+      featTitle.textContent='기사를 불러오지 못했어요. 우측 상단 뉴스홈을 눌러 주세요.';
+    });
+  }
   function close(){m.classList.remove('open');}
-  window.__openNewsstand=function(){m.classList.add('open');};
+  window.__openNewsstand=function(){m.classList.add('open');load();};
   if(c)c.addEventListener('click',close);
   m.addEventListener('click',function(e){if(e.target===m)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close();});
+  Array.prototype.forEach.call(document.querySelectorAll('#nsTabs .ns-tab'),function(t){
+    t.addEventListener('click',function(){
+      Array.prototype.forEach.call(document.querySelectorAll('#nsTabs .ns-tab'),function(x){x.classList.remove('active');});
+      t.classList.add('active');cat=t.getAttribute('data-cat')||'all';idx=0;render();
+    });
+  });
+  document.getElementById('nsPrev').addEventListener('click',function(){if(!filtered.length)return;idx=(idx-1+filtered.length)%filtered.length;render();});
+  document.getElementById('nsNext').addEventListener('click',function(){if(!filtered.length)return;idx=(idx+1)%filtered.length;render();});
+  btnList.addEventListener('click',function(){btnList.classList.add('active');btnGrid.classList.remove('active');listView.style.display='';gridView.style.display='none';});
+  btnGrid.addEventListener('click',function(){btnGrid.classList.add('active');btnList.classList.remove('active');listView.style.display='none';gridView.style.display='';});
 })();</script>
 </body></html>
