@@ -663,20 +663,31 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
 .logo{position:relative;flex:0 0 36px;width:36px;height:36px;border-radius:9px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .logo-fb{position:absolute;font:700 15px/1 var(--sans);color:#555}
 .logo img{position:relative;width:100%;height:100%;padding:4px;box-sizing:border-box;background:#fff;object-fit:contain;display:block}
-.head,.row{grid-template-columns:40px minmax(186px,1.25fr) minmax(96px,.72fr) minmax(136px,.92fr) minmax(108px,.72fr) minmax(172px,1.15fr) minmax(76px,.9fr) minmax(76px,.9fr)}
+/* 목표주가 (2027) — 2026-12-27 추가 */
+.tgt{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:2px;min-width:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tgt-p{font:700 14px/1.1 var(--mono);color:var(--text)}
+.tgt-p.empty{color:var(--muted-2);font-weight:500}
+.tgt-u{font:700 11.5px/1.1 var(--mono);color:var(--muted)}
+.tgt-u.up{color:var(--up)}
+.tgt-u.down{color:var(--down)}
+html[data-theme="white"] .tgt-u.up{color:#0a8a5f}
+html[data-theme="white"] .tgt-u.down{color:#c92a33}
+.head,.row{grid-template-columns:40px minmax(180px,1.2fr) minmax(92px,.7fr) minmax(126px,.88fr) minmax(100px,.68fr) minmax(96px,.68fr) minmax(164px,1.1fr) minmax(72px,.85fr) minmax(72px,.85fr)}
 @media (max-width:839px){
   .name{gap:8px}
   .logo{flex-basis:32px;width:32px;height:32px;border-radius:8px}
   .logo img{padding:3px}
-  .head,.row{grid-template-columns:32px minmax(110px,1.25fr) 68px 80px 64px 112px minmax(36px,.6fr) minmax(36px,.6fr)}
+  .tgt-p{font-size:12px}.tgt-u{font-size:10px}
+  .head,.row{grid-template-columns:30px minmax(102px,1.15fr) 62px 74px 58px 60px 104px minmax(34px,.55fr) minmax(34px,.55fr)}
 }
 @media (max-width:599px){
   .name{gap:6px}
   .logo{flex-basis:26px;width:26px;height:26px;border-radius:7px}
   .logo img{padding:2px}
   .logo-fb{font-size:12px}
-  .head,.row{grid-template-columns:28px minmax(78px,1.2fr) 48px 54px 48px 76px minmax(26px,.5fr) minmax(26px,.5fr)}
-  .head{font-size:11px;letter-spacing:0}
+  .tgt-p{font-size:11px}.tgt-u{font-size:9.5px}
+  .head,.row{grid-template-columns:26px minmax(72px,1.15fr) 44px 50px 44px 46px 70px minmax(24px,.48fr) minmax(24px,.48fr)}
+  .head{font-size:10.5px;letter-spacing:0}
   .head>div{overflow:hidden;text-overflow:ellipsis}
 }
 </style>
@@ -723,6 +734,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       <button type="button" data-sort="gain" aria-pressed="false">상승률순</button>
       <button type="button" data-sort="lose" aria-pressed="false">하락률순</button>
       <button type="button" data-sort="rsi" aria-pressed="false">RSI 낮은순</button>
+      <button type="button" data-sort="upside" aria-pressed="false">상승여력순</button>
     </div>
     <div class="updated">마지막 업데이트 <b id="upd">—</b> KST</div>
   </div>
@@ -734,6 +746,7 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       <div class="r" role="columnheader">시가총액</div>
       <div class="r" role="columnheader">현재가 (USDT)</div>
       <div class="r" role="columnheader">24h 등락</div>
+      <div class="r" role="columnheader" title="월스트리트 애널리스트 2027년 목표주가 및 현재가 대비 상승여력 (SK하이닉스는 미국 SKHY 기준)">목표주가</div>
       <div role="columnheader" style="text-align:center" title="일봉 RSI(14) · 50 미만 분할매수 구간 · 50 이상 분할매도 구간">RSI(14)</div>
       <div role="columnheader">24h 추이</div>
       <div role="columnheader">30일 추이</div>
@@ -752,34 +765,34 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
      미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 30종목. (마스터카드·존슨앤드존슨·엑슨모빌 제외 유지)
      셰브런(CVX)은 바이낸스·바이비트 주식선물이 없어 제외하고 차순위로 채움. PG·GE는 바이낸스 미상장이라 바이비트 선물 사용. */
   var ASSETS = [
-    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 5.023 },
-    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.555 },
-    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.465 },
-    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 3.403 },
-    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.965 },
-    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.107 },
-    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 2.099 },
-    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.905 },
-    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.883 },
-    { rank: 10, sym: "TSMUSDT",     name: "TSMC",            tick: "TSM",          c: "#c8102e", cap: 1.805 },
-    { rank: 11, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.555 },
+    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 5.023, target: 450 },
+    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.555, target: 395 },
+    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.465, target: 634 },
+    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 3.403, target: 250 },
+    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.965, target: 328 },
+    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.107, target: 255 },
+    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 2.099, target: 224 },
+    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.905, target: 502 },
+    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.883, target: 841 },
+    { rank: 10, sym: "TSMUSDT",     name: "TSMC",            tick: "TSM",          c: "#c8102e", cap: 1.805, target: 593 },
+    { rank: 11, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.555, target: 560 },
     { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.248 },
-    { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.202 },
+    { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.202, target: 1668 },
     { rank: 14, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.98751 },
     { rank: 15, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.89327 },
-    { rank: 16, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.85951 },
+    { rank: 16, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.85951, target: 1300 },
     { rank: 17, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.83410 },
     { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.82722 },
-    { rank: 19, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.79625 },
-    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62030 },
+    { rank: 19, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.79625, target: 665 },
+    { rank: 20, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.62030, target: 235, targetNote: "SKHY +88.9%", targetRef: 88.9 },
     { rank: 21, sym: "CSCOUSDT",    name: "시스코",          tick: "CSCO",         c: "#1ba0d7", cap: 0.52525 },
     { rank: 22, sym: "ABBVUSDT",    name: "애브비",          tick: "ABBV",         c: "#3b82c4", cap: 0.51723 },
-    { rank: 23, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.50156 },
+    { rank: 23, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.50156, target: 324 },
     { rank: 24, sym: "COSTUSDT",    name: "코스트코",        tick: "COST",         c: "#e31837", cap: 0.46676 },
-    { rank: 25, sym: "PANWUSDT",    name: "팔로알토 네트웍스", tick: "PANW",       c: "#fa582d", cap: 0.41127 },
+    { rank: 25, sym: "PANWUSDT",    name: "팔로알토 네트웍스", tick: "PANW",       c: "#fa582d", cap: 0.41127, target: 734 },
     { rank: 26, sym: "PGUSDT",      name: "프록터앤갬블",    tick: "PG",           c: "#003da5", cap: 0.40906, src: "bybit" },
     { rank: 27, sym: "KOUSDT",      name: "코카콜라",        tick: "KO",           c: "#f40009", cap: 0.40467 },
-    { rank: 28, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.37685 },
+    { rank: 28, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.37685, target: 200 },
     { rank: 29, sym: "GEUSDT",      name: "GE 에어로스페이스", tick: "GE",         c: "#0870d8", cap: 0.37213, src: "bybit" },
     { rank: 30, sym: "MRKUSDT",     name: "머크",            tick: "MRK",          c: "#00857c", cap: 0.34232 }
   ];
@@ -1388,6 +1401,12 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
         '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-26 08:00 KST 확인 · 미국 12/24 마감 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
+        '<div class="tgt" data-f="tgtwrap">' +
+          (a.target
+            ? '<span class="tgt-p" data-f="tgtp" title="' + (a.targetNote ? '미국 상장 SKHY($124.43) 기준 2027 목표주가 $235 · 선물 가격은 KRX 1주 환산' : '2027년 목표주가 $' + a.target.toLocaleString('en-US')) + '">$' + a.target.toLocaleString("en-US") + '</span>' +
+              '<span class="tgt-u' + (a.targetRef ? ' up' : '') + '" data-f="tgtu">' + (a.targetNote || "—") + '</span>'
+            : '<span class="tgt-p empty" data-f="tgtp">—</span>') +
+        '</div>' +
         '<div class="rsi"><span class="rsi-pill" data-f="rsi" title="일봉 RSI(14) 불러오는 중">—</span>' +
           '<span class="rsi-act" data-f="rsiact">—</span>' +
           '<span class="rsi-bar" data-f="rsibar" aria-hidden="true"><i data-f="rsifill"></i><em></em></span></div>' +
@@ -1431,7 +1450,8 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       var q = function (sel) { return row.querySelector('[data-f="' + sel + '"]'); };
       var wrap = q("sparkwrap"), svg = q("spark");
       nodes[a.sym] = {
-        row: row, price: q("price"), chg: q("chg"), rsi: q("rsi"), rsiact: q("rsiact"), rsibar: q("rsibar"), rsifill: q("rsifill"),
+        asset: a,
+        row: row, price: q("price"), chg: q("chg"), tgtp: q("tgtp"), tgtu: q("tgtu"), rsi: q("rsi"), rsiact: q("rsiact"), rsibar: q("rsibar"), rsifill: q("rsifill"),
         wrap: wrap, svg: svg,
         area: q("sparkarea"), line: q("sparkline"), proj: q("sparkproj"), base: q("sparkbase"),
         dot: q("sparkdot"), xg: q("sparkxg"), hov: q("sparkhov"), tip: q("sparktip"),
@@ -1474,6 +1494,13 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
     n.chg.className = "pill " + cls;
     n.chg.textContent = arrow + " " + fPct(s.pct);
     n.chg.title = "24시간 등락률 " + fPct(s.pct);
+
+    if (n.asset && n.asset.target && !n.asset.targetNote && n.tgtu && s.price > 0) {
+      var upPct = (n.asset.target - s.price) / s.price * 100;
+      n.tgtu.textContent = (upPct > 0 ? "+" : "") + upPct.toFixed(1) + "%";
+      n.tgtu.className = "tgt-u " + (upPct > 0 ? "up" : (upPct < 0 ? "down" : ""));
+      n.tgtu.title = "현재가 대비 2027 목표주가($" + n.asset.target.toLocaleString("en-US") + ") 괴리율";
+    }
 
 
     sparkClass(sym);
@@ -1555,6 +1582,14 @@ h1{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.01em}
       list.sort(function (a, b) { return (state[b.sym] ? state[b.sym].pct : -1e9) - (state[a.sym] ? state[a.sym].pct : -1e9); });
     } else if (sortMode === "rsi") {
       list.sort(function (a, b) { return (isFinite(rsiState[a.sym]) ? rsiState[a.sym] : 1e9) - (isFinite(rsiState[b.sym]) ? rsiState[b.sym] : 1e9); });
+    } else if (sortMode === "upside") {
+      function calcUp(a) {
+        if (!a.target) return -1e9;
+        if (isFinite(a.targetRef)) return a.targetRef;
+        var st = state[a.sym];
+        return (st && st.price > 0) ? (a.target - st.price) / st.price * 100 : -1e9;
+      }
+      list.sort(function (a, b) { return calcUp(b) - calcUp(a); });
     } else if (sortMode === "lose") {
       list.sort(function (a, b) { return (state[a.sym] ? state[a.sym].pct : 1e9) - (state[b.sym] ? state[b.sym].pct : 1e9); });
     } else {
