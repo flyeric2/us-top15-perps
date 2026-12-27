@@ -1,8 +1,8 @@
 {
  "companies": {
   "hynix": {
-   "change": -2000,
-   "changePct": -0.17,
+   "change": 0,
+   "changePct": 0.0,
    "code": "000660",
    "earnings": {
     "margin": "약 80%",
@@ -14,14 +14,14 @@
    },
    "foreignDate": "2026-12-24",
    "foreignNote": "50% 하회 지속",
-   "foreignRatio": 49.02,
+   "foreignRatio": 49.03,
    "name": "SK하이닉스",
-   "price": 1175000,
+   "price": 1178000,
    "priceDate": "2026-12-24"
   },
   "samsung": {
-   "change": 3100,
-   "changePct": 1.71,
+   "change": 0,
+   "changePct": 0.0,
    "code": "005930",
    "earnings": {
     "margin": "55.0%",
@@ -35,7 +35,7 @@
    "foreignNote": "2009년 6월 이후 최저 수준",
    "foreignRatio": 45.55,
    "name": "삼성전자",
-   "price": 183900,
+   "price": 183700,
    "priceDate": "2026-12-24"
   }
  },
@@ -106,7 +106,7 @@
    ],
    [
     "2026-12-24",
-    49.02
+    49.03
    ]
   ],
   "samsung": [
@@ -139,7 +139,7 @@
   "note": "공개 데이터만 사용합니다. 개인 보유정보는 포함하지 않았습니다.",
   "priceAsOf": "2026-12-24",
   "priceSource": "네이버페이 증권 종목 통합 정보 (자동 갱신 기준), 초기 월말 종가는 Yahoo Finance",
-  "updatedAt": "2026-12-27T10:43:52+09:00"
+  "updatedAt": "2026-12-28T08:33:12+09:00"
  },
  "priceSeries": [
   [
@@ -204,8 +204,8 @@
   ],
   [
    "2026-12-24",
-   183900,
-   1175000
+   183700,
+   1178000
   ]
  ],
  "sources": [
