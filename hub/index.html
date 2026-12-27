@@ -1247,4 +1247,20 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
   btnList.addEventListener('click',function(){btnList.classList.add('active');btnGrid.classList.remove('active');listView.style.display='';gridView.style.display='none';});
   btnGrid.addEventListener('click',function(){btnGrid.classList.add('active');btnList.classList.remove('active');listView.style.display='none';gridView.style.display='';});
 })();</script>
+<script>(function(){
+  /* 10분(600초)마다 자동 새로고침 — 음성 재생·뉴스스탠드 팝업 중에는 방해하지 않고 잠시 미룸 */
+  var MS=600000;
+  function busy(){
+    var m=document.getElementById('nsModal');
+    if(m&&m.classList.contains('open'))return true;
+    var auds=document.querySelectorAll('audio');
+    for(var i=0;i<auds.length;i++){if(!auds[i].paused&&!auds[i].ended)return true;}
+    return false;
+  }
+  function tick(){
+    if(busy()){setTimeout(tick,15000);return;}
+    location.reload();
+  }
+  setTimeout(tick,MS);
+})();</script>
 </body></html>
