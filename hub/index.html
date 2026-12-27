@@ -576,6 +576,12 @@ footer{margin-top:0}
 .widget{overflow:visible}
 .widget.open,.widget:hover,.widget:focus-within{z-index:510}
 .wpop{z-index:1000}
+.wplay-row{display:flex;align-items:center;gap:6px;margin-top:8px;position:relative;z-index:2}
+.wplay-btn{appearance:none;-webkit-appearance:none;border:0;border-radius:999px;padding:5px 11px;background:rgba(255,255,255,.22);color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;transition:background .15s,transform .12s}
+.wplay-btn:hover{background:rgba(255,255,255,.32)}
+.wplay-btn:active{transform:scale(.96)}
+.wplay-btn.playing{background:#fff;color:#111214}
+.wplay-meta{font-size:11px;color:rgba(255,255,255,.82);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .eng-card,.grid{position:relative;z-index:0}
 </style><link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#5e5ce6">
@@ -627,7 +633,7 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 <div class="window">
 <div class="content"><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div class="widgets">
 <div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
-<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
+<div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wplay-row"><button class="wplay-btn" id="wxPlayBtn" type="button" aria-pressed="false" aria-label="날씨 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="wxPlayMeta"></span></div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="환율 상세 보기"><div class="wlabel"><span>환율</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>USD</span><b>--</b></div><div><span>CNY</span><b>--</b></div><div><span>JPY 100</span><b>--</b></div><div><span>EUR</span><b>--</b></div><div class="btc"><span>BTC <small>업비트·CoinGecko</small></span><b id="btcprice">--</b></div></div><div class="wpop fxpop" id="fxpop" role="tooltip">환율 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="듣기 버튼을 누르면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label">영어NOW</span> <span id="qlabeltext">오늘의 영어표현</span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://www.naver.com/" target="_self"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">네이버</div><div class="s">검색 · 뉴스</div></a>
@@ -674,6 +680,48 @@ fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&lon
 w.addEventListener("click",function(e){if(e.target.closest(".wpop"))return;set(!w.classList.contains("open"));});
 w.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();set(!w.classList.contains("open"));}if(e.key==="Escape")set(false);});
 document.addEventListener("click",function(e){if(!w.contains(e.target))set(false);});})();
+(function(){
+  var btn=document.getElementById("wxPlayBtn"),metaEl=document.getElementById("wxPlayMeta");
+  if(!btn)return;
+  var aud=null,playing=false,curVer=String(Date.now());
+  function setUI(on,label){
+    playing=on;
+    btn.classList.toggle("playing",on);
+    btn.setAttribute("aria-pressed",on?"true":"false");
+    btn.textContent=on?"■ 정지":(label||"▶ 브리핑 듣기");
+  }
+  function stop(){
+    if(aud){aud.onended=null;aud.onerror=null;aud.pause();aud.removeAttribute("src");aud.load();aud=null;}
+    setUI(false);
+  }
+  function loadMeta(){
+    return fetch("audio/weather-meta.json?t="+Date.now(),{cache:"no-store"})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(m){
+        if(m){
+          curVer=String(m.ts||m.updated||Date.now());
+          if(metaEl&&m.slot)metaEl.textContent=m.slot+" 업데이트";
+        }
+        return curVer;
+      }).catch(function(){return curVer;});
+  }
+  loadMeta();
+  btn.addEventListener("click",function(e){
+    e.stopPropagation();
+    if(playing){stop();return;}
+    btn.textContent="로딩 중…";
+    loadMeta().then(function(v){
+      stop();
+      aud=new Audio("audio/weather-today.mp3?v="+encodeURIComponent(v));
+      aud.preload="auto";
+      aud.onended=function(){aud=null;setUI(false);};
+      aud.onerror=function(){aud=null;setUI(false,"재생 실패");setTimeout(function(){if(!playing)setUI(false);},2000);};
+      setUI(true);
+      var p=aud.play();
+      if(p&&p.catch)p.catch(function(){aud=null;setUI(false,"재생 실패");setTimeout(function(){if(!playing)setUI(false);},2000);});
+    });
+  });
+})();
 function loadBtc(){function render(krw,usd,ksrc,usrc){window.__btcKrw=krw;window.__btcUsd=usd;var el=document.getElementById("btcprice");if(!el)return;var parts=[];if(usd)parts.push("$"+Math.round(usd).toLocaleString("en-US"));if(krw)parts.push("\u20a9"+Math.round(krw).toLocaleString("ko-KR"));el.textContent=parts.length?parts.join(" \u00b7 "):"미확인";var lab=el.previousElementSibling;if(lab){var src=[];if(ksrc)src.push(ksrc);if(usrc&&usrc!==ksrc)src.push(usrc);lab.innerHTML="BTC"+(src.length?" <small>"+src.join("\u00b7")+"</small>":"");}}
 var pKrw=fetch("https://api.upbit.com/v1/ticker?markets=KRW-BTC").then(function(r){return r.json();}).then(function(j){return j[0].trade_price;}).catch(function(){return null;});
 var pCg=fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,krw").then(function(r){return r.json();}).then(function(j){return j.bitcoin;}).catch(function(){return null;});
