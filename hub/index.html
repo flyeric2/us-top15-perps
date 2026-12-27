@@ -588,6 +588,36 @@ footer{margin-top:0}
 .fxwidget .fxgrid .btc{font-size:15px !important;padding-top:8px !important;margin-top:4px !important;align-items:baseline !important;row-gap:2px !important}
 .fxwidget .fxgrid .btc b{font-size:17px !important;font-weight:800 !important}
 .fxwidget .fxgrid .btc small{font-size:11.5px !important;opacity:.82 !important}
+.ns-backdrop{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+.ns-backdrop.open{display:flex}
+.ns-box{width:min(760px,100%);background:#1c1e26;color:#f4f5f7;border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.5);overflow:hidden}
+html[data-theme="white"] .ns-box{background:#fff;color:#111214;border-color:rgba(0,0,0,.08);box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.ns-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);gap:10px}
+html[data-theme="white"] .ns-head{border-bottom-color:rgba(0,0,0,.08)}
+.ns-title{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:800}
+.ns-badge{background:#03c75a;color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:-.02em}
+.ns-actions{display:flex;align-items:center;gap:8px}
+.ns-all{font-size:12px;font-weight:600;color:#9ea5b3;text-decoration:none;padding:4px 8px;border-radius:8px;background:rgba(255,255,255,.07)}
+html[data-theme="white"] .ns-all{color:#555;background:#f3f4f6}
+.ns-all:hover{color:#fff;background:#03c75a}
+.ns-close{border:0;background:transparent;color:inherit;font-size:20px;line-height:1;width:32px;height:32px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.75}
+.ns-close:hover{opacity:1;background:rgba(255,255,255,.1)}
+html[data-theme="white"] .ns-close:hover{background:rgba(0,0,0,.06)}
+.ns-grid{display:grid;grid-template-columns:repeat(6,1fr);border-collapse:collapse}
+.ns-grid a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:58px;padding:8px 6px;border-right:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);color:inherit;text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:-.03em;transition:background .12s,color .12s;text-align:center}
+html[data-theme="white"] .ns-grid a{border-right-color:rgba(0,0,0,.07);border-bottom-color:rgba(0,0,0,.07)}
+.ns-grid a:nth-child(6n){border-right:0}
+.ns-grid a:hover{background:#03c75a;color:#fff}
+.ns-grid a:hover .ns-cat{color:rgba(255,255,255,.85)}
+.ns-cat{font-size:10.5px;font-weight:500;color:#8e95a3;margin-top:2px}
+html[data-theme="white"] .ns-cat{color:#888}
+@media(max-width:599px){
+  .ns-grid{grid-template-columns:repeat(3,1fr)}
+  .ns-grid a:nth-child(6n){border-right:1px solid rgba(255,255,255,.07)}
+  html[data-theme="white"] .ns-grid a:nth-child(6n){border-right-color:rgba(0,0,0,.07)}
+  .ns-grid a:nth-child(3n){border-right:0}
+  .ns-grid a{min-height:52px;font-size:13px}
+}
 .fxmini .fh b,.fxmini .fh span{font-size:16px !important}
 #wclock{font-size:42px !important;font-weight:700 !important;letter-spacing:-.03em !important;line-height:1.12 !important;margin-top:8px !important}
 #wday{font-size:17px !important;margin-top:6px !important;font-weight:600 !important}
@@ -980,12 +1010,8 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
     var href=a.getAttribute('href')||'';
     if(a.hasAttribute('data-popup')){
       e.preventDefault();
-      var w=Math.min(1140,Math.max(820,screen.availWidth-80));
-      var h=Math.min(860,Math.max(640,screen.availHeight-80));
-      var l=Math.max(0,Math.round((screen.availWidth-w)/2));
-      var t=Math.max(0,Math.round((screen.availHeight-h)/2));
-      var win=window.open(a.href,'naverNewsstand','popup=yes,width='+w+',height='+h+',left='+l+',top='+t+',resizable=yes,scrollbars=yes');
-      if(!win){window.location.href=a.href;}else if(win.focus){win.focus();}
+      if(window.__openNewsstand){window.__openNewsstand();}
+      else{window.location.href=a.href;}
       return;
     }
     if(!href||href.charAt(0)==='#'||/^(javascript:|mailto:|tel:|sms:)/i.test(href))return;
@@ -994,4 +1020,50 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
   });
 })();
 </script>
+<div class="ns-backdrop" id="nsModal" role="dialog" aria-modal="true" aria-label="네이버 뉴스스탠드">
+  <div class="ns-box">
+    <div class="ns-head">
+      <div class="ns-title"><span class="ns-badge">N</span>뉴스스탠드</div>
+      <div class="ns-actions">
+        <a class="ns-all" href="https://newsstand.naver.com/" target="_blank" rel="noopener">전체 보기 ↗</a>
+        <button class="ns-close" id="nsClose" type="button" aria-label="닫기">✕</button>
+      </div>
+    </div>
+    <div class="ns-grid">
+      <a href="https://media.naver.com/press/001" target="_blank" rel="noopener">연합뉴스<span class="ns-cat">통신</span></a>
+      <a href="https://media.naver.com/press/023" target="_blank" rel="noopener">조선일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/025" target="_blank" rel="noopener">중앙일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/020" target="_blank" rel="noopener">동아일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/015" target="_blank" rel="noopener">한국경제<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/009" target="_blank" rel="noopener">매일경제<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/028" target="_blank" rel="noopener">한겨레<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/032" target="_blank" rel="noopener">경향신문<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/005" target="_blank" rel="noopener">국민일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/081" target="_blank" rel="noopener">서울신문<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/022" target="_blank" rel="noopener">세계일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/021" target="_blank" rel="noopener">문화일보<span class="ns-cat">종합</span></a>
+      <a href="https://media.naver.com/press/056" target="_blank" rel="noopener">KBS<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/214" target="_blank" rel="noopener">MBC<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/055" target="_blank" rel="noopener">SBS<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/437" target="_blank" rel="noopener">JTBC<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/052" target="_blank" rel="noopener">YTN<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/057" target="_blank" rel="noopener">MBN<span class="ns-cat">방송</span></a>
+      <a href="https://media.naver.com/press/011" target="_blank" rel="noopener">서울경제<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/008" target="_blank" rel="noopener">머니투데이<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/018" target="_blank" rel="noopener">이데일리<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/014" target="_blank" rel="noopener">파이낸셜뉴스<span class="ns-cat">경제</span></a>
+      <a href="https://media.naver.com/press/030" target="_blank" rel="noopener">전자신문<span class="ns-cat">IT</span></a>
+      <a href="https://media.naver.com/press/029" target="_blank" rel="noopener">디지털타임스<span class="ns-cat">IT</span></a>
+    </div>
+  </div>
+</div>
+<script>(function(){
+  var m=document.getElementById('nsModal'),c=document.getElementById('nsClose');
+  if(!m)return;
+  function close(){m.classList.remove('open');}
+  window.__openNewsstand=function(){m.classList.add('open');};
+  if(c)c.addEventListener('click',close);
+  m.addEventListener('click',function(e){if(e.target===m)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close();});
+})();</script>
 </body></html>
