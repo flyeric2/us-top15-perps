@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 28일 06:17",
+  "updated_at": "12월 28일 07:17",
   "outlets": [
     {
       "id": "001",
@@ -8,39 +8,39 @@
       "press_url": "https://media.naver.com/press/001",
       "items": [
         {
-          "title": "부산·울산 맑고 경남 내륙 가끔 눈…\"건조해 불조심\"",
-          "url": "https://www.yna.co.kr/view/AKR20261228006200051",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122222600005100_P2.jpg"
-        },
-        {
-          "title": "충북 구름 많고 오전까지 비 또는 눈",
-          "url": "https://www.yna.co.kr/view/AKR20261228006100064",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/02/16/PYH2026021603110006200_P2.jpg"
-        },
-        {
-          "title": "제주, 대체로 흐리다 오후부터 구름 많아",
-          "url": "https://www.yna.co.kr/view/AKR20261228006000056",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706800005600_P2.jpg"
-        },
-        {
-          "title": "제주 서부 앞바다·제주 북부 앞바다 풍랑주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20261228005500527",
+          "title": "[북한날씨] 전 지역 대체로 맑음",
+          "url": "https://www.yna.co.kr/view/AKR20261228010100504",
           "thumb": ""
         },
         {
-          "title": "남해 먼바다에 풍랑주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20261228005400527",
+          "title": "강원 양구평지에 대설경보 해제",
+          "url": "https://www.yna.co.kr/view/AKR20261228009500527",
           "thumb": ""
         },
         {
-          "title": "강원 철원에 대설주의보 해제…양구평지에 대설경보 유지",
-          "url": "https://www.yna.co.kr/view/AKR20261228005300527",
+          "title": "완주 등 전북 3곳 대설주의보 해제",
+          "url": "https://www.yna.co.kr/view/AKR20261228009600527",
           "thumb": ""
         },
         {
-          "title": "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\"",
-          "url": "https://www.yna.co.kr/view/AKR20261227057300546",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227057300546_01_i_P2.jpg"
+          "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+          "url": "https://www.yna.co.kr/view/AKR20261222082000005",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222082000005_01_i_P2.jpg"
+        },
+        {
+          "title": "[2027 영화계] 봉준호 '앨리'에 '범죄도시5'…천만 흥행 이을까",
+          "url": "https://www.yna.co.kr/view/AKR20261224130500005",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/03/19/PYH2026031911060001300_P2.jpg"
+        },
+        {
+          "title": "[오늘의 국회일정](28일·월)",
+          "url": "https://www.yna.co.kr/view/AKR20261227044400001",
+          "thumb": ""
+        },
+        {
+          "title": "[2027 방송계] 검증된 원작·시즌제로 승부수…메가 IP 안방 상륙",
+          "url": "https://www.yna.co.kr/view/AKR20261222175500005",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222175500005_01_i_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,21 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "[속보] 트럼프 “대중 반도체 수출통제법 서명 안 할 것”…거부권 행사는 않을 듯",
+          "url": "https://www.khan.co.kr/article/202612280705001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "출근길 교통안전 유의하세요···곳곳 아침까지 눈발",
+          "url": "https://www.khan.co.kr/article/202612280703001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "[점선면]AI의 웨딩마치?",
+          "url": "https://www.khan.co.kr/article/202612280700011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "김포공항 주변 건물 층수제한 어디까지···바뀐 ICAO 국제기준 대책 논의한다",
           "url": "https://www.khan.co.kr/article/202612280600121/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -69,21 +84,6 @@
           "title": "문턱 낮아진 ‘태권도’···장애인도·성인도 “태!권!”",
           "url": "https://www.khan.co.kr/article/202612280600091/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
-        },
-        {
-          "title": "아시아 최초 “플라스틱 50% 감축” 약속한 대형마트…성과 측정조차 못 했다",
-          "url": "https://www.khan.co.kr/article/202612280600081/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "업무 효율 높이려다 해킹 통로 되나…사람 대신 AI 비서 노리는 해커들",
-          "url": "https://www.khan.co.kr/article/202612280600071/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "“10번 중 7번 올랐다는데”…산타 안 오는 코스피, ‘1월 효과’ 기대감",
-          "url": "https://www.khan.co.kr/article/202612280600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
         }
       ]
     },
@@ -94,38 +94,38 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
-          "title": "올공 시즌2는 없다",
+          "title": "[속보] 트럼프, 반도체 수출통제법 서명 거부…“중국의 대만 공격 불가피, 3차 세계대전 부를 수도”",
+          "url": "https://www.hani.co.kr/arti/international/america/1293893.html",
+          "thumb": ""
+        },
+        {
+          "title": "이상민 ‘내란’ 국무위원 첫 유죄 확정…한덕수·김용현·박성재 재판 영향 주목",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1293892.html",
+          "thumb": ""
+        },
+        {
+          "title": "[모두의 1987 퀴즈 ①] 젊은 그대, 벌써 40년이 흘렀네요",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1293891.html",
+          "thumb": ""
+        },
+        {
+          "title": "정관장 유도훈-삼성 김상식, 선두 다툼 베테랑 감독들 ‘지략 대결’ 흥미진진",
+          "url": "https://www.hani.co.kr/arti/sports/basketball/1293890.html",
+          "thumb": ""
+        },
+        {
+          "title": "“전쟁은 이제 충분하다”…트럼프의 쿠바 공격 움직임에 마가 내부서도 반발",
+          "url": "https://www.hani.co.kr/arti/international/america/1293889.html",
+          "thumb": ""
+        },
+        {
+          "title": "세르비아 대선, 학생운동 진영 사이치치 압승…“남들이 본받는 나라 되기를”",
+          "url": "https://www.hani.co.kr/arti/international/international_general/1293888.html",
+          "thumb": ""
+        },
+        {
+          "title": "올공 시즌2는 없다 [한겨레 프리즘]",
           "url": "https://www.hani.co.kr/arti/opinion/column/1293887.html",
-          "thumb": ""
-        },
-        {
-          "title": "“어차피 다 털렸는데” 무기력 부르는 ‘건수 발표’…위험도 기준 세워야",
-          "url": "https://www.hani.co.kr/arti/economy/it/1293886.html",
-          "thumb": ""
-        },
-        {
-          "title": "인공지능 활용 책임 떠안는 출판 노동자들…“노동권 논의부터”",
-          "url": "https://www.hani.co.kr/arti/society/labor/1293885.html",
-          "thumb": ""
-        },
-        {
-          "title": "“붕 떠 있던 서울살이, 은평에선 ‘살고 있다’ 생각 들어요”",
-          "url": "https://www.hani.co.kr/arti/society/ngo/1293884.html",
-          "thumb": ""
-        },
-        {
-          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1293883.html",
-          "thumb": ""
-        },
-        {
-          "title": "“새해 차액가맹금 잇단 판결…40만 점주 ‘갑질 탈출’ 전환점 돼야”",
-          "url": "https://www.hani.co.kr/arti/economy/economy_general/1293882.html",
-          "thumb": ""
-        },
-        {
-          "title": "트럼프와 푸틴의 ‘혼자 추는 탱고’ [세계의 창]",
-          "url": "https://www.hani.co.kr/arti/opinion/column/1293881.html",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "트럼프 “쿠바, 미사일·드론 전역 배치… 해방시킬 기회”",
-          "url": "https://www.chosun.com/international/us/2026/12/28/5OQVWYFPJVCPZPZKBWBZF5SGMM/",
-          "thumb": "https://www.chosun.com/resizer/v2/3ZECNIH3ZNOM3G6FLTAH2YCDJQ.jpg?auth=8122e97ed08be20d3169a0a8024d442546dec9d0d9526a7c7f2562eddd31a999&smart=true&width=4000&height=2667"
+          "title": "트럼프 “대중 반도체 수출통제법, 서명 않고 발효 허용”",
+          "url": "https://www.chosun.com/international/us/2026/12/28/2O4L36SEHFG2JAC7QGZJBYCNZM/",
+          "thumb": "https://www.chosun.com/resizer/v2/OS26BFTLVBPSFHDUSDY6TEPH6Y.jpg?auth=6ce7289b5d07423a78b8c9c00f23129a840ffada0be2854231a71cb0cc61cd14&smart=true&width=5456&height=3640"
         },
         {
-          "title": "뜨거운 고객 만족 경쟁… 11개 업종, 1위 바뀌어",
-          "url": "https://www.chosun.com/economy/industry-company/2026/12/28/B4ERRWIVHVDDVAJTHYLSLZKKTU/",
-          "thumb": "https://www.chosun.com/resizer/v2/57P3ZTWZGNFRNNNDRMSWBYQVM4.jpg?auth=1ba29b12634da15a1e6cbd7cbac47658d28de65d923919c7aca07f8658f9c0eb&smart=true&width=5405&height=3698"
+          "title": "제조기업 72% “내년 수비·비상 경영”… 허리띠 졸라맨다",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/28/RALA6TKOUJFSXAGCTDODIBFGK4/",
+          "thumb": "https://www.chosun.com/resizer/v2/G5TDOZJXG5SDOMJVMNRWMNRRGQ.jpg?auth=129bb037cd584c8b3c6fec49bb5f0482d23bda8973d5841a62bb4a112aaf7287&smart=true&width=5000&height=2767"
         },
         {
-          "title": "'안세영 잡으러 도입한 1게임 15점제' 실제로 해보니...일본 베테랑 선수도 당황했다 \"21점제와 완전히 다르다\"",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/28/GBSGGZBVGYZGGMRXGEYTOZRUGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/HFRTINRUGJQTENBYGRSGCMDEGQ.jpg?auth=b9c0491e9495d4b957023fd3c9f3087319729ff82c95f00a3271276be84b5d24&smart=true&width=530&height=705"
+          "title": "투썸플레이스, 전·현직 임직원 개인정보 유출",
+          "url": "https://www.chosun.com/economy/market_trend/2026/12/28/GQYDSYRXMM2WMZBVMU2WCNJWME/",
+          "thumb": "https://www.chosun.com/resizer/v2/GE4TCZDBMM4DAOJYMZTDIZRVGY.jpg?auth=3f0bdd6327dedecf6498b185745f5b42f5eba36d4f22c92dafc95224607f992a&smart=true&width=1686&height=1125"
         },
         {
-          "title": "‘AI 둠스데이’ 대비하는 실리콘밸리...현금·총·벙커 이어 ‘로봇군단’ 대비 요새까지",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/28/OG7YV55NGJFUBI4472WJTNNW2Y/",
-          "thumb": "https://www.chosun.com/resizer/v2/WCVWWFKNFVBVTA4JN7JMMEW5LU.png?auth=081613812120f02dba482c0d16c43f08e54060af31cb1623d3ec1b421a112af0&smart=true&width=1448&height=1086"
+          "title": "‘금강불괴’ 이정현, 프로농구 개근 행진 마감",
+          "url": "https://www.chosun.com/sports/basketball/2026/12/28/YX7VDFKBXNCVFE36XFYSKUAR5U/",
+          "thumb": "https://www.chosun.com/resizer/v2/6JVZZ35VYREMNJAAIZMJPNUUVA.jpg?auth=3923ab9ac8f52b1142feb1dfeeb4a2a8d0e6fd05d35c858b87d428111d562169&smart=true&width=2221&height=1249"
         },
         {
-          "title": "주사 없이 성장호르몬 깨우는 법… ‘현대판 불로초’는 이미 몸 안에 있습니다",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/RCQUZGGT55ETDB732Z4XVUXWL4/",
-          "thumb": "https://www.chosun.com/resizer/v2/KGTKAGSX5FGJROLHXLD3KDBPBU.png?auth=04349882eab4573ad5cb6ff0ee0fc57748ea8da35b73796bf5af36ec2aa106ce&smart=true&width=3000&height=1681"
+          "title": "“스스로 생각하는 힘 뺏는 도그마·이념에 빠지지 마세요”",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/28/MPZQMDB2SFGBDLPHSTOZFIVT2E/",
+          "thumb": "https://www.chosun.com/resizer/v2/KGYKOKPXHBDAFJJQ4BO3AGPUTE.jpg?auth=81581b3388c036cd8413d6e9b8c1b88ac18ec3111a26ad0236b42c4a9c0dc6cf&smart=true&width=402&height=226"
         },
         {
-          "title": "스타트업·VC 강남에 몰렸는데… 벤처 투자·특허·수출 공공기관 지방으로",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/28/2Q6ESFIZGRCRFBU26ELC2M6RTU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GUZTEMDFMI4DCMRXGA3DEYZUMU.jpg?auth=9f828caf995f98711de55cb0af592b81ed9725efb32e7d5fe7b15c8cf15bd8c9&smart=true&width=720&height=866"
+          "title": "김어준 파리 식당 “딴지 지분 100%, 대표 보수는 0원”",
+          "url": "https://www.chosun.com/international/international_general/2026/12/28/ZM5LUTVMZJAGPKX4PNJXIAYERU/",
+          "thumb": "https://www.chosun.com/resizer/v2/PUGTMPUJOFFKZI6OORCEOQHWFE.jpg?auth=6e5f4a2641e2e78914d85c43a8b9e6b0358786299d0e27dd98ce1bbf2397a325&smart=true&width=2854&height=1605"
         },
         {
-          "title": "미래대응기금, 증시 하방은 받치겠지만… 외국인 빈자리 메우기엔 한계",
-          "url": "https://www.chosun.com/economy/stock-finance/2026/12/28/MI4GGY3FHE4DCNRTG43GMZLEME/",
-          "thumb": "https://www.chosun.com/resizer/v2/MVSTAMBZMY4GIYTFME3TEMBSHE.jpg?auth=95d49cdd5b02bce90a990c8ac10e4de6fa48992df3f5988e4f1481823d2f2caa&smart=true&width=3999&height=2519"
+          "title": "'천하의 삐약이가 당했다!' 세계 1위 신유빈-임종훈 조, 18세 신예에게 무너졌다",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/28/MFRTQZRUGVSTGZJXMI2TANRQGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GEYTMMLBGU3WKM3EGFTDOMBXGY.jpg?auth=0f57e923a2a182699f51efc5b85f14f73fc9d5f54992ff32766b4512d6175905&smart=true&width=650&height=433"
         }
       ]
     },
@@ -179,6 +179,21 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/055",
       "items": [
+        {
+          "title": "[단독] 훈련 대신 '디즈니' 코스프레한 전투기 파일럿",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911636&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202253915_1280.jpg"
+        },
+        {
+          "title": "장동혁, 닷새째 '조희대 탄핵 반대' 도보투쟁…국회 복귀 후 보고대회",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911744&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202253923_1280.jpg"
+        },
+        {
+          "title": "이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911632&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202253905_1280.jpg"
+        },
         {
           "title": "이 대통령 \"한은 노조위원장, 선비정신으로 이전 앞장서길\"",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911534&plink=RSSLINK&cooper=RSSREADER",
@@ -198,21 +213,6 @@
           "title": "\"조희대, 첫날부터 출석하라\"…\"대리인단만 출석 예정\"",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911425&plink=RSSLINK&cooper=RSSREADER",
           "thumb": "https://img.sbs.co.kr/newimg/news/20261227/202253804_1280.jpg"
-        },
-        {
-          "title": "이 대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911479&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20261227/202253767_1280.jpg"
-        },
-        {
-          "title": "이 대통령 \"핵연료 필요한 2030년대 중반까지 핵잠 건조\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911474&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20261227/202253786_1280.jpg"
-        },
-        {
-          "title": "민주 \"명분 없는 보이콧 중단\"…국힘 \"탄핵 취소안 상정하면 필버 철회\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911415&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20261129/202245277_1280.jpg"
         }
       ]
     },
@@ -222,6 +222,16 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/437",
       "items": [
+        {
+          "title": "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
+          "url": "https://news.jtbc.co.kr/article/NB12335016",
+          "thumb": ""
+        },
+        {
+          "title": "이 대통령 \"선비정신 발휘하라\"…한은 노조위원장에 직격",
+          "url": "https://news.jtbc.co.kr/article/NB12335015",
+          "thumb": ""
+        },
         {
           "title": "[인터뷰] AI 시대, 인간은 어떻게?…김경일 교수가 짚은 '중요한 변수'",
           "url": "https://news.jtbc.co.kr/article/NB12334974",
@@ -246,16 +256,6 @@
           "title": "당원들에 문자보낸 김민석 \"조희대 탄핵은 시대적 책무, 흔들림없이 나아갈 것\"…'정면돌파' 기조",
           "url": "https://news.jtbc.co.kr/article/NB12334972",
           "thumb": ""
-        },
-        {
-          "title": "코트 입고 스키 즐긴 딸 주애…김정은 얼굴엔 연신 미소",
-          "url": "https://news.jtbc.co.kr/article/NB12334927",
-          "thumb": ""
-        },
-        {
-          "title": "'26일 0시' 되자마자 펑…성탄 끝나자 휴전도 깨졌다",
-          "url": "https://news.jtbc.co.kr/article/NB12334943",
-          "thumb": ""
         }
       ]
     },
@@ -265,6 +265,11 @@
       "cat": "IT",
       "press_url": "https://media.naver.com/press/030",
       "items": [
+        {
+          "title": "1월 기업경기전망 95.9…한 달 만에 다시 기준선 아래로",
+          "url": "https://www.etnews.com/20261228000012",
+          "thumb": ""
+        },
         {
           "title": "'데이트 폭력' 남친 몰래 등 뒤로 '이 손동작'…20대 여성의 목숨을 구했다",
           "url": "https://www.etnews.com/20261226000048",
@@ -294,11 +299,6 @@
           "title": "[기업탐방] H&D테크, 초정밀 금형·사출 기술로 의료기기 시장 도전…중공형 마이크로니들 상용화 추진",
           "url": "https://www.etnews.com/20261224000009",
           "thumb": ""
-        },
-        {
-          "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
-          "url": "https://www.etnews.com/20261223000320",
-          "thumb": ""
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
+          "title": "근무 중 카페서 공부하더니 출퇴근 기록 56건 조작…법원 \"해임 정당\"",
+          "url": "https://www.mt.co.kr/society/2026/12/28/2026122714295979331",
           "thumb": ""
         },
         {
-          "title": "이지현, 미용실 주 1일 근무?…\"주 5일 일하고 하루만 촬영\"",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122805582322551",
+          "title": "[단독] '김부장' 박진우, 남궁민 품 떠난다…차기작 줄줄이 앞두고 FA",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122807007266065",
           "thumb": ""
         },
         {
-          "title": "\"남편은 서울, 아내는 세종…집은 어쩌나\" 공공기관 이전에 부동산 들썩",
-          "url": "https://www.mt.co.kr/estate/2026/12/28/2026122720151436942",
+          "title": "[투데이 窓]AI 번역 진짜 기회, 통역 포기했던 곳에 있다",
+          "url": "https://www.mt.co.kr/future/2026/12/28/2026122416152998989",
           "thumb": ""
         },
         {
-          "title": "[오늘 날씨] 출근길 서울 최대 7㎝ 눈…'영하 7도' 최강 한파까지",
-          "url": "https://www.mt.co.kr/society/2026/12/28/2026122717575519179",
+          "title": "[속보] 트럼프 \"반도체 통제법 서명 안해…발효되게 둘 것\"",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122806544986189",
           "thumb": ""
         },
         {
-          "title": "법관 기피신청 최종 기각됐어도…대법 \"확정 전 진행한 증거조사 무효\"",
-          "url": "https://www.mt.co.kr/society/2026/12/28/2026122717085351070",
+          "title": "츄, '크리스마스' 일일 기상캐스터 출연 후...\"좌파\" 악플 세례",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806393596690",
           "thumb": ""
         },
         {
-          "title": "김포공항 때문에 높이 못 올렸는데…강서·양천 재건축에 숨통 트이나",
-          "url": "https://www.mt.co.kr/estate/2026/12/28/2026122709442223295",
+          "title": "[돈슐랭 가이드] 부모님 간병비부터 은퇴 후 생활비까지…'돈슐랭', 노후 자산관리 전략 집중 조명",
+          "url": "https://www.mt.co.kr/stock/2026/12/28/2026122610227079027",
           "thumb": ""
         },
         {
-          "title": "李대통령 \"전월세 늘었다\"는데 어디?…서울 25개 구 중 전세 증가는 2곳뿐",
-          "url": "https://www.mt.co.kr/estate/2026/12/28/2026122714173487500",
+          "title": "권상우, 430억 성수동 건물 무료로 내줬다…\"손태영이 부탁해\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806214078908",
           "thumb": ""
         }
       ]
@@ -395,38 +395,38 @@
       "press_url": "https://media.naver.com/press/079",
       "items": [
         {
-          "title": "李대통령 \"집값 실질가치 이하로 떨어질 때까진 개입 안해\"",
-          "url": "https://www.nocutnews.co.kr/news/6627536",
+          "title": "탄핵 직진 與, 힘겨운 여론 전환…또 불거진 당내 '철회론'",
+          "url": "https://www.nocutnews.co.kr/news/6627552",
           "thumb": ""
         },
         {
-          "title": "\"조희대 탄핵, 이제라도 취소하자\" 건의한 곽상언",
-          "url": "https://www.nocutnews.co.kr/news/6627510",
+          "title": "'대법관 재제청' 권한쟁의는 각하…'曺탄핵심판'서 가려질까",
+          "url": "https://www.nocutnews.co.kr/news/6627544",
           "thumb": ""
         },
         {
-          "title": "서울 전역 대설주의보 확대…월요일 빙판길 주의",
-          "url": "https://www.nocutnews.co.kr/news/6627543",
+          "title": "방첩본부, '대국가전복' 업무 논란…軍 일각서 의구심",
+          "url": "https://www.nocutnews.co.kr/news/6627445",
           "thumb": ""
         },
         {
-          "title": "연세대, 두 달 만에 다시 주민번호·계좌정보 등 유출",
-          "url": "https://www.nocutnews.co.kr/news/6627506",
+          "title": "트럼프 \"대중 반도체 수출통제법 서명 안해\"…사흘만에 변심",
+          "url": "https://www.nocutnews.co.kr/news/6627577",
           "thumb": ""
         },
         {
-          "title": "민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장",
-          "url": "https://www.nocutnews.co.kr/news/6627496",
+          "title": "\"중수청 범정 노릇 하라고?\"…내사 통보에 경찰 '부글부글'",
+          "url": "https://www.nocutnews.co.kr/news/6627508",
           "thumb": ""
         },
         {
-          "title": "이스라엘 '반정부 시위' 3주째…폭력 사태 속 100여명 체포",
-          "url": "https://www.nocutnews.co.kr/news/6627569",
+          "title": "한은, 국회 상대로 총력전…금융권 지방이전 반발 거세진다",
+          "url": "https://www.nocutnews.co.kr/news/6627523",
           "thumb": ""
         },
         {
-          "title": "1톤 트럭과 충돌 후 논밭 추락한 승용차…4명 중경상",
-          "url": "https://www.nocutnews.co.kr/news/6627554",
+          "title": "입사 면접 AI가 채점했나요?…회사가 먼저 알려주나",
+          "url": "https://www.nocutnews.co.kr/news/6627266",
           "thumb": ""
         }
       ]
