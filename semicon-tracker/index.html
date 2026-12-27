@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="white"><head><script src="../password-gate.js?v=20261226"></script><meta charset="utf-8"><script>(function(){var K='theme-semicon';try{var t=localStorage.getItem(K);if(t==='dark'||t==='white')document.documentElement.setAttribute('data-theme',t);}catch(e){}document.addEventListener('DOMContentLoaded',function(){var btns=document.querySelectorAll('.theme-toggle button[data-theme-set]');function sync(v){btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-set')===v?'true':'false');});}sync(document.documentElement.getAttribute('data-theme')||'white');btns.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-theme-set');document.documentElement.setAttribute('data-theme',v);sync(v);try{localStorage.setItem(K,v);}catch(e){}});});});})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>삼성전자·SK하이닉스 추적</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:#e8e8ed;--blue:#0a84ff;--teal:#00a8c8;--green:#12b76a;--red:#ff453a;--orange:#ff9500}
+html[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989f;--line:#38383a;color-scheme:dark}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo",Pretendard,sans-serif;padding:24px 20px 56px;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto}
+a.hub{display:inline-block;color:var(--blue);text-decoration:none;font-weight:600;font-size:14px;margin-bottom:12px}
+h1{font-size:34px;font-weight:700;letter-spacing:-.028em;line-height:1.15}
+.sub{color:var(--sub);font-size:14px;margin:6px 0 20px;line-height:1.6}
+.theme-toggle{float:right;display:inline-flex;gap:4px;background:rgba(120,120,128,.16);border-radius:999px;padding:4px;margin:0 0 12px 12px}
+.theme-toggle button{font:inherit;font-size:12px;font-weight:650;color:var(--sub);background:transparent;border:0;border-radius:999px;padding:6px 14px;cursor:pointer;min-height:32px}
+.theme-toggle button[aria-pressed="true"]{background:var(--card);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.kpi .lab{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.03em}
+.kpi .big{font-size:30px;font-weight:750;letter-spacing:-.025em;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .det{font-size:13px;color:var(--sub);line-height:1.55}
+.up{color:var(--green);font-weight:700}.down{color:var(--red);font-weight:700}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:16px;box-shadow:0 4px 18px rgba(0,0,0,.05);overflow-x:auto}
+.panel h2{font-size:20px;font-weight:700;letter-spacing:-.02em;margin-bottom:4px}
+.panel .desc{color:var(--sub);font-size:13px;line-height:1.6;margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+.grid2 .panel{margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:560px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--sub);font-weight:650;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+tr.hl td{font-weight:750}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:650;margin-bottom:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+svg.chart{width:100%;height:auto;display:block}
+.note{color:var(--sub);font-size:12.5px;line-height:1.75}
+.note li{margin-left:18px;margin-bottom:4px}
+.src a{color:var(--blue);text-decoration:none}
+.src a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:11px;font-weight:750;padding:3px 9px;border-radius:999px;background:rgba(10,132,255,.14);color:var(--blue);vertical-align:2px;margin-left:8px}
+@media(max-width:640px){body{padding:18px 12px 44px}h1{font-size:27px}.panel{padding:16px}.kpi .big{font-size:26px}}
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242010"><script defer src="../common-ui.js?v=202612262148" data-mode="normal" data-hub="../hub/"></script></head>
+<body><div class="wrap">
+<a class="hub" href="../hub/">← 허브</a>
+<div class="theme-toggle" role="group" aria-label="테마 선택"><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="white" aria-pressed="true">White</button></div>
+<h1>삼성전자 · SK하이닉스 추적</h1>
+<div class="sub">실적 · 배당 · 외국인 지분율 · 주가 — 공개 데이터 스냅샷 · 기준일 2026-12-27 (주가·지분율은 최신 공표일 기준) · 자동 갱신 없음, 요청 시 갱신</div>
+
+<div class="kpis">
+<div class="kpi"><div class="lab">삼성전자 주가 · 2026-12-24 종가</div><div class="big">183,700원</div><div class="det"><span class="up">+2,900원 (+1.60%)</span> · 외국인 지분율 45.53% (12-23)<br>2009년 6월 이후 최저 수준</div></div>
+<div class="kpi"><div class="lab">SK하이닉스 주가 · 2026-12-24 종가</div><div class="big">1,178,000원</div><div class="det"><span class="up">+1,000원 (+0.08%)</span> · 외국인 지분율 49.02% (12-23)<br>50% 하회 지속</div></div>
+<div class="kpi"><div class="lab">삼성전자 2026 Q3 영업이익</div><div class="big">107.44조 원</div><div class="det">매출 195.25조 · 순이익 75.14조<br>DS 부문 영업이익 106.5조 (전체의 약 99%)</div></div>
+<div class="kpi"><div class="lab">SK하이닉스 2026 Q3 영업이익</div><div class="big">83.33조 원</div><div class="det">매출 104.62조 · 순이익 39.78조<br>영업이익률 약 80%, 분기 매출 첫 100조 돌파</div></div>
+</div>
+
+<div class="panel"><h2>주가 추이 <span class="badge">월말 종가 · 2025-12-30 = 100</span></h2>
+<div class="desc">두 종목 모두 2026년 6월 고점 이후 큰 폭으로 조정됐습니다. 삼성전자는 6월 말 334,000원 → 12월 24일 183,700원, SK하이닉스는 6월 말 2,650,000원 → 1,178,000원입니다. 지수화 차트이므로 실제 가격 수준이 아닌 상대 흐름을 비교합니다.</div>
+<div class="legend"><span><span class="dot" style="background:#0a84ff"></span>삼성전자 (005930)</span><span><span class="dot" style="background:#00a8c8"></span>SK하이닉스 (000660)</span></div>
+<svg class="chart" id="priceChart" viewBox="0 0 960 340" role="img" aria-label="삼성전자와 SK하이닉스 주가 지수 추이 차트"></svg>
+<table><thead><tr><th>기준일</th><th>삼성전자 종가</th><th>SK하이닉스 종가</th><th>삼성전자 지수</th><th>SK하이닉스 지수</th></tr></thead><tbody id="priceTable"></tbody></table>
+<p class="note" style="margin-top:10px">출처: Yahoo Finance 일별 종가(월말 추출), 2026-12-24 종가는 한국거래소 기준 보도와 일치 확인. 넥스트레이드 애프터마켓 가격은 제외했습니다.</p></div>
+
+<div class="grid2">
+<div class="panel"><h2>실적 — 2026년 3분기</h2>
+<div class="desc">양사 모두 분기 사상 최대 수준의 실적입니다. 이익의 절대 규모보다 지속 기간이 시장의 쟁점입니다.</div>
+<table style="min-width:0"><thead><tr><th>항목 (조 원)</th><th>삼성전자</th><th>SK하이닉스</th></tr></thead><tbody>
+<tr><td>매출</td><td>195.2532</td><td>104.6155</td></tr>
+<tr class="hl"><td>영업이익</td><td>107.4405</td><td>83.3338</td></tr>
+<tr><td>영업이익률</td><td>55.0%</td><td>약 80%</td></tr>
+<tr><td>순이익</td><td>75.1361</td><td>39.7756</td></tr>
+<tr><td>비고</td><td>DS 영업이익 106.5조</td><td>매출 첫 100조 돌파</td></tr>
+</tbody></table>
+<p class="note" style="margin-top:10px">삼성전자 영업이익률은 매출 대비 계산값입니다. SK하이닉스 순이익은 영업외손실 영향으로 전 분기 대비 감소했습니다.</p></div>
+
+<div class="panel"><h2>배당 · 주주환원</h2>
+<div class="desc">대규모 배당이 지급됐거나 예정돼 있습니다. 배당금이 국내 반도체 재투자로 돌아오는지는 별도 확인이 필요합니다.</div>
+<table style="min-width:0"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>삼성전자 Q3 배당</td><td>총 30.0030조 원 · 2026-11-27 지급</td></tr>
+<tr><td>삼성전자 연간 주주환원</td><td>90~110조 원 예상</td></tr>
+<tr class="hl"><td>삼성전자 잔여 재원</td><td>55~75조 원 · 2027-01월 말 이사회 결정</td></tr>
+<tr><td>SK하이닉스 Q3 배당</td><td>주당 20,000원 · 총 14.1035조 원</td></tr>
+<tr class="hl"><td>SK하이닉스 지급 예정</td><td>2026-12-29</td></tr>
+</tbody></table>
+<p class="note" style="margin-top:10px">SK하이닉스 배당 중 외국인 몫은 약 7조 원으로 추산됩니다. 해외 송금과 국내 재투자 비율은 미확인입니다.</p></div>
+</div>
+
+<div class="panel"><h2>외국인 지분율 추이</h2>
+<div class="desc">삼성전자는 연초 52.40%에서 45.53%로 6.87%포인트 하락했습니다. SK하이닉스도 연고점 54.64%에서 49.02%로 내려왔습니다. 지분율은 보유 주식 수·금액의 절대 수준과 다르며, 자사주 소각 등 발행주식 수 변화의 영향도 받습니다.</div>
+<div class="legend"><span><span class="dot" style="background:#0a84ff"></span>삼성전자</span><span><span class="dot" style="background:#00a8c8"></span>SK하이닉스</span></div>
+<svg class="chart" id="foreignChart" viewBox="0 0 960 320" role="img" aria-label="외국인 지분율 추이 차트"></svg>
+<table><thead><tr><th>기준일</th><th>삼성전자 외국인 지분율</th><th>SK하이닉스 외국인 지분율</th></tr></thead><tbody>
+<tr><td>2026-01-05</td><td>52.40%</td><td>—</td></tr>
+<tr><td>2026-02-24</td><td>—</td><td>54.64% (연고점)</td></tr>
+<tr><td>2026-12-03</td><td>46.06%</td><td>—</td></tr>
+<tr><td>2026-12-17</td><td>45.61%</td><td>49.07%</td></tr>
+<tr class="hl"><td>2026-12-23</td><td>45.53%</td><td>49.02%</td></tr>
+</tbody></table></div>
+
+<div class="grid2">
+<div class="panel"><h2>D램 계약가 전망</h2>
+<div class="desc">TrendForce 전망 기준, 범용 D램 계약가는 2027년 상반기에도 오르지만 상승폭은 둔화됩니다.</div>
+<table style="min-width:0"><thead><tr><th>시기</th><th>전망 (전 분기 대비)</th></tr></thead><tbody>
+<tr><td>2026 Q4</td><td>+10~15%</td></tr>
+<tr><td>2027 Q1</td><td>+3~8%</td></tr>
+<tr><td>2027 Q2</td><td>0~5% 또는 낮은 한 자릿수</td></tr>
+<tr><td>2027 하반기</td><td>보합 가능성</td></tr>
+<tr><td>하락 시작</td><td>기본 2028 Q1 · 비관 2027 Q4</td></tr>
+</tbody></table>
+<p class="note" style="margin-top:10px">HBM은 범용 D램과 가격·계약 구조가 달라, 두 회사의 이익을 범용 D램 계약가 하나로 판단하면 안 됩니다.</p></div>
+
+<div class="panel"><h2>해석의 한계</h2>
+<ul class="note">
+<li><b>PER 주의:</b> 메모리 업종은 이익 급증기에 PER이 낮아 보입니다. 낮은 PER 자체가 저평가를 증명하지 않으며, 이익 지속 기간에 대한 시장의 신뢰가 핵심입니다.</li>
+<li><b>외국인 매도 이유:</b> AI·메모리 피크아웃 우려가 유력한 해석이지만, 직접 확인된 동기는 아닙니다. 차익실현, 비중 한도 재조정, 연말 정리, 환율·금리 요인도 배제할 수 없습니다.</li>
+<li><b>중간 경로:</b> 이익이 높은 수준에서 완만히 둔화되고 외국인 비중이 낮은 채로 유지되는 경로도 가능합니다. 이익 붕괴와 외국인 복귀만 있는 것은 아닙니다.</li>
+<li>이 페이지는 공개 데이터 정리이며 매수·매도 권유가 아닙니다.</li>
+</ul></div>
+</div>
+
+<div class="panel src"><h2>출처 · 기준일</h2>
+<ul class="note">
+<li>삼성전자 실적: <a href="https://www.ytn.co.kr/_ln/0102_202610291046351188" target="_self">YTN 2026 Q3 실적 보도</a></li>
+<li>SK하이닉스 실적: <a href="https://news.skhynix.co.kr/q3-2026-business-results/" target="_self">SK하이닉스 공식 뉴스룸 2026년 3분기 경영실적</a></li>
+<li>외국인 지분율: <a href="https://www.sedaily.com/article/20131167" target="_self">서울경제</a> · <a href="https://www.mk.co.kr/news/stock/12243136" target="_self">매일경제</a> (2026-12-23 기준)</li>
+<li>삼성전자 배당·주주환원: <a href="https://mobile.newsis.com/view_amp.html?ar_id=NISX20261127_0003886060" target="_self">뉴시스</a> · <a href="https://www.hani.co.kr/arti/economy/marketing/1289412.html" target="_self">한겨레</a></li>
+<li>SK하이닉스 배당: <a href="https://www.mk.co.kr/news/stock/12222525" target="_self">매일경제</a> (2026-12-29 지급 예정)</li>
+<li>주가: <a href="https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003923316" target="_self">뉴시스 2026-12-24 종가 보도</a> · Yahoo Finance 일별 종가</li>
+<li>D램 계약가 전망: <a href="https://marketpulsescope.com/news/trendforce-narrows-dram-contract-gains-to-3-2026-12-20" target="_self">TrendForce 전망 요약</a> · <a href="https://hwbusters.com/news/trendforce-sees-dram-contract-prices-peaking-in-2027-and-falling-from-early-2028-or-sooner-if-servers-stall/" target="_self">TrendForce 시나리오 보도</a></li>
+</ul>
+<p class="note" style="margin-top:10px">스냅샷 작성일: 2026-12-27. 개인 보유정보는 포함하지 않았습니다.</p></div>
+</div>
+<script>
+var priceData=[
+["2025-12-30",119900,651000],["2026-01-30",160500,909000],["2026-02-27",216500,1061000],
+["2026-03-31",167200,807000],["2026-04-30",220500,1286000],["2026-05-29",317000,2333000],
+["2026-06-30",334000,2650000],["2026-07-31",262500,1718000],["2026-08-31",260000,1674000],
+["2026-09-30",268500,1776000],["2026-10-30",225000,1418000],["2026-11-30",191700,1237000],
+["2026-12-24",183700,1178000]];
+var foreignData={
+ samsung:[["2026-01-05",52.40],["2026-12-03",46.06],["2026-12-17",45.61],["2026-12-23",45.53]],
+ hynix:[["2026-02-24",54.64],["2026-12-17",49.07],["2026-12-23",49.02]]};
+function fmt(n){return n.toLocaleString("ko-KR");}
+document.getElementById("priceTable").innerHTML=priceData.map(function(r){
+ return "<tr"+(r[0]==="2026-12-24"?' class="hl"':"")+"><td>"+r[0]+"</td><td>"+fmt(r[1])+"원</td><td>"+fmt(r[2])+"원</td><td>"+(r[1]/priceData[0][1]*100).toFixed(1)+"</td><td>"+(r[2]/priceData[0][2]*100).toFixed(1)+"</td></tr>";
+}).join("");
+function lineChart(el,series,ymin,ymax,yfmt){
+ var W=960,H=el.viewBox.baseVal.height,pl=64,pr=24,pt=24,pb=44;
+ var all=[];series.forEach(function(s){s.pts.forEach(function(p){all.push(p[0]);});});
+ var t0=Math.min.apply(null,all),t1=Math.max.apply(null,all);
+ function X(t){return pl+(t-t0)/(t1-t0)*(W-pl-pr);}
+ function Y(v){return pt+(ymax-v)/(ymax-ymin)*(H-pt-pb);}
+ var out="";
+ for(var i=0;i<=4;i++){var v=ymin+(ymax-ymin)*i/4,y=Y(v);
+  out+='<line x1="'+pl+'" y1="'+y+'" x2="'+(W-pr)+'" y2="'+y+'" stroke="currentColor" opacity=".12"/><text x="'+(pl-8)+'" y="'+(y+4)+'" font-size="12" fill="currentColor" opacity=".55" text-anchor="end">'+yfmt(v)+'</text>';}
+ series.forEach(function(s){
+  var pts=s.pts.map(function(p){return X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1);}).join(" ");
+  out+='<polyline points="'+pts+'" fill="none" stroke="'+s.color+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
+  s.pts.forEach(function(p){
+   out+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.5" fill="'+s.color+'"><title>'+s.name+" "+p[2]+" "+p[3]+'</title></circle>';
+   if(p[4])out+='<text x="'+X(p[0])+'" y="'+(Y(p[1])-10)+'" font-size="12.5" font-weight="700" fill="'+s.color+'" text-anchor="middle">'+p[3]+'</text>';
+  });
+ });
+ var labels=series[0].pts;
+ labels.forEach(function(p,i){if(i%2===0||i===labels.length-1){
+  out+='<text x="'+X(p[0])+'" y="'+(H-14)+'" font-size="11.5" fill="currentColor" opacity=".55" text-anchor="middle">'+p[2].slice(2,7)+'</text>';}});
+ el.innerHTML=out;
+}
+function ts(d){return new Date(d+"T00:00:00+09:00").getTime();}
+lineChart(document.getElementById("priceChart"),[
+ {name:"삼성전자",color:"#0a84ff",pts:priceData.map(function(r,i){return [ts(r[0]),r[1]/priceData[0][1]*100,r[0],fmt(r[1])+"원",i===6||i===priceData.length-1];})},
+ {name:"SK하이닉스",color:"#00a8c8",pts:priceData.map(function(r,i){return [ts(r[0]),r[2]/priceData[0][2]*100,r[0],fmt(r[2])+"원",i===6||i===priceData.length-1];})}
+],80,440,function(v){return Math.round(v);});
+lineChart(document.getElementById("foreignChart"),[
+ {name:"삼성전자",color:"#0a84ff",pts:foreignData.samsung.map(function(r,i){return [ts(r[0]),r[1],r[0],r[1].toFixed(2)+"%",true];})},
+ {name:"SK하이닉스",color:"#00a8c8",pts:foreignData.hynix.map(function(r,i){return [ts(r[0]),r[1],r[0],r[1].toFixed(2)+"%",true];})}
+],42,57,function(v){return v.toFixed(0)+"%";});
+</script>
+</body></html>
