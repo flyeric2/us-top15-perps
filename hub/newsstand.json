@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 28일 03:18",
+  "updated_at": "12월 28일 04:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "강원 양구평지에 대설경보…춘천 등 9곳 대설주의보 유지",
+          "url": "https://www.yna.co.kr/view/AKR20261228002300527",
+          "thumb": ""
+        },
+        {
+          "title": "오픈AI 사장 \"AI코드도 개발자 책임…정부·민간 안보표준 시급\"",
+          "url": "https://www.yna.co.kr/view/AKR20261228002100091",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/09/30/PEP20260930089901009_P2.jpg"
+        },
+        {
+          "title": "\"쿠바 공격 안돼\" 마가도 반대…밴스·루비오도 셈법 복잡",
+          "url": "https://www.yna.co.kr/view/AKR20261228002000071",
+          "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/25/PRU20261225060801009_P2.jpg"
+        },
+        {
+          "title": "전북 진안에 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261228001900527",
+          "thumb": ""
+        },
+        {
+          "title": "트럼프 \"미국서 소말리아로 송금 금지\"…행정명령 예고",
+          "url": "https://www.yna.co.kr/view/AKR20261228001800071",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228001800071_01_i_P2.jpg"
+        },
         {
           "title": "영국서 잇단 사이버공격…최대이동통신업체 보다폰도 피해",
           "url": "https://www.yna.co.kr/view/AKR20261228001600085",
@@ -16,31 +41,6 @@
           "title": "강원 횡성에 대설주의보 해제…춘천 등 10곳 대설주의보 유지",
           "url": "https://www.yna.co.kr/view/AKR20261228001400527",
           "thumb": ""
-        },
-        {
-          "title": "전북 순창 대설주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20261228001200527",
-          "thumb": ""
-        },
-        {
-          "title": "휴전 끝나자 공방 격화…러 공습에 우크라 하루 12명 사망(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261227060051108",
-          "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/26/PRU20261226073401009_P2.jpg"
-        },
-        {
-          "title": "경기 연천에 대설주의보",
-          "url": "https://www.yna.co.kr/view/AKR20261228001100527",
-          "thumb": ""
-        },
-        {
-          "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…21명 사망(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261227055451099",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227057601009_P2.jpg"
-        },
-        {
-          "title": "기상청 \"제주 제주 서쪽 바다서 규모 2.4 지진…피해 없을 듯\"",
-          "url": "https://www.yna.co.kr/view/AKR20261228000800530",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228000800530_01_i_P2.jpg"
         }
       ]
     },
@@ -94,6 +94,11 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
+          "title": "중국 패스트패션 역풍 끝내 못 넘었다…170년 파리 ‘BHV’ 백화점 결국 폐점",
+          "url": "https://www.hani.co.kr/arti/international/international_general/1293878.html",
+          "thumb": ""
+        },
+        {
           "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
           "url": "https://www.hani.co.kr/arti/politics/politics_general/1293877.html",
           "thumb": ""
@@ -122,11 +127,6 @@
           "title": "이 대통령, 한은 노조위원장에 “선비 정신 발휘해 지방이전 모범 보여주길”",
           "url": "https://www.hani.co.kr/arti/politics/politics_general/1293872.html",
           "thumb": ""
-        },
-        {
-          "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "시청률 30%… 일본을 울고 웃게 하는 217㎞ 달리기",
-          "url": "https://www.chosun.com/international/japan/2026/12/28/RZC2QN5MWNHVZDV6TCAKCHRMHI/",
-          "thumb": "https://www.chosun.com/resizer/v2/444VFQ45KJHYXE6DR7IAFKFO7E.jpg?auth=61752941bd9ad492f3aa645373e2af7b570bdf24ea61f2d723909f8f6379bf52&smart=true&width=1280&height=853"
+          "title": "'토트넘 영입설? 사실상 막혔다!' 베식타스, 오현규 판매 금지령…“유망주들 겨울 이적 절대 안 돼”",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/28/GI2WKNJUMY4DEMLGMY4WGMRVGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/HA2DMY3GGM3TMYJTMRTDKYTBGU.jpg?auth=a466122dae36498b6c4254c73b7743432e468caef679ae84d4558d391c731651&smart=true&width=594&height=396"
         },
         {
-          "title": "은퇴 10년 앞둔 50대… 연금 수익률 8%를 노리는 법",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/28/ZHUDIUN6GFGNPO4OQPVFWYMRXM/",
-          "thumb": "https://www.chosun.com/resizer/v2/BY7KJRJPUBDTDFS5VZF3QOYV64.png?auth=833b332d7ebf45a3ba61b8babc67d0d3bbfb845c21e5eca8b65dab30a54ad8e5&smart=true&width=2000&height=1334"
+          "title": "オ・ヒョンギュのトットナム移籍に壁、ベシクタシュが放出禁止",
+          "url": "https://www.chosun.com/jp/sports-jp/2026/12/28/CMXGD7WMPVC7TL7MBXFHB5N5SY/",
+          "thumb": "https://www.chosun.com/resizer/v2/HA2DMY3GGM3TMYJTMRTDKYTBGU.jpg?auth=a466122dae36498b6c4254c73b7743432e468caef679ae84d4558d391c731651&smart=true&width=594&height=396"
         },
         {
-          "title": "김정은 앞에서 현송월에게 입 다물라 한 여자",
-          "url": "https://www.chosun.com/politics/2026/12/28/7YTFNP6DXZFSHFXFD27SJC5WRQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/NLQJXGWSTNBE5EO2NFPQHYF5LY.png?auth=8fcefc5e999a29503d9ed5d333c1cba4404996e0e41cd044437aedd5d505154c&smart=true&width=2000&height=1000"
+          "title": "밤 11시 전에 잠들어야 하는 이유… 호르몬에도 ‘골든타임’이 있습니다",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/QNBTH3EYAVBANFT27LSILXATEY/",
+          "thumb": "https://www.chosun.com/resizer/v2/C5Q6DEJJ2JG5ZCNDGVE67QEUKY.jpeg?auth=380aa3c1a199ccc00d630847ae81ec4905faa0552a11dc6e9f12c06946043fca&smart=true&width=1600&height=897"
+        },
+        {
+          "title": "양처럼 순하다고?… 그들은 뿔 달린 야수의 후예",
+          "url": "https://www.chosun.com/culture-life/2026/12/28/HGPWSR4WOREBFBBQMSMLV64RKM/",
+          "thumb": "https://www.chosun.com/resizer/v2/DFSP4UKMPNCHPM2WFISIARWXZU.png?auth=005c16bef5f32e7bcaa1b7e92d67c5a7122818462624198e90998fa082113fab&smart=true&width=1500&height=1000"
+        },
+        {
+          "title": "[162화] “조조를 죽이고 싶습니까?”… 잠꼬대로 맺어진 혈맹",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/28/SAHYP5DKSJBSNMFCRPO6OEMVYY/",
+          "thumb": "https://www.chosun.com/resizer/v2/UYSCFFMBBJFPXIVMHI7KENOFZY.jpg?auth=344e184a08d819df5e3e0a6b4a675f3796d08333e7fae9d93c6c2072eaa52124&smart=true&width=2528&height=1696"
+        },
+        {
+          "title": "[161화] 조조와 원소 사이 갈팡질팡한 유표",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/28/Z7PZ7B37JNBUDNQPJZ2HT6OKUQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/XYUNT7RGKZGCHCHB5FDQ2S7CVA.png?auth=0cf0d043a6c16fe71789393eeb4b0b2a78f54896b7f1b83d992b5cac70d84982&smart=true&width=3000&height=2000"
         },
         {
           "title": "[굿모닝 멤버십] 스탈린 강제 수용소 생존자의 목소리",
           "url": "https://www.chosun.com/national/2026/12/28/MNYPSJMV5JFMJPODZ6W2EPBCVM/",
           "thumb": "https://www.chosun.com/resizer/v2/XUBOUIMKPVH5VP2NF3FDPLVN2E.png?auth=147ab3e4f09f06fd9ec6024520cd71c206dd32387778af3b96a3abd68a688d05&smart=true&width=1600&height=1200"
-        },
-        {
-          "title": "32개 대학 시국선언… 소통 강조하던 대통령 왜 침묵하나",
-          "url": "https://www.chosun.com/politics/politics_general/2026/12/28/67Q3C4EPBBCETIJ7ZZSEEBAYUE/",
-          "thumb": "https://www.chosun.com/resizer/v2/E3KEUQPNFJDB3AQW7GJSD67NYA.jpg?auth=414e85cc38daf8102695a37b69a5ee654dcd77f4534cb2471ded5f1227d6c9c9&smart=true&width=1920&height=1080"
-        },
-        {
-          "title": "철의 장막을 뚫은 위대한 선율",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/28/DR5NLOTIWNF7NFTWNNZHWNOGGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/KRBEHECJ7NCBLJLKDAE27AWOGA.png?auth=6aa45f471e9a4228583b1948b206ee9afef7d7f6250a00bf13076ebdea2b519a&smart=true&width=1920&height=1080"
-        },
-        {
-          "title": "1박 200만원 넘어도 줄 선다… 천 년의 교토를 담은 호텔",
-          "url": "https://www.chosun.com/culture-life/travel/2026/12/28/U5LAPQZ7O5DOFNLMZA3QNJVQH4/",
-          "thumb": "https://www.chosun.com/resizer/v2/VMIDG3IN75AMFA32SJL7NRJ674.png?auth=6abe96c40dad7a0f293af20d614f76bc8c9e6abf63163e12bd123e44a6244e14&smart=true&width=2000&height=1000"
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "SK하이닉스, HBM4E 8단 조기양산",
-          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122718572763819",
+          "title": "1분 만에 의사 연결, 약 처방도 척척…편리한 비대면진료의 '빈틈'",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122719103846186",
           "thumb": ""
         },
         {
-          "title": "韓銀 \"물가 오름세\"… 내년 상반기도 긴축",
-          "url": "https://www.mt.co.kr/economy/2026/12/28/2026122719041946034",
+          "title": "사발렌카도 무너뜨린 안드레예바, 코트 밖에선 '19세 소녀 매력'... 헤어스타일 고민에 韓 팬들 위해 한국어까지 익혔다 [인천 현장]",
+          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122716051479184",
           "thumb": ""
         },
         {
-          "title": "\"의사·변호사 집안에 나만 짝 없어\" 이원석, 5대 종손의 반전 가계도",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122802534966736",
+          "title": "비전 넘어 수익… 걸음 빨라진 '아틀라스'",
+          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719075616300",
           "thumb": ""
         },
         {
-          "title": "식사에 돌봄까지… 햇빛으로 모은 돈, 온 마을이 함께 쓴다",
-          "url": "https://www.mt.co.kr/policy/2026/12/28/2026122719412441103",
+          "title": "'신인감독 김연경2' 원더독스, 끝내 창단 불발…시즌3 가능할까",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122803383263546",
           "thumb": ""
         },
         {
-          "title": "\"비싸도 사더라\" 기업들 배짱장사… 美 '고물가' 굳어진다",
-          "url": "https://www.mt.co.kr/world/2026/12/28/2026122719411131393",
+          "title": "[사설]매물 증가에 가려진 임대 공급의 그늘",
+          "url": "https://www.mt.co.kr/opinion/2026/12/28/2026122717024291359",
           "thumb": ""
         },
         {
-          "title": "남녀 다른 신혼부부 공제액… 내년부터 격차 해소",
-          "url": "https://www.mt.co.kr/policy/2026/12/28/2026122719412919540",
+          "title": "\"구자욱도 쉽지 않았다\" SSG 박성한 비FA 계약은 가능할까, '인생역전'OR '위험분산' 고민은 시작됐다",
+          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122617242934659",
           "thumb": ""
         },
         {
-          "title": "내년 항로는 바닷속… '30조' 잠수함 시장 정조준",
-          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719412023506",
+          "title": "[우보세]우리 데이터, 우리 AI에게",
+          "url": "https://www.mt.co.kr/opinion/2026/12/28/2026122216402823211",
           "thumb": ""
         }
       ]
@@ -362,28 +362,28 @@
           "thumb": ""
         },
         {
-          "title": "[르포] 교복 차림으로 국회 찾은 중고생들…\"중대한 결정일수록 충분한 토론이 먼저\" [초유의 대법원장 탄핵]",
-          "url": "https://www.fnnews.com/news/202612271500486172",
+          "title": "\"효리도 너무 놀랐다\" 이상순, 미주신경 기능 저하 겪은 뒤 근황 [헬스톡]",
+          "url": "https://www.fnnews.com/news/202612271920282024",
           "thumb": ""
         },
         {
-          "title": "나토·日, 방위산업 첫 협정 추진",
-          "url": "https://www.fnnews.com/news/202612271432542685",
+          "title": "술 강요에 개인기까지…직장인 4명 중 1명 \"회식 참석 의무\"",
+          "url": "https://www.fnnews.com/news/202612271609093587",
           "thumb": ""
         },
         {
-          "title": "설 연휴에도 산업재해 현장으로…조인선 YK 변호사가 말하는 '안전경영' [인터뷰]",
-          "url": "https://www.fnnews.com/news/202612250131324380",
+          "title": "'코스닥의 계절' 무색…대차거래는 KODEX 코스닥150 하락 베팅",
+          "url": "https://www.fnnews.com/news/202612261803509254",
           "thumb": ""
         },
         {
-          "title": "장동혁, 중고생 교복 행진에 \"나머지는 어른들의 몫\"",
-          "url": "https://www.fnnews.com/news/202612271518367808",
+          "title": "금감원 '2인자' 수석부원장에 안창국 전 상임위원...노조 \"출근 저지 나설 것\"",
+          "url": "https://www.fnnews.com/news/202612271552128759",
           "thumb": ""
         },
         {
-          "title": "\"비과세 1억 만들기\" 저축 아닌 생보사 '종신보험'이었다...금감원 '경보'",
-          "url": "https://www.fnnews.com/news/202612271511072013",
+          "title": "엔비디아, 애플, 테슬라 가고 아마존, MS, 알파벳, 메타플랫폼스 뜬다",
+          "url": "https://www.fnnews.com/news/202612271615553652",
           "thumb": ""
         }
       ]
