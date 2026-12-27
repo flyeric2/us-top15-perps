@@ -1,187 +1,187 @@
 {
-  "updated_at": "2026-12-27 23:23 KST",
+  "updated_at": "2026-12-28 00:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "임직원 개인정보 유출",
+      "keyword": "토스 개인정보 유출",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
+      "url": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%8A%A4%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
     },
     {
       "rank": 2,
-      "keyword": "삼성전자 협력사 해킹",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%98%91%EB%A0%A5%EC%82%AC%20%ED%95%B4%ED%82%B9"
-    },
-    {
-      "rank": 3,
-      "keyword": "트럼프 쿠바 군사행동",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B5%B0%EC%82%AC%ED%96%89%EB%8F%99"
-    },
-    {
-      "rank": 4,
-      "keyword": "허경환 2세 태명 콩이 초음파 사진 귀여워",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%202%EC%84%B8%20%ED%83%9C%EB%AA%85%20%EC%BD%A9%EC%9D%B4%20%EC%B4%88%EC%9D%8C%ED%8C%8C%20%EC%82%AC%EC%A7%84%20%EA%B7%80%EC%97%AC%EC%9B%8C"
-    },
-    {
-      "rank": 5,
-      "keyword": "집값 실질가치 미만 개입",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A7%91%EA%B0%92%20%EC%8B%A4%EC%A7%88%EA%B0%80%EC%B9%98%20%EB%AF%B8%EB%A7%8C%20%EA%B0%9C%EC%9E%85"
-    },
-    {
-      "rank": 6,
       "keyword": "한동대 대법원장 탄핵 규탄",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%8F%99%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
     },
     {
-      "rank": 7,
-      "keyword": "김민수의 3경기 레인저스",
+      "rank": 3,
+      "keyword": "허경환 예비 신부 공개",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%88%98%EC%9D%98%203%EA%B2%BD%EA%B8%B0%20%EB%A0%88%EC%9D%B8%EC%A0%80%EC%8A%A4"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%20%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C"
+    },
+    {
+      "rank": 4,
+      "keyword": "한시현, 기프트로 성장!",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%8B%9C%ED%98%84%2C%20%EA%B8%B0%ED%94%84%ED%8A%B8%EB%A1%9C%20%EC%84%B1%EC%9E%A5%21"
+    },
+    {
+      "rank": 5,
+      "keyword": "집값 실질가치 이하까지 개입 안 해",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A7%91%EA%B0%92%20%EC%8B%A4%EC%A7%88%EA%B0%80%EC%B9%98%20%EC%9D%B4%ED%95%98%EA%B9%8C%EC%A7%80%20%EA%B0%9C%EC%9E%85%20%EC%95%88%20%ED%95%B4"
+    },
+    {
+      "rank": 6,
+      "keyword": "경기도 대설 비상 1단계",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%8C%80%EC%84%A4%20%EB%B9%84%EC%83%81%201%EB%8B%A8%EA%B3%84"
+    },
+    {
+      "rank": 7,
+      "keyword": "천위페이",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
     },
     {
       "rank": 8,
-      "keyword": "사랑이 혼란스럽다",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%B4%20%ED%98%BC%EB%9E%80%EC%8A%A4%EB%9F%BD%EB%8B%A4"
-    },
-    {
-      "rank": 9,
-      "keyword": "신유빈",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9C%A0%EB%B9%88"
-    },
-    {
-      "rank": 10,
-      "keyword": "중국 미국 무역장벽 조사",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%AF%B8%EA%B5%AD%20%EB%AC%B4%EC%97%AD%EC%9E%A5%EB%B2%BD%20%EC%A1%B0%EC%82%AC"
-    },
-    {
-      "rank": 11,
-      "keyword": "허경환 결혼 이유",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9D%B4%EC%9C%A0"
-    },
-    {
-      "rank": 12,
-      "keyword": "집값 경착륙 개입 안 해",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A7%91%EA%B0%92%20%EA%B2%BD%EC%B0%A9%EB%A5%99%20%EA%B0%9C%EC%9E%85%20%EC%95%88%20%ED%95%B4"
-    },
-    {
-      "rank": 13,
-      "keyword": "기프트 한시현 성장 시련 극복",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%ED%95%9C%EC%8B%9C%ED%98%84%20%EC%84%B1%EC%9E%A5%20%EC%8B%9C%EB%A0%A8%20%EA%B7%B9%EB%B3%B5"
-    },
-    {
-      "rank": 14,
       "keyword": "장나라 김혜윤 굿파트너 1위",
-      "source": "네이트(실검)",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%20%EA%B9%80%ED%98%9C%EC%9C%A4%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%201%EC%9C%84"
     },
     {
-      "rank": 15,
-      "keyword": "SLL 결승 무대 출전",
+      "rank": 9,
+      "keyword": "청담동",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%8B%B4%EB%8F%99"
+    },
+    {
+      "rank": 10,
+      "keyword": "한국경제신문사",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8%EC%82%AC"
+    },
+    {
+      "rank": 11,
+      "keyword": "문세윤, 허경환에 진심 조언",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=SLL%20%EA%B2%B0%EC%8A%B9%20%EB%AC%B4%EB%8C%80%20%EC%B6%9C%EC%A0%84"
+      "url": "https://search.naver.com/search.naver?query=%EB%AC%B8%EC%84%B8%EC%9C%A4%2C%20%ED%97%88%EA%B2%BD%ED%99%98%EC%97%90%20%EC%A7%84%EC%8B%AC%20%EC%A1%B0%EC%96%B8"
+    },
+    {
+      "rank": 12,
+      "keyword": "미라 안드레예바 사발렌카",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EB%9D%BC%20%EC%95%88%EB%93%9C%EB%A0%88%EC%98%88%EB%B0%94%20%EC%82%AC%EB%B0%9C%EB%A0%8C%EC%B9%B4"
+    },
+    {
+      "rank": 13,
+      "keyword": "임직원 개인정보 유출",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
+    },
+    {
+      "rank": 14,
+      "keyword": "장나라 김혜윤 굿파트너 1位",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%20%EA%B9%80%ED%98%9C%EC%9C%A4%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%201%E4%BD%8D"
+    },
+    {
+      "rank": 15,
+      "keyword": "눈 내리는 서울 명동광화문",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%88%88%20%EB%82%B4%EB%A6%AC%EB%8A%94%20%EC%84%9C%EC%9A%B8%20%EB%AA%85%EB%8F%99%EA%B4%91%ED%99%94%EB%AC%B8"
     },
     {
       "rank": 16,
-      "keyword": "대법원장 규탄 결의안",
+      "keyword": "기프트 한시현, 절대 성장 지켜",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B7%9C%ED%83%84%20%EA%B2%B0%EC%9D%98%EC%95%88"
+      "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%ED%95%9C%EC%8B%9C%ED%98%84%2C%20%EC%A0%88%EB%8C%80%20%EC%84%B1%EC%9E%A5%20%EC%A7%80%EC%BC%9C"
     },
     {
       "rank": 17,
-      "keyword": "소송 패소 후 1년 만에 용기 내다",
+      "keyword": "곽상언 의원 입장 발표",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%8C%EC%86%A1%20%ED%8C%A8%EC%86%8C%20%ED%9B%84%201%EB%85%84%20%EB%A7%8C%EC%97%90%20%EC%9A%A9%EA%B8%B0%20%EB%82%B4%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EA%B3%BD%EC%83%81%EC%96%B8%20%EC%9D%98%EC%9B%90%20%EC%9E%85%EC%9E%A5%20%EB%B0%9C%ED%91%9C"
     },
     {
       "rank": 18,
-      "keyword": "트럼프 쿠바에 군사행동",
+      "keyword": "조희대 탄핵 반대 행진",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%EC%97%90%20%EA%B5%B0%EC%82%AC%ED%96%89%EB%8F%99"
+      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80%20%ED%96%89%EC%A7%84"
     },
     {
       "rank": 19,
-      "keyword": "놀부 파산 확정",
+      "keyword": "사랑의 혼란 속 진실",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%86%80%EB%B6%80%20%ED%8C%8C%EC%82%B0%20%ED%99%95%EC%A0%95"
+      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%98%20%ED%98%BC%EB%9E%80%20%EC%86%8D%20%EC%A7%84%EC%8B%A4"
     },
     {
       "rank": 20,
+      "keyword": "SLL 결승 입장 준비 완료",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=SLL%20%EA%B2%B0%EC%8A%B9%20%EC%9E%85%EC%9E%A5%20%EC%A4%80%EB%B9%84%20%EC%99%84%EB%A3%8C"
+    },
+    {
+      "rank": 21,
+      "keyword": "원더독스",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
+    },
+    {
+      "rank": 22,
+      "keyword": "김지영",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A7%80%EC%98%81"
+    },
+    {
+      "rank": 23,
+      "keyword": "coventry vs chelsea",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=coventry%20vs%20chelsea"
+    },
+    {
+      "rank": 24,
+      "keyword": "india vs sri lanka",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=india%20vs%20sri%20lanka"
+    },
+    {
+      "rank": 25,
       "keyword": "이원석",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9B%90%EC%84%9D"
     },
     {
-      "rank": 21,
-      "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
-    },
-    {
-      "rank": 22,
+      "rank": 26,
       "keyword": "기프트",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8"
     },
     {
-      "rank": 23,
+      "rank": 27,
       "keyword": "한경",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B2%BD"
     },
     {
-      "rank": 24,
-      "keyword": "한국남부발전",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
-    },
-    {
-      "rank": 25,
-      "keyword": "허경환 나이",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
-    },
-    {
-      "rank": 26,
-      "keyword": "새마을금고",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
-    },
-    {
-      "rank": 27,
-      "keyword": "제조업",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A1%B0%EC%97%85"
-    },
-    {
       "rank": 28,
-      "keyword": "패트릭 위즈덤",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
-    },
-    {
-      "rank": 29,
       "keyword": "중부 밤사이 대설특보…출근길 빙판 주의",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EB%B6%80%20%EB%B0%A4%EC%82%AC%EC%9D%B4%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4%E2%80%A6%EC%B6%9C%EA%B7%BC%EA%B8%B8%20%EB%B9%99%ED%8C%90%20%EC%A3%BC%EC%9D%98"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "keyword": "함박눈 속 교복 행진…청소년들 \"삼권분립 지켜야\"",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%ED%95%A8%EB%B0%95%EB%88%88%20%EC%86%8D%20%EA%B5%90%EB%B3%B5%20%ED%96%89%EC%A7%84%E2%80%A6%EC%B2%AD%EC%86%8C%EB%85%84%EB%93%A4%20%22%EC%82%BC%EA%B6%8C%EB%B6%84%EB%A6%BD%20%EC%A7%80%EC%BC%9C%EC%95%BC%22"
+    },
+    {
+      "rank": 30,
+      "keyword": "한은, 세종 이전 저지 '입법 투쟁' 본격화",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%2C%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EC%A0%80%EC%A7%80%20%27%EC%9E%85%EB%B2%95%20%ED%88%AC%EC%9F%81%27%20%EB%B3%B8%EA%B2%A9%ED%99%94"
     }
   ]
 }
