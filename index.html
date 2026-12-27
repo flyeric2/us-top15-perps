@@ -749,7 +749,7 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
       <div class="r" role="columnheader" title="52주 전고점 대비 현재가 하락률 (삼성전자·SK하이닉스는 KRX 원화 기준)">전고점 대비</div>
       <div role="columnheader" style="text-align:center" title="일봉 RSI(14) · 50 미만 분할매수 구간 · 50 이상 분할매도 구간">RSI(14)</div>
       <div role="columnheader">24h 추이</div>
-      <div role="columnheader">30일 추이</div>
+      <div role="columnheader" title="2026년 연초 대비(YTD) 가격 추이 그래프">YTD 추이</div>
     </div>
     <div id="rows"></div>
   </div>
@@ -1434,7 +1434,7 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
         '<div class="spark-wrap" data-f="sparkwrap30" data-sym="' + a.sym + '">' +
           '<div class="spark-ph"></div>' +
           '<svg class="spark empty" data-f="spark30" role="img" preserveAspectRatio="none" focusable="false"' +
-            ' aria-label="' + a.name + ' 최근 30일 가격 추이 그래프">' +
+            ' aria-label="' + a.name + ' 2026년 연초 대비(YTD) 가격 추이 그래프">' +
             '<defs><linearGradient id="sg30-' + a.sym + '" x1="0" y1="0" x2="0" y2="1">' +
               '<stop offset="0" stop-color="#8a8478" stop-opacity=".20"/>' +
               '<stop offset=".7" stop-color="#8a8478" stop-opacity=".04"/>' +
@@ -1989,21 +1989,37 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
       drawSpark(sym);
     });
     var d30=(j&&j.data30)||{};
-    Object.keys(d30).forEach(function(sym){ drawSpark30(sym, d30[sym]); });
     var rsi=(j&&j.rsi)||{};
     ASSETS.forEach(function(a){
       if (isFinite(rsi[a.sym])) paintRSI(a.sym, rsi[a.sym]);
       else if (d30[a.sym]) { var v=calcRSI(d30[a.sym].map(function(r){return r[1];})); if (v!=null) paintRSI(a.sym, v); }
     });
   }).catch(function(){}).then(function(){ loadAllHistory(); });
-  // RSI·30일 그래프는 klines.json 갱신 주기(10분)에 맞춰 다시 읽는다
+  // YTD(연초 대비) 그래프는 ytd.json에서 로드
+  function loadYtd(){
+    fetch("ytd.json?v=" + Math.floor(Date.now()/600000), {cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+      var dy=(j&&j.data)||{};
+      Object.keys(dy).forEach(function(sym){
+        var rows=dy[sym];
+        if (!rows || rows.length < 2) return;
+        drawSpark30(sym, rows);
+        var n=nodes[sym];
+        if (n && n.wrap30) {
+          var pct=(rows[rows.length-1][1]-rows[0][1])/rows[0][1]*100;
+          n.wrap30.title="2026 YTD " + (pct>0?"+":"") + pct.toFixed(1) + "% (" + rows.length + "거래일)";
+        }
+      });
+    }).catch(function(){});
+  }
+  loadYtd();
+  // RSI는 klines.json 갱신 주기(10분), YTD도 함께 다시 읽는다
   setInterval(function(){
     if (document.visibilityState === "hidden") return;
     fetch("klines.json?v=" + Math.floor(Date.now()/600000), {cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
-      var d30=(j&&j.data30)||{}, rsi=(j&&j.rsi)||{};
-      Object.keys(d30).forEach(function(sym){ drawSpark30(sym, d30[sym]); });
+      var rsi=(j&&j.rsi)||{};
       ASSETS.forEach(function(a){ if (isFinite(rsi[a.sym])) paintRSI(a.sym, rsi[a.sym]); });
     }).catch(function(){});
+    loadYtd();
   }, 10*60*1000);
   setInterval(function () { loadAllHistory(true); }, HIST_REFRESH);
   // 초기에 그래프가 그려질 수 있도록 한 프레임 뒤 한 번 더 시도(구형 사파리 첫 페인트 대비)
