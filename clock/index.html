@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="mobile-web-app-capable" content="yes">
+<title>탁상시계</title>
+<style>
+html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
+#wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
+#date{font-size:56px;font-weight:bold;color:#ffd60a;line-height:1.15;letter-spacing:1px}
+#clock{font-size:296px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
+#ampm{font-size:58px;color:#8ecbff;font-weight:bold;vertical-align:baseline}
+#sec{font-size:72px;color:#9a9a9a;font-weight:bold}
+#bottom{width:100%;border-top:3px solid #333;margin-top:8px;padding-top:16px;overflow:hidden}
+.col{float:left;width:50%;text-align:center}
+#wtemp{font-size:128px;font-weight:bold;line-height:1.05;color:#fff;white-space:nowrap}
+#wcond{font-size:46px;font-weight:bold;color:#8ecbff;line-height:1.25}
+#whilo{font-size:42px;color:#ddd;line-height:1.3}
+.fxlabel{font-size:40px;font-weight:bold;color:#aaa;text-align:left;padding-left:56px;line-height:1.2}
+.fxval{font-size:92px;font-weight:bold;line-height:1.12;text-align:left;padding-left:56px;white-space:nowrap}
+.fxdiff{font-size:36px;font-weight:bold}
+#fxusd{color:#7CFC9B}
+#fxjpy{color:#ffb340}
+#fxupd{font-size:26px;color:#888;text-align:left;padding-left:56px;margin-top:6px}
+.up{color:#ff5a5a}.down{color:#5aa2ff}.flat{color:#888}
+#gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
+#gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
+#gate input[type=password]{font-size:34px;padding:14px;width:420px;text-align:center;border-radius:12px;border:2px solid #555;background:#222;color:#fff}
+#gate button{font-size:34px;font-weight:bold;padding:14px 44px;margin-top:22px;border-radius:12px;border:0;background:#5e5ce6;color:#fff}
+#gate label{font-size:26px;color:#ccc;display:block;margin-top:20px}
+#gateerr{font-size:28px;color:#ff6b6b;min-height:38px;margin-top:16px}
+@media (max-width:800px){
+#wrap{width:744px}
+#date{font-size:48px}
+#clock{font-size:216px}
+#ampm{font-size:44px}#sec{font-size:54px}
+.col{float:none;width:100%;margin-bottom:26px}
+#wtemp{font-size:150px}
+.fxlabel,.fxval,#fxupd{text-align:center;padding-left:0}
+.fxval{font-size:104px}
+}
+</style>
+</head>
+<body>
+<div id="wrap">
+<div id="date">--월 --일 -요일</div>
+<div id="clock"><span id="ampm">오전</span> <span id="hm">--:--</span><span id="sec"> --</span></div>
+<div id="bottom">
+<div class="col">
+<div id="wtemp">--°</div>
+<div id="wcond">성복동 날씨 불러오는 중</div>
+<div id="whilo">최고 --° · 최저 --°</div>
+</div>
+<div class="col">
+<div class="fxlabel">미국 달러 1달러</div>
+<div class="fxval" id="fxusd">-- <span class="fxdiff" id="fxusdd"></span></div>
+<div class="fxlabel">일본 엔화 100엔</div>
+<div class="fxval" id="fxjpy">-- <span class="fxdiff" id="fxjpyd"></span></div>
+<div id="fxupd">환율 불러오는 중</div>
+</div>
+</div>
+</div>
+<script>
+/* ES5 only: iPad 2 (iOS 9.3.5) Safari compatible. No fetch/grid/CSS vars/arrow functions. */
+function pad(n){return (n<10?"0":"")+n;}
+function $(id){return document.getElementById(id);}
+
+/* --- password gate: same hash and unlock storage as hub password-gate.js,
+       but pure-JS SHA-256 because old Safari lacks crypto.subtle/TextEncoder --- */
+var GATE_HASH="2e355fa8b5acf07f4608835401e5a6144f25c505ed9d2689f93df6382890a79c";
+function sha256(ascii){
+  function rr(v,a){return (v>>>a)|(v<<(32-a));}
+  var maxWord=Math.pow(2,32),result="",words=[],asciiBitLength=ascii.length*8;
+  var hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[];
+  var primeCounter=k.length,isComposite={};
+  for(var candidate=2;primeCounter<64;candidate++){
+    if(!isComposite[candidate]){
+      for(var i=0;i<313;i+=candidate){isComposite[i]=candidate;}
+      hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
+      k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;
+    }
+  }
+  ascii+="\x80";
+  while(ascii.length%64-56)ascii+="\x00";
+  for(var i=0;i<ascii.length;i++){
+    var j=ascii.charCodeAt(i);if(j>>8)return "";
+    words[i>>2]|=j<<((3-i)%4)*8;
+  }
+  words[words.length]=(asciiBitLength/maxWord)|0;
+  words[words.length]=asciiBitLength;
+  for(var j=0;j<words.length;){
+    var w=words.slice(j,j+=16),oldHash=hash;
+    hash=hash.slice(0,8);
+    for(var i=0;i<64;i++){
+      var w15=w[i-15],w2=w[i-2];
+      var a=hash[0],e=hash[4];
+      var temp1=hash[7]
+        +(rr(e,6)^rr(e,11)^rr(e,25))
+        +((e&hash[5])^((~e)&hash[6]))
+        +k[i]
+        +(w[i]=(i<16)?w[i]:(w[i-16]
+          +(rr(w15,7)^rr(w15,18)^(w15>>>3))
+          +w[i-7]
+          +(rr(w2,17)^rr(w2,19)^(w2>>>10))
+        )|0);
+      var temp2=(rr(a,2)^rr(a,13)^rr(a,22))
+        +((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+      hash=[(temp1+temp2)|0].concat(hash);
+      hash[4]=(hash[4]+temp1)|0;
+    }
+    for(var i=0;i<8;i++){hash[i]=(hash[i]+oldHash[i])|0;}
+  }
+  for(var i=0;i<8;i++){
+    for(var j=3;j+1;j--){
+      var b=(hash[i]>>(j*8))&255;
+      result+=((b<16)?"0":"")+b.toString(16);
+    }
+  }
+  return result;
+}
+function utf8(s){return unescape(encodeURIComponent(s));}
+function gateUnlocked(){
+  try{
+    if(sessionStorage.getItem("hub-unlocked")==="1")return true;
+    if(Number(localStorage.getItem("hub-unlocked-until")||0)>new Date().getTime())return true;
+  }catch(e){}
+  if(/\.ts\.net$/i.test(location.hostname))return true;
+  return false;
+}
+function buildGate(){
+  if(gateUnlocked())return;
+  var g=document.createElement("div");g.id="gate";
+  g.innerHTML='<div class="t">탁상시계</div><div style="font-size:28px;color:#aaa;margin-bottom:20px">비밀번호를 입력하세요</div>'
+    +'<input id="gatepw" type="password" placeholder="비밀번호"><br>'
+    +'<label><input id="gaterem" type="checkbox" checked> 이 기기에서 30일 동안 기억</label>'
+    +'<button id="gatebtn" type="button">열기</button><div id="gateerr"></div>';
+  document.body.appendChild(g);
+  function tryOpen(){
+    var pw=$("gatepw").value;
+    if(sha256(utf8(pw))===GATE_HASH){
+      try{
+        sessionStorage.setItem("hub-unlocked","1");
+        if($("gaterem").checked)localStorage.setItem("hub-unlocked-until",String(new Date().getTime()+30*24*60*60*1000));
+      }catch(e){}
+      g.parentNode.removeChild(g);
+    }else{
+      $("gateerr").innerHTML="비밀번호가 맞지 않습니다.";
+      $("gatepw").value="";
+    }
+  }
+  $("gatebtn").onclick=tryOpen;
+  $("gatepw").onkeydown=function(ev){if(ev.keyCode===13)tryOpen();};
+}
+buildGate();
+
+/* --- clock --- */
+var DAYS=["일","월","화","수","목","금","토"];
+function tick(){
+  var n=new Date(),h=n.getHours();
+  $("ampm").innerHTML=h<12?"오전":"오후";
+  $("hm").innerHTML=(h%12||12)+":"+pad(n.getMinutes());
+  $("sec").innerHTML=" "+pad(n.getSeconds());
+  $("date").innerHTML=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+DAYS[n.getDay()]+"요일";
+  /* burn-in prevention: shift a few px each minute */
+  var m=n.getMinutes();
+  $("wrap").style.left=((m%5)-2)*2+"px";
+  $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
+  /* night dim 23:00-05:59 */
+  document.body.style.opacity=(h>=23||h<6)?"0.55":"1";
+}
+tick();setInterval(tick,500);
+
+/* --- XHR helper --- */
+function getJSON(url,ok,fail){
+  var x=new XMLHttpRequest();
+  x.open("GET",url,true);
+  x.onreadystatechange=function(){
+    if(x.readyState!==4)return;
+    if(x.status>=200&&x.status<300){
+      try{ok(JSON.parse(x.responseText));}catch(e){if(fail)fail();}
+    }else if(fail)fail();
+  };
+  x.onerror=function(){if(fail)fail();};
+  try{x.send();}catch(e){if(fail)fail();}
+}
+
+/* --- weather: Seongbok-dong, same coords/model as hub --- */
+var CODES={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};
+var lastWeatherOK=false;
+function loadWeather(){
+  var url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080"
+    +"&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min"
+    +"&forecast_days=1&timezone=Asia%2FSeoul&models=ecmwf_ifs025";
+  getJSON(url,function(j){
+    var c=j.current,d=j.daily;
+    $("wtemp").innerHTML=Math.round(c.temperature_2m)+"°";
+    $("wcond").innerHTML="성복동 "+(CODES[c.weather_code]||"");
+    $("whilo").innerHTML="최고 "+Math.round(d.temperature_2m_max[0])+"° · 최저 "+Math.round(d.temperature_2m_min[0])+"°";
+    lastWeatherOK=true;
+  },function(){
+    if(!lastWeatherOK)$("wcond").innerHTML="성복동 날씨 미확인";
+  });
+}
+loadWeather();setInterval(loadWeather,15*60*1000);
+
+/* --- FX: existing heatmap/fx.json (jpy = KRW per 100 JPY) --- */
+var prevFx={usd:null,jpy:null};
+function fmt(v){return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function diffHtml(cur,prev){
+  if(prev===null||cur===prev)return '<span class="flat">-</span>';
+  var d=cur-prev;
+  if(d>0)return '<span class="up">&#9650;'+d.toFixed(2)+'</span>';
+  return '<span class="down">&#9660;'+Math.abs(d).toFixed(2)+'</span>';
+}
+function loadFx(){
+  getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
+    $("fxusd").innerHTML=fmt(j.usd)+"원 "+diffHtml(j.usd,prevFx.usd);
+    $("fxjpy").innerHTML=fmt(j.jpy)+"원 "+diffHtml(j.jpy,prevFx.jpy);
+    prevFx.usd=j.usd;prevFx.jpy=j.jpy;
+    $("fxupd").innerHTML=(j.updated||"")+" 기준 · 변동은 직전 확인 대비";
+  },function(){
+    if(prevFx.usd===null)$("fxupd").innerHTML="환율 미확인";
+  });
+}
+loadFx();setInterval(loadFx,10*60*1000);
+
+/* full reload once a day (04:00) to pick up page updates */
+setInterval(function(){
+  var n=new Date();
+  if(n.getHours()===4&&n.getMinutes()===0&&n.getSeconds()<10)location.reload();
+},5000);
+</script>
+</body>
+</html>
