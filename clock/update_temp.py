@@ -1,10 +1,10 @@
 import json, urllib.request, subprocess, os, datetime
-url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m&timezone=Asia%2FSeoul"
+url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,weather_code,is_day&timezone=Asia%2FSeoul"
 try:
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
     d=json.load(urllib.request.urlopen(req,timeout=15))
     temp=float(d["current"]["temperature_2m"])
-    out={"temp":round(temp),"temp_raw":temp,"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
+    out={"temp":round(temp),"code":d["current"].get("weather_code"),"is_day":d["current"].get("is_day"),"temp_raw":temp,"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
     os.chdir(os.path.expanduser("~/us-top15-perps"))
     subprocess.run(["git","pull","--ff-only","-q"],check=False)
     json.dump(out,open("clock/temp.json","w"))

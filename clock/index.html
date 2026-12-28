@@ -185,10 +185,25 @@ function loadFx(){
 loadFx();setInterval(loadFx,10*60*1000);
 
 /* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
+
+/* weather icon: text symbols safe on old iPad Safari (no color emoji) */
+function wxIcon(code,isDay){
+  if(code===0)return isDay?["\u2600","#ffd60a"]:["\u263E","#cdd6ff"];      /* clear / moon */
+  if(code===1||code===2)return isDay?["\u2600","#ffe27a"]:["\u263E","#cdd6ff"]; /* mainly clear/partly */
+  if(code===3)return ["\u2601","#bbbbbb"];                                  /* overcast */
+  if(code===45||code===48)return ["\u224B","#aaaaaa"];                      /* fog */
+  if(code>=51&&code<=67)return ["\u2602","#6fd3ff"];                       /* drizzle/rain */
+  if(code>=71&&code<=77)return ["\u2603","#ffffff"];                       /* snow */
+  if(code>=80&&code<=82)return ["\u2602","#6fd3ff"];                       /* showers */
+  if(code===85||code===86)return ["\u2603","#ffffff"];                     /* snow showers */
+  if(code>=95)return ["\u26A1","#ffd60a"];                                  /* thunder */
+  return ["\u2600","#ffd60a"];
+}
 function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
-      $("tempval").innerHTML="<span style=\"color:#ffd60a\">\u2600</span> "+j.temp+"\u00B0";
+      var ic=wxIcon(j.code,j.is_day);
+      $("tempval").innerHTML="<span style=\"color:"+ic[1]+"\">"+ic[0]+"</span> "+j.temp+"\u00B0";
       $("tempcol").style.display="block";
     }
   },function(){});
