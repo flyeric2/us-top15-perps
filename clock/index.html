@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-first10-temp5-hum5 -->
+<!-- clock-version: 20261228-tempdesc-humlabel -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:36px 12px 0 12px;text-align:center}
@@ -42,9 +42,12 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
-#temppage{display:none;width:960px;margin:0 auto;padding:120px 12px 0 12px;text-align:center}
+#temppage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
+#wxdesc{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#6fd3ff;white-space:nowrap}
-#humpage{display:none;width:960px;margin:0 auto;padding:120px 12px 0 12px;text-align:center}
+#humpage{display:none;width:960px;margin:0 auto;padding:72px 12px 0 12px;text-align:center}
+#humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#9aa3b8}
+#humlabel svg{vertical-align:-8px;margin-right:18px}
 #bighum{font-size:430px;font-weight:bold;line-height:1.05;color:#7CFC9B;white-space:nowrap}
 @media (min-width:801px){html,body{overflow:hidden}}
 @media (max-width:800px){
@@ -54,9 +57,11 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 .fxval{font-size:130px}
 #tempval{font-size:130px}
 #tempval img{width:104px;height:104px;vertical-align:-12px}
-#temppage{width:744px;padding-top:180px}
+#temppage{width:744px;padding-top:110px}
+#wxdesc{font-size:64px}
 #bigtemp{font-size:340px}
-#humpage{width:744px;padding-top:180px}
+#humpage{width:744px;padding-top:120px}
+#humlabel{font-size:64px}
 #bighum{font-size:340px}
 }
 </style>
@@ -70,8 +75,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div class="col colf"><div class="fxlabel">100엔</div><div class="fxval" id="jpy1" style="color:#ffb340"></div></div>
 </div>
 </div>
-<div id="temppage"><div id="bigtemp"></div></div>
-<div id="humpage"><div id="bighum"></div></div>
+<div id="temppage"><div id="bigtemp"></div><div id="wxdesc"></div></div>
+<div id="humpage"><div id="humlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#9aa3b8"><path d="M12 2.7l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>습도</div><div id="bighum"></div></div>
 <button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
 <div id="fullguide">이 아이패드 사파리는 버튼 전체화면을 지원하지 않습니다.<br>공유 버튼 → 홈 화면에 추가한 뒤,<br>홈 화면 아이콘으로 열면 전체화면으로 뜹니다.</div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
@@ -226,6 +231,30 @@ function wxIcon(code,isDay){
   if(code>=95)return "thunder.png";
   return "";
 }
+function wxText(code,isDay){
+  if(code===0)return isDay?"맑음":"청명함";
+  if(code===1)return isDay?"대체로 맑음":"대체로 청명함";
+  if(code===2)return "구름 조금";
+  if(code===3)return "흐림";
+  if(code===45||code===48)return "안개";
+  if(code===51||code===53||code===55)return "이슬비";
+  if(code===56||code===57)return "어는 이슬비";
+  if(code===61)return "약한 비";
+  if(code===63)return "비";
+  if(code===65)return "강한 비";
+  if(code===66||code===67)return "어는 비";
+  if(code===71)return "약한 눈";
+  if(code===73)return "눈";
+  if(code===75)return "강한 눈";
+  if(code===77)return "싸락눈";
+  if(code===80)return "약한 소나기";
+  if(code===81)return "소나기";
+  if(code===82)return "강한 소나기";
+  if(code===85||code===86)return "눈 소나기";
+  if(code===95)return "천둥번개";
+  if(code===96||code===99)return "우박 동반 천둥";
+  return "";
+}
 function fxHl(id,chg){
   var el=$(id);
   if(typeof chg==="number"&&(chg>=1||chg<=-1)){
@@ -239,6 +268,7 @@ function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       $("bigtemp").innerHTML=j.temp+"\u00B0";
+      $("wxdesc").innerHTML=wxText(j.code,j.is_day);
       if(typeof j.hum==="number")$("bighum").innerHTML=j.hum+"%";
       fxHl("usd1",j.usd_chg);fxHl("jpy1",j.jpy_chg);
     }
