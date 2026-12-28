@@ -1,0 +1,17 @@
+import json, urllib.request, subprocess, os, datetime
+url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m&timezone=Asia%2FSeoul"
+try:
+    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+    d=json.load(urllib.request.urlopen(req,timeout=15))
+    temp=float(d["current"]["temperature_2m"])
+    out={"temp":round(temp),"temp_raw":temp,"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
+    os.chdir(os.path.expanduser("~/us-top15-perps"))
+    subprocess.run(["git","pull","--ff-only","-q"],check=False)
+    json.dump(out,open("clock/temp.json","w"))
+    subprocess.run(["git","add","clock/temp.json"],check=True)
+    r=subprocess.run(["git","commit","-qm","clock temp update"],capture_output=True)
+    if r.returncode==0:
+        subprocess.run(["git","push","-q"],check=True)
+    print("temp",out)
+except Exception as e:
+    print("temp fail",e)
