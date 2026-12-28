@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 28일 22:17",
+  "updated_at": "12월 28일 23:17",
   "outlets": [
     {
       "id": "001",
@@ -51,6 +51,26 @@
       "press_url": "https://media.naver.com/press/032",
       "items": [
         {
+          "title": "7년 만에 모인 인천대 학생들···‘대법원장 탄핵·유담 교수 임용 의혹’ 규탄",
+          "url": "https://www.khan.co.kr/article/202612282258001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "척 슈머 “쿠바 공습, 통보 못 받아”···트럼프와 진실 공방",
+          "url": "https://www.khan.co.kr/article/202612282243001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "또 의회 승인 없이 때렸다…‘전쟁 권한 남용’ 공화당도 비판",
+          "url": "https://www.khan.co.kr/article/202612282232005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "친청계, 김민석 징계청원 기각에 “도저히 받아들일 수 없어···최민희보다 엄중한 책임 물어야”",
+          "url": "https://www.khan.co.kr/article/202612282222001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
           "title": "대학가 번지는 대법원장 탄핵소추 규탄···‘한국외대·한국공학대’도 결의안 채택",
           "url": "https://www.khan.co.kr/article/202612282205001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
@@ -64,26 +84,6 @@
           "title": "[속보]민주당 윤리심판원, ‘신천지 의혹 제기’ 김민석 징계 청원 기각",
           "url": "https://www.khan.co.kr/article/202612282153001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
-        },
-        {
-          "title": "전북대도 ‘대법원장 탄핵소추 규탄’···학생 95.3% 찬성",
-          "url": "https://www.khan.co.kr/article/202612282148001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "쿠바 공습…트럼프 ‘3번째 전쟁’",
-          "url": "https://www.khan.co.kr/article/202612282131035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "이 대통령 “내가 독재? 국힘은 반성부터 하라”",
-          "url": "https://www.khan.co.kr/article/202612282131025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "출범 4년 국교위 ‘맹탕 청사진’…대입 개편 미루고 원론 되풀이",
-          "url": "https://www.khan.co.kr/article/202612282131015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
         }
       ]
     },
@@ -94,38 +94,38 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
-          "title": "트럼프, 이란 이어 쿠바까지 때렸다…중남미 긴장 최고조",
+          "title": "광주교대도 대법원장 탄핵소추 규탄…조선대·목포대 대기 중",
+          "url": "https://www.hani.co.kr/arti/area/honam/1294069.html",
+          "thumb": ""
+        },
+        {
+          "title": "인천대, ‘유담 교수 임용 청탁·대법원장 탄핵’ 규탄 의결",
+          "url": "https://www.hani.co.kr/arti/area/capital/1294068.html",
+          "thumb": ""
+        },
+        {
+          "title": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
+          "url": "https://www.hani.co.kr/arti/politics/assembly/1294067.html",
+          "thumb": ""
+        },
+        {
+          "title": "트럼프, 쿠바까지 때렸다…중남미 긴장 최고조",
           "url": "https://www.hani.co.kr/arti/international/america/1294066.html",
           "thumb": ""
         },
         {
-          "title": "김민석 징계 기각에 정청래 반발…“공동체가 위험에 빠진다, 큰일”",
+          "title": "김민석 징계 기각에 정청래 “아니면 말고 식…납득할 수 없다”",
           "url": "https://www.hani.co.kr/arti/politics/politics_general/1294065.html",
           "thumb": ""
         },
         {
-          "title": "“F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
+          "title": "미 “F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
           "url": "https://www.hani.co.kr/arti/international/america/1294064.html",
           "thumb": ""
         },
         {
           "title": "전북대, 대법원장 탄핵소추 규탄 결의안 95.3% 찬성",
           "url": "https://www.hani.co.kr/arti/area/honam/1294062.html",
-          "thumb": ""
-        },
-        {
-          "title": "[속보] 민주당 윤리심판원, 김민석 징계청원 기각",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1294060.html",
-          "thumb": ""
-        },
-        {
-          "title": "중·러·이란 “쿠바 공습은 침략”…유럽도 “국제법 위반”",
-          "url": "https://www.hani.co.kr/arti/international/international_general/1294059.html",
-          "thumb": ""
-        },
-        {
-          "title": "울산서 60대 환경미화원 숨져… 청소차 끼임 추정",
-          "url": "https://www.hani.co.kr/arti/area/yeongnam/1294058.html",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "\"다정했던 황정민, 도끼눈 뜨고 노려봐\"…현봉식, 데뷔작 '국제시장'서 굴욕",
-          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GVTGCNBVGIYTAMLGME3TANRUHE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MJSTQNZTGI3WGZRRHA2WMOBQGE.jpg?auth=2788474c512899b958315d1f026737d8666d17170636261f78e6c0bd84b7646a&smart=true&width=700&height=369"
-        },
-        {
-          "title": "‘원조 잘생쁨’ 노민우, 청순 긴머리도 찰떡",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GA2GCOLFGVSTQNJXGE4TMMBYHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/MRRTSMTFHA2DCMDGGRRTQOBVMU.jpg?auth=f7bb592aaef5c1cd1f10bc8177caa89d8291d9c852ac996c89016d99806e699c&smart=true&width=530&height=942"
-        },
-        {
           "title": "“쿠바에 자유를”… 美 쿠바 공습에 환호한 ‘리틀 아바나’",
           "url": "https://www.chosun.com/international/mideast-africa-latin/2026/12/28/GMRD67NGJZGTFPI45O5REAWGOU/",
           "thumb": "https://www.chosun.com/resizer/v2/KQHS34ES5NMTNPEF6RNWGRDQVI.jpg?auth=bf0731c4110afabc4de8c5cecc774ee3c18bb2c5ee5472d76774b3b4f1a4739e&smart=true&width=5472&height=3648"
         },
         {
-          "title": "수지 ‘하트가 깨져도 로맨틱’ 국민 첫사랑의 이별 도전",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MI2GCYLDGI3TKODDGAYDOOBXMM/",
-          "thumb": "https://www.chosun.com/resizer/v2/MFQTEMDBMNSWKOLBGAZTCNBXGI.jpg?auth=017223ea33a83fdd0b71ecdbad0209782be8547fc0f76b3307292baebd7f1aa6&smart=true&width=530&height=942"
+          "title": "경북대 학생총회에 5746명... 정족수 3배, 가장 많이 모였다",
+          "url": "https://www.chosun.com/national/regional/2026/12/28/QDHUIV5LXVEPPOR7MLOZJA7AWA/",
+          "thumb": "https://www.chosun.com/resizer/v2/7MBTA5Y2EBI57BGXPG3CU2WJPU.JPG?auth=e288cfb735f50f7794b58d3a2d5ad8f5e71f825078e1ab495ea72acd8fb9c228&smart=true&width=4550&height=3263"
         },
         {
-          "title": "클라라, 13년 전 ‘레깅스 시구 논란’..결국 사과 “몸매 좋아 보이려..죄송”",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/HA3DSZLFME4WMZBZGYZWINTEMM/",
-          "thumb": "https://www.chosun.com/resizer/v2/GQ3TAYJRGM4WIMDGGM2GKZJQG4.jpg?auth=b16303ae7839165e22ab45576681d845c24e2f0db8f8c3c2e71fea3c9f7ddd20&smart=true&width=600&height=338"
+          "title": "손연재, 3살 子와 '함박눈' 데이트…30억 기부→둘째 임신 준비중",
+          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/28/G5RWKZLDGA4GIMBYGI4GKNBYGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/GI2DKZBXMYZWCNZVGFSDQZJSHA.jpg?auth=6f5753d7b4daf0f45dd942b5d36e55a1552a7bacbb2735753be97ee41c8e45cb&smart=true&width=700&height=466"
         },
         {
-          "title": "김민석 ‘신천지’ 징계 기각... 與 계파 갈등 격화할 듯",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/28/7QNBK2YJV5H6HCRRALI3ZNDN4M/",
-          "thumb": "https://www.chosun.com/resizer/v2/YNRKVCPPDZATJJ7ESYYAVV3NCI.jpg?auth=82c6ae7eb4659792e208f281d639283fe60eb0771b8284271d39e3c24b36a27d&smart=true&width=5500&height=3572"
+          "title": "李, 한준호 논란 의식했나... 당일 오전 공지해 ‘장관 임명장’ 수여",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/28/ELIY2USXKBGGLKAOHCMPTUM6ZA/",
+          "thumb": "https://www.chosun.com/resizer/v2/W7WD4DBAAJGG3ADVYTMXYWOXPQ.JPG?auth=8d9efe55c8c4cd3e98e1c108caff0dc0ab04faa7f424c5f193ddd1c91aa819b4&smart=true&width=2488&height=1400"
         },
         {
-          "title": "'이정현 시대 열렸다!' 데뷔 첫 KBL 올스타 투표 1위...신인 김승우+이주영 나란히 첫 올스타 선발",
-          "url": "https://www.chosun.com/sports/basketball/2026/12/28/GE2WKNJYGRRGCNRSGBQWGNBXMI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GEZTGNBXMNSDAMBRMI4GGMLBGM.jpg?auth=8178764c871adf8c9ca96982a1885e2f48c9ce85af1f656cb3d586508e3fd63e&smart=true&width=650&height=433"
+          "title": "'민폐 하객 논란' 유시은 \"♥이관희, 박보검 닮았다\" 자랑",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MFRTAZRSMQ4DQNJSGU2TCNZYMY/",
+          "thumb": "https://www.chosun.com/resizer/v2/GVSTAYRQMI3TQZBWMVTGIMDGME.png?auth=c2f4e461c56cf093b390d15fb3d95f43c3b84ef2ec2bdc631b24a4b97a1fc65e&smart=true&width=530&height=851"
+        },
+        {
+          "title": "\"사랑만 해도 시간 아까워\" '신민아♥' 김우빈, 하나도 못 숨기는 사랑꾼 면모",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/ME3DIMJVG5RGMM3GMY2TIOBVGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/MY4DGZBTMEYDOZLGGNSTGMBRHE.png?auth=55f9698403496e1f9c70766ecb711d0a30d8e56031058f081439cf0200651876&smart=true&width=650&height=353"
+        },
+        {
+          "title": "\"완판행렬\" KCM, ♥아내는 화장품 대표·딸은 인플루언서 데뷔..온 가족이 '경사'",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GRSWGMRXGZQTIOJTMM2TOYRVGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GVTDGNRRHFQTONZZMQ3WEOJYGQ.jpg?auth=6a47ce9776adbdbd3436bd95a75c0774460679e2907f0bf80750fa2bc8d18dbf&smart=true&width=600&height=500"
         }
       ]
     },
@@ -179,6 +179,11 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/055",
       "items": [
+        {
+          "title": "민주당 윤리심판원, 김민석 징계 청원 기각…친청계 \"공정과 상식 어디에\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913369&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261224/202253291_1280.jpg"
+        },
         {
           "title": "미 의회 보고서, \"한국이 전작권 전환 지연 우려\"",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913187&plink=RSSLINK&cooper=RSSREADER",
@@ -208,11 +213,6 @@
           "title": "김민석 '청년 일자리 확대'로 정면돌파",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913171&plink=RSSLINK&cooper=RSSREADER",
           "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202254197_1280.jpg"
-        },
-        {
-          "title": "외교부, 쿠바 여행경보 '출국 권고' 상향…\"교민 피해 없어\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913281&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20260829/202217159_1280.jpg"
         }
       ]
     },
@@ -223,6 +223,11 @@
       "press_url": "https://media.naver.com/press/437",
       "items": [
         {
+          "title": "\"미국은 쿠바서 손 떼라\" 열받은 전세계 공산당 규탄",
+          "url": "https://news.jtbc.co.kr/article/NB12335202",
+          "thumb": ""
+        },
+        {
           "title": "카이스트, 15년 만에 학생총회…94.2% 찬성으로 대법원장 탄핵 규탄 결의안 가결",
           "url": "https://news.jtbc.co.kr/article/NB12335199",
           "thumb": ""
@@ -230,11 +235,6 @@
         {
           "title": "민주당 윤리심판원, 김민석 '신천지 발언' 징계 청원 기각",
           "url": "https://news.jtbc.co.kr/article/NB12335197",
-          "thumb": ""
-        },
-        {
-          "title": "쿠바, 미 공습에 \"정당화될 수 없는 침략 행위…국제법 위반\"",
-          "url": "https://news.jtbc.co.kr/article/NB12335196",
           "thumb": ""
         },
         {
@@ -266,6 +266,11 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "가슴 키우려다 그만...'여성 가슴' 돼버린 남성",
+          "url": "https://www.etnews.com/20261228000304",
+          "thumb": ""
+        },
+        {
           "title": "美, 쿠바 정밀 타격…韓 금융·산업·안보 영향 촉각",
           "url": "https://www.etnews.com/20261228000427",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "[속보] 트럼프 “쿠바 군사시설 정밀 타격…공격용 무기 제거”",
           "url": "https://www.etnews.com/20261228000404",
           "thumb": ""
-        },
-        {
-          "title": "현판도 못 단 방미통위…통합미디어법·미디어발전위 '빈손'으로 해 넘긴다",
-          "url": "https://www.etnews.com/20261228000355",
-          "thumb": ""
         }
       ]
     },
@@ -308,6 +308,26 @@
       "cat": "경제",
       "press_url": "https://media.naver.com/press/008",
       "items": [
+        {
+          "title": "美 공습에 하늘길도 막혔다…미·유럽, 여객기 쿠바 영공 비행 금지",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122822291840772",
+          "thumb": ""
+        },
+        {
+          "title": "외교부, 쿠바 전역 여행경보 3단계…\"우리 국민 피해 없어\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/28/2026122822153554836",
+          "thumb": ""
+        },
+        {
+          "title": "\"국제법 위반, 추가 공격 자제해야\"…유럽도 美 쿠바 공습 규탄",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122822114992066",
+          "thumb": ""
+        },
+        {
+          "title": "의사들 개인정보도 털렸다…해킹 사흘 만에 알아챈 의협",
+          "url": "https://www.mt.co.kr/society/2026/12/28/2026122821485269005",
+          "thumb": ""
+        },
         {
           "title": "'손가락 골절' 우리카드 한태준, V리그 올스타전 불발→현대캐피탈 황승빈 대체 발탁",
           "url": "https://www.mt.co.kr/sports/2026/12/28/2026122821592467065",
@@ -319,28 +339,8 @@
           "thumb": ""
         },
         {
-          "title": "경주시 6급 공무원, 캄보디아에서 '인신매매 미수' 혐의 구금",
+          "title": "캄보디아 출장 갔다가 '인신매매 미수' 혐의 구금…경주시 공무원에 무슨 일",
           "url": "https://www.mt.co.kr/society/2026/12/28/2026122821043535741",
-          "thumb": ""
-        },
-        {
-          "title": "김민석 징계청원 '기각'…與 윤리심판원 \"신천지 의혹, 정치 의견 표명일뿐\"",
-          "url": "https://www.mt.co.kr/politics/2026/12/28/2026122817215363513",
-          "thumb": ""
-        },
-        {
-          "title": "'한라산 폭격기' 고지원, 사랑의 열매에 2000만원 기부...\"롤모델 박인비 선배처럼 나눔 실천\"",
-          "url": "https://www.mt.co.kr/culture/2026/12/28/2026122821433788861",
-          "thumb": ""
-        },
-        {
-          "title": "'쿠바 공습 충격' 비트코인, 또 5만달러 붕괴…美 선물도 하락",
-          "url": "https://www.mt.co.kr/world/2026/12/28/2026122821390965414",
-          "thumb": ""
-        },
-        {
-          "title": "대한체육회, 기관 최초 권익위 청렴교육 우수기관 선정 \"국민에게 신뢰받는 체육행정 구현\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122821400498175",
           "thumb": ""
         }
       ]
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "새해 첫 달 기업경기 전망 95.9…내수 꺾이고 재고 부담 커져",
-          "url": "https://www.fnnews.com/news/202612280957432954",
+          "title": "422억 투입 육군합성전장훈련체계 개발 성공, 시·공간 제약 넘는 통합훈련 시대",
+          "url": "https://www.fnnews.com/news/202612281057575395",
           "thumb": ""
         },
         {
-          "title": "현대차 '아트리아 AI' vs 엔비디아… 도심서 자율주행 맞대결",
-          "url": "https://www.fnnews.com/news/202612281014378828",
+          "title": "일본 혈액암 환자에게 선택지 하나 더… 셀트리온 트룩시마 허가",
+          "url": "https://www.fnnews.com/news/202612280928383507",
           "thumb": ""
         },
         {
-          "title": "이원진 삼성전자 사장, \"집 안의 세상 이해하는 TV로 진화\"..에이전틱 AI 승부수",
-          "url": "https://www.fnnews.com/news/202612281016119640",
+          "title": "이제 서울 오피스텔 준공 정보도 '한눈에' 본다",
+          "url": "https://www.fnnews.com/news/202612280804200845",
           "thumb": ""
         },
         {
-          "title": "전국 8개 인문학 사업단 제주서 손잡았다… 연구비·연구자 처우 공동 대응",
-          "url": "https://www.fnnews.com/news/202612281006023528",
+          "title": "CU 또 개인정보 유출…이번엔 점주·근무자 등 4만8000여명",
+          "url": "https://www.fnnews.com/news/202612281050441988",
           "thumb": ""
         },
         {
-          "title": "연말연시 부산도시철도 막차 연장...70회 추가 운행",
-          "url": "https://www.fnnews.com/news/202612281013018556",
+          "title": "에버랜드·캐리비안 베이 '먼작귀' 효과 톡톡…입장객 최대 50% 증가",
+          "url": "https://www.fnnews.com/news/202612281108282075",
           "thumb": ""
         },
         {
-          "title": "\"우회전 사고 예방\"…티맵, 횡단보도 파란불 남은시간도 알려준다",
-          "url": "https://www.fnnews.com/news/202612280904139598",
+          "title": "\"죄 있어도 절차 지켜야\"...대법, 재판 강행한 원심 파기환송",
+          "url": "https://www.fnnews.com/news/202612281101372055",
           "thumb": ""
         },
         {
-          "title": "사미자 수입 없는데...\"건강보험료 월 120만원 낸다\" 이유 알고 보니",
-          "url": "https://www.fnnews.com/news/202612280935353538",
+          "title": "두피 흉터에 모발이식을 하면 흉터를 가릴 수 있을까? [김진오의 탈모탈출]",
+          "url": "https://www.fnnews.com/news/202612281032454666",
           "thumb": ""
         }
       ]
@@ -405,13 +405,13 @@
           "thumb": ""
         },
         {
-          "title": "헌재,  재판관 회피 없이 曺탄핵심판 진행…\"그대로 진행\"",
-          "url": "https://www.nocutnews.co.kr/news/6628162",
+          "title": "김민석 '신천지 발언' 징계 기각…친청 \"납득 못해\"",
+          "url": "https://www.nocutnews.co.kr/news/6628197",
           "thumb": ""
         },
         {
-          "title": "與윤리심판원 \"김민석 신천지 발언, 징계 대상 아냐\"",
-          "url": "https://www.nocutnews.co.kr/news/6628195",
+          "title": "헌재,  재판관 회피 없이 曺탄핵심판 진행…\"그대로 진행\"",
+          "url": "https://www.nocutnews.co.kr/news/6628162",
           "thumb": ""
         },
         {
