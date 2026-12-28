@@ -10,17 +10,15 @@
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
-#date{font-size:64px;font-weight:bold;color:#ffd60a;line-height:1.15;letter-spacing:1px}
-#clock{font-size:360px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
+#clock{font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
-.fxlabel{font-size:46px;font-weight:bold;color:#aaa;text-align:center;line-height:1.2}
-.fxval{font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
+.fxlabel{font-size:52px;font-weight:bold;color:#aaa;text-align:center;line-height:1.2}
+.fxval{font-size:110px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 .fxdiff{font-size:38px;font-weight:bold}
 #fxusd{color:#7CFC9B}
 #fxjpy{color:#ffb340}
-#fxupd{font-size:28px;color:#888;text-align:center;margin-top:14px;clear:both}
 .up{color:#ff5a5a}.down{color:#5aa2ff}.flat{color:#888}
 #gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
 #gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
@@ -30,16 +28,14 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #gateerr{font-size:28px;color:#ff6b6b;min-height:38px;margin-top:16px}
 @media (max-width:800px){
 #wrap{width:744px}
-#date{font-size:48px}
-#clock{font-size:280px}
+#clock{font-size:285px}
 .col{float:none;width:100%;margin-bottom:26px}
-.fxval{font-size:118px}
+.fxval{font-size:130px}
 }
 </style>
 </head>
 <body>
 <div id="wrap">
-<div id="date">--월 --일 -요일</div>
 <div id="clock"><span id="hm">--:--</span></div>
 <div id="bottom">
 <div class="col colf">
@@ -50,7 +46,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div class="fxlabel">100엔</div>
 <div class="fxval" id="fxjpy">--</div>
 </div>
-<div id="fxupd">환율 불러오는 중</div>
 </div>
 </div>
 <script>
@@ -147,11 +142,9 @@ function buildGate(){
 buildGate();
 
 /* --- clock --- */
-var DAYS=["일","월","화","수","목","금","토"];
 function tick(){
   var n=new Date(),h=n.getHours();
   $("hm").innerHTML=pad(h)+":"+pad(n.getMinutes());
-  $("date").innerHTML=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+DAYS[n.getDay()]+"요일";
   /* burn-in prevention: shift a few px each minute */
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
@@ -189,10 +182,7 @@ function loadFx(){
     $("fxusd").innerHTML=fmt(j.usd)+"원<br><span class=\"fxdiff\">"+diffHtml(j.usd,prevFx.usd)+"</span>";
     $("fxjpy").innerHTML=fmt(j.jpy)+"원<br><span class=\"fxdiff\">"+diffHtml(j.jpy,prevFx.jpy)+"</span>";
     prevFx.usd=j.usd;prevFx.jpy=j.jpy;
-    $("fxupd").innerHTML=(j.updated||"")+" 기준 · 변동은 직전 확인 대비";
-  },function(){
-    if(prevFx.usd===null)$("fxupd").innerHTML="환율 미확인";
-  });
+  },function(){});
 }
 loadFx();setInterval(loadFx,10*60*1000);
 
