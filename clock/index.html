@@ -1,69 +1,25 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=1024, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-wximg72 -->
+<!-- clock-version: 20261228-stream1 Mac mini image streaming; web version backed up in git history and ~/clock-stream/index-web-backup.html on Mac mini -->
 <style>
-html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
-#wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
-#colon{display:inline-block;width:0.32em;text-align:center}
-#clock{min-height:388px;font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
-#bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
-.col{float:left;text-align:center}
-.colf{width:33.33%}
-.fxlabel{height:54px;font-size:44px;font-weight:bold;color:#aaa;text-align:center;line-height:54px}
-.fxval{min-height:104px;font-size:92px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
-#tempval{color:#6fd3ff;font-size:92px;line-height:1.12}
-#tempval img{width:72px;height:72px;vertical-align:-10px}
-#fxusd{color:#7CFC9B}
-#fxjpy{color:#ffb340}
-#gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+img.frame{position:absolute;left:0;top:0;width:1024px;height:768px}
+#gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px;color:#fff;font-family:Helvetica,Arial,sans-serif}
 #gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
 #gate input[type=password]{font-size:34px;padding:14px;width:420px;text-align:center;border-radius:12px;border:2px solid #555;background:#222;color:#fff}
 #gate button{font-size:34px;font-weight:bold;padding:14px 44px;margin-top:22px;border-radius:12px;border:0;background:#5e5ce6;color:#fff}
 #gate label{font-size:26px;color:#ccc;display:block;margin-top:20px}
 #gateerr{font-size:28px;color:#ff6b6b;min-height:38px;margin-top:16px}
-@media (max-width:800px){
-#wrap{width:744px}
-#clock{font-size:285px}
-.col{float:none;width:100%;margin-bottom:26px}
-.fxval{font-size:130px}
-#tempval{font-size:130px}
-#tempval img{width:104px;height:104px;vertical-align:-12px}
-}
-</style>
-</head>
-<body>
-<div id="wrap">
-<div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
-<div id="bottom">
-<div class="col colf" id="tempcol" style="display:none">
-<div class="fxlabel">온도</div>
-<div class="fxval" id="tempval"></div>
-</div>
-<div class="col colf">
-<div class="fxlabel">1달러</div>
-<div class="fxval" id="fxusd"></div>
-</div>
-<div class="col colf">
-<div class="fxlabel">100엔</div>
-<div class="fxval" id="fxjpy"></div>
-</div>
-</div>
-</div>
+</style></head><body>
+<img class="frame" id="a"><img class="frame" id="b" style="visibility:hidden">
 <script>
-/* ES5 only: iPad 2 (iOS 9.3.5) Safari compatible. No fetch/grid/CSS vars/arrow functions. */
-function pad(n){return (n<10?"0":"")+n;}
+/* ES5 only: iPad 2 Safari. Mac mini renders 1024x768 image; this page only swaps images. */
 function $(id){return document.getElementById(id);}
-
-/* --- password gate: same hash and unlock storage as hub password-gate.js,
-       but pure-JS SHA-256 because old Safari lacks crypto.subtle/TextEncoder --- */
 var GATE_HASH="2e355fa8b5acf07f4608835401e5a6144f25c505ed9d2689f93df6382890a79c";
 function sha256(ascii){
   function rr(v,a){return (v>>>a)|(v<<(32-a));}
@@ -149,77 +105,14 @@ function buildGate(){
   $("gatepw").onkeydown=function(ev){if(ev.keyCode===13)tryOpen();};
 }
 buildGate();
-
-/* --- clock --- */
+var cur=$("a"),nxt=$("b"),fails=0,busy=false;
 function tick(){
-  var n=new Date(),h=n.getHours();
-  $("hh").innerHTML=pad(h);
-  $("mm").innerHTML=pad(n.getMinutes());
-  $("colon").style.visibility=(n.getSeconds()%2===0)?"visible":"hidden";
-  /* burn-in prevention: shift a few px each minute */
-  var m=n.getMinutes();
-  $("wrap").style.left=((m%5)-2)*2+"px";
-  $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
-  /* night dim 23:00-05:59 */
-  document.body.style.opacity=(h>=23||h<6)?"0.55":"1";
+  if(busy)return; busy=true;
+  var im=new Image();
+  im.onload=function(){busy=false;fails=0;nxt.src=im.src;nxt.style.visibility="visible";cur.style.visibility="hidden";var t=cur;cur=nxt;nxt=t;};
+  im.onerror=function(){busy=false;fails++;};
+  im.src="https://macmini.taild5b271.ts.net:10000/clock/frame.png?t="+(new Date().getTime());
 }
-tick();setInterval(tick,500);
-
-/* --- XHR helper --- */
-function getJSON(url,ok,fail){
-  var x=new XMLHttpRequest();
-  x.open("GET",url,true);
-  x.onreadystatechange=function(){
-    if(x.readyState!==4)return;
-    if(x.status>=200&&x.status<300){
-      try{ok(JSON.parse(x.responseText));}catch(e){if(fail)fail();}
-    }else if(fail)fail();
-  };
-  x.onerror=function(){if(fail)fail();};
-  try{x.send();}catch(e){if(fail)fail();}
-}
-
-/* --- FX: existing heatmap/fx.json (jpy = KRW per 100 JPY) --- */
-function fmt(v){return v.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
-function loadFx(){
-  getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
-    $("fxusd").innerHTML=fmt(j.usd)+"원";
-    $("fxjpy").innerHTML=fmt(j.jpy)+"원";
-  },function(){});
-}
-loadFx();setInterval(loadFx,10*60*1000);
-
-/* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
-
-/* weather icon: text symbols safe on old iPad Safari (no color emoji) */
-function wxIcon(code,isDay){
-  if(code===0)return isDay?"sun.png":"moon.png";
-  if(code===1||code===2)return isDay?"sun.png":"moon.png";
-  if(code===3)return "cloud.png";
-  if(code===45||code===48)return "fog.png";
-  if(code>=51&&code<=67)return "rain.png";
-  if(code>=71&&code<=77)return "snow.png";
-  if(code>=80&&code<=82)return "rain.png";
-  if(code===85||code===86)return "snow.png";
-  if(code>=95)return "thunder.png";
-  return "sun.png";
-}
-function loadTemp(){
-  getJSON("temp.json?t="+new Date().getTime(),function(j){
-    if(j&&typeof j.temp==="number"){
-      var ic=wxIcon(j.code,j.is_day);
-      $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0";
-      $("tempcol").style.display="block";
-    }
-  },function(){});
-}
-loadTemp();setInterval(loadTemp,10*60*1000);
-
-/* full reload once a day (04:00) to pick up page updates */
-setInterval(function(){
-  var n=new Date();
-  if(n.getHours()===4&&n.getMinutes()===0&&n.getSeconds()<10)location.reload();
-},5000);
-</script>
-</body>
-</html>
+tick();setInterval(tick,1000);
+setInterval(function(){var n=new Date();if(n.getHours()===4&&n.getMinutes()===0)location.reload();},30000);
+</script></body></html>
