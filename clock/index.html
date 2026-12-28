@@ -10,12 +10,12 @@
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
-#clock{font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
+#clock{min-height:388px;font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
 .fxlabel{font-size:52px;font-weight:bold;color:#aaa;text-align:center;line-height:1.2}
-.fxval{font-size:120px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
+.fxval{min-height:134px;font-size:120px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 #fxusd{color:#7CFC9B}
 #fxjpy{color:#ffb340}
 #gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
@@ -34,15 +34,15 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </head>
 <body>
 <div id="wrap">
-<div id="clock"><span id="hm">--:--</span></div>
+<div id="clock"><span id="hm"></span></div>
 <div id="bottom">
 <div class="col colf">
 <div class="fxlabel">1달러</div>
-<div class="fxval" id="fxusd">--</div>
+<div class="fxval" id="fxusd"></div>
 </div>
 <div class="col colf">
 <div class="fxlabel">100엔</div>
-<div class="fxval" id="fxjpy">--</div>
+<div class="fxval" id="fxjpy"></div>
 </div>
 </div>
 </div>
