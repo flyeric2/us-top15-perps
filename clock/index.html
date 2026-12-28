@@ -10,6 +10,7 @@
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
+#colon{display:inline-block;width:0.32em;text-align:center}
 #clock{min-height:388px;font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
@@ -35,7 +36,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </head>
 <body>
 <div id="wrap">
-<div id="clock"><span id="hm"></span></div>
+<div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
 <div id="bottom">
 <div class="col colf" id="tempcol" style="display:none">
 <div class="fxlabel">온도</div>
@@ -147,7 +148,9 @@ buildGate();
 /* --- clock --- */
 function tick(){
   var n=new Date(),h=n.getHours();
-  $("hm").innerHTML=pad(h)+":"+pad(n.getMinutes());
+  $("hh").innerHTML=pad(h);
+  $("mm").innerHTML=pad(n.getMinutes());
+  $("colon").style.visibility=(n.getSeconds()%2===0)?"visible":"hidden";
   /* burn-in prevention: shift a few px each minute */
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
@@ -185,7 +188,7 @@ loadFx();setInterval(loadFx,10*60*1000);
 function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
-      $("tempval").innerHTML=j.temp+"\u00B0";
+      $("tempval").innerHTML="<span style=\"color:#ffd60a\">\u2600</span> "+j.temp+"\u00B0";
       $("tempcol").style.display="block";
     }
   },function(){});
