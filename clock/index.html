@@ -167,7 +167,7 @@ function getJSON(url,ok,fail){
 }
 
 /* --- FX: existing heatmap/fx.json (jpy = KRW per 100 JPY) --- */
-function fmt(v){return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function fmt(v){return v.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
 function loadFx(){
   getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
     $("fxusd").innerHTML=fmt(j.usd)+"원";
