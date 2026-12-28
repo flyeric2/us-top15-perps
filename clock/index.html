@@ -8,12 +8,13 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-wximg72 -->
+<!-- clock-version: 20261228-date-nightdim-hilo -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
 #colon{display:inline-block;width:0.32em;text-align:center}
 #clock{min-height:388px;font-size:380px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
+#dateline{font-size:40px;font-weight:bold;color:#bbb;line-height:1.2;min-height:48px;margin-top:2px}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:33.33%}
@@ -42,6 +43,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <body>
 <div id="wrap">
 <div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
+<div id="dateline"></div>
 <div id="bottom">
 <div class="col colf" id="tempcol" style="display:none">
 <div class="fxlabel">온도</div>
@@ -160,8 +162,12 @@ function tick(){
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
   $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
-  /* night dim 23:00-05:59 */
-  document.body.style.opacity=(h>=23||h<6)?"0.55":"1";
+  /* date line */
+  var wd=["\uc77c\uc694\uc77c","\uc6d4\uc694\uc77c","\ud654\uc694\uc77c","\uc218\uc694\uc77c","\ubaa9\uc694\uc77c","\uae08\uc694\uc77c","\ud1a0\uc694\uc77c"];
+  var ds=(n.getMonth()+1)+"\uc6d4 "+n.getDate()+"\uc77c "+wd[n.getDay()];
+  if($("dateline").innerHTML!==ds)$("dateline").innerHTML=ds;
+  /* night dim: 23:00-23:59 0.45, 00:00-05:59 0.30 (stronger after midnight) */
+  document.body.style.opacity=(h<6)?"0.30":((h>=23)?"0.45":"1");
 }
 tick();setInterval(tick,500);
 
@@ -208,7 +214,9 @@ function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       var ic=wxIcon(j.code,j.is_day);
-      $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0";
+      var hl="";
+      if(typeof j.hi==="number"&&typeof j.lo==="number")hl=" <span style=\"font-size:34px;color:#9ad\">\u2191"+j.hi+"\u00B0\u2193"+j.lo+"\u00B0</span>";
+      $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0"+hl;
       $("tempcol").style.display="block";
     }
   },function(){});
