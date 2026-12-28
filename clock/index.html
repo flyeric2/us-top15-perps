@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-stream2-diag-fallback -->
+<!-- clock-version: 20261228-wximg72 -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -37,14 +37,9 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #tempval{font-size:130px}
 #tempval img{width:104px;height:104px;vertical-align:-12px}
 }
-img.frame{position:absolute;left:0;top:0;width:1024px;height:768px;z-index:50}
-#status{position:fixed;left:0;bottom:0;width:100%;z-index:60;text-align:center;font-size:22px;color:#ffd60a;background:rgba(0,0,0,0.65);padding:8px 0;font-family:Helvetica,Arial,sans-serif}
-#status a{color:#6fd3ff}
 </style>
 </head>
 <body>
-<img class="frame" id="fa" style="visibility:hidden"><img class="frame" id="fb" style="visibility:hidden">
-<div id="status">맥미니 이미지 불러오는 중…</div>
 <div id="wrap">
 <div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
 <div id="bottom">
@@ -225,43 +220,6 @@ setInterval(function(){
   var n=new Date();
   if(n.getHours()===4&&n.getMinutes()===0&&n.getSeconds()<10)location.reload();
 },5000);
-</script>
-<script>
-/* --- Mac mini image streaming with diagnostics + web-clock fallback ---
-   iPad 2 (iOS 9) may reject the Funnel Let's Encrypt TLS chain, so try
-   https Funnel first, then home-LAN http; if all fail, the web clock
-   underneath stays visible (never a black screen) and we keep retrying. */
-var SOURCES=[
- "https://macmini.taild5b271.ts.net:10000/clock/frame.jpg",
- "http://macmini.local:8768/frame.jpg",
- "http://172.30.1.56:8768/frame.jpg"
-];
-var srcIdx=0,srcFails=0,streamOK=false,streamBusy=false,okFails=0;
-var fcur=$("fa"),fnxt=$("fb");
-function setStatus(t){var s=$("status");if(s)s.innerHTML=t;}
-function streamTick(){
-  if(streamBusy)return;streamBusy=true;
-  var im=new Image();
-  im.onload=function(){
-    streamBusy=false;okFails=0;
-    if(!streamOK){streamOK=true;setStatus("");$("status").style.display="none";$("wrap").style.display="none";}
-    fnxt.src=im.src;fnxt.style.visibility="visible";fcur.style.visibility="hidden";
-    var t=fcur;fcur=fnxt;fnxt=t;
-  };
-  im.onerror=function(){
-    streamBusy=false;
-    if(streamOK){okFails++;if(okFails>=15){streamOK=false;fcur.style.visibility="hidden";fnxt.style.visibility="hidden";$("wrap").style.display="block";$("status").style.display="block";}}
-    else{
-      srcFails++;
-      if(srcFails>=3){srcFails=0;srcIdx=(srcIdx+1)%SOURCES.length;}
-      setStatus("이미지 연결 실패 ("+SOURCES[srcIdx].split("/")[2]+") · 웹 시계 표시 중 · <a href=\"http://macmini.local:8768/\">맥미니 직접 주소로 열기</a>");
-    }
-  };
-  im.src=SOURCES[srcIdx]+"?t="+(new Date().getTime());
-}
-streamTick();
-setInterval(function(){if(streamOK||srcIdx!==0||srcFails<3)streamTick();},1000);
-setInterval(function(){if(!streamOK)streamTick();},20000);
 </script>
 </body>
 </html>
