@@ -11,9 +11,7 @@
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
 #date{font-size:64px;font-weight:bold;color:#ffd60a;line-height:1.15;letter-spacing:1px}
-#clock{font-size:288px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
-#ampm{font-size:56px;color:#8ecbff;font-weight:bold;vertical-align:baseline}
-#sec{font-size:68px;color:#9a9a9a;font-weight:bold}
+#clock{font-size:360px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
@@ -33,8 +31,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 @media (max-width:800px){
 #wrap{width:744px}
 #date{font-size:48px}
-#clock{font-size:216px}
-#ampm{font-size:44px}#sec{font-size:54px}
+#clock{font-size:280px}
 .col{float:none;width:100%;margin-bottom:26px}
 .fxval{font-size:118px}
 }
@@ -43,7 +40,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <body>
 <div id="wrap">
 <div id="date">--월 --일 -요일</div>
-<div id="clock"><span id="ampm">오전</span> <span id="hm">--:--</span><span id="sec"> --</span></div>
+<div id="clock"><span id="hm">--:--</span></div>
 <div id="bottom">
 <div class="col colf">
 <div class="fxlabel">미국 달러 1달러</div>
@@ -153,9 +150,7 @@ buildGate();
 var DAYS=["일","월","화","수","목","금","토"];
 function tick(){
   var n=new Date(),h=n.getHours();
-  $("ampm").innerHTML=h<12?"오전":"오후";
-  $("hm").innerHTML=(h%12||12)+":"+pad(n.getMinutes());
-  $("sec").innerHTML=" "+pad(n.getSeconds());
+  $("hm").innerHTML=pad(h)+":"+pad(n.getMinutes());
   $("date").innerHTML=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+DAYS[n.getDay()]+"요일";
   /* burn-in prevention: shift a few px each minute */
   var m=n.getMinutes();
