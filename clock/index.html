@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-date-nightdim-hilo-fxhl-big96 -->
+<!-- clock-version: 20261228-date-nightdim-hilo-fxhl-big96-refresh10m -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -232,6 +232,9 @@ function loadTemp(){
   },function(){});
 }
 loadTemp();setInterval(loadTemp,10*60*1000);
+
+/* auto refresh every 10 minutes */
+setTimeout(function(){location.reload();},10*60*1000);
 
 /* full reload once a day (04:00) to pick up page updates */
 setInterval(function(){
