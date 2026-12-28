@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 29일 00:17",
+  "updated_at": "12월 29일 01:18",
   "outlets": [
     {
       "id": "001",
@@ -51,6 +51,11 @@
       "press_url": "https://media.naver.com/press/032",
       "items": [
         {
+          "title": "트럼프, 쿠바 공습 정당화하며 “미국에 직접적 위협”…무기 제공국은 함구",
+          "url": "https://www.khan.co.kr/article/202612290050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
           "title": "7년 만에 모인 인천대 학생들···‘대법원장 탄핵·유담 교수 임용 의혹’ 규탄",
           "url": "https://www.khan.co.kr/article/202612282258001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
@@ -78,11 +83,6 @@
         {
           "title": "관세사 수석의 남편도 ‘AI 부정행위’ 입건",
           "url": "https://www.khan.co.kr/article/202612282200005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "[속보]민주당 윤리심판원, ‘신천지 의혹 제기’ 김민석 징계 청원 기각",
-          "url": "https://www.khan.co.kr/article/202612282153001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "'축의금 지각' 윤남노, 박은영에 출산 약속 선물 \"대한민국서 제일 좋은 카시트\"",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GFQWCZBZGU4GKNBZMVRWMYZTME/",
-          "thumb": "https://www.chosun.com/resizer/v2/GRRDEY3FGAZTOZDGG42TQZTGG4.png?auth=48422a3f1af794079fe47a78a3835d8f1213990aa83925b9cf4441d4b5df19e4&smart=true&width=650&height=357"
+          "title": "'두산→LG' 박동원 보상선수, 애틋한 작별 인사…동료들도 뭉클했다 \"전력으로 승부하자, 지훈아\"",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/29/GFSDMYZUGQYGCZBTGQZDENRQGI/",
+          "thumb": "https://www.chosun.com/resizer/v2/HFSDQOLFGQ4TSMRSME4GKNBRGM.jpg?auth=8e7337d0dd574c3c0d786c8a4261608dbf20df8246804f6422679c465f7b8b39&smart=true&width=530&height=674"
         },
         {
-          "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GEYWKMJUGZRWMNRTMYZTSNBXHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GI3GGYRYGFQTOMZZMNTGEYZXHA.png?auth=46ba939dff03333c9abab91da961823572cbf23faf8b92081fcc0d0424d6b61e&smart=true&width=530&height=789"
+          "title": "이하늬, '천강' 촬영 중 둘째 출산→현장 복귀…\"꿈은 포기할 수 없었다\"",
+          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/29/GRSWKYLEGRRDOZLBGU4GKNLGMU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GUYTKOJXMY2DGNZWG5RDSYZWGM.jpg?auth=4d19a37cd798a9148692bcde53d7c23ed37221ddba05abc4e8b5c5139d3e0143&smart=true&width=700&height=933"
         },
         {
-          "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\"",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/29/MM3TSM3GMMZWMNJZGNRTOYJYHE/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5RGCMTEGY3TIMBTMMZWGZRQMY.jpg?auth=898196a0ce24788b9b057a2bd7cd6bcf67ffd7e1ede122c0e4b7b759a8c54b8b&smart=true&width=650&height=456"
+          "title": "‘클라라 父’ 이승규, 당뇨 합병증 진단 근황 “눈 잘 안 보인다고..”",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/MQZGGYJQGNRTSYRYMM2GINRRMU/",
+          "thumb": "https://www.chosun.com/resizer/v2/HE2TGYRXHA4TANDDMIYDCMTFMI.jpg?auth=4dab4dedee3f983fac8d1f0a4aa3e3b5cfd373fa1495c607b0a9d8a872e0a0f7&smart=true&width=600&height=338"
         },
         {
-          "title": "[팔면봉] 與 대표 “탄핵 기각, 내 거취와 무관”, 그의 형 “학생 시위 배후에 美·재계”. 외",
-          "url": "https://www.chosun.com/opinion/palmyeonbong/2026/12/29/DTEGQHBB3BAQ5KKA7Q3JAJSBNA/",
-          "thumb": ""
+          "title": "\"페퍼톤스처럼 될까 봐\" 정승환, 11년 몸 담은 유희열 품 떠난다",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HE3TEZTGHA2TMMTDHFRWEZDBGI/",
+          "thumb": "https://www.chosun.com/resizer/v2/GJRGINLBMEZWMYTEMEYTENZQHE.png?auth=e01f20e2cea68bb3129aec11df196e9f135cfb4781dde14c44ab642e87423a3b&smart=true&width=650&height=327"
         },
         {
-          "title": "[속보] 트럼프 “쿠바 상대로 무결점 공습… 보복 시 추가 행동할 것”",
-          "url": "https://www.chosun.com/international/us/2026/12/28/A5EOJURB5JECJGWYBMDZAQUVLI/",
-          "thumb": "https://www.chosun.com/resizer/v2/7APT22LFOJGT7CRJ7GPJ54IPXE.png?auth=7dee40c5da70571495273c3559d5f2788d519360d972fa1d9ca215962cfce462&smart=true&width=2467&height=1495"
+          "title": "\"강인아 힘들어?\" 이강인은 왜 눈밭에서 달렸을까...PSG 하키미까지 댓글 달았다",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/MY3TGMDGGYYGEYRZGE3WENJWMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/G43WIY3BMQZTIMJUG43DSZJWMQ.png?auth=3718efb421c2ff28fd57543583a5b53fcd731bc1348842fd352de052b203b1ba&smart=true&width=530&height=876"
         },
         {
-          "title": "\"돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품\" 페어차일드 한화행에 대만 언론 '한탄'",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/29/GQ4TAYJWME2DEZRVMU2DQNLBMY/",
-          "thumb": "https://www.chosun.com/resizer/v2/ME4WIM3FGYZTMOJSMZRGEZBRG4.jpg?auth=b0c43fa96f4b759bc0e2142c8ec90a297d220eda6527bd3725c496e48186d871&smart=true&width=650&height=454"
+          "title": "'미국 치어리더는 클라스가 다르네!' 아메리칸 스윗하트 카일리 딕슨, 산타 변신으로 남심 평정했다",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/29/MMYDOMRYGVTDSOBYGI3GMOJUGA/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQ2GEZTGHAYDSYJYME2TIMRQHE.png?auth=aa3890e639500f060f395c237e98deeaed35e70a1a15040a107189e081d967f3&smart=true&width=530&height=807"
         },
         {
-          "title": "[사설] “계엄 옳았다” 세력과 단절 못한 국힘, 힘이 실리지 않는다",
-          "url": "https://www.chosun.com/opinion/editorial/2026/12/29/EVHCNQGF4VDSVPEUSH6ANVAEAU/",
-          "thumb": ""
+          "title": "‘굿파트너’ 쓴 워킹맘 변호사 “4년 넘게 퇴짜 맞은 대본이에요”",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/29/BE7IPNNZMJDU7DNAE4VH77F3IM/",
+          "thumb": "https://www.chosun.com/resizer/v2/QZ4CXJNVTFEJPOEX2BZJAZMPAY.jpg?auth=13c4ef8431b00731094345017a49a8c24991992894c4712e4830b3e09178b391&smart=true&width=5826&height=3947"
         }
       ]
     },
@@ -179,6 +179,11 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/055",
       "items": [
+        {
+          "title": "한준호에 임명장…SNS로 국정 돌파?",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913424&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261229/202254269_1280.jpg"
+        },
         {
           "title": "국회 찾은 대학생들 \"선 탄핵, 후 설득 안돼\"",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913421&plink=RSSLINK&cooper=RSSREADER",
@@ -208,11 +213,6 @@
           "title": "이 대통령 \"국힘은 반성부터\"…국힘 \"대국민 협박\"",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913175&plink=RSSLINK&cooper=RSSREADER",
           "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202254204_1280.jpg"
-        },
-        {
-          "title": "헌재 \"재판관 회피 없이 전원 참여\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913174&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20261228/202254203_1280.jpg"
         }
       ]
     },
@@ -309,6 +309,26 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "유엔 사무총장 \"美 쿠바 공습, 국제법 위반…추가 군사행동 삼가야\"",
+          "url": "https://www.mt.co.kr/world/2026/12/29/2026122900581419520",
+          "thumb": ""
+        },
+        {
+          "title": "쿠바, 미국과 단교 선언…\"외교관 추방\"",
+          "url": "https://www.mt.co.kr/world/2026/12/29/2026122900504819350",
+          "thumb": ""
+        },
+        {
+          "title": "'돔구장에 진심 맞나요' 9개 도시 뛰어든 유치전 종료, 정작 KBO에 자문 구한 지자체는 단 1곳이었다 [1300만 관중 시대, 한국야구 터전을 묻다①]",
+          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122615265526813",
+          "thumb": ""
+        },
+        {
+          "title": "\"한국? 절대 안간다\"던 외인, '8년 만에 귀환' 스크럭스가 남긴 뭉클한 진심 \"하마터면 안 갔을 그곳, 이젠 가족에게 집처럼 느껴져\"",
+          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122817324331285",
+          "thumb": ""
+        },
+        {
           "title": "[속보]트럼프 \"쿠바 반격은 어리석은 짓, 추가 공격은 불필요\"",
           "url": "https://www.mt.co.kr/world/2026/12/29/2026122900145286049",
           "thumb": ""
@@ -322,26 +342,6 @@
           "title": "[여의도 투자본부 2부] LS에코에너지 vs 흥구석유 vs 멜콘 vs 클로봇, 공략법은?",
           "url": "https://www.mt.co.kr/stock/2026/12/29/2026122823417084367",
           "thumb": ""
-        },
-        {
-          "title": "[여의도 투자본부 1부] '루닛, LS에코에너지' 명예의 전당 갈 종목은?",
-          "url": "https://www.mt.co.kr/stock/2026/12/29/2026122823417068366",
-          "thumb": ""
-        },
-        {
-          "title": "[속보]트럼프 \"미국에 대한 직접적 위협에 쿠바 공습\"",
-          "url": "https://www.mt.co.kr/world/2026/12/29/2026122900071413728",
-          "thumb": ""
-        },
-        {
-          "title": "[고래사냥] '비아트론·태성·OCI홀딩스'! 내일장 고래 종목은?!",
-          "url": "https://www.mt.co.kr/stock/2026/12/29/2026122823417033699",
-          "thumb": ""
-        },
-        {
-          "title": "[오피셜] '김연경의 언니' 황연주, 공식 은퇴식 치른다... 31일 도로공사전 '15년 추억' 수원서 팬들과 마지막 인사",
-          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122821193524768",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "\"내년엔 더욱 힘들 것\" 중소기업 10곳 중 7곳 자금난 호소",
-          "url": "https://www.fnnews.com/news/202612281216427689",
+          "title": "홍천군 이음터 민원, 경제·도로 분야 많아…87% 처리 완료",
+          "url": "https://www.fnnews.com/news/202612281312538761",
           "thumb": ""
         },
         {
-          "title": "'경남·경산·전북·충남과학고' 과기원 부설 과학영재학교 선정",
-          "url": "https://www.fnnews.com/news/202612281208107399",
+          "title": "\"임직원 복리후생 진심\" 한미반도체, 암보험 전액 지원",
+          "url": "https://www.fnnews.com/news/202612281311374319",
           "thumb": ""
         },
         {
-          "title": "KIST·하버드 공동연구, DNA 암백신 美스타트업 결실",
-          "url": "https://www.fnnews.com/news/202612281229010394",
+          "title": "간절곶에 드론 1800대 '두둥'… 울산 정미년 첫 해맞이 다채",
+          "url": "https://www.fnnews.com/news/202612281302352655",
           "thumb": ""
         },
         {
-          "title": "\"3차대전 벌어질 수도\" 中반발에 칩통제법 서명서 물러선 트럼프 [이석우의 글로벌 24]",
-          "url": "https://www.fnnews.com/news/202612281151377418",
+          "title": "\"앞으로가 중요하다 생각\"…안성재, '흑백3' 앞두고 유튜브 복귀 신고",
+          "url": "https://www.fnnews.com/news/202612281117136782",
           "thumb": ""
         },
         {
-          "title": "\"AI비서에 일 시킬 때 매번 '개인정보 동의' 안해도 된다\"",
-          "url": "https://www.fnnews.com/news/202612281202069869",
+          "title": "30대女 스토킹 끝에 살해하려 한 60대 무속인",
+          "url": "https://www.fnnews.com/news/202612281316558353",
           "thumb": ""
         },
         {
-          "title": "톡신 74개국∙필러 60개국… 휴젤, 세계지도 넓힌다",
-          "url": "https://www.fnnews.com/news/202612280952162736",
+          "title": "대명건설 ‘에르노클래식청주’, 한파특보에도 견본주택 대기줄... 28일 특별공급 돌입",
+          "url": "https://www.fnnews.com/news/202612280942126061",
           "thumb": ""
         },
         {
-          "title": "울산시, 철도·도로망으로 부울경·경북 이웃 도시 연결 강화",
-          "url": "https://www.fnnews.com/news/202612281123045483",
+          "title": "광양시, 한국지역난방공사와 자회사 3곳 유치 추진",
+          "url": "https://www.fnnews.com/news/202612281143111109",
           "thumb": ""
         }
       ]
