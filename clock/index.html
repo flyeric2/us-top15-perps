@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-roll30-time-weather-fx -->
+<!-- clock-version: 20261228-roll30-btcusd -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:120px 12px 0 12px;text-align:center}
@@ -45,11 +45,11 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
 #screen2{position:relative;width:940px;margin:0 auto;padding:90px 10px 0 10px;text-align:center;display:none}
-#screen3{position:relative;width:940px;margin:0 auto;padding:60px 10px 0 10px;text-align:center;display:none}
+#screen3{position:relative;width:940px;margin:0 auto;padding:36px 10px 0 10px;text-align:center;display:none}
 #hiloline{font-size:64px;font-weight:bold;color:#9ad;margin-top:36px}
 .fxrow{margin-bottom:36px}
 .fxbiglabel{font-size:52px;font-weight:bold;color:#aaa;line-height:1.2}
-.fxbigval{font-size:175px;font-weight:bold;line-height:1.08;white-space:nowrap}
+.fxbigval{font-size:132px;font-weight:bold;line-height:1.08;white-space:nowrap}
 .wxrow{overflow:hidden}
 .wxcol{float:left;width:50%;text-align:center}
 .wxlabel{font-size:44px;font-weight:bold;color:#aaa;line-height:1.2}
@@ -97,6 +97,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div id="screen3">
 <div class="fxrow"><div class="fxbiglabel">1달러</div><div class="fxbigval" id="fxusd"></div></div>
 <div class="fxrow"><div class="fxbiglabel">100엔</div><div class="fxbigval" id="fxjpy"></div></div>
+<div class="fxrow"><div class="fxbiglabel">비트코인</div><div class="fxbigval" id="btcusd" style="color:#f7931a"></div></div>
 </div>
 <div id="pagedots"><span id="dot1" style="color:#fff">●</span><span id="dot2">●</span><span id="dot3">●</span></div>
 <button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
@@ -241,6 +242,18 @@ function loadFx(){
   },function(){});
 }
 loadFx();setInterval(loadFx,10*60*1000);
+/* BTC: USD only (no KRW) */
+function loadBtc(){
+  getJSON("https://api.coinbase.com/v2/prices/BTC-USD/spot",function(j){
+    var v=parseFloat(j.data&&j.data.amount);
+    if(v>0)$("btcusd").innerHTML="$"+fmt(v);
+  },function(){
+    getJSON("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",function(j){
+      if(j.bitcoin&&j.bitcoin.usd)$("btcusd").innerHTML="$"+fmt(j.bitcoin.usd);
+    },function(){});
+  });
+}
+loadBtc();setInterval(loadBtc,60*1000);
 
 /* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
 
