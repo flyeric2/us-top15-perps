@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-swipe-weather-humidity-icon -->
+<!-- clock-version: 20261228-swipe-humidity-icon-fullbtn -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -37,6 +37,10 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #gate button{font-size:34px;font-weight:bold;padding:14px 44px;margin-top:22px;border-radius:12px;border:0;background:#5e5ce6;color:#fff}
 #gate label{font-size:26px;color:#ccc;display:block;margin-top:20px}
 #gateerr{font-size:28px;color:#ff6b6b;min-height:38px;margin-top:16px}
+#fullbtn{position:fixed;right:92px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
+#fullbtn:active{background:rgba(255,255,255,0.30)}
+#fullbtn svg{display:block;margin:15px auto}
+#fullguide{display:none;position:fixed;left:50%;bottom:96px;width:760px;margin-left:-380px;background:rgba(30,30,40,0.95);border:2px solid #555;border-radius:20px;color:#fff;font-size:32px;font-weight:bold;line-height:1.45;text-align:center;padding:26px 20px;z-index:60}
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
@@ -100,6 +104,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </div>
 </div>
 <div id="pagedots"><span id="dot1" style="color:#fff">●</span><span id="dot2">●</span></div>
+<button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
+<div id="fullguide">이 아이패드 사파리는 버튼 전체화면을 지원하지 않습니다.<br>공유 버튼 → 홈 화면에 추가한 뒤,<br>홈 화면 아이콘으로 열면 전체화면으로 뜹니다.</div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
 <script>
 /* ES5 only: iPad 2 (iOS 9.3.5) Safari compatible. No fetch/grid/CSS vars/arrow functions. */
@@ -307,6 +313,18 @@ document.addEventListener("touchend",function(ev){
     else if(dx>0&&curPage===2)showPage(1);
   }
 },false);
+
+
+/* --- fullscreen button: old iPad Safari has no Fullscreen API for pages,
+       so fall back to home-screen guidance --- */
+function goFull(){
+  var el=document.documentElement;
+  var fn=el.requestFullscreen||el.webkitRequestFullscreen||el.webkitRequestFullScreen||el.mozRequestFullScreen;
+  if(fn){try{fn.call(el);return;}catch(e){}}
+  var g=$("fullguide");
+  g.style.display=(g.style.display==="block")?"none":"block";
+  if(g.style.display==="block")setTimeout(function(){g.style.display="none";},8000);
+}
 
 /* auto refresh every 10 minutes */
 setTimeout(function(){location.reload();},10*60*1000);
