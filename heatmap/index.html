@@ -509,10 +509,10 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
   }, 5000);
 
 
-  // ---------- 회사명 호버: 일일 주가변화 그래프 ----------
+  // ---------- 회사명 클릭: 일일 주가변화 그래프 ----------
   var chartTip = document.getElementById("chartTip");
   var chartCache = {};
-  var hoverSym = null; var chartPinned=false;
+  var chartSym = null;
   function assetBySym(sym) {
     for (var i = 0; i < ASSETS.length; i++) if (ASSETS[i].sym === sym) return ASSETS[i];
     return null;
@@ -542,8 +542,8 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     chartTip.querySelector(".ct-lo").textContent = "저 " + fmt(lo);
     chartTip.querySelector(".ct-hi").textContent = "고 " + fmt(hi);
   }
-  function showChart(asset, x, y) { if(hoverSym!==asset.sym) chartMode=0;
-    hoverSym = asset.sym;
+  function showChart(asset, x, y) { if(chartSym!==asset.sym) chartMode=0;
+    chartSym = asset.sym;
     chartTip.querySelector(".ct-title").textContent = asset.tick + " · " + asset.name;
     chartTip.querySelector(".ct-sub").textContent = "일일 주가변화 불러오는 중…";
     chartTip.querySelector(".ct-lo").textContent = "";
@@ -557,9 +557,9 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     }
     fetchChart(asset).then(function (points) {
       chartCache[asset.sym+chartMode] = { at: Date.now(), points: points };
-      if (hoverSym === asset.sym) drawChart(points, chartFmt);
+      if (chartSym === asset.sym) drawChart(points, chartFmt);
     }).catch(function () {
-      if (hoverSym === asset.sym) {
+      if (chartSym === asset.sym) {
         chartTip.querySelector(".ct-sub").textContent = "그래프를 불러오지 못했습니다";
       }
     });
@@ -572,18 +572,7 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
     chartTip.style.left = Math.max(8, left) + "px";
     chartTip.style.top = Math.max(48, top) + "px";
   }
-  function hideChart() { hoverSym = null; chartTip.style.display = "none"; }
-  mapEl.addEventListener("mouseover", function (e) {
-    var tile = e.target.closest ? e.target.closest(".tile") : null;
-    if (!tile || !tile.dataset.sym) return;
-    if (chartPinned || hoverSym === tile.dataset.sym) return;
-    var asset = assetBySym(tile.dataset.sym);
-    if (asset) showChart(asset, e.clientX, e.clientY);
-  });
-  mapEl.addEventListener("mousemove", function (e) {
-    if (hoverSym && !chartPinned) moveChart(e.clientX, e.clientY);
-  });
-  
+  function hideChart() { chartSym = null; chartTip.style.display = "none"; }
   mapEl.addEventListener("click", function (e) {
     var tile = e.target.closest ? e.target.closest(".tile") : null;
     if (!tile || !tile.dataset.sym) { hideChart(); return; }
@@ -593,7 +582,7 @@ html[data-theme="white"] #chartTip .ct-sub,html[data-theme="white"] #chartTip .c
 
 
   var chartMode=0; var chartModes=[["5m",288,"1일 · 5분봉"],["1d",365,"YTD · 일봉"],["1w",260,"5년 · 주봉"]];
-  chartTip.addEventListener("click",function(){ if(!hoverSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(hoverSym); if(a) showChart(a, parseInt(chartTip.style.left)||100, parseInt(chartTip.style.top)||100); });
+  chartTip.addEventListener("click",function(){ if(!chartSym)return; chartMode=(chartMode+1)%3; var a=assetBySym(chartSym); if(a){ var l=chartTip.style.left,t=chartTip.style.top; showChart(a, parseInt(l)||100, parseInt(t)||100); chartTip.style.left=l; chartTip.style.top=t; } });
   function fetchChart(asset) {
     if(chartMode===0){
       var chain=Promise.reject(new Error("start"));
