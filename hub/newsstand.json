@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 29일 02:17",
+  "updated_at": "12월 29일 03:18",
   "outlets": [
     {
       "id": "001",
@@ -94,6 +94,16 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
+          "title": "쿠바 공습 앞장선 루비오, 침묵한 밴스…공화당 외교노선 온도차",
+          "url": "https://www.hani.co.kr/arti/international/america/1294074.html",
+          "thumb": ""
+        },
+        {
+          "title": "트럼프, 쿠바 공습 정당화하며 “미국 흑인 인권운동에도 자금 지원” 주장",
+          "url": "https://www.hani.co.kr/arti/international/america/1294073.html",
+          "thumb": ""
+        },
+        {
           "title": "미 쿠바 공습 맞힌 예측시장 신규 계정 61개…내부정보 이용했나",
           "url": "https://www.hani.co.kr/arti/international/america/1294072.html",
           "thumb": ""
@@ -117,16 +127,6 @@
           "title": "인천대, ‘유담 교수 임용 청탁·대법원장 탄핵’ 규탄 의결",
           "url": "https://www.hani.co.kr/arti/area/capital/1294068.html",
           "thumb": ""
-        },
-        {
-          "title": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
-          "url": "https://www.hani.co.kr/arti/politics/assembly/1294067.html",
-          "thumb": ""
-        },
-        {
-          "title": "트럼프, 쿠바까지 때렸다…중남미 긴장 최고조",
-          "url": "https://www.hani.co.kr/arti/international/america/1294066.html",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "“내년엔 취업 성공하길”… 광화문에 소원 띄운다",
-          "url": "https://www.chosun.com/national/national_general/2026/12/28/Y42PLEBAHVCUZERZBTKFTXBKEU/",
-          "thumb": "https://www.chosun.com/resizer/v2/6M4CRYUU55M2RFIFSX4H4OAJNA.jpg?auth=9c0fa59d8c7020348e32a0883c840c4ff357f0a10d32c56d73e65dc7e596a440&smart=true&width=5928&height=3215"
+          "title": "YS “영광의 시간 짧았고 고통의 시간 길었다”",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/29/527N6BLUAJD3JF4O5WXM7USG2A/",
+          "thumb": "https://www.chosun.com/resizer/v2/LJBH4W5665DOLHSI2R3HIJ3I6M.jpg?auth=c82d1e59a2addf3a502122d5a7495a7130d04fba57a3153fc2cc7aca762a8317&smart=true&width=1200&height=675"
         },
         {
-          "title": "쿠바 “미국과 단교”... 美외교관 철수 시한 설정",
-          "url": "https://www.chosun.com/international/us/2026/12/29/WUTRBC5U2RAXBGA4FTZCDP6XUM/",
-          "thumb": "https://www.chosun.com/resizer/v2/CLVAXUOZJZDU5MTNPKDSOVZBYE.jpg?auth=0e2e9b081ab21300de6c8fb7c6023cb6beeffcd3c5491aede28f2348ae0a8f21&smart=true&width=5000&height=2813"
+          "title": "U2 보노가 질투하고 리사가 영감받은 30대 라틴 여가수",
+          "url": "https://www.chosun.com/entertainments/music/2026/12/29/XKR2XTKC7VHMVKRIBL4E3HP73U/",
+          "thumb": "https://www.chosun.com/resizer/v2/VBUZNMTZQRH7LE5MT3QC2G2Z4I.jpg?auth=3d45c5baede7aae4ea2b83d9d907b841269edbc7e856f32434139dfc7e5f39c9&smart=true&width=2240&height=1260"
         },
         {
-          "title": "美합참의장 “일부러 악천후 골라 공습… 민간인 피해 최소화 목적“",
-          "url": "https://www.chosun.com/international/us/2026/12/29/4VWB3XZLDFCSXBWVMAR4UHBOMY/",
-          "thumb": "https://www.chosun.com/resizer/v2/KSLH2WSLC5L7VCJMSY4BMKN3WI.jpg?auth=cd9f80deacb022892d13788171f406191550a5602e2e418478fb04980fe46581&smart=true&width=4045&height=2697"
+          "title": "구입한 물건 교환할 때 ‘exchange’보다 더 편한 단어는?",
+          "url": "https://www.chosun.com/national/education/2026/12/29/HPYTQNL66ZEVBKLQRKRND6E534/",
+          "thumb": "https://www.chosun.com/resizer/v2/EMC46H5UAZGVZFCLSMUUCLWA2I.png?auth=dd89a8b4b4b400e4289a60b6ae83438ef3b2bc4d4b930fbc8016defdc7ea91cd&smart=true&width=1800&height=1012"
         },
         {
-          "title": "트럼프, 마러라고서 지휘... 쿠바선 사이렌도 안울렸다",
-          "url": "https://www.chosun.com/international/international_general/2026/12/28/SAT2DWFQU5H3DA3DQXAF7XXPMM/",
-          "thumb": "https://www.chosun.com/resizer/v2/MTSLYICUDBCDVALFGZDVM4WVCM.gif?auth=be17317f5d7812070d2e3c2e697f081473b1be0dd25bbf022056351e27e51ecf&smart=true&width=1000&height=563"
+          "title": "‘탈원전’ 정리한 대만… 원전 4기 재가동 속도전",
+          "url": "https://www.chosun.com/international/china/2026/12/29/RQPJBYANURB4TJE3E5DDRZEJIQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/S4LWPYM3PRGEDEQQLBSIL7BZ24.png?auth=9155751be96350693e586e7320988d552a53937755378424b35220054ca0a123&smart=true&width=2400&height=1600"
         },
         {
-          "title": "“쿠바 예스, 양키 노” 튀르키예서도 공산당 반미 집회",
-          "url": "https://www.chosun.com/international/international_general/2026/12/29/7W7VEDCI3VBRRIG42ULK4SVETE/",
-          "thumb": "https://www.chosun.com/resizer/v2/Q63IXZLYCFCNBNCCUIMYPXDGQY.jpg?auth=60a420e24fbf726bc558edd3f976c41fb912dccf46ab7afe5ea8d51f87fa0f7b&smart=true&width=3690&height=2190"
+          "title": "70대 치매, 50대에 시작된다… 영양제 찾기 전 점검할 세 가지",
+          "url": "https://www.chosun.com/medical/2026/12/29/QHZJKCWHHFADBJFSTAP2UVJOQE/",
+          "thumb": "https://www.chosun.com/resizer/v2/3XZF5CVDCVGILOC7O237T76HEQ.jpg?auth=bdfeb534b12e9717297c84bb6e7a111bc44da19e7f7e29d267875a6bfe60ecdb&smart=true&width=1200&height=675"
         },
         {
-          "title": "‘탄핵 책임’에 등 돌리는 김민석… 친형 김민웅은 학생 집회 음모론",
-          "url": "https://www.chosun.com/politics/politics_general/2026/12/29/W3QR4TCFHNHKRDVK4C34BXX3OE/",
-          "thumb": "https://www.chosun.com/resizer/v2/TUIKLAE4TNCJZLAE7IMYFUUWK4.png?auth=d88f8386fb7d7f58def6c5846f7e08d27b8e28d566c4d6beb38676f90e3a6a72&smart=true&width=784&height=657"
+          "title": "伊총리의 손편지를 대하는 이재명과 다카이치의 자세",
+          "url": "https://www.chosun.com/international/japan/2026/12/29/JP6ZRR3JOJCKVIZ6UOK6AXHVAU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GCHZR5YWYFD47DTYG3KLZFWYVY.jpg?auth=8dac8a49870117f31fbee0e3fb085552d5e77928f0a72bb52ec1457a44e31e5d&smart=true&width=2000&height=1125"
         },
         {
-          "title": "이번엔 어두운 스튜디오에서 완전 누드…‘스피라넥 라이벌’의 파격 화보에 팬들 “이게 합법이라고?”",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/29/HA2TANTGMYYTCNBXHE2TQOJRGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GRSDINBVMVRTAMBSME2DMYJTMI.jpg?auth=fbf8b2b913e4df07c9f9588bb891ebd512fc02a88680148b1d8e903fa9f0444d&smart=true&width=521&height=773"
+          "title": "[162화] “조조를 죽이고 싶습니까?”… 잠꼬대로 맺어진 혈맹",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/28/SAHYP5DKSJBSNMFCRPO6OEMVYY/",
+          "thumb": "https://www.chosun.com/resizer/v2/UYSCFFMBBJFPXIVMHI7KENOFZY.jpg?auth=344e184a08d819df5e3e0a6b4a675f3796d08333e7fae9d93c6c2072eaa52124&smart=true&width=2528&height=1696"
         }
       ]
     },
@@ -309,6 +309,21 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "\"8은 안 보여\" 현봉식 1984년생 고백에 이영자 놀란 이유가…",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/29/2026122902141391234",
+          "thumb": ""
+        },
+        {
+          "title": "美 쿠바 공습에 \"만세\" 마이애미 축제…국제사회선 '확전 우려'",
+          "url": "https://www.mt.co.kr/world/2026/12/29/2026122902173355427",
+          "thumb": ""
+        },
+        {
+          "title": "엔비디아 공시 지연과 내부통제의 중요성[MT시평/김범준]",
+          "url": "https://www.mt.co.kr/opinion/2026/12/29/2026122309442346754",
+          "thumb": ""
+        },
+        {
           "title": "日의 핵추진잠수함 검토가 주는 시사점[청계광장/유지훈]",
           "url": "https://www.mt.co.kr/opinion/2026/12/29/2026122808355146014",
           "thumb": ""
@@ -327,21 +342,6 @@
           "title": "유엔 사무총장 \"美 쿠바 공습, 국제법 위반…추가 군사행동 삼가야\"",
           "url": "https://www.mt.co.kr/world/2026/12/29/2026122900581419520",
           "thumb": ""
-        },
-        {
-          "title": "쿠바, 미국과 단교 선언…\"외교관 추방\"",
-          "url": "https://www.mt.co.kr/world/2026/12/29/2026122900504819350",
-          "thumb": ""
-        },
-        {
-          "title": "'돔구장에 진심 맞나요' 9개 도시 뛰어든 유치전 종료, 정작 KBO에 자문 구한 지자체는 단 1곳이었다 [1300만 관중 시대, 한국야구 터전을 묻다①]",
-          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122615265526813",
-          "thumb": ""
-        },
-        {
-          "title": "\"한국? 절대 안간다\"던 외인, '8년 만에 귀환' 스크럭스가 남긴 뭉클한 진심 \"하마터면 안 갔을 그곳, 이젠 가족에게 집처럼 느껴져\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122817324331285",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]",
-          "url": "https://www.fnnews.com/news/202612281413251577",
+          "title": "주병기 \"네이버·두나무 결합 30일 이전 발표…美, 과징금 상향 문제 제기 안 해\"",
+          "url": "https://www.fnnews.com/news/202612281506463635",
           "thumb": ""
         },
         {
-          "title": "100조 잠수함 시장, K-조선 새 성장 축 되나",
-          "url": "https://www.fnnews.com/news/202612240215149490",
+          "title": "도어가드 더한 키즈 침대, 일룸 '쿠시노 누보'",
+          "url": "https://www.fnnews.com/news/202612281456183572",
           "thumb": ""
         },
         {
-          "title": "'수출 1조달러 이어간다' 내년 역대 최대 수출바우처 3137억 지원",
-          "url": "https://www.fnnews.com/news/202612281328343038",
+          "title": "'부캉이'부터 'BTS' '유네스코'까지…2026 부산 10대 핫이슈",
+          "url": "https://www.fnnews.com/news/202612281513076817",
           "thumb": ""
         },
         {
-          "title": "경찰, '리트 만점자' 의혹에 해외 AI 본사 자료 요청…\"아직 회신 없어\"",
-          "url": "https://www.fnnews.com/news/202612281418373713",
+          "title": "\"보일러 얼마 안 틀었는데 24만원\"…아끼려 누른 '외출 버튼' 잘못 썼다간 '난방비 폭탄'",
+          "url": "https://www.fnnews.com/news/202612281357026883",
           "thumb": ""
         },
         {
-          "title": "‘브레인시티 앤네이처 미래도’ 전용 84㎡ 4억원대... 잔여 세대 계약",
-          "url": "https://www.fnnews.com/news/202612281351520747",
+          "title": "'李정부 첫 공소청 수장' 후보 가린다...이정현 등 3인 압축되나",
+          "url": "https://www.fnnews.com/news/202612281501177503",
           "thumb": ""
         },
         {
-          "title": "[단독]무안공항 여객기 참사 2년…신속 DNA 감식 활용은 법적 제약",
-          "url": "https://www.fnnews.com/news/202612281224411836",
+          "title": "팩트블록·ADI 재단, 한·UAE 디지털 자본시장 연계 추진…내년 국내 전담 조직 설립 목표",
+          "url": "https://www.fnnews.com/news/202612281502096393",
           "thumb": ""
         },
         {
-          "title": "LIG D&A, 5천억 자금조달 나서…재무구조 개선 속도",
-          "url": "https://www.fnnews.com/news/202612281416443992",
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "url": "https://www.fnnews.com/news/202612281520534751",
           "thumb": ""
         }
       ]
