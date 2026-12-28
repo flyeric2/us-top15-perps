@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-firstpage-roll4-15s -->
+<!-- clock-version: 20261228-firstpage-only -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:36px 12px 0 12px;text-align:center}
@@ -29,8 +29,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 .fxval{min-height:110px;font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 #tempval{color:#6fd3ff;font-size:96px;line-height:1.12}
 #tempval img{width:72px;height:72px;vertical-align:-10px}
-#fxusd{color:#7CFC9B}
-#fxjpy{color:#ffb340}
 #gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
 #gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
 #gate input[type=password]{font-size:34px;padding:14px;width:420px;text-align:center;border-radius:12px;border:2px solid #555;background:#222;color:#fff}
@@ -44,37 +42,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
-#screenClock{position:relative;width:960px;margin:0 auto;padding:120px 12px 0 12px;text-align:center;display:none}
-#screen2{position:relative;width:940px;margin:0 auto;padding:90px 10px 0 10px;text-align:center;display:none}
-#screen3{position:relative;width:940px;margin:0 auto;padding:36px 10px 0 10px;text-align:center;display:none}
-#hiloline{font-size:64px;font-weight:bold;color:#9ad;margin-top:36px}
-.fxrow{margin-bottom:36px}
-.fxbiglabel{font-size:52px;font-weight:bold;color:#aaa;line-height:1.2}
-.fxbigval{font-size:132px;font-weight:bold;line-height:1.08;white-space:nowrap}
-.wxrow{overflow:hidden}
-.wxcol{float:left;width:50%;text-align:center}
-.wxlabel{font-size:44px;font-weight:bold;color:#aaa;line-height:1.2}
-.wxbig{font-size:210px;font-weight:bold;line-height:1.05;white-space:nowrap}
-#bigtemp{color:#6fd3ff}
-#bigtemp img{width:96px;height:96px;vertical-align:-12px}
-#bighum{color:#7CFC9B}
-#wxbottom{border-top:3px solid #333;margin-top:26px;padding-top:20px;overflow:hidden}
-.wxbot{float:left;width:33.33%;text-align:center}
-.wxbotlabel{font-size:36px;font-weight:bold;color:#aaa;line-height:1.2}
-.wxbotval{font-size:80px;font-weight:bold;line-height:1.12;white-space:nowrap}
-#wxclock{color:#fff}
-#wxusd{color:#7CFC9B}
-#wxjpy{color:#ffb340}
-#pagedots{position:fixed;left:0;bottom:22px;width:100%;text-align:center;z-index:40;color:#666;font-size:22px;letter-spacing:8px}
 @media (min-width:801px){html,body{overflow:hidden}}
 @media (max-width:800px){
-#screenClock{width:744px}
-#screen2{width:744px}
-#screen3{width:744px}
-.fxbigval{font-size:150px}
-.wxbig{font-size:155px}
-#bigtemp img{width:76px;height:76px;vertical-align:-9px}
-.wxbotval{font-size:64px}
 #wrap{width:744px}
 #clock{font-size:285px}
 .col{float:none;width:100%;margin-bottom:26px}
@@ -94,23 +63,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div class="col colf"><div class="fxlabel">100엔</div><div class="fxval" id="jpy1" style="color:#ffb340"></div></div>
 </div>
 </div>
-<div id="screenClock">
-<div id="dateline2" style="font-size:40px;font-weight:bold;color:#bbb;line-height:1.2;min-height:48px"></div>
-<div style="min-height:350px;font-size:340px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap"><span id="hh2"></span><span id="colon2" style="display:inline-block;width:0.32em;text-align:center">:</span><span id="mm2"></span></div>
-</div>
-<div id="screen2">
-<div class="wxrow">
-<div class="wxcol"><div class="wxlabel">현재온도</div><div class="wxbig" id="bigtemp"></div></div>
-<div class="wxcol"><div class="wxlabel">습도</div><div class="wxbig" id="bighum"></div></div>
-</div>
-<div id="hiloline"></div>
-</div>
-<div id="screen3">
-<div class="fxrow"><div class="fxbiglabel">1달러</div><div class="fxbigval" id="fxusd"></div></div>
-<div class="fxrow"><div class="fxbiglabel">100엔</div><div class="fxbigval" id="fxjpy"></div></div>
-<div class="fxrow"><div class="fxbiglabel">비트코인</div><div class="fxbigval" id="btcusd" style="color:#f7931a"></div></div>
-</div>
-<div id="pagedots"><span id="dot1" style="color:#fff">●</span><span id="dot2">●</span><span id="dot3">●</span><span id="dot4">●</span></div>
 <button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
 <div id="fullguide">이 아이패드 사파리는 버튼 전체화면을 지원하지 않습니다.<br>공유 버튼 → 홈 화면에 추가한 뒤,<br>홈 화면 아이콘으로 열면 전체화면으로 뜹니다.</div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
@@ -213,22 +165,14 @@ function tick(){
   $("hh").innerHTML=pad(h);
   $("mm").innerHTML=pad(n.getMinutes());
   $("colon").style.visibility=(n.getSeconds()%2===0)?"visible":"hidden";
-  $("hh2").innerHTML=pad(h);$("mm2").innerHTML=pad(n.getMinutes());
-  $("colon2").style.visibility=$("colon").style.visibility;
   /* burn-in prevention: shift a few px each minute */
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
   $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
-  $("screenClock").style.left=$("wrap").style.left;$("screenClock").style.top=$("wrap").style.top;
-  $("screen2").style.left=$("wrap").style.left;
-  $("screen2").style.top=$("wrap").style.top;
-  $("screen3").style.left=$("wrap").style.left;
-  $("screen3").style.top=$("wrap").style.top;
   /* date line */
   var wd=["\uc77c\uc694\uc77c","\uc6d4\uc694\uc77c","\ud654\uc694\uc77c","\uc218\uc694\uc77c","\ubaa9\uc694\uc77c","\uae08\uc694\uc77c","\ud1a0\uc694\uc77c"];
   var ds=(n.getMonth()+1)+"\uc6d4 "+n.getDate()+"\uc77c "+wd[n.getDay()];
   if($("dateline").innerHTML!==ds)$("dateline").innerHTML=ds;
-  if($("dateline2").innerHTML!==ds)$("dateline2").innerHTML=ds;
   /* night dim: 23:00-23:59 0.45, 00:00-05:59 0.30 (stronger after midnight) */
   document.body.style.opacity=(h<6)?"0.30":((h>=23)?"0.45":"1");
 }
@@ -252,23 +196,11 @@ function getJSON(url,ok,fail){
 function fmt(v){return v.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
 function loadFx(){
   getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
-    $("fxusd").innerHTML=fmt(j.usd)+"원";$("usd1").innerHTML=fmt(j.usd)+"원";
-    $("fxjpy").innerHTML=fmt(j.jpy)+"원";$("jpy1").innerHTML=fmt(j.jpy)+"원";
+    $("usd1").innerHTML=fmt(j.usd)+"원";
+    $("jpy1").innerHTML=fmt(j.jpy)+"원";
   },function(){});
 }
 loadFx();setInterval(loadFx,10*60*1000);
-/* BTC: USD only (no KRW) */
-function loadBtc(){
-  getJSON("https://api.coinbase.com/v2/prices/BTC-USD/spot",function(j){
-    var v=parseFloat(j.data&&j.data.amount);
-    if(v>0)$("btcusd").innerHTML="$"+fmt(v);
-  },function(){
-    getJSON("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",function(j){
-      if(j.bitcoin&&j.bitcoin.usd)$("btcusd").innerHTML="$"+fmt(j.bitcoin.usd);
-    },function(){});
-  });
-}
-loadBtc();setInterval(loadBtc,60*1000);
 
 /* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
 
@@ -299,50 +231,11 @@ function loadTemp(){
     if(j&&typeof j.temp==="number"){
       var ic=wxIcon(j.code,j.is_day);
       $("tempval").innerHTML=(ic?"<img src=\""+ic+"\" width=\"72\" height=\"72\"> ":"")+j.temp+"\u00B0"+((typeof j.hi==="number"&&typeof j.lo==="number")?"<span style=\"font-size:34px;color:#9ad\"> \u2191"+j.hi+"\u00B0\u2193"+j.lo+"\u00B0</span>":"");
-      $("bigtemp").innerHTML=(ic?"<img src=\""+ic+"\" width=\"96\" height=\"96\"> ":"")+j.temp+"\u00B0";
-      $("bighum").innerHTML=(typeof j.hum==="number")?(j.hum+"%"):"--%";
-      if(typeof j.hi==="number"&&typeof j.lo==="number")$("hiloline").innerHTML="\ucd5c\uace0 "+j.hi+"\u00B0 \u00B7 \ucd5c\uc800 "+j.lo+"\u00B0";
-      fxHl("fxusd",j.usd_chg);fxHl("fxjpy",j.jpy_chg);fxHl("usd1",j.usd_chg);fxHl("jpy1",j.jpy_chg);
+      fxHl("usd1",j.usd_chg);fxHl("jpy1",j.jpy_chg);
     }
   },function(){});
 }
 loadTemp();setInterval(loadTemp,10*60*1000);
-
-
-/* --- auto rolling screens: time -> weather -> FX every 15s; swipe = manual --- */
-var curPage=1,rollTimer=null;
-function showPage(p){
-  curPage=p;
-  $("wrap").style.display=(p===1)?"block":"none";
-  $("screenClock").style.display=(p===2)?"block":"none";
-  $("screen2").style.display=(p===3)?"block":"none";
-  $("screen3").style.display=(p===4)?"block":"none";
-  $("dot1").style.color=(p===1)?"#fff":"#666";
-  $("dot2").style.color=(p===2)?"#fff":"#666";
-  $("dot3").style.color=(p===3)?"#fff":"#666";
-  $("dot4").style.color=(p===4)?"#fff":"#666";
-  try{sessionStorage.setItem("clock-page",String(p));}catch(e){}
-}
-function startRoll(){
-  if(rollTimer)clearInterval(rollTimer);
-  rollTimer=setInterval(function(){showPage(curPage%4+1);},15*1000);
-}
-try{var sp=parseInt(sessionStorage.getItem("clock-page")||"1",10);if(sp>=1&&sp<=4)showPage(sp);}catch(e){}
-startRoll();
-var tsX=0,tsY=0,tsOn=false;
-document.addEventListener("touchstart",function(ev){
-  if(ev.touches&&ev.touches.length===1){tsX=ev.touches[0].clientX;tsY=ev.touches[0].clientY;tsOn=true;}
-},false);
-document.addEventListener("touchend",function(ev){
-  if(!tsOn)return;tsOn=false;
-  var t=ev.changedTouches&&ev.changedTouches[0];if(!t)return;
-  var dx=t.clientX-tsX,dy=t.clientY-tsY;
-  if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.5){
-    if(dx<0)showPage(curPage%4+1);
-    else showPage((curPage+1)%3+1);
-    startRoll();
-  }
-},false);
 
 
 /* --- fullscreen button: old iPad Safari has no Fullscreen API for pages,
