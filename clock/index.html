@@ -203,7 +203,7 @@ function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       var ic=wxIcon(j.code,j.is_day);
-      $("tempval").innerHTML="<span style=\"color:"+ic[1]+"\">"+ic[0]+"</span> "+j.temp+"\u00B0";
+      $("tempval").innerHTML="<span style=\"color:"+ic[1]+";font-size:1.3em;vertical-align:-0.08em;line-height:1\">"+ic[0]+"</span> "+j.temp+"\u00B0";
       $("tempcol").style.display="block";
     }
   },function(){});
