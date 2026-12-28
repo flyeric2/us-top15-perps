@@ -15,13 +15,13 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-wxfit210 -->
+<!-- clock-version: 20261228-nosun-dateabove -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
 #colon{display:inline-block;width:0.32em;text-align:center}
 #clock{min-height:350px;font-size:340px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
-#dateline{font-size:40px;font-weight:bold;color:#bbb;line-height:1.2;min-height:48px;margin-top:2px}
+#dateline{font-size:40px;font-weight:bold;color:#bbb;line-height:1.2;min-height:48px;margin-top:6px}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:33.33%}
@@ -77,8 +77,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </head>
 <body>
 <div id="wrap">
-<div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
 <div id="dateline"></div>
+<div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
 <div id="bottom">
 <div class="col colf" id="tempcol" style="display:none">
 <div class="fxlabel">온도</div>
@@ -254,8 +254,8 @@ loadFx();setInterval(loadFx,10*60*1000);
 
 /* weather icon: text symbols safe on old iPad Safari (no color emoji) */
 function wxIcon(code,isDay){
-  if(code===0)return isDay?"sun.png":"moon.png";
-  if(code===1||code===2)return isDay?"sun.png":"moon.png";
+  if(code===0)return isDay?"":"moon.png";
+  if(code===1||code===2)return isDay?"":"moon.png";
   if(code===3)return "cloud.png";
   if(code===45||code===48)return "fog.png";
   if(code>=51&&code<=67)return "rain.png";
@@ -263,7 +263,7 @@ function wxIcon(code,isDay){
   if(code>=80&&code<=82)return "rain.png";
   if(code===85||code===86)return "snow.png";
   if(code>=95)return "thunder.png";
-  return "sun.png";
+  return "";
 }
 function fxHl(id,chg){
   var el=$(id);
@@ -280,9 +280,9 @@ function loadTemp(){
       var ic=wxIcon(j.code,j.is_day);
       var hl="";
       if(typeof j.hi==="number"&&typeof j.lo==="number")hl=" <span style=\"font-size:34px;color:#9ad\">\u2191"+j.hi+"\u00B0\u2193"+j.lo+"\u00B0</span>";
-      $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0"+hl;
+      $("tempval").innerHTML=(ic?"<img src=\""+ic+"\" width=\"72\" height=\"72\"> ":"")+j.temp+"\u00B0"+hl;
       $("tempcol").style.display="block";
-      $("bigtemp").innerHTML="<img src=\""+ic+"\" width=\"130\" height=\"130\"> "+j.temp+"\u00B0";
+      $("bigtemp").innerHTML=(ic?"<img src=\""+ic+"\" width=\"130\" height=\"130\"> ":"")+j.temp+"\u00B0";
       $("bighum").innerHTML=(typeof j.hum==="number")?(j.hum+"%"):"--%";
       fxHl("fxusd",j.usd_chg);fxHl("fxjpy",j.jpy_chg);fxHl("wxusd",j.usd_chg);fxHl("wxjpy",j.jpy_chg);
     }
