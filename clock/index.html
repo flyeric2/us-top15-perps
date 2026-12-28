@@ -7,6 +7,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<!-- clock-version: 20261228-icon170 -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -203,7 +205,7 @@ function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       var ic=wxIcon(j.code,j.is_day);
-      $("tempval").innerHTML="<span style=\"color:"+ic[1]+";font-size:1.3em;vertical-align:-0.08em;line-height:1\">"+ic[0]+"</span> "+j.temp+"\u00B0";
+      $("tempval").innerHTML="<span style=\"color:"+ic[1]+";font-size:170px;vertical-align:-0.18em;line-height:0.6\">"+ic[0]+"</span> "+j.temp+"\u00B0";
       $("tempcol").style.display="block";
     }
   },function(){});
