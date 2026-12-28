@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-firstpage-roll4 -->
+<!-- clock-version: 20261228-firstpage-roll4-15s -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:36px 12px 0 12px;text-align:center}
@@ -309,7 +309,7 @@ function loadTemp(){
 loadTemp();setInterval(loadTemp,10*60*1000);
 
 
-/* --- auto rolling screens: time -> weather -> FX every 30s; swipe = manual --- */
+/* --- auto rolling screens: time -> weather -> FX every 15s; swipe = manual --- */
 var curPage=1,rollTimer=null;
 function showPage(p){
   curPage=p;
@@ -325,7 +325,7 @@ function showPage(p){
 }
 function startRoll(){
   if(rollTimer)clearInterval(rollTimer);
-  rollTimer=setInterval(function(){showPage(curPage%4+1);},30*1000);
+  rollTimer=setInterval(function(){showPage(curPage%4+1);},15*1000);
 }
 try{var sp=parseInt(sessionStorage.getItem("clock-page")||"1",10);if(sp>=1&&sp<=4)showPage(sp);}catch(e){}
 startRoll();
