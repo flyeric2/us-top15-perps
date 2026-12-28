@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-29 02:23 KST",
+  "updated_at": "2026-12-29 03:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "美 쿠바 공습 규탄",
+      "keyword": "트럼프 쿠바 공습",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EA%B7%9C%ED%83%84"
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5"
     },
     {
       "rank": 2,
-      "keyword": "경북대 학생총회 거수표결",
+      "keyword": "경북대 총회 정족수 5746명",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%81%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EA%B1%B0%EC%88%98%ED%91%9C%EA%B2%B0"
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%81%EB%8C%80%20%EC%B4%9D%ED%9A%8C%20%EC%A0%95%EC%A1%B1%EC%88%98%205746%EB%AA%85"
     },
     {
       "rank": 3,
-      "keyword": "이정현 박철우 여운국 후보",
+      "keyword": "고려아연 가처분 기각",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EB%B0%95%EC%B2%A0%EC%9A%B0%20%EC%97%AC%EC%9A%B4%EA%B5%AD%20%ED%9B%84%EB%B3%B4"
+      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EC%95%84%EC%97%B0%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EA%B8%B0%EA%B0%81"
     },
     {
       "rank": 4,
+      "keyword": "대한항공 단체전 2연패",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EB%8B%A8%EC%B2%B4%EC%A0%84%202%EC%97%B0%ED%8C%A8"
+    },
+    {
+      "rank": 5,
       "keyword": "전라남도",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "keyword": "이랜드몰 챗봇 해킹",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%9C%EB%93%9C%EB%AA%B0%20%EC%B1%97%EB%B4%87%20%ED%95%B4%ED%82%B9"
     },
     {
-      "rank": 6,
-      "keyword": "황병우 회장 연임 확정",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%A9%EB%B3%91%EC%9A%B0%20%ED%9A%8C%EC%9E%A5%20%EC%97%B0%EC%9E%84%20%ED%99%95%EC%A0%95"
-    },
-    {
       "rank": 7,
-      "keyword": "롯데그룹",
+      "keyword": "헌재 재판관 참여 유지",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
+      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EC%B0%B8%EC%97%AC%20%EC%9C%A0%EC%A7%80"
     },
     {
       "rank": 8,
-      "keyword": "트럼프 연준 비판",
+      "keyword": "롯데그룹",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%97%B0%EC%A4%80%20%EB%B9%84%ED%8C%90"
+      "url": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
     },
     {
       "rank": 9,
@@ -59,57 +59,57 @@
     },
     {
       "rank": 10,
-      "keyword": "하나은행, 삼성생명 이기고 2연승",
+      "keyword": "삼성",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%98%EB%82%98%EC%9D%80%ED%96%89%2C%20%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85%20%EC%9D%B4%EA%B8%B0%EA%B3%A0%202%EC%97%B0%EC%8A%B9"
+      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1"
     },
     {
       "rank": 11,
-      "keyword": "경북대 학생총회 대법원장 규탄",
+      "keyword": "트럼프 쿠바 공습 성공",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%81%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B7%9C%ED%83%84"
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%84%B1%EA%B3%B5"
     },
     {
       "rank": 12,
-      "keyword": "헌재 재판관 참여 탄핵심판",
+      "keyword": "경북대 학생총회 정족수 초과",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EC%B0%B8%EC%97%AC%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90"
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%81%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EC%A0%95%EC%A1%B1%EC%88%98%20%EC%B4%88%EA%B3%BC"
     },
     {
       "rank": 13,
-      "keyword": "대한항공 단체전 2연패",
+      "keyword": "하나은행 삼성생명 2연승",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EB%8B%A8%EC%B2%B4%EC%A0%84%202%EC%97%B0%ED%8C%A8"
+      "url": "https://search.naver.com/search.naver?query=%ED%95%98%EB%82%98%EC%9D%80%ED%96%89%20%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85%202%EC%97%B0%EC%8A%B9"
     },
     {
       "rank": 14,
-      "keyword": "김민석 신천지 의혹 기각",
+      "keyword": "손범수 진양혜 부친상",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EC%8B%A0%EC%B2%9C%EC%A7%80%20%EC%9D%98%ED%98%B9%20%EA%B8%B0%EA%B0%81"
+      "url": "https://search.naver.com/search.naver?query=%EC%86%90%EB%B2%94%EC%88%98%20%EC%A7%84%EC%96%91%ED%98%9C%20%EB%B6%80%EC%B9%9C%EC%83%81"
     },
     {
       "rank": 15,
-      "keyword": "여자농구 하나은행 삼성생명",
+      "keyword": "클라라 동생 4년전 사망",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%9E%90%EB%86%8D%EA%B5%AC%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89%20%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85"
+      "url": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%9D%BC%EB%9D%BC%20%EB%8F%99%EC%83%9D%204%EB%85%84%EC%A0%84%20%EC%82%AC%EB%A7%9D"
     },
     {
       "rank": 16,
-      "keyword": "클라라 아버지 동생 사망 사건",
+      "keyword": "화사 대만 4억 출연료 사실 아냐",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%9D%BC%EB%9D%BC%20%EC%95%84%EB%B2%84%EC%A7%80%20%EB%8F%99%EC%83%9D%20%EC%82%AC%EB%A7%9D%20%EC%82%AC%EA%B1%B4"
+      "url": "https://search.naver.com/search.naver?query=%ED%99%94%EC%82%AC%20%EB%8C%80%EB%A7%8C%204%EC%96%B5%20%EC%B6%9C%EC%97%B0%EB%A3%8C%20%EC%82%AC%EC%8B%A4%20%EC%95%84%EB%83%90"
     },
     {
       "rank": 17,
-      "keyword": "화사, 대만 기업 행사 4억 출연료 논란",
+      "keyword": "중국 축구의 충격",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%94%EC%82%AC%2C%20%EB%8C%80%EB%A7%8C%20%EA%B8%B0%EC%97%85%20%ED%96%89%EC%82%AC%204%EC%96%B5%20%EC%B6%9C%EC%97%B0%EB%A3%8C%20%EB%85%BC%EB%9E%80"
+      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EC%B6%95%EA%B5%AC%EC%9D%98%20%EC%B6%A9%EA%B2%A9"
     },
     {
       "rank": 18,
-      "keyword": "삼성",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1"
+      "keyword": "14년 만에 한일 선수단 술",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=14%EB%85%84%20%EB%A7%8C%EC%97%90%20%ED%95%9C%EC%9D%BC%20%EC%84%A0%EC%88%98%EB%8B%A8%20%EC%88%A0"
     },
     {
       "rank": 19,
