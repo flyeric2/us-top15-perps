@@ -1,10 +1,10 @@
 import json, urllib.request, subprocess, os, datetime
-url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,weather_code,is_day&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=Asia%2FSeoul"
+url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,weather_code,is_day&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=Asia%2FSeoul"
 try:
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
     d=json.load(urllib.request.urlopen(req,timeout=15))
     temp=float(d["current"]["temperature_2m"])
-    out={"temp":round(temp),"code":d["current"].get("weather_code"),"is_day":d["current"].get("is_day"),"temp_raw":temp,"hi":round(float(d["daily"]["temperature_2m_max"][0])),"lo":round(float(d["daily"]["temperature_2m_min"][0])),"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
+    out={"temp":round(temp),"code":d["current"].get("weather_code"),"is_day":d["current"].get("is_day"),"temp_raw":temp,"hum":round(float(d["current"]["relative_humidity_2m"])),"hi":round(float(d["daily"]["temperature_2m_max"][0])),"lo":round(float(d["daily"]["temperature_2m_min"][0])),"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
     # FX day-change % for clock highlight (abs>=1% emphasized on page)
     for key,code in [("usd_chg","FX_USDKRW"),("jpy_chg","FX_JPYKRW")]:
         try:

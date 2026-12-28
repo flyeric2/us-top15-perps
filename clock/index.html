@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-date-nightdim-hilo-fxhl-big96-refresh10m-refreshbtn -->
+<!-- clock-version: 20261228-swipe-weather-humidity -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -33,7 +33,26 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
+#page2{position:relative;width:1000px;margin:0 auto;padding:30px 12px 0 12px;text-align:center;display:none}
+.wxrow{overflow:hidden}
+.wxcol{float:left;width:50%;text-align:center}
+.wxlabel{font-size:48px;font-weight:bold;color:#aaa;line-height:1.2}
+.wxbig{font-size:300px;font-weight:bold;line-height:1.05;white-space:nowrap}
+#bigtemp{color:#6fd3ff}
+#bigtemp img{width:130px;height:130px;vertical-align:-16px}
+#bighum{color:#7CFC9B}
+#wxbottom{border-top:3px solid #333;margin-top:26px;padding-top:20px;overflow:hidden}
+.wxbot{float:left;width:33.33%;text-align:center}
+.wxbotlabel{font-size:36px;font-weight:bold;color:#aaa;line-height:1.2}
+.wxbotval{font-size:88px;font-weight:bold;line-height:1.12;white-space:nowrap}
+#wxclock{color:#fff}
+#wxusd{color:#7CFC9B}
+#wxjpy{color:#ffb340}
+#pagedots{position:fixed;left:0;bottom:22px;width:100%;text-align:center;z-index:40;color:#666;font-size:22px;letter-spacing:8px}
 @media (max-width:800px){
+#page2{width:744px}
+.wxbig{font-size:200px}
+.wxbotval{font-size:64px}
 #wrap{width:744px}
 #clock{font-size:285px}
 .col{float:none;width:100%;margin-bottom:26px}
@@ -62,6 +81,18 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </div>
 </div>
 </div>
+<div id="page2">
+<div class="wxrow">
+<div class="wxcol"><div class="wxlabel">현재온도</div><div class="wxbig" id="bigtemp"></div></div>
+<div class="wxcol"><div class="wxlabel">습도</div><div class="wxbig" id="bighum"></div></div>
+</div>
+<div id="wxbottom">
+<div class="wxbot"><div class="wxbotlabel">시계</div><div class="wxbotval" id="wxclock"></div></div>
+<div class="wxbot"><div class="wxbotlabel">1달러</div><div class="wxbotval" id="wxusd"></div></div>
+<div class="wxbot"><div class="wxbotlabel">100엔</div><div class="wxbotval" id="wxjpy"></div></div>
+</div>
+</div>
+<div id="pagedots"><span id="dot1" style="color:#fff">●</span><span id="dot2">●</span></div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
 <script>
 /* ES5 only: iPad 2 (iOS 9.3.5) Safari compatible. No fetch/grid/CSS vars/arrow functions. */
@@ -166,6 +197,9 @@ function tick(){
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
   $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
+  $("page2").style.left=$("wrap").style.left;
+  $("page2").style.top=$("wrap").style.top;
+  $("wxclock").innerHTML=pad(h)+((n.getSeconds()%2===0)?":":" ")+pad(n.getMinutes());
   /* date line */
   var wd=["\uc77c\uc694\uc77c","\uc6d4\uc694\uc77c","\ud654\uc694\uc77c","\uc218\uc694\uc77c","\ubaa9\uc694\uc77c","\uae08\uc694\uc77c","\ud1a0\uc694\uc77c"];
   var ds=(n.getMonth()+1)+"\uc6d4 "+n.getDate()+"\uc77c "+wd[n.getDay()];
@@ -195,6 +229,8 @@ function loadFx(){
   getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
     $("fxusd").innerHTML=fmt(j.usd)+"원";
     $("fxjpy").innerHTML=fmt(j.jpy)+"원";
+    $("wxusd").innerHTML=fmt(j.usd)+"원";
+    $("wxjpy").innerHTML=fmt(j.jpy)+"원";
   },function(){});
 }
 loadFx();setInterval(loadFx,10*60*1000);
@@ -231,11 +267,39 @@ function loadTemp(){
       if(typeof j.hi==="number"&&typeof j.lo==="number")hl=" <span style=\"font-size:34px;color:#9ad\">\u2191"+j.hi+"\u00B0\u2193"+j.lo+"\u00B0</span>";
       $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0"+hl;
       $("tempcol").style.display="block";
-      fxHl("fxusd",j.usd_chg);fxHl("fxjpy",j.jpy_chg);
+      $("bigtemp").innerHTML="<img src=\""+ic+"\" width=\"130\" height=\"130\"> "+j.temp+"\u00B0";
+      $("bighum").innerHTML=(typeof j.hum==="number")?(j.hum+"%"):"--%";
+      fxHl("fxusd",j.usd_chg);fxHl("fxjpy",j.jpy_chg);fxHl("wxusd",j.usd_chg);fxHl("wxjpy",j.jpy_chg);
     }
   },function(){});
 }
 loadTemp();setInterval(loadTemp,10*60*1000);
+
+
+/* --- swipe pages: right-to-left = weather page, left-to-right = clock page --- */
+var curPage=1;
+function showPage(p){
+  curPage=p;
+  $("wrap").style.display=(p===1)?"block":"none";
+  $("page2").style.display=(p===2)?"block":"none";
+  $("dot1").style.color=(p===1)?"#fff":"#666";
+  $("dot2").style.color=(p===2)?"#fff":"#666";
+  try{sessionStorage.setItem("clock-page",String(p));}catch(e){}
+}
+try{if(sessionStorage.getItem("clock-page")==="2")showPage(2);}catch(e){}
+var tsX=0,tsY=0,tsOn=false;
+document.addEventListener("touchstart",function(ev){
+  if(ev.touches&&ev.touches.length===1){tsX=ev.touches[0].clientX;tsY=ev.touches[0].clientY;tsOn=true;}
+},false);
+document.addEventListener("touchend",function(ev){
+  if(!tsOn)return;tsOn=false;
+  var t=ev.changedTouches&&ev.changedTouches[0];if(!t)return;
+  var dx=t.clientX-tsX,dy=t.clientY-tsY;
+  if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.5){
+    if(dx<0&&curPage===1)showPage(2);
+    else if(dx>0&&curPage===2)showPage(1);
+  }
+},false);
 
 /* auto refresh every 10 minutes */
 setTimeout(function(){location.reload();},10*60*1000);
