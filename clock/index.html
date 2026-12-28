@@ -10,23 +10,19 @@
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
-#date{font-size:56px;font-weight:bold;color:#ffd60a;line-height:1.15;letter-spacing:1px}
-#clock{font-size:272px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
-#ampm{font-size:52px;color:#8ecbff;font-weight:bold;vertical-align:baseline}
-#sec{font-size:64px;color:#9a9a9a;font-weight:bold}
-#bottom{width:100%;border-top:3px solid #333;margin-top:8px;padding-top:16px;overflow:hidden}
+#date{font-size:64px;font-weight:bold;color:#ffd60a;line-height:1.15;letter-spacing:1px}
+#clock{font-size:288px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap}
+#ampm{font-size:56px;color:#8ecbff;font-weight:bold;vertical-align:baseline}
+#sec{font-size:68px;color:#9a9a9a;font-weight:bold}
+#bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
-.colw{width:42%}
-.colf{width:58%}
-#wtemp{font-size:128px;font-weight:bold;line-height:1.05;color:#fff;white-space:nowrap}
-#wcond{font-size:46px;font-weight:bold;color:#8ecbff;line-height:1.25}
-#whilo{font-size:42px;color:#ddd;line-height:1.3}
-.fxlabel{font-size:40px;font-weight:bold;color:#aaa;text-align:left;padding-left:40px;line-height:1.2}
-.fxval{font-size:84px;font-weight:bold;line-height:1.12;text-align:left;padding-left:40px;white-space:nowrap}
-.fxdiff{font-size:36px;font-weight:bold}
+.colf{width:50%}
+.fxlabel{font-size:46px;font-weight:bold;color:#aaa;text-align:center;line-height:1.2}
+.fxval{font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
+.fxdiff{font-size:38px;font-weight:bold}
 #fxusd{color:#7CFC9B}
 #fxjpy{color:#ffb340}
-#fxupd{font-size:26px;color:#888;text-align:left;padding-left:40px;margin-top:6px}
+#fxupd{font-size:28px;color:#888;text-align:center;margin-top:14px;clear:both}
 .up{color:#ff5a5a}.down{color:#5aa2ff}.flat{color:#888}
 #gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
 #gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
@@ -40,9 +36,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #clock{font-size:216px}
 #ampm{font-size:44px}#sec{font-size:54px}
 .col{float:none;width:100%;margin-bottom:26px}
-#wtemp{font-size:150px}
-.fxlabel,.fxval,#fxupd{text-align:center;padding-left:0}
-.fxval{font-size:104px}
+.fxval{font-size:118px}
 }
 </style>
 </head>
@@ -51,18 +45,15 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div id="date">--월 --일 -요일</div>
 <div id="clock"><span id="ampm">오전</span> <span id="hm">--:--</span><span id="sec"> --</span></div>
 <div id="bottom">
-<div class="col colw">
-<div id="wtemp">--°</div>
-<div id="wcond">성복동 날씨 불러오는 중</div>
-<div id="whilo">최고 --° · 최저 --°</div>
-</div>
 <div class="col colf">
 <div class="fxlabel">미국 달러 1달러</div>
-<div class="fxval" id="fxusd">-- <span class="fxdiff" id="fxusdd"></span></div>
-<div class="fxlabel">일본 엔화 100엔</div>
-<div class="fxval" id="fxjpy">-- <span class="fxdiff" id="fxjpyd"></span></div>
-<div id="fxupd">환율 불러오는 중</div>
+<div class="fxval" id="fxusd">--</div>
 </div>
+<div class="col colf">
+<div class="fxlabel">일본 엔화 100엔</div>
+<div class="fxval" id="fxjpy">--</div>
+</div>
+<div id="fxupd">환율 불러오는 중</div>
 </div>
 </div>
 <script>
@@ -189,25 +180,6 @@ function getJSON(url,ok,fail){
   try{x.send();}catch(e){if(fail)fail();}
 }
 
-/* --- weather: Seongbok-dong, same coords/model as hub --- */
-var CODES={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};
-var lastWeatherOK=false;
-function loadWeather(){
-  var url="https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080"
-    +"&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min"
-    +"&forecast_days=1&timezone=Asia%2FSeoul&models=ecmwf_ifs025";
-  getJSON(url,function(j){
-    var c=j.current,d=j.daily;
-    $("wtemp").innerHTML=Math.round(c.temperature_2m)+"°";
-    $("wcond").innerHTML="성복동 "+(CODES[c.weather_code]||"");
-    $("whilo").innerHTML="최고 "+Math.round(d.temperature_2m_max[0])+"° · 최저 "+Math.round(d.temperature_2m_min[0])+"°";
-    lastWeatherOK=true;
-  },function(){
-    if(!lastWeatherOK)$("wcond").innerHTML="성복동 날씨 미확인";
-  });
-}
-loadWeather();setInterval(loadWeather,15*60*1000);
-
 /* --- FX: existing heatmap/fx.json (jpy = KRW per 100 JPY) --- */
 var prevFx={usd:null,jpy:null};
 function fmt(v){return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
@@ -219,8 +191,8 @@ function diffHtml(cur,prev){
 }
 function loadFx(){
   getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
-    $("fxusd").innerHTML=fmt(j.usd)+"원 "+diffHtml(j.usd,prevFx.usd);
-    $("fxjpy").innerHTML=fmt(j.jpy)+"원 "+diffHtml(j.jpy,prevFx.jpy);
+    $("fxusd").innerHTML=fmt(j.usd)+"원<br><span class=\"fxdiff\">"+diffHtml(j.usd,prevFx.usd)+"</span>";
+    $("fxjpy").innerHTML=fmt(j.jpy)+"원<br><span class=\"fxdiff\">"+diffHtml(j.jpy,prevFx.jpy)+"</span>";
     prevFx.usd=j.usd;prevFx.jpy=j.jpy;
     $("fxupd").innerHTML=(j.updated||"")+" 기준 · 변동은 직전 확인 대비";
   },function(){
