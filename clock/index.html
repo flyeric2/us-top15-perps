@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-icon170 -->
+<!-- clock-version: 20261228-wximg140 -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -190,22 +190,22 @@ loadFx();setInterval(loadFx,10*60*1000);
 
 /* weather icon: text symbols safe on old iPad Safari (no color emoji) */
 function wxIcon(code,isDay){
-  if(code===0)return isDay?["\u2600","#ffd60a"]:["\u263E","#cdd6ff"];      /* clear / moon */
-  if(code===1||code===2)return isDay?["\u2600","#ffe27a"]:["\u263E","#cdd6ff"]; /* mainly clear/partly */
-  if(code===3)return ["\u2601","#bbbbbb"];                                  /* overcast */
-  if(code===45||code===48)return ["\u224B","#aaaaaa"];                      /* fog */
-  if(code>=51&&code<=67)return ["\u2602","#6fd3ff"];                       /* drizzle/rain */
-  if(code>=71&&code<=77)return ["\u2603","#ffffff"];                       /* snow */
-  if(code>=80&&code<=82)return ["\u2602","#6fd3ff"];                       /* showers */
-  if(code===85||code===86)return ["\u2603","#ffffff"];                     /* snow showers */
-  if(code>=95)return ["\u26A1","#ffd60a"];                                  /* thunder */
-  return ["\u2600","#ffd60a"];
+  if(code===0)return isDay?"sun.png":"moon.png";
+  if(code===1||code===2)return isDay?"sun.png":"moon.png";
+  if(code===3)return "cloud.png";
+  if(code===45||code===48)return "fog.png";
+  if(code>=51&&code<=67)return "rain.png";
+  if(code>=71&&code<=77)return "snow.png";
+  if(code>=80&&code<=82)return "rain.png";
+  if(code===85||code===86)return "snow.png";
+  if(code>=95)return "thunder.png";
+  return "sun.png";
 }
 function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       var ic=wxIcon(j.code,j.is_day);
-      $("tempval").innerHTML="<span style=\"color:"+ic[1]+";font-size:170px;vertical-align:-0.18em;line-height:0.6\">"+ic[0]+"</span> "+j.temp+"\u00B0";
+      $("tempval").innerHTML="<img src=\""+ic+"\" width=\"140\" height=\"140\" style=\"vertical-align:-32px\"> "+j.temp+"\u00B0";
       $("tempcol").style.display="block";
     }
   },function(){});
