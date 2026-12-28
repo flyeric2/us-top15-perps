@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>탁상시계</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261228-date-nightdim-hilo -->
+<!-- clock-version: 20261228-date-nightdim-hilo-fxhl-big96 -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:1000px;margin:0 auto;padding:14px 12px 0 12px;text-align:center}
@@ -19,8 +19,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 .col{float:left;text-align:center}
 .colf{width:33.33%}
 .fxlabel{height:54px;font-size:44px;font-weight:bold;color:#aaa;text-align:center;line-height:54px}
-.fxval{min-height:104px;font-size:92px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
-#tempval{color:#6fd3ff;font-size:92px;line-height:1.12}
+.fxval{min-height:110px;font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
+#tempval{color:#6fd3ff;font-size:96px;line-height:1.12}
 #tempval img{width:72px;height:72px;vertical-align:-10px}
 #fxusd{color:#7CFC9B}
 #fxjpy{color:#ffb340}
@@ -210,6 +210,15 @@ function wxIcon(code,isDay){
   if(code>=95)return "thunder.png";
   return "sun.png";
 }
+function fxHl(id,chg){
+  var el=$(id);
+  if(typeof chg==="number"&&(chg>=1||chg<=-1)){
+    el.style.background=(chg>0)?"#c0392b":"#2471a3";
+    el.style.color="#fff";el.style.borderRadius="18px";
+  }else{
+    el.style.background="";el.style.color="";el.style.borderRadius="";
+  }
+}
 function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
@@ -218,6 +227,7 @@ function loadTemp(){
       if(typeof j.hi==="number"&&typeof j.lo==="number")hl=" <span style=\"font-size:34px;color:#9ad\">\u2191"+j.hi+"\u00B0\u2193"+j.lo+"\u00B0</span>";
       $("tempval").innerHTML="<img src=\""+ic+"\" width=\"72\" height=\"72\"> "+j.temp+"\u00B0"+hl;
       $("tempcol").style.display="block";
+      fxHl("fxusd",j.usd_chg);fxHl("fxjpy",j.jpy_chg);
     }
   },function(){});
 }
