@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261230-clock-4page-color-picker -->
+<!-- clock-version: 20261230-clock-8s-3s-big-bold-yellow-pmpurple -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:990px;margin:0 auto;padding:66px 10px 0 10px;text-align:center}
@@ -35,19 +35,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
-#colorbtn{position:fixed;right:168px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
-#colorbtn:active{background:rgba(255,255,255,0.30)}
-#colorbtn svg{display:block;margin:14px auto}
-#colorpanel{display:none;position:fixed;left:50%;top:50%;width:820px;margin-left:-410px;margin-top:-260px;background:rgba(18,18,22,0.97);border:2px solid #555;border-radius:22px;padding:24px 28px 20px 28px;z-index:100;color:#fff;text-align:left;box-sizing:border-box}
-#cptitle{font-size:30px;font-weight:bold;margin:0 0 18px 0;text-align:center;color:#fff}
-.cprow{margin-bottom:14px;overflow:hidden;line-height:52px}
-.cplabel{float:left;width:130px;font-size:26px;font-weight:bold;color:#ddd}
-.cpswatches{float:left;width:630px}
-.swatch{display:inline-block;width:46px;height:46px;margin:0 12px 0 0;border-radius:23px;border:3px solid #333;vertical-align:middle;cursor:pointer;box-sizing:border-box}
-.swatch.sel{border-color:#fff;width:50px;height:50px;margin:0 10px 0 -2px}
-.cpactions{text-align:center;margin-top:20px;padding-top:14px;border-top:1px solid #333}
-.cpactbtn{display:inline-block;min-width:170px;height:54px;line-height:50px;margin:0 10px;padding:0 22px;border-radius:14px;border:2px solid #666;background:#222;color:#fff;font-size:24px;font-weight:bold;cursor:pointer}
-.cpactbtn.primary{background:#fff;color:#000;border-color:#fff}
 #temppage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #wxdesc{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#6fd3ff;white-space:nowrap}
@@ -78,11 +65,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #bigpm{font-size:340px}
 #pmlabel{font-size:64px}
 #pm25sub{font-size:36px}
-#colorpanel{width:700px;margin-left:-350px;margin-top:-250px;padding:20px}
-.cplabel{width:110px;font-size:24px}
-.cpswatches{width:540px}
-.swatch{width:40px;height:40px;margin:0 9px 0 0;border-radius:20px}
-.swatch.sel{width:44px;height:44px;margin:0 7px 0 -2px}
 }
 </style>
 </head>
@@ -97,16 +79,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 <div id="temppage"><div id="bigtemp"></div><div id="wxdesc"></div></div>
 <div id="humpage"><div id="bighum"></div><div id="humlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.7l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>습도</div></div>
 <div id="pmpage"><div id="bigpm">-</div><div id="pmlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#fff"><circle cx="7" cy="9" r="2.2"/><circle cx="14" cy="7" r="1.8"/><circle cx="18" cy="12" r="2.4"/><circle cx="10" cy="15" r="2.6"/><circle cx="15" cy="18" r="1.7"/><circle cx="5" cy="17" r="1.5"/></svg><span id="pmtxt">미세먼지 확인 중</span></div><div id="pm25sub"></div></div>
-<button id="colorbtn" type="button" title="색상 설정" aria-label="색상 설정" onclick="toggleColorPanel();"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="9" cy="10" r="1.2" fill="#ddd"></circle><circle cx="15" cy="10" r="1.2" fill="#ddd"></circle><circle cx="10" cy="15" r="1.2" fill="#ddd"></circle><circle cx="15" cy="14" r="1.2" fill="#ddd"></circle></svg></button>
 <button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
-<div id="colorpanel">
-<div id="cptitle">4화면 글자 색상</div>
-<div id="cpbody"></div>
-<div class="cpactions">
-<button type="button" class="cpactbtn" onclick="resetColors();">기본값 복원</button>
-<button type="button" class="cpactbtn primary" onclick="closeColorPanel();">닫기</button>
-</div>
-</div>
 <div id="fullguide">이 아이패드 사파리는 버튼 전체화면을 지원하지 않습니다.<br>공유 버튼 → 홈 화면에 추가한 뒤,<br>홈 화면 아이콘으로 열면 전체화면으로 뜹니다.</div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
 <script>
@@ -214,90 +187,6 @@ function pm25Grade(v){
   if(v<=75)return {label:"나쁨",color:"#ffb340"};
   return {label:"매우나쁨",color:"#ff5a5f"};
 }
-/* --- 4-page color picker (ES5, saved in localStorage) --- */
-var COLOR_KEY="clock_page_colors_v1";
-var DEFAULT_COLORS={clock:"#f5b800",temp:"#6fd3ff",hum:"#7CFC9B",pm:"#bf5af2"};
-var PALETTE=["#f5b800","#ffd60a","#ff7700","#ff5a5f","#ff6b9d","#bf5af2","#6fd3ff","#00e5ff","#7CFC9B","#f5f5f7"];
-var PAGE_META=[
-  {key:"clock",label:"1. 시계",page:0},
-  {key:"temp",label:"2. 기온",page:1},
-  {key:"hum",label:"3. 습도",page:2},
-  {key:"pm",label:"4. 미세먼지",page:3}
-];
-var userColors={clock:DEFAULT_COLORS.clock,temp:DEFAULT_COLORS.temp,hum:DEFAULT_COLORS.hum,pm:DEFAULT_COLORS.pm};
-function loadColors(){
-  try{
-    var s=window.localStorage.getItem(COLOR_KEY);
-    if(s){
-      var o=JSON.parse(s);
-      if(o){
-        if(o.clock)userColors.clock=o.clock;
-        if(o.temp)userColors.temp=o.temp;
-        if(o.hum)userColors.hum=o.hum;
-        if(o.pm)userColors.pm=o.pm;
-      }
-    }
-  }catch(e){}
-}
-function saveColors(){
-  try{window.localStorage.setItem(COLOR_KEY,JSON.stringify(userColors));}catch(e){}
-}
-function applyColors(){
-  var cl=$("clock");
-  cl.style.color=userColors.clock;
-  cl.style.webkitTextStrokeColor=userColors.clock;
-  $("bigtemp").style.color=userColors.temp;
-  $("bighum").style.color=userColors.hum;
-  $("bigpm").style.color=userColors.pm;
-}
-function renderColorPanel(){
-  var html="",i,j,m,c,sel;
-  for(i=0;i<PAGE_META.length;i++){
-    m=PAGE_META[i];
-    html+="<div class=\"cprow\"><div class=\"cplabel\">"+m.label+"</div><div class=\"cpswatches\">";
-    for(j=0;j<PALETTE.length;j++){
-      c=PALETTE[j];
-      sel=(userColors[m.key]===c)?" sel":"";
-      html+="<span class=\"swatch"+sel+"\" style=\"background:"+c+"\" onclick=\"pickColor('"+m.key+"','"+c+"',"+m.page+");\"></span>";
-    }
-    html+="</div></div>";
-  }
-  $("cpbody").innerHTML=html;
-}
-var panelOpen=false;
-function toggleColorPanel(){
-  if(panelOpen){closeColorPanel();return;}
-  panelOpen=true;
-  if(rollTimer){clearTimeout(rollTimer);rollTimer=null;}
-  renderColorPanel();
-  $("colorpanel").style.display="block";
-}
-function closeColorPanel(){
-  panelOpen=false;
-  $("colorpanel").style.display="none";
-  showPage(curPage);
-}
-function pickColor(key,hex,pageIdx){
-  userColors[key]=hex;
-  saveColors();
-  applyColors();
-  renderColorPanel();
-  /* jump to that screen immediately as live preview while keeping panel open */
-  curPage=pageIdx;
-  $("wrap").style.display=(pageIdx===0)?"block":"none";
-  $("temppage").style.display=(pageIdx===1)?"block":"none";
-  $("humpage").style.display=(pageIdx===2)?"block":"none";
-  $("pmpage").style.display=(pageIdx===3)?"block":"none";
-}
-function resetColors(){
-  userColors={clock:DEFAULT_COLORS.clock,temp:DEFAULT_COLORS.temp,hum:DEFAULT_COLORS.hum,pm:DEFAULT_COLORS.pm};
-  saveColors();
-  applyColors();
-  renderColorPanel();
-}
-loadColors();
-applyColors();
-
 function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
@@ -307,7 +196,7 @@ function loadTemp(){
       if(typeof j.pm10==="number"){
         var g=pm10Grade(j.pm10);
         $("bigpm").innerHTML=j.pm10;
-        $("bigpm").style.color=userColors.pm;
+        $("bigpm").style.color="#bf5af2";
         $("pmtxt").innerHTML="미세먼지 "+g.label;
       }else{
         $("bigpm").innerHTML="-";
@@ -342,11 +231,9 @@ function showPage(p){
 showPage(0);
 var touchX=null;
 document.addEventListener("touchstart",function(ev){
-  if(panelOpen)return;
   if(ev.touches&&ev.touches.length===1)touchX=ev.touches[0].clientX;
 },false);
 document.addEventListener("touchend",function(ev){
-  if(panelOpen)return;
   if(touchX===null||!ev.changedTouches||!ev.changedTouches.length)return;
   var dx=ev.changedTouches[0].clientX-touchX;
   touchX=null;
