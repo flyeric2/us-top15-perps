@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261230-clock-bright-orange-pmpage -->
+<!-- clock-version: 20261230-clock-8s-3s-bright-orange -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:90px 12px 0 12px;text-align:center}
@@ -217,7 +217,7 @@ loadTemp();setInterval(loadTemp,10*60*1000);
 
 
 
-/* --- rolling: first page 10s, temperature-only 5s, humidity-only 5s, pm-only 5s --- */
+/* --- rolling: first page 8s, temperature-only 3s, humidity-only 3s, pm-only 3s --- */
 var curPage=0,rollTimer=null;
 function showPage(p){
   curPage=p;
@@ -226,7 +226,7 @@ function showPage(p){
   $("humpage").style.display=(p===2)?"block":"none";
   $("pmpage").style.display=(p===3)?"block":"none";
   if(rollTimer)clearTimeout(rollTimer);
-  rollTimer=setTimeout(function(){showPage((curPage+1)%4);},(p===0)?10*1000:5*1000);
+  rollTimer=setTimeout(function(){showPage((curPage+1)%4);},(p===0)?8*1000:3*1000);
 }
 showPage(0);
 var touchX=null;
