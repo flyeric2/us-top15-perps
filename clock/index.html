@@ -15,13 +15,12 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261229-clock-orange-nopassword-humlabel-bottom -->
+<!-- clock-version: 20261229-clock-orange-nopassword-humlabel-bottom-wxlong-nodate -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
-#wrap{position:relative;width:960px;margin:0 auto;padding:36px 12px 0 12px;text-align:center}
+#wrap{position:relative;width:960px;margin:0 auto;padding:90px 12px 0 12px;text-align:center}
 #colon{display:inline-block;width:0.32em;text-align:center}
 #clock{min-height:350px;font-size:340px;font-weight:bold;line-height:1.02;letter-spacing:2px;white-space:nowrap;color:#ff9500}
-#dateline{font-size:40px;font-weight:bold;color:#bbb;line-height:1.2;min-height:48px;margin-top:6px}
 #bottom{width:100%;border-top:3px solid #333;margin-top:14px;padding-top:22px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
@@ -62,7 +61,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </head>
 <body>
 <div id="wrap">
-<div id="dateline"></div>
 <div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
 <div id="bottom">
 <div class="col colf"><div class="fxlabel">1달러</div><div class="fxval" id="usd1" style="color:#7CFC9B"></div></div>
@@ -90,10 +88,6 @@ function tick(){
   var m=n.getMinutes();
   $("wrap").style.left=((m%5)-2)*2+"px";
   $("wrap").style.top=(((m/5|0)%5)-2)*2+"px";
-  /* date line */
-  var wd=["\uc77c\uc694\uc77c","\uc6d4\uc694\uc77c","\ud654\uc694\uc77c","\uc218\uc694\uc77c","\ubaa9\uc694\uc77c","\uae08\uc694\uc77c","\ud1a0\uc694\uc77c"];
-  var ds=(n.getMonth()+1)+"\uc6d4 "+n.getDate()+"\uc77c "+wd[n.getDay()];
-  if($("dateline").innerHTML!==ds)$("dateline").innerHTML=ds;
   /* night dim: 23:00-23:59 0.70, 00:00-05:59 0.55 (brighter, eased 2026-12-28) */
   document.body.style.opacity=(h<6)?"0.55":((h>=23)?"0.70":"1");
 }
@@ -139,27 +133,27 @@ function wxIcon(code,isDay){
   return "";
 }
 function wxText(code,isDay){
-  if(code===0)return isDay?"맑음":"청명함";
-  if(code===1)return isDay?"대체로 맑음":"대체로 청명함";
-  if(code===2)return "구름 조금";
-  if(code===3)return "흐림";
-  if(code===45||code===48)return "안개";
-  if(code===51||code===53||code===55)return "이슬비";
-  if(code===56||code===57)return "어는 이슬비";
-  if(code===61)return "약한 비";
-  if(code===63)return "비";
-  if(code===65)return "강한 비";
-  if(code===66||code===67)return "어는 비";
-  if(code===71)return "약한 눈";
-  if(code===73)return "눈";
-  if(code===75)return "강한 눈";
-  if(code===77)return "싸락눈";
-  if(code===80)return "약한 소나기";
-  if(code===81)return "소나기";
-  if(code===82)return "강한 소나기";
-  if(code===85||code===86)return "눈 소나기";
-  if(code===95)return "천둥번개";
-  if(code===96||code===99)return "우박 동반 천둥";
+  if(code===0)return isDay?"맑고 화창함":"맑고 청명함";
+  if(code===1)return isDay?"대체로 맑고 화창함":"대체로 맑고 청명함";
+  if(code===2)return "구름이 조금 있음";
+  if(code===3)return "구름 많고 흐림";
+  if(code===45||code===48)return "안개가 짙게 낌";
+  if(code===51||code===53||code===55)return "가벼운 이슬비";
+  if(code===56||code===57)return "어는 이슬비 내림";
+  if(code===61)return "약한 비 내림";
+  if(code===63)return "비가 내림";
+  if(code===65)return "강한 비 내림";
+  if(code===66||code===67)return "어는 비 내림";
+  if(code===71)return "약한 눈 내림";
+  if(code===73)return "눈이 내림";
+  if(code===75)return "강한 눈 내림";
+  if(code===77)return "싸락눈 내림";
+  if(code===80)return "약한 소나기 내림";
+  if(code===81)return "소나기 내림";
+  if(code===82)return "강한 소나기 내림";
+  if(code===85||code===86)return "눈 소나기 내림";
+  if(code===95)return "천둥번개 동반";
+  if(code===96||code===99)return "우박 동반 천둥번개";
   return "";
 }
 function fxHl(id,chg){
