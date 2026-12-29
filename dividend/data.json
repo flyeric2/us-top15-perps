@@ -272,7 +272,7 @@
     0.07077,
     null,
     null,
-    "미정"
+    0.0907
    ],
    "name": "TSLL",
    "price": 9.55,
@@ -280,7 +280,7 @@
    "taxLabel": "세액 15%",
    "taxRate": 0.15,
    "unit": "$",
-   "yieldNote": "약 4.1%",
+   "yieldNote": "약 3.8%",
    "monthlyByYear": {
     "2023": [
      null,
@@ -336,7 +336,7 @@
      0.07077,
      null,
      null,
-     "미정"
+     0.0907
     ]
    }
   }
