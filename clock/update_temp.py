@@ -5,6 +5,17 @@ try:
     d=json.load(urllib.request.urlopen(req,timeout=15))
     temp=float(d["current"]["temperature_2m"])
     out={"temp":round(temp),"code":d["current"].get("weather_code"),"is_day":d["current"].get("is_day"),"temp_raw":temp,"hum":round(float(d["current"]["relative_humidity_2m"])),"hi":round(float(d["daily"]["temperature_2m_max"][0])),"lo":round(float(d["daily"]["temperature_2m_min"][0])),"updated":datetime.datetime.now().strftime("%m/%d %H:%M"),"source":"Open-Meteo Seongbok-dong"}
+    # Air quality (PM10, PM2.5) for clock 4th screen
+    try:
+        aq_url="https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul"
+        aq_r=urllib.request.Request(aq_url,headers={"User-Agent":"Mozilla/5.0"})
+        aq_d=json.load(urllib.request.urlopen(aq_r,timeout=10))
+        if aq_d.get("current",{}).get("pm10") is not None:
+            out["pm10"]=round(float(aq_d["current"]["pm10"]))
+        if aq_d.get("current",{}).get("pm2_5") is not None:
+            out["pm25"]=round(float(aq_d["current"]["pm2_5"]))
+    except Exception:
+        pass
     # FX day-change % for clock highlight (abs>=1% emphasized on page)
     for key,code in [("usd_chg","FX_USDKRW"),("jpy_chg","FX_JPYKRW")]:
         try:
