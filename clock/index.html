@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261229-clock-orange -->
+<!-- clock-version: 20261229-clock-orange-nopassword-humlabel-bottom -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:960px;margin:0 auto;padding:36px 12px 0 12px;text-align:center}
@@ -29,12 +29,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 .fxval{min-height:110px;font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 #tempval{color:#6fd3ff;font-size:96px;line-height:1.12}
 #tempval img{width:72px;height:72px;vertical-align:-10px}
-#gate{position:fixed;left:0;top:0;width:100%;height:100%;background:#111;z-index:99;text-align:center;padding-top:180px}
-#gate .t{font-size:44px;font-weight:bold;margin-bottom:24px}
-#gate input[type=password]{font-size:34px;padding:14px;width:420px;text-align:center;border-radius:12px;border:2px solid #555;background:#222;color:#fff}
-#gate button{font-size:34px;font-weight:bold;padding:14px 44px;margin-top:22px;border-radius:12px;border:0;background:#5e5ce6;color:#fff}
-#gate label{font-size:26px;color:#ccc;display:block;margin-top:20px}
-#gateerr{font-size:28px;color:#ff6b6b;min-height:38px;margin-top:16px}
 #fullbtn{position:fixed;right:92px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #fullbtn:active{background:rgba(255,255,255,0.30)}
 #fullbtn svg{display:block;margin:15px auto}
@@ -45,8 +39,8 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #temppage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #wxdesc{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#6fd3ff;white-space:nowrap}
-#humpage{display:none;width:960px;margin:0 auto;padding:72px 12px 0 12px;text-align:center}
-#humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#9aa3b8}
+#humpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
+#humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #humlabel svg{vertical-align:-8px;margin-right:18px}
 #bighum{font-size:430px;font-weight:bold;line-height:1.05;color:#7CFC9B;white-space:nowrap}
 @media (min-width:801px){html,body{overflow:hidden}}
@@ -60,7 +54,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #temppage{width:744px;padding-top:110px}
 #wxdesc{font-size:64px}
 #bigtemp{font-size:340px}
-#humpage{width:744px;padding-top:120px}
+#humpage{width:744px;padding-top:110px}
 #humlabel{font-size:64px}
 #bighum{font-size:340px}
 }
@@ -76,7 +70,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 </div>
 </div>
 <div id="temppage"><div id="bigtemp"></div><div id="wxdesc"></div></div>
-<div id="humpage"><div id="humlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#9aa3b8"><path d="M12 2.7l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>습도</div><div id="bighum"></div></div>
+<div id="humpage"><div id="bighum"></div><div id="humlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.7l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>습도</div></div>
 <button id="fullbtn" type="button" title="전체화면" aria-label="전체화면" onclick="goFull();"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 4 9 4"></polyline><polyline points="15 4 20 4 20 9"></polyline><polyline points="20 15 20 20 15 20"></polyline><polyline points="9 20 4 20 4 15"></polyline></svg></button>
 <div id="fullguide">이 아이패드 사파리는 버튼 전체화면을 지원하지 않습니다.<br>공유 버튼 → 홈 화면에 추가한 뒤,<br>홈 화면 아이콘으로 열면 전체화면으로 뜹니다.</div>
 <button id="refreshbtn" type="button" title="새로고침" aria-label="새로고침" onclick="location.reload();"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"></path><polyline points="20 3 20 8 15 8"></polyline></svg></button>
@@ -85,93 +79,6 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 function pad(n){return (n<10?"0":"")+n;}
 function $(id){return document.getElementById(id);}
 
-/* --- password gate: same hash and unlock storage as hub password-gate.js,
-       but pure-JS SHA-256 because old Safari lacks crypto.subtle/TextEncoder --- */
-var GATE_HASH="2e355fa8b5acf07f4608835401e5a6144f25c505ed9d2689f93df6382890a79c";
-function sha256(ascii){
-  function rr(v,a){return (v>>>a)|(v<<(32-a));}
-  var maxWord=Math.pow(2,32),result="",words=[],asciiBitLength=ascii.length*8;
-  var hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[];
-  var primeCounter=k.length,isComposite={};
-  for(var candidate=2;primeCounter<64;candidate++){
-    if(!isComposite[candidate]){
-      for(var i=0;i<313;i+=candidate){isComposite[i]=candidate;}
-      hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
-      k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;
-    }
-  }
-  ascii+="\x80";
-  while(ascii.length%64-56)ascii+="\x00";
-  for(var i=0;i<ascii.length;i++){
-    var j=ascii.charCodeAt(i);if(j>>8)return "";
-    words[i>>2]|=j<<((3-i)%4)*8;
-  }
-  words[words.length]=(asciiBitLength/maxWord)|0;
-  words[words.length]=asciiBitLength;
-  for(var j=0;j<words.length;){
-    var w=words.slice(j,j+=16),oldHash=hash;
-    hash=hash.slice(0,8);
-    for(var i=0;i<64;i++){
-      var w15=w[i-15],w2=w[i-2];
-      var a=hash[0],e=hash[4];
-      var temp1=hash[7]
-        +(rr(e,6)^rr(e,11)^rr(e,25))
-        +((e&hash[5])^((~e)&hash[6]))
-        +k[i]
-        +(w[i]=(i<16)?w[i]:(w[i-16]
-          +(rr(w15,7)^rr(w15,18)^(w15>>>3))
-          +w[i-7]
-          +(rr(w2,17)^rr(w2,19)^(w2>>>10))
-        )|0);
-      var temp2=(rr(a,2)^rr(a,13)^rr(a,22))
-        +((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
-      hash=[(temp1+temp2)|0].concat(hash);
-      hash[4]=(hash[4]+temp1)|0;
-    }
-    for(var i=0;i<8;i++){hash[i]=(hash[i]+oldHash[i])|0;}
-  }
-  for(var i=0;i<8;i++){
-    for(var j=3;j+1;j--){
-      var b=(hash[i]>>(j*8))&255;
-      result+=((b<16)?"0":"")+b.toString(16);
-    }
-  }
-  return result;
-}
-function utf8(s){return unescape(encodeURIComponent(s));}
-function gateUnlocked(){
-  try{
-    if(sessionStorage.getItem("hub-unlocked")==="1")return true;
-    if(Number(localStorage.getItem("hub-unlocked-until")||0)>new Date().getTime())return true;
-  }catch(e){}
-  if(/\.ts\.net$/i.test(location.hostname))return true;
-  return false;
-}
-function buildGate(){
-  if(gateUnlocked())return;
-  var g=document.createElement("div");g.id="gate";
-  g.innerHTML='<div class="t">탁상시계</div><div style="font-size:28px;color:#aaa;margin-bottom:20px">비밀번호를 입력하세요</div>'
-    +'<input id="gatepw" type="password" placeholder="비밀번호"><br>'
-    +'<label><input id="gaterem" type="checkbox" checked> 이 기기에서 30일 동안 기억</label>'
-    +'<button id="gatebtn" type="button">열기</button><div id="gateerr"></div>';
-  document.body.appendChild(g);
-  function tryOpen(){
-    var pw=$("gatepw").value;
-    if(sha256(utf8(pw))===GATE_HASH){
-      try{
-        sessionStorage.setItem("hub-unlocked","1");
-        if($("gaterem").checked)localStorage.setItem("hub-unlocked-until",String(new Date().getTime()+30*24*60*60*1000));
-      }catch(e){}
-      g.parentNode.removeChild(g);
-    }else{
-      $("gateerr").innerHTML="비밀번호가 맞지 않습니다.";
-      $("gatepw").value="";
-    }
-  }
-  $("gatebtn").onclick=tryOpen;
-  $("gatepw").onkeydown=function(ev){if(ev.keyCode===13)tryOpen();};
-}
-buildGate();
 
 /* --- clock --- */
 function tick(){
