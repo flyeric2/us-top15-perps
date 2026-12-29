@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 29일 22:17",
+  "updated_at": "12월 29일 23:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "울산대·UNIST 학생총회서 '대법원장 탄핵소추 규탄' 입장 결의",
+          "url": "https://www.yna.co.kr/view/AKR20261229182600057",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122918620005700_P2.jpg"
+        },
+        {
+          "title": "튀르키예 첫 원전 3년 늦게 시동…내년 봄 전력 공급 예정",
+          "url": "https://www.yna.co.kr/view/AKR20261229181600108",
+          "thumb": "https://img.yna.co.kr/photo/etc/xi/2022/08/19/PXI20220819006401009_P2.jpg"
+        },
+        {
+          "title": "관객 투표로 결말 정한 '마약제로' 영화…\"거절할 용기 내길\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261229017651005",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229017651005_02_i_P2.jpg"
+        },
+        {
+          "title": "정청래, 김민석 징계 기각에 \"면죄부 준 것…당 통합에도 지장\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229181000001",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408170001300_P2.jpg"
+        },
+        {
+          "title": "충남대, 23년만에 학생총회…'대법원장 탄핵소추 규탄' 결의 논의",
+          "url": "https://www.yna.co.kr/view/AKR20261229181100063",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122918630006300_P2.jpg"
+        },
         {
           "title": "동해남부먼바다에 30일 0시 풍랑주의보 해제",
           "url": "https://www.yna.co.kr/view/AKR20261229181200527",
@@ -16,31 +41,6 @@
           "title": "[프로농구 중간순위] 29일",
           "url": "https://www.yna.co.kr/view/AKR20261228167351007",
           "thumb": ""
-        },
-        {
-          "title": "프로농구 정관장, 종료 직전 LG에 역전승…3연승·선두 수성",
-          "url": "https://www.yna.co.kr/view/AKR20261229180900007",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229180900007_07_i_P2.jpg"
-        },
-        {
-          "title": "[美 쿠바 공격] 튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
-          "url": "https://www.yna.co.kr/view/AKR20261229180500108",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/29/PAF20261229087001009_P2.jpg"
-        },
-        {
-          "title": "인하대도 '조희대 탄핵소추' 총회 개회…규탄 결의 상정",
-          "url": "https://www.yna.co.kr/view/AKR20261229180800065",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229180800065_08_i_P2.jpg"
-        },
-        {
-          "title": "[프로배구 중간순위] 29일",
-          "url": "https://www.yna.co.kr/view/AKR20261203196272007",
-          "thumb": ""
-        },
-        {
-          "title": "[美 쿠바 공격] 날개 단 활공폭탄 핀셋 타격한 듯…32발에 28억원어치",
-          "url": "https://www.yna.co.kr/view/AKR20261229179500009",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/28/PAF20261228123501009_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,11 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "지방 이전 막으려 정당 가입 독려한 산은 노조 “여야 안 가리고 자발적 참여”",
+          "url": "https://www.khan.co.kr/article/202612292249001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "[김용민의 그림마당]2026년 12월 30일",
           "url": "https://www.khan.co.kr/article/202612292155005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -71,18 +76,13 @@
           "thumb": ""
         },
         {
-          "title": "이 대통령 “돌멩이의 도움 필요한 때”",
+          "title": "이 대통령 “돌멩이의 도움 필요한 때”···SNS 통해 지지층 결집 메시지",
           "url": "https://www.khan.co.kr/article/202612292117025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         },
         {
           "title": "소득세 하위 두 구간 과표 상향…연봉 5000만원 직장인, 세금 19만원 줄어든다",
           "url": "https://www.khan.co.kr/article/202612292117015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "헌재, 국회 측에 ‘6가지 탄핵소추 사유 모두’ 보완 요구",
-          "url": "https://www.khan.co.kr/article/202612292117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "“지방 소멸되느니 교도소 유치”... 의성·보은·제천·정선에 짓는다",
-          "url": "https://www.chosun.com/national/national_general/2026/12/29/THZR5TGW3BA6TFSAXGICKOQLBQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/XUA63YBDEZDBFKA7VOEYIX77EI.jpg?auth=2c5948401352922ee5b8f5511d97c9a1147335d4a00f7d215fc48bc10db1938b&smart=true&width=539&height=303"
+          "title": "1시간 내 2408명 모여야 하는 ‘허들’에도… 인하대, 25분 만에 정족수 채워",
+          "url": "https://www.chosun.com/national/regional/2026/12/29/NGZCKBY53ZBP3GRQUX7XWY7RQA/",
+          "thumb": "https://www.chosun.com/resizer/v2/6SV5Y7SOGFEWBFGSINRLHVFWOU.jpg?auth=3d6bddd10e9743a34fa896719c28be7bbae296a92359bd3f397f5cafb959c187&smart=true&width=554&height=312"
         },
         {
-          "title": "하루카가 다시 불지핀 오상욱과 열애설?..포옹→입맞춤에 '추측' 난무 [Oh!쎈 이슈]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GVTGIN3DGE4DKZRZHAYDGOLGGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/GAYDIMJRMVSWGOJRMY3TEOBXGA.jpg?auth=54e1606ef80e55aba7c42d8dbf61df82aa5804cb61bb5d4649646facdd5b2b38&smart=true&width=600&height=500"
+          "title": "콜센터 업체 해킹에 오뚜기·동원 등 줄줄이 고객정보 유출",
+          "url": "https://www.chosun.com/economy/market_trend/2026/12/29/3AOW3T3ARVAQPGIMGXI5ICAKGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/YMS23HFDPZB3DOMSRFOBCLHJ5U.png?auth=c5de2ab95c8d63f2a188c2cd7b5a9e36ddd0f59548ec633aa8ae268c02e07613&smart=true&width=932&height=812"
         },
         {
-          "title": "‘김구라子’ 그리, ‘4kg 감량’ 확 달라졌다..비교 전후 공개 “식단 안해” (김그리)",
+          "title": "“헌법 관철이 극우라면 극우할 것”… 대구 계명대서 ‘대법원장 탄핵 규탄’ 총회",
+          "url": "https://www.chosun.com/national/national_general/2026/12/29/4FASNGIUZVAR3PBWE2MFK2DW3E/",
+          "thumb": "https://www.chosun.com/resizer/v2/Z2KQVY4I35H2FCOLCMJ2VTWLPA.jpg?auth=4368f5b7203f8fac09185ed8daf9253a2454386cb3e7ba38c99012f168703a09&smart=true&width=4000&height=2252"
+        },
+        {
+          "title": "‘래쉬포드 김민재 동료 될까?’ 바이에른 뮌헨이 임대 영입 관심…맨유 감독은 단칼에 거절 “래쉬포드 안 팔아!”",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/MJSWKNJQGA3TKM3EHE4TOMRXMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQ3TCYZSGU3DAYTBHA4WMZTGMY.jpg?auth=17d9d86ab581a0a0f69b6a24156b036f3cb809ba8469f3f38541a83a19a9f5e2&smart=true&width=594&height=396"
+        },
+        {
+          "title": "[사진]리센느 메이,'상큼 미소'",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/GAYGGYRWGVQTMOBSHBQTGYZQMM/",
+          "thumb": "https://www.chosun.com/resizer/v2/HBQTOZBWHE2WGMRTHE4TINBTMQ.jpg?auth=3b241d11e2c636e46ccebe1b0b3dd38ec38c4cfcb5240e1d587b3856477eaf39&smart=true&width=530&height=722"
+        },
+        {
+          "title": "‘김구라子’ 그리, ‘4kg 감량’ 확 달라졌다..전후 비교 공개 “식단 안해” (김그리)",
           "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GFSGKOJWGEYDGNLDMM3TAZJUGY/",
           "thumb": "https://www.chosun.com/resizer/v2/MFTDIY3CMJQTAYJSGQZWGYTBGU.png?auth=3c689bc407faa78dfe33340dee0583077e844b1988e644b10288ba7380d45e44&smart=true&width=650&height=363"
         },
         {
-          "title": "\"나보다 잘 나가?\" 효연, 외모 악플러에 뼈침..유리 '빨리빨리' 재촉 제스처 폭소 [2026 MBC 연예대상]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/MI2GGY3EGRTDONZQGU2DOMZRMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GIYWKZLDHFRTCMDDGRRTANRSGM.jpg?auth=0f987d2f35d7ea1a095b918b13e0a06d0643aac44d44649d50ac4cc595314304&smart=true&width=600&height=500"
-        },
-        {
-          "title": "[사진]츠키,'걸어다니는 인형'",
-          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/GMZTKMJTGZSTAYRUMRRGEMTBGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GVSWINTEG5STMYTBGM2WIZLDGY.jpg?auth=317903672e0e3f624df072fb59ef7bfbf405780d146c4abe92abc9eb526b7b96&smart=true&width=530&height=721"
-        },
-        {
-          "title": "[사진]츠키,'빛나는 미모'",
-          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/GFSDQYLFGIZDAZBTGMZTQNBRMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5RDAMJTMZRWCM3FGQZGIZDDHE.jpg?auth=b1314a55db429d5269bcba72ce474a8892e0898583bf046a977cdd105e5adc1e&smart=true&width=530&height=734"
-        },
-        {
-          "title": "\"4억 아니고 1억\" 화사, K팝 아이돌 최초 출연료 공개 초강수 [SC이슈]",
-          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/29/MFRTAYRQMU3DKMZUMZRDKNRUHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/UNCOUSVMYBCAZBDRMWQSMPJCHU.jpg?auth=6aa82ac1c209eb3afb0d47d7ed273ac5df95e315e2dd1be255b18bcc5e96237e&smart=true&width=649&height=365"
+          "title": "[사진]리센느 원이,'러블리 블랙'",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/HEYDGNTBMYYGKYRQMVSTENZUMU/",
+          "thumb": "https://www.chosun.com/resizer/v2/MYYGEZBZMEZTQNBXMU3WGODGMQ.jpg?auth=af070983e7acb95e3b16c9be0964e19515f8e2b8c39af4a98437a6fd07c627e2&smart=true&width=530&height=886"
         }
       ]
     },
@@ -179,6 +179,11 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/055",
       "items": [
+        {
+          "title": "정청래, 김민석 징계 기각 작심 비판…\"면죄부 준 것\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915304&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20261229/202254634_1280.jpg"
+        },
         {
           "title": "유리지갑 터는 '스텔스 증세'…정부, 과표 구간 손질한다",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915176&plink=RSSLINK&cooper=RSSREADER",
@@ -208,11 +213,6 @@
           "title": "하메네이 폭사엔 즉각 규탄하더니…숨죽이는 북 속내는",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915159&plink=RSSLINK&cooper=RSSREADER",
           "thumb": "https://img.sbs.co.kr/newimg/news/20261229/202254570_1280.jpg"
-        },
-        {
-          "title": "방미심위 위원 9명 전원, 세종 이전 제외 요구…국토부에 공개 질의서 전달",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915225&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20261229/202254548_1280.jpg"
         }
       ]
     },
@@ -266,6 +266,11 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "한국인이 AI로 만든 건담 게임…건물 파괴도 구현",
+          "url": "https://www.etnews.com/20261229000369",
+          "thumb": ""
+        },
+        {
           "title": "AI 해킹에 재평가받는 보안산업…“글로벌 도약 골든타임”",
           "url": "https://www.etnews.com/20261229000457",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
           "url": "https://www.etnews.com/20261229000322",
           "thumb": ""
-        },
-        {
-          "title": "AI 해킹 불안에 靑 직접 진화…내달 보안 특화 AI 조기 투입",
-          "url": "https://www.etnews.com/20261229000424",
-          "thumb": ""
         }
       ]
     },
@@ -308,6 +308,11 @@
       "cat": "경제",
       "press_url": "https://media.naver.com/press/008",
       "items": [
+        {
+          "title": "유튜버 출연료 500만원 받자 \"내 월급보다 더 벌었네\"…뇌물 받은 공무원",
+          "url": "https://www.mt.co.kr/society/2026/12/29/2026122922171413929",
+          "thumb": ""
+        },
         {
           "title": "계명대·명지대·항공대 '조희대 탄핵 규탄' 가결",
           "url": "https://www.mt.co.kr/society/2026/12/29/2026122921460627759",
@@ -337,11 +342,6 @@
           "title": "남자친구에게 연락했다고…머리카락 태우고 코뼈 부러뜨린 10대들",
           "url": "https://www.mt.co.kr/society/2026/12/29/2026122921015925553",
           "thumb": ""
-        },
-        {
-          "title": "李 \"물가연동제로 소득세 2.6조 감세 효과…강제 증세 정상화\"",
-          "url": "https://www.mt.co.kr/politics/2026/12/29/2026122920375895409",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "조폐공사, 경비·시설 자회사 하나로 합친다...내년 2분기 출범",
-          "url": "https://www.fnnews.com/news/202612291007057308",
+          "title": "미래에셋운용, 연말 투자 대기자금 몰려…머니마켓 ETF 순자산 5조원 넘어",
+          "url": "https://www.fnnews.com/news/202612291050592584",
           "thumb": ""
         },
         {
-          "title": "\"연차 대신 직무·성과로 보상…\" 핑거, AI 전환 맞춰 '인사체계' 개편",
-          "url": "https://www.fnnews.com/news/202612291015560620",
+          "title": "인천 지하철 이용객 1년 새 978만명 증가…연간 수송 2억명 첫 돌파",
+          "url": "https://www.fnnews.com/news/202612291104315504",
           "thumb": ""
         },
         {
-          "title": "李대통령 \"공공기관 이전, 과도한 조직 이기주의에 흔들려선 안 돼\"",
-          "url": "https://www.fnnews.com/news/202612291014115750",
+          "title": "\"SK하닉 280만원 다시 간다\"...저가 매집하라는 증권가, 믿을 건 실적? [주주클럽]",
+          "url": "https://www.fnnews.com/news/202612290943495887",
           "thumb": ""
         },
         {
-          "title": "장흥 삼남매 화재 참변에 李대통령 \"방학철 돌봄 사각지대 최소화\"",
-          "url": "https://www.fnnews.com/news/202612291015195984",
+          "title": "'AI 부정행위' 세무사 수석 합격자 여자친구 압수수색…공범 정황 포착",
+          "url": "https://www.fnnews.com/news/202612291103250874",
           "thumb": ""
         },
         {
-          "title": "양병우, 제주시설관리공단 초대 이사장에… 취임 100일 내 42곳 점검",
-          "url": "https://www.fnnews.com/news/202612291015478795",
+          "title": "양양 39층 호텔 침대는 시몬스… 전 객실에 매트리스 공급",
+          "url": "https://www.fnnews.com/news/202612291045088145",
           "thumb": ""
         },
         {
-          "title": "“광고·AI 후기 거른다”... 여행 커뮤니티 '슝슝', E-티켓·GPS 인증 기반 운영",
-          "url": "https://www.fnnews.com/news/202612291004205807",
+          "title": "'AI로 얼마나 일 잘하나'...AI 시대 달라지는 역량검사",
+          "url": "https://www.fnnews.com/news/202612290902253574",
           "thumb": ""
         },
         {
-          "title": "출근만 하던 인천 남동산단, 퇴근 후에도 머무는 공간으로 바뀐다",
-          "url": "https://www.fnnews.com/news/202612291008286696",
+          "title": "충남도, 재선충병 확산 저지 총력...방제예산 2110억 확보",
+          "url": "https://www.fnnews.com/news/202612291108595959",
           "thumb": ""
         }
       ]
@@ -405,6 +405,11 @@
           "thumb": ""
         },
         {
+          "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
+          "url": "https://www.nocutnews.co.kr/news/6628756",
+          "thumb": ""
+        },
+        {
           "title": "공무원 임대 3천 호 공급…세종行 공무원 지원책 살펴보니",
           "url": "https://www.nocutnews.co.kr/news/6628627",
           "thumb": ""
@@ -412,11 +417,6 @@
         {
           "title": "2030년까지 113만명 통합돌봄…정신질환도 지원",
           "url": "https://www.nocutnews.co.kr/news/6628612",
-          "thumb": ""
-        },
-        {
-          "title": "크렘린 \"공습 사전 통보 못 받아…푸틴·트럼프 통화 계획 없어\"",
-          "url": "https://www.nocutnews.co.kr/news/6628737",
           "thumb": ""
         },
         {
