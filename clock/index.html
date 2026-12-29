@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261230-clock-themeD-classic-gold -->
+<!-- clock-version: 20261230-clock-themeA -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 #wrap{position:relative;width:990px;margin:0 auto;padding:66px 10px 0 10px;text-align:center}
@@ -37,13 +37,13 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn svg{display:block;margin:13px auto}
 #temppage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #wxdesc{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
-#bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#f5f5f7;white-space:nowrap}
+#bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#6fd3ff;white-space:nowrap}
 #humpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #humlabel svg{vertical-align:-8px;margin-right:18px}
 #bighum{font-size:430px;font-weight:bold;line-height:1.05;color:#7CFC9B;white-space:nowrap}
 #pmpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
-#bigpm{font-size:430px;font-weight:bold;line-height:1.05;color:#ff5a5f;white-space:nowrap}
+#bigpm{font-size:430px;font-weight:bold;line-height:1.05;color:#bf5af2;white-space:nowrap}
 #pmlabel{font-size:76px;font-weight:bold;line-height:1.2;color:#fff;min-height:91px}
 #pmlabel svg{vertical-align:-8px;margin-right:16px}
 #pm25sub{font-size:44px;font-weight:bold;line-height:1.3;margin-top:6px;color:#aaa;min-height:57px}
@@ -196,7 +196,7 @@ function loadTemp(){
       if(typeof j.pm10==="number"){
         var g=pm10Grade(j.pm10);
         $("bigpm").innerHTML=j.pm10;
-        $("bigpm").style.color="#ff5a5f";
+        $("bigpm").style.color="#bf5af2";
         $("pmtxt").innerHTML="미세먼지 "+g.label;
       }else{
         $("bigpm").innerHTML="-";
