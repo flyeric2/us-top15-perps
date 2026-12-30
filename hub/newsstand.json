@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 30일 22:17",
+  "updated_at": "12월 30일 23:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "[부고] 이종태(시사IN 기자)씨 부친상",
+          "url": "https://www.yna.co.kr/view/AKR20261230181700034",
+          "thumb": ""
+        },
+        {
+          "title": "'성비위 의혹' 스페인 출신 추기경, 모로코 대교구장직 사임",
+          "url": "https://www.yna.co.kr/view/AKR20261230181300109",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230181300109_01_i_P2.jpg"
+        },
+        {
+          "title": "러, 새해 휴전 직전 우크라 공습…젤렌스키 \"北 미사일도 사용\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261230128051009",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/30/PAP20261230004201009_P2.jpg"
+        },
+        {
+          "title": "'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261230115551530",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122905500001300_P2.jpg"
+        },
+        {
+          "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+          "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230180200008_01_i_P2.jpg"
+        },
         {
           "title": "이탈리아, 소득세·車보유세 낮춘 감세 예산안 확정",
           "url": "https://www.yna.co.kr/view/AKR20261230179300109",
@@ -16,31 +41,6 @@
           "title": "UAE 검찰, '여객기 추락 시도' 플라이두바이 부기장 기소",
           "url": "https://www.yna.co.kr/view/AKR20261230179400099",
           "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/30/PRU20261230145901009_P2.jpg"
-        },
-        {
-          "title": "튀르키예 \"러시아제 S-400 국외반출 완료\"…F-35 도입 길 열리나(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261230170251108",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/30/PAP20261230148101009_P2.jpg"
-        },
-        {
-          "title": "교황 \"美·쿠바 진정성 있고 건설적인 대화 나서야\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261230172651109",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/30/PAF20261230097401009_P2.jpg"
-        },
-        {
-          "title": "기성용, 계약 끝난 K리그1 포항과 결별…거취 관심",
-          "url": "https://www.yna.co.kr/view/AKR20261230178600007",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230178600007_01_i_P2.jpg"
-        },
-        {
-          "title": "우송대, '탄핵소추 규탄' 결의…대전·충남 6개大는 정족수 난항",
-          "url": "https://www.yna.co.kr/view/AKR20261230178500063",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230178500063_01_i_P2.jpg"
-        },
-        {
-          "title": "한국전력 4연승 질주…'구단 해체 논란' OK저축은행은 3연패(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261230177351007",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230177351007_01_i_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,11 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "구찌·모회사 CEO들 “고객에 바가지 씌웠다” “미친 소비자들 소처럼 착취해야” 발언 후폭풍",
+          "url": "https://www.khan.co.kr/article/202612302231001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "모잠비크서 ‘IS 추정’ 세력에 납치된 가톨릭 신자 34명 피살",
           "url": "https://www.khan.co.kr/article/202612302133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -79,11 +84,6 @@
           "title": "공소청 이끌 검찰총장 후보에 이정현…‘검언유착’ 수사로 윤석열과 대립",
           "url": "https://www.khan.co.kr/article/202612302123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
-        },
-        {
-          "title": "뻔뻔한 트럼프 앞에서 중남미 국가들 ‘분열’",
-          "url": "https://www.khan.co.kr/article/202612302115005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
         }
       ]
     },
@@ -94,7 +94,12 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
-          "title": "메타 AI 수장 “인간은 어리석다…AI가 사업·돈벌이 훨씬 잘할 것”",
+          "title": "레오 14세 교황 “미국과 쿠바, 진정성 있는 대화해야...쿠바 국민이 최우선”",
+          "url": "https://www.hani.co.kr/arti/international/international_general/1294432.html",
+          "thumb": ""
+        },
+        {
+          "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
           "url": "https://www.hani.co.kr/arti/international/international_general/1294431.html",
           "thumb": ""
         },
@@ -122,11 +127,6 @@
           "title": "‘대북송금 수사’ 사과 이정현 검찰총장 후보로…“막중한 책임감 느껴”",
           "url": "https://www.hani.co.kr/arti/society/society_general/1294425.html",
           "thumb": ""
-        },
-        {
-          "title": "김민석, 친청계에 “윤리위 비판, 못 들은 척 넘어가는 것도 연말까지”",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1294424.html",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "[단독] 모두의AI, 답변 신뢰도 논란... 출처가 진짜 ‘나무위키’였다",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/30/FFTN3BIQYBC7VIFWDJE6WQYTNA/",
-          "thumb": "https://www.chosun.com/resizer/v2/L46SHNL76FCYHGSM2YTERJZ7P4.jpg?auth=9d59727f004f80b4db1d515675192cc13b842d94635527873bda1cc1268eb2a4&smart=true&width=5891&height=3314"
+          "title": "'만 89세' 김영옥, 유튜브 촬영 후 건강 검진 수치 호전('김영옥')",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GBRDGOLCGU2GGY3FGE3GMZJSGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GRTDGNJRHBRTANZYMM3DGNLBHA.jpg?auth=da5291cbe9e8336db487a7b9abe81f78c4743843e44bf156be800e243a83a3f5&smart=true&width=650&height=300"
         },
         {
-          "title": "BNK, 어시스트 1개 부족했던 김소니아 트리플 더블급 활약에다 안혜지 25점 폭발…신한은행 완파하고 3연패 탈출",
-          "url": "https://www.chosun.com/sports/basketball/2026/12/30/GRSTCYJRGNSWMZRTHE4DEMZVGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/MRRGKOLFME3DMNBSMIYGIM3GMI.jpg?auth=83532adf63c5f22c41b41ff9b3fb5b0c69f12f5ad614b5c13af52c58e96a1956&smart=true&width=700&height=1050"
+          "title": "쿠바 대통령 “제국 앞에 무릎 꿇지 않을 것”... 강경 대응 입장 밝혀",
+          "url": "https://www.chosun.com/international/international_general/2026/12/30/DPLSEWHBIRDFDAP2VOTQE723MU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GBSTKNTDMVSDCNJQGRSGCNJQGU.jpg?auth=50c29167dd178bfa2b94d2ce0c866c6d4d2b8a0a63841f9552bcdfb8b9784a13&smart=true&width=3000&height=2000"
         },
         {
-          "title": "창원대도 대법원장 탄핵 규탄… 경상국립대 ‘전국 최다’ 4675명 채울까",
+          "title": "국립창원대도 대법원장 탄핵 규탄… 경상국립대 ‘전국 최다’ 4675명 결집중",
           "url": "https://www.chosun.com/national/regional/2026/12/30/IKBTEOCKSFECVDPWLBO55HEZHE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MM3WMNRSGM3TSYZXGAZWGOJWHA.jpg?auth=890ffc765a85f915b5529c187403ddfdc15fa93d924485df3138e0d2a0fd7b6b&smart=true&width=4000&height=3000"
+          "thumb": "https://www.chosun.com/resizer/v2/GQ2DIZBUGU4WMOBZG42GGYTGGQ.jpg?auth=e18fae03a89ca409c7b67df3483b8506d9604f8ae7a95571b360bd1489636bb4&smart=true&width=4000&height=3000"
         },
         {
-          "title": "‘대만관’ 명칭 논란에... 광주비엔날레 이사회, 윤범모 대표 해임",
-          "url": "https://www.chosun.com/national/national_general/2026/12/30/JP7RRBA27RA3DILTRIJ7GO4Q3E/",
-          "thumb": "https://www.chosun.com/resizer/v2/MQ3GGMJQMQZTSNRUMU4DOYJWHE.jpg?auth=98ad2cadcb3ea3610f9965521922eabfeed587b39a1e9d0750dc2a7d122e7657&smart=true&width=5552&height=3424"
+          "title": "박희순, 수상 소감서 지성 향해 '깜짝' 발언…\"제2회 대상도 기대하며 이 영광 바칩니다\" [순간포착]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/HBQTEMRVMFQWKZBQMI4TKYRZHA/",
+          "thumb": "https://www.chosun.com/resizer/v2/MIZDIOBRMEZDKMZTMZRDSYZVMM.png?auth=c5cf1a757a5507b5df455fa2fe5efe3d099c1cca0ffcbf07772b80d60f4872eb&smart=true&width=650&height=366"
         },
         {
-          "title": "한고은, 우수연기상 수상...‘7년 무직’ 남편♥ 향한 뭉클한 고백 [2026 MBC 연기대상]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MJRDGMLEMI4TKMTDMI3TQMJSMI/",
-          "thumb": "https://www.chosun.com/resizer/v2/MM2DENRWGVTDEZLCHFRDENDDMM.png?auth=8501130e6d059d0699dbf974ab4cbfbb17b54713857403f86eb3ddd80a65ddd5&smart=true&width=650&height=366"
+          "title": "우승듀오가 될까, 꼰대 듀오가 될까. 제 버릇 못 버린 르브론 D 그린 영입 강추 \"D 그린과 뛰고 싶냐고? 우승 위해서 가치는 충분하다\"",
+          "url": "https://www.chosun.com/sports/basketball/2026/12/30/GFQWMZRZGA2WINJTGQ2DSNZYMI/",
+          "thumb": "https://www.chosun.com/resizer/v2/HA2DAODBGEYDOMRXGRTGMOJWME.jpg?auth=d1260f227d04001a1d38e71736aa41ff3311ac8c2f192a1941edea771fb78bef&smart=true&width=700&height=503"
         },
         {
-          "title": "백진희, ♥헨리와 1월 결혼 앞두고 여자조연상 수상에 '울컥'…\"빛이 닿지 않는 순간 많았는데\" [2026 MBC 연기대상]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GY4DKY3GMRTGIZRRMZSDSNJVME/",
-          "thumb": "https://www.chosun.com/resizer/v2/GZTDENJRMMYTEZLBMRRDAZTDGU.png?auth=82caeb0e7497402da0d9efc5e150e82aef4e340dc16e8e5f28efc0dde92ebaed&smart=true&width=650&height=366"
+          "title": "우송대도 ‘조희대 탄핵 규탄’ 결의안 가결…94.7% 찬성률",
+          "url": "https://www.chosun.com/national/regional/2026/12/30/7ET72M3OIRGEFA2DI3U7JUPM6Y/",
+          "thumb": "https://www.chosun.com/resizer/v2/GY2GCNBUMIZGENLCGAZTAMRTMQ.jpg?auth=9342ec03e87cdc60d82a6df9b5b668780048dade7ee46a7912116a274e1b2f5e&smart=true&width=4896&height=3096"
         },
         {
-          "title": "'재혼 4일차' 서인영, 매콤한 자기소개 \"열심히 개과천선 중\" [2026 SBS 연예대상]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MVQTAZBRMQ4TGMRXGI4DKMZWHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/HBSDSNJYGJTDMNTEMU3DEMJVMM.png?auth=94d2f83a9b991fc0783c84046ac94fea89e4589fe1492bf9d2525f6477505dea&smart=true&width=650&height=372"
+          "title": "오정세, PD들이 뽑은 ‘올해의 배우상’ 소감…“현장에선 예뻐해주시진 않는데” 폭소 [핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MMYDOZBRGNTGKM3BMU4GCMLFMY/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQZDIZJVGU3WKZDCGMZWCNZZHE.png?auth=c6ac4a07a00a9f9b36a2cb8eb7d4b6e4918190fd4f133fc2ea7a297a5f9e4a40&smart=true&width=650&height=366"
         }
       ]
     },
@@ -233,7 +233,7 @@
           "thumb": ""
         },
         {
-          "title": "\"올해처럼 힘든 적 없다\" 비명…침체 넘어 가라앉는 내수",
+          "title": "팬데믹급 내수 침체…옷도 자동차도 식품도 '안 팔렸다'",
           "url": "https://news.jtbc.co.kr/article/NB12335560",
           "thumb": ""
         },
@@ -266,6 +266,11 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "'영화배우 외모' 50대 청소부…두달 만에, 中 최대 커피 체인 '광고 모델' 됐다",
+          "url": "https://www.etnews.com/20261230000411",
+          "thumb": ""
+        },
+        {
           "title": "“의지 부족 아니었다”…술에 빠져 사는 사람들, 뇌부터 일반인과 달랐다",
           "url": "https://www.etnews.com/20261230000446",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "약값 낮추는 美, 혁신신약 우대하는 中…K바이오 기술수출 시험대",
           "url": "https://www.etnews.com/20261230000281",
           "thumb": ""
-        },
-        {
-          "title": "베트남도 휴머노이드 만들었다…넘어져도 스스로 '벌떡'",
-          "url": "https://www.etnews.com/20261229000465",
-          "thumb": ""
         }
       ]
     },
@@ -308,6 +308,21 @@
       "cat": "경제",
       "press_url": "https://media.naver.com/press/008",
       "items": [
+        {
+          "title": "'갑질 의혹' 벗은 박나래, 전 매니저에 반격하나…\"무고·손배 청구 가능\"",
+          "url": "https://www.mt.co.kr/society/2026/12/30/2026123022430070245",
+          "thumb": ""
+        },
+        {
+          "title": "전주 '얼굴 없는 천사' 올해도 왔다…9003만원 기부, 누적 12억 돌파",
+          "url": "https://www.mt.co.kr/society/2026/12/30/2026123021450213848",
+          "thumb": ""
+        },
+        {
+          "title": "젠틀몬스터, 지능형 아이웨어 예약 매장 13곳으로 확대",
+          "url": "https://www.mt.co.kr/living/2026/12/30/2026123022173874559",
+          "thumb": ""
+        },
         {
           "title": "하고하우스, K팝 스타 착용 오프숄더 니트 판매 급증",
           "url": "https://www.mt.co.kr/living/2026/12/30/2026123022164839722",
@@ -327,21 +342,6 @@
           "title": "LG생활건강, '블루 펩타이드' 헤어 에센스 출시",
           "url": "https://www.mt.co.kr/living/2026/12/30/2026123022125057301",
           "thumb": ""
-        },
-        {
-          "title": "\"(박)혜민이 풀리는 날 이겼는데...\" 권순찬 감독이 진단한 스윙과 자신감 \"공격 풀어줘야 외인도 풀려\" [화성 현장]",
-          "url": "https://www.mt.co.kr/sports/2026/12/30/2026123019235581169",
-          "thumb": ""
-        },
-        {
-          "title": "\"선배도 선배다워야 대접\"…모교 홍익대 후배에 공개 저격당한 김어준",
-          "url": "https://www.mt.co.kr/society/2026/12/30/2026123021410258241",
-          "thumb": ""
-        },
-        {
-          "title": "'시진핑 의전 총괄' 훙레이, 中 외교차관으로 승진",
-          "url": "https://www.mt.co.kr/world/2026/12/30/2026123021170370904",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "강민석 IPARK현대산업개발 대표, 목련마을 찾아 현장 점검...수주 총력",
-          "url": "https://www.fnnews.com/news/202612300936453513",
+          "title": "피지컬AI 해킹 사고 막는다…안랩, 로봇 보안 솔루션 출시",
+          "url": "https://www.fnnews.com/news/202612300944451625",
           "thumb": ""
         },
         {
-          "title": "코레일, 외국인 기차표·관광·숙박 예약 '첫선'",
-          "url": "https://www.fnnews.com/news/202612301000136854",
+          "title": "내년부터 中企협동조합 공동시설 취득세 최대 100% 감면…재산세도 감면",
+          "url": "https://www.fnnews.com/news/202612301036203879",
           "thumb": ""
         },
         {
-          "title": "한화 건설부문, 이브이시스와 손잡고 전기차  충전 인프라 경쟁력 강화 나선다",
-          "url": "https://www.fnnews.com/news/202612300956104935",
+          "title": "\"집콕엔 욕실 사용 빈번\" 욕실로 옮겨간 가전 경쟁",
+          "url": "https://www.fnnews.com/news/202612300740318210",
           "thumb": ""
         },
         {
-          "title": "HUG, 중소기업 상생 성과 공유…부산기업·협력사 지원 강화",
-          "url": "https://www.fnnews.com/news/202612301002440030",
+          "title": "\"설 선물, 작고 알차게\"...롯데百 대전점 예약판매",
+          "url": "https://www.fnnews.com/news/202612301107522391",
           "thumb": ""
         },
         {
-          "title": "도로공사, 나라장터에 '중소기업기술마켓 테마몰' 개설",
-          "url": "https://www.fnnews.com/news/202612301007175321",
+          "title": "지반침하 사고 82건, 지난해의 절반 이하로…사망자 0명",
+          "url": "https://www.fnnews.com/news/202612301117528727",
           "thumb": ""
         },
         {
-          "title": "자동차검사 5대 중 1대 '부적합'…노후·고주행 차량일수록 높아",
-          "url": "https://www.fnnews.com/news/202612301010570333",
+          "title": "채널톡, 개인용 AI비서 '모모'로 에이전트 시장 참전",
+          "url": "https://www.fnnews.com/news/202612300947061110",
           "thumb": ""
         },
         {
-          "title": "'놀면서 배우는 과학' 국립부산과학관, 야외전시장 새단장",
-          "url": "https://www.fnnews.com/news/202612301012139990",
+          "title": "정부, '모두의 AI' 클로드 코드 활용 의혹에 \"모델 개발과 별개\"",
+          "url": "https://www.fnnews.com/news/202612301016148978",
           "thumb": ""
         }
       ]
