@@ -42,6 +42,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #humlabel svg{vertical-align:-8px;margin-right:18px}
 #bighum{font-size:430px;font-weight:bold;line-height:1.05;color:#7CFC9B;white-space:nowrap}
+#bighum .pct{font-size:190px}
 #pmpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #bigpm{font-size:430px;font-weight:bold;line-height:1.05;color:#f80380;white-space:nowrap}
 #pmlabel{font-size:76px;font-weight:bold;line-height:1.2;color:#fff;min-height:91px}
@@ -61,6 +62,7 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #humpage{width:744px;padding-top:110px}
 #humlabel{font-size:64px}
 #bighum{font-size:340px}
+#bighum .pct{font-size:150px}
 #pmpage{width:744px;padding-top:110px}
 #bigpm{font-size:340px}
 #pmlabel{font-size:64px}
@@ -192,7 +194,7 @@ function loadTemp(){
     if(j&&typeof j.temp==="number"){
       $("bigtemp").innerHTML=j.temp+"\u00B0";
       $("wxdesc").innerHTML=wxText(j.code,j.is_day);
-      if(typeof j.hum==="number")$("bighum").innerHTML=j.hum+"%";
+      if(typeof j.hum==="number")$("bighum").innerHTML=j.hum+"<span class=\"pct\">%</span>";
       if(typeof j.pm10==="number"){
         var g=pm10Grade(j.pm10);
         $("bigpm").innerHTML=j.pm10;
