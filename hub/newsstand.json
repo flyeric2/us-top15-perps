@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 31일 02:18",
+  "updated_at": "12월 31일 03:18",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "자정 넘겨 5천명 모인 경상국립대…경남 3곳 '曺탄핵규탄' 결의",
+          "url": "https://www.yna.co.kr/view/AKR20261231003500052",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231003500052_01_i_P2.jpg"
+        },
+        {
+          "title": "아일랜드 강제입양 피해자 위해 싸운 필로미나 리 별세",
+          "url": "https://www.yna.co.kr/view/AKR20261231003000085",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/12/30/PEP20261230092801009_P2.jpg"
+        },
+        {
+          "title": "\"한미훈련축소는 대북유화책…한미일각 비핵화보다 군비통제론\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231002900071",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231002900071_01_i_P2.jpg"
+        },
+        {
+          "title": "쿠바 군부 자금줄 '가에사' 흔들…아바나 공습 전부터 돈줄 말라",
+          "url": "https://www.yna.co.kr/view/AKR20261231002600072",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/05/08/PEP20260508034201009_P2.jpg"
+        },
+        {
+          "title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231002800099",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/31/PAF20261231006001009_P2.jpg"
+        },
         {
           "title": "美 쿠바 공격에 '호르무즈 트라우마' 작용했나…\"해상드론 주목\"",
           "url": "https://www.yna.co.kr/view/AKR20261231002400071",
@@ -16,31 +41,6 @@
           "title": "후속대응 계획 없이 일단 공습…트럼프의 '쿠바 진퇴양난'",
           "url": "https://www.yna.co.kr/view/AKR20261231002200071",
           "thumb": "https://img.yna.co.kr/photo/ap/2026/12/30/PAP20261230088301009_P2.jpg"
-        },
-        {
-          "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
-          "url": "https://www.yna.co.kr/view/AKR20261231002100108",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/31/PAP20261231004301009_P2.jpg"
-        },
-        {
-          "title": "산림 벌채 지역에서 생산된 농림축산물, EU 판매 못한다",
-          "url": "https://www.yna.co.kr/view/AKR20261231001900098",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231001900098_01_i_P2.jpg"
-        },
-        {
-          "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
-          "url": "https://www.yna.co.kr/view/AKR20261231001500081",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/12/19/PEP20261219023901009_P2.jpg"
-        },
-        {
-          "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20261231001400005",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231001400005_03_i_P2.jpg"
-        },
-        {
-          "title": "대구가톨릭대·전주대 등도 '탄핵소추 규탄' 결의…일부는 난항",
-          "url": "https://www.yna.co.kr/view/AKR20261231001300063",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016830005300_P2.jpg"
         }
       ]
     },
@@ -94,6 +94,11 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
+          "title": "트럼프·푸틴 40분 통화…“내년 1월 아부다비서 우크라 평화협상”",
+          "url": "https://www.hani.co.kr/arti/international/international_general/1294435.html",
+          "thumb": ""
+        },
+        {
           "title": "“부유층 고객, 지칠 때까지 젖소처럼 짜내”…구찌 모회사 CEO 막말에 사과",
           "url": "https://www.hani.co.kr/arti/international/international_general/1294434.html",
           "thumb": ""
@@ -122,11 +127,6 @@
           "title": "‘커피믹스 아버지’ 김재명 동서 명예회장 별세…향년 104",
           "url": "https://www.hani.co.kr/arti/society/obituary/1294429.html",
           "thumb": ""
-        },
-        {
-          "title": "이택선 명지대 교수, ‘지역 민주화운동 기록’ 발굴로 문체부 표창",
-          "url": "https://www.hani.co.kr/arti/society/internalmove/1294428.html",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/31/GJSWINJRGAZGCOJVG5SDAZJSGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5RTSMTCGM3WEYLCGZRDOZLEGI.jpg?auth=94334530bebea85cfef8cb46136ded03d5d464a6cf22948b3772eb6cd07d896c&smart=true&width=650&height=827"
+          "title": "[굿모닝 멤버십] “오랫동안 사귀었던 정든 내 친구여~” 노래의 의미",
+          "url": "https://www.chosun.com/national/2026/12/31/MXLONNHPGBDFNE2EZGNL27GUUM/",
+          "thumb": "https://www.chosun.com/resizer/v2/XUBOUIMKPVH5VP2NF3FDPLVN2E.png?auth=147ab3e4f09f06fd9ec6024520cd71c206dd32387778af3b96a3abd68a688d05&smart=true&width=1600&height=1200"
         },
         {
-          "title": "베스티 혜연-다혜,’연예대상 시상자 참석 감격’ [O! STAR 숏폼]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MI4TKYZVMZSDENJTMFSWGZJUG4/",
-          "thumb": "https://www.chosun.com/resizer/v2/GIYTOMZZMI4TIMZUMFTDANZTGY.jpg?auth=37221ca6f89b4fd85dc76cf847d17c5bfce3a36f026ceeced796475dee555c92&smart=true&width=530&height=942"
+          "title": "70대에 20대 복근 가진 의사의 비밀… 몸속 ‘천연 약국’을 깨워라",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/RCQUZGGT55ETDB732Z4XVUXWL4/",
+          "thumb": "https://www.chosun.com/resizer/v2/KGTKAGSX5FGJROLHXLD3KDBPBU.png?auth=04349882eab4573ad5cb6ff0ee0fc57748ea8da35b73796bf5af36ec2aa106ce&smart=true&width=3000&height=1681"
         },
         {
-          "title": "'최강야구' 언급에, 김연경 소환까지…하루만에 또 입장문, 팬들 피로감은 커진다",
-          "url": "https://www.chosun.com/sports/volleyball/2026/12/31/HFSGIY3CMFSGGMLBMY2WIZRTG4/",
-          "thumb": "https://www.chosun.com/resizer/v2/GAZWIYRZMY2GCM3GGQZWINJXGA.jpg?auth=5eb77f2dfde8374821eca2e019a50da2246230f5c8c6040c38252f657829d78a&smart=true&width=700&height=466"
+          "title": "중앙은행은 정권의 ‘전리품’이 아니다",
+          "url": "https://www.chosun.com/international/international_general/2026/12/31/MAZQ5MDYYND5TE7URX4JBIPA34/",
+          "thumb": "https://www.chosun.com/resizer/v2/P36Q2OISAVDLXCAIHRZUUTFLNU.png?auth=a389a2d6108be47e1e4eb6d0175e0440559cb9cba4551c59eb548948bb8f57eb&smart=true&width=1920&height=1080"
         },
         {
-          "title": "\"눈을 어디에 둬야 할지...\" 日 승무원 출신 미녀, '파격 비키니' 입고 K-1 라운드걸 변신! 갈라진 복근에 \"역시 압도적 몸매\"",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/31/MJQTCZTGGBSGGYJQGA2GKODEGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GI3DQM3FGYZDANRRGU2DMMLCGQ.jpg?auth=45bc78a47e69de962a15254fd17e092f5ee6243876bf77e5ccfb65f25b9d29a4&smart=true&width=530&height=649"
+          "title": "[164화] “누가 나를 독살하라 했느냐” 조조의 추궁",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/31/BXN4HGPHGZAXPFORGMRO3TXTN4/",
+          "thumb": "https://www.chosun.com/resizer/v2/A67NVMDZFBGI3H6YFU5DMEC2XM.png?auth=10b6c70dbc6daaab2011cec5bf3abc51d962760304e4088bf422fa1630d912d7&smart=true&width=3000&height=2000"
         },
         {
-          "title": "시상식 깜짝 등장 구자욱,’야구선수야? 연예인이야?’ [O! STAR 숏폼]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GJQTENJVGJSTKOJTG5SDSOLBMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GQZDOYZTGA2DINJTG44TEMLGGU.jpg?auth=660b54eb0011cc9e8cd60bcf129ecda9bee4b986f2b674d120296617f5ffb3ed&smart=true&width=530&height=942"
+          "title": "청국장은 냄새가 진해야 제맛?… 구수함에도 결이 있다",
+          "url": "https://www.chosun.com/culture-life/food-taste/2026/12/31/XX73HPLJXJGBHLTZ4QATWQLHZQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/FL3HU7IATZAXTISMTTDVFJJVGI.png?auth=58e58c0a34f3aba80997d02c0bf53359c3a0850935827fc619f88e423f829a40&smart=true&width=1920&height=1080"
         },
         {
-          "title": "\"40번 기성용 이렇게 인사드립니다\" 새해 38세 '기라드'의 고별사.. 포항과 공식결별→은퇴 시사? \"축구인생 마지막에 하늘이 준 선물\"",
-          "url": "https://www.chosun.com/sports/football/2026/12/31/MI3DIOBRGRRWGZDGGA3WMYRQGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/MY4GMOJYMI4WKN3CMM2GEZLFHE.jpg?auth=715505a2fcafc8f2ae2c6df2a7011095e2a30cc5387f79cc258a568935a4075a&smart=true&width=700&height=620"
+          "title": "punk는 ‘불량배’라는데… ‘타이어 펑크’는 뭐라고 할까",
+          "url": "https://www.chosun.com/premium/2026/12/31/6ELZBIIYURB4RCMS6A4G3FINV4/",
+          "thumb": "https://www.chosun.com/resizer/v2/OY5SFPYIJBGMBPRP35ZXAAVC3E.png?auth=8c87fc71a841c8cd725146bb95bc839aa6d914cf386c53850961343b1a39a12a&smart=true&width=1800&height=1012"
         },
         {
-          "title": "ユニホーム脱いだインクシ、優雅なレッドカーペット姿",
-          "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/31/KRTXNTBUBZAA3GDRK5QGCMVQQY/",
-          "thumb": "https://www.chosun.com/resizer/v2/MQZDINZYHAZDOOJSGI3TQNBSGE.jpg?auth=61582169593f0cb60a0af872b5d2c37e4899c449e046533bd27044d2e9836c5d&smart=true&width=530&height=942"
+          "title": "“중국은 왜 한국과 손잡아야 하나”… 베이징에서 답하지 못한 질문",
+          "url": "https://www.chosun.com/economy/int_economy/2026/12/31/KYBIAJ2UNNERHNUH5BO7BVNMRY/",
+          "thumb": "https://www.chosun.com/resizer/v2/YK2O6NCOBZFNLB42NIEJCCA3BU.png?auth=db96eba0eec5ad8ff482be5b14acd78d0d2c7fb3c2ec4fc1ea137ef679e70e9b&smart=true&width=2560&height=1706"
         }
       ]
     },
@@ -309,6 +309,11 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "희미해지는 중산층, 민주주의의 진짜 위기",
+          "url": "https://www.mt.co.kr/opinion/2026/12/31/2026122716230778451",
+          "thumb": ""
+        },
+        {
           "title": "'초대박' 250SV 日특급 마무리, 韓롯데 유니폼 입었다! 유쾌한 면모 공개",
           "url": "https://www.mt.co.kr/sports/2026/12/31/2026123022574351334",
           "thumb": ""
@@ -336,11 +341,6 @@
         {
           "title": "'갑질 의혹' 벗은 박나래, 전 매니저에 반격하나…\"무고·손배 청구 가능\"",
           "url": "https://www.mt.co.kr/society/2026/12/30/2026123022430070245",
-          "thumb": ""
-        },
-        {
-          "title": "돼지저금통 속 58만원으로 시작…27년간 12억 기부한 '얼굴 없는 천사'",
-          "url": "https://www.mt.co.kr/society/2026/12/30/2026123021450213848",
           "thumb": ""
         }
       ]
