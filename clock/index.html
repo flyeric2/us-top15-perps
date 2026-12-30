@@ -15,17 +15,21 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20261230-clock-themeA -->
+<!-- clock-version: 20261230-night-sea-bg -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
-#wrap{position:relative;width:990px;margin:0 auto;padding:66px 10px 0 10px;text-align:center}
+html{height:100%}
+body{min-height:100%;background:#000 url(bg-night-sea.jpg) center center no-repeat;background-size:cover}
+body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,12,0.38);pointer-events:none;z-index:0}
+#wrap{position:relative;z-index:1;width:990px;margin:0 auto;padding:66px 10px 0 10px;text-align:center}
+#clock,#bigtemp,#bighum,#bigpm,#wxdesc,#humlabel,#pmlabel,#pm25sub,.fxlabel,.fxval{text-shadow:0 2px 16px rgba(0,0,0,0.85),0 0 4px rgba(0,0,0,0.7)}
 #hh,#mm{display:inline-block;width:1.12em;text-align:center}
 #colon{display:inline-block;width:0.26em;text-align:center;position:relative;left:-0.03em}
 #clock{min-height:376px;font-size:376px;font-weight:900;line-height:1.0;letter-spacing:0px;white-space:nowrap;color:#f5b800;-webkit-text-stroke:2px #f5b800}
-#bottom{width:100%;border-top:3px solid #333;margin-top:10px;padding-top:20px;overflow:hidden}
+#bottom{width:100%;border-top:3px solid rgba(255,255,255,0.28);margin-top:10px;padding-top:20px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
-.fxlabel{height:54px;font-size:44px;font-weight:bold;color:#aaa;text-align:center;line-height:54px}
+.fxlabel{height:54px;font-size:44px;font-weight:bold;color:#ccc;text-align:center;line-height:54px}
 .fxval{min-height:110px;font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 #tempval{color:#6fd3ff;font-size:96px;line-height:1.12}
 #tempval img{width:72px;height:72px;vertical-align:-10px}
@@ -36,15 +40,15 @@ html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Ar
 #refreshbtn{position:fixed;right:16px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #refreshbtn:active{background:rgba(255,255,255,0.30)}
 #refreshbtn svg{display:block;margin:13px auto}
-#temppage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
+#temppage{display:none;position:relative;z-index:1;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #wxdesc{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #bigtemp{font-size:430px;font-weight:bold;line-height:1.05;color:#6fd3ff;white-space:nowrap}
-#humpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
+#humpage{display:none;position:relative;z-index:1;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #humlabel{font-size:76px;font-weight:bold;line-height:1.25;color:#fff;min-height:95px}
 #humlabel svg{vertical-align:-8px;margin-right:18px}
 #bighum{font-size:430px;font-weight:bold;line-height:1.05;color:#7CFC9B;white-space:nowrap}
 #bighum .pct{font-size:190px}
-#pmpage{display:none;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
+#pmpage{display:none;position:relative;z-index:1;width:960px;margin:0 auto;padding:64px 12px 0 12px;text-align:center}
 #bigpm{font-size:430px;font-weight:bold;line-height:1.05;color:#f80380;white-space:nowrap}
 #pmlabel{font-size:76px;font-weight:bold;line-height:1.2;color:#fff;min-height:91px}
 #pmlabel svg{vertical-align:-8px;margin-right:16px}
