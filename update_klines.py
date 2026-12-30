@@ -1,6 +1,6 @@
 import json, urllib.request, time, subprocess, os
 os.chdir(os.path.expanduser("~/us-top15-perps"))
-subprocess.run(["git","pull","-q"])
+subprocess.run(["git","pull","--rebase","-q"])
 syms=["AAPLUSDT","GOOGLUSDT","MSFTUSDT","NVDAUSDT","AMZNUSDT","SPCXUSDT","ANTUSDT","AVGOUSDT","METAUSDT","TSLAUSDT","LLYUSDT","BRKBUSDT","WMTUSDT","MUUSDT","SAMSUNGUSDT","VUSDT","JPMUSDT","AMDUSDT","SKHYNIXUSDT","TSMUSDT","CSCOUSDT","ABBVUSDT","PLTRUSDT","COSTUSDT","PANWUSDT","KOUSDT","ORCLUSDT","MRKUSDT"]
 out={}
 out30={}
@@ -48,7 +48,10 @@ if len(out)>=24:
     json.dump({"updated":int(time.time()*1000),"data":out,"data30":out30,"rsi":rsi},open("klines.json","w"))
     subprocess.run(["git","add","klines.json"])
     subprocess.run(["git","commit","-qm","data: klines 갱신"])
-    subprocess.run(["git","push","-q"])
+    r=subprocess.run(["git","push","-q"])
+    if r.returncode!=0:
+        subprocess.run(["git","pull","--rebase","-q"],check=True)
+        subprocess.run(["git","push","-q"],check=True)
     print("pushed",len(out))
 else:
     print("too few",len(out))
