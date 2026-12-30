@@ -483,6 +483,12 @@ html[data-theme="dark"] .leaflet-popup-tip{background:#221e26}
       opacity: 0.95
     }).addTo(map).bindTooltip("기존 추정 선형 (보라색)", { sticky: true });
 
+    // 경기남부광역철도 차량기지 인입선 (고시 확대본: 봉담 종점 서쪽 갈고리, 역 아님)
+    L.polyline([[37.216036, 126.948059], [37.215500, 126.942000], [37.214500, 126.938000]], {
+      color: "#9333ea", weight: 10, opacity: 0
+    }).addTo(map).bindTooltip("경기남부광역철도 차량기지 인입선 (고시 자료 개략, 역 아님)", { sticky: true });
+    L.marker([37.214500, 126.938000], { interactive: false, icon: L.divIcon({ className: "station-label", html: "<span>차량기지</span>", iconSize: [0, 0], iconAnchor: [62, -4] }) }).addTo(map);
+
     // 수지중앙터널 통과 구간 하이라이트 (신봉1로138번길~터널~성복교~성복1로164번길~성복도서관 사거리~성복1로163번길)
     var tunnelSlice = [];
     L.polyline(tunnelSlice, {
