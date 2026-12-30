@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 31일 03:18",
+  "updated_at": "12월 31일 04:18",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,26 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "\"쿠바는 美제국주의 대안\" 강성 진보 주장에 美민주 분열",
+          "url": "https://www.yna.co.kr/view/AKR20261231005000071",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/11/30/PAP20261130263501009_P2.jpg"
+        },
+        {
+          "title": "10년간 열병식도 못 한 쿠바군…\"전차 움직일 연료도 없어\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231004200087",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231004200087_01_i_P2.jpg"
+        },
+        {
+          "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피",
+          "url": "https://www.yna.co.kr/view/AKR20261231003700091",
+          "thumb": "https://img.yna.co.kr/photo/cms/2026/12/31/01/PCM20261231000001091_P2.jpg"
+        },
+        {
+          "title": "한국계 앤디 김, 美상원 외교위 합류…한미동맹 목소리 내나",
+          "url": "https://www.yna.co.kr/view/AKR20261231003400072",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/18/PAF20261218028401009_P2.jpg"
+        },
         {
           "title": "자정 넘겨 5천명 모인 경상국립대…경남 3곳 '曺탄핵규탄' 결의",
           "url": "https://www.yna.co.kr/view/AKR20261231003500052",
@@ -21,26 +41,6 @@
           "title": "\"한미훈련축소는 대북유화책…한미일각 비핵화보다 군비통제론\"",
           "url": "https://www.yna.co.kr/view/AKR20261231002900071",
           "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231002900071_01_i_P2.jpg"
-        },
-        {
-          "title": "쿠바 군부 자금줄 '가에사' 흔들…아바나 공습 전부터 돈줄 말라",
-          "url": "https://www.yna.co.kr/view/AKR20261231002600072",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/05/08/PEP20260508034201009_P2.jpg"
-        },
-        {
-          "title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"",
-          "url": "https://www.yna.co.kr/view/AKR20261231002800099",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/31/PAF20261231006001009_P2.jpg"
-        },
-        {
-          "title": "美 쿠바 공격에 '호르무즈 트라우마' 작용했나…\"해상드론 주목\"",
-          "url": "https://www.yna.co.kr/view/AKR20261231002400071",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231002400071_01_i_P2.jpg"
-        },
-        {
-          "title": "후속대응 계획 없이 일단 공습…트럼프의 '쿠바 진퇴양난'",
-          "url": "https://www.yna.co.kr/view/AKR20261231002200071",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/30/PAP20261230088301009_P2.jpg"
         }
       ]
     },
@@ -94,6 +94,11 @@
       "press_url": "https://media.naver.com/press/028",
       "items": [
         {
+          "title": "[인터뷰] “쿠바인들, 내부 변화 절망에 ‘외부의 힘’ 기대…소총 든 경찰은 시민 위협”",
+          "url": "https://www.hani.co.kr/arti/international/america/1294436.html",
+          "thumb": ""
+        },
+        {
           "title": "트럼프·푸틴 40분 통화…“내년 1월 아부다비서 우크라 평화협상”",
           "url": "https://www.hani.co.kr/arti/international/international_general/1294435.html",
           "thumb": ""
@@ -122,11 +127,6 @@
           "title": "옥상에 직원 모아 망치로 컴퓨터 파손…‘쎈수학’ 대표 불구속 송치",
           "url": "https://www.hani.co.kr/arti/society/society_general/1294430.html",
           "thumb": ""
-        },
-        {
-          "title": "‘커피믹스 아버지’ 김재명 동서 명예회장 별세…향년 104",
-          "url": "https://www.hani.co.kr/arti/society/obituary/1294429.html",
-          "thumb": ""
         }
       ]
     },
@@ -136,6 +136,26 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/023",
       "items": [
+        {
+          "title": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/HBQTMN3EHAYGIMJXGM2TOODEGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/MMYDQNJQGUYWMYJTMVSDGMZTHE.png?auth=6b4e155053d2b83ee754ffcbdca53e444643dabd683362d76b1a4f41e6e1d7a3&smart=true&width=650&height=360"
+        },
+        {
+          "title": "「日常公開、乗り気でなかった」リン、リアリティー優秀賞【2026 SBS芸能大賞】",
+          "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/31/EMYKVOM43FF7LGCLD3HJTAWKXM/",
+          "thumb": "https://www.chosun.com/resizer/v2/MMYDQNJQGUYWMYJTMVSDGMZTHE.png?auth=6b4e155053d2b83ee754ffcbdca53e444643dabd683362d76b1a4f41e6e1d7a3&smart=true&width=650&height=360"
+        },
+        {
+          "title": "[164화] “누가 나를 독살하라 했느냐” 조조의 추궁",
+          "url": "https://www.chosun.com/culture-life/book/2026/12/31/BXN4HGPHGZAXPFORGMRO3TXTN4/",
+          "thumb": "https://www.chosun.com/resizer/v2/A67NVMDZFBGI3H6YFU5DMEC2XM.png?auth=10b6c70dbc6daaab2011cec5bf3abc51d962760304e4088bf422fa1630d912d7&smart=true&width=3000&height=2000"
+        },
+        {
+          "title": "청국장은 냄새가 진해야 제맛?… 구수함에도 결이 있다",
+          "url": "https://www.chosun.com/culture-life/food-taste/2026/12/31/XX73HPLJXJGBHLTZ4QATWQLHZQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/FL3HU7IATZAXTISMTTDVFJJVGI.png?auth=58e58c0a34f3aba80997d02c0bf53359c3a0850935827fc619f88e423f829a40&smart=true&width=1920&height=1080"
+        },
         {
           "title": "[굿모닝 멤버십] “오랫동안 사귀었던 정든 내 친구여~” 노래의 의미",
           "url": "https://www.chosun.com/national/2026/12/31/MXLONNHPGBDFNE2EZGNL27GUUM/",
@@ -150,26 +170,6 @@
           "title": "중앙은행은 정권의 ‘전리품’이 아니다",
           "url": "https://www.chosun.com/international/international_general/2026/12/31/MAZQ5MDYYND5TE7URX4JBIPA34/",
           "thumb": "https://www.chosun.com/resizer/v2/P36Q2OISAVDLXCAIHRZUUTFLNU.png?auth=a389a2d6108be47e1e4eb6d0175e0440559cb9cba4551c59eb548948bb8f57eb&smart=true&width=1920&height=1080"
-        },
-        {
-          "title": "[164화] “누가 나를 독살하라 했느냐” 조조의 추궁",
-          "url": "https://www.chosun.com/culture-life/book/2026/12/31/BXN4HGPHGZAXPFORGMRO3TXTN4/",
-          "thumb": "https://www.chosun.com/resizer/v2/A67NVMDZFBGI3H6YFU5DMEC2XM.png?auth=10b6c70dbc6daaab2011cec5bf3abc51d962760304e4088bf422fa1630d912d7&smart=true&width=3000&height=2000"
-        },
-        {
-          "title": "청국장은 냄새가 진해야 제맛?… 구수함에도 결이 있다",
-          "url": "https://www.chosun.com/culture-life/food-taste/2026/12/31/XX73HPLJXJGBHLTZ4QATWQLHZQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/FL3HU7IATZAXTISMTTDVFJJVGI.png?auth=58e58c0a34f3aba80997d02c0bf53359c3a0850935827fc619f88e423f829a40&smart=true&width=1920&height=1080"
-        },
-        {
-          "title": "punk는 ‘불량배’라는데… ‘타이어 펑크’는 뭐라고 할까",
-          "url": "https://www.chosun.com/premium/2026/12/31/6ELZBIIYURB4RCMS6A4G3FINV4/",
-          "thumb": "https://www.chosun.com/resizer/v2/OY5SFPYIJBGMBPRP35ZXAAVC3E.png?auth=8c87fc71a841c8cd725146bb95bc839aa6d914cf386c53850961343b1a39a12a&smart=true&width=1800&height=1012"
-        },
-        {
-          "title": "“중국은 왜 한국과 손잡아야 하나”… 베이징에서 답하지 못한 질문",
-          "url": "https://www.chosun.com/economy/int_economy/2026/12/31/KYBIAJ2UNNERHNUH5BO7BVNMRY/",
-          "thumb": "https://www.chosun.com/resizer/v2/YK2O6NCOBZFNLB42NIEJCCA3BU.png?auth=db96eba0eec5ad8ff482be5b14acd78d0d2c7fb3c2ec4fc1ea137ef679e70e9b&smart=true&width=2560&height=1706"
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "희미해지는 중산층, 민주주의의 진짜 위기",
-          "url": "https://www.mt.co.kr/opinion/2026/12/31/2026122716230778451",
+          "title": "매일 쓰지만 통째로 맡기진 않는다…647명이 잰 'AI와의 거리'",
+          "url": "https://www.mt.co.kr/tech/2026/12/31/2026122312094055672",
           "thumb": ""
         },
         {
-          "title": "'초대박' 250SV 日특급 마무리, 韓롯데 유니폼 입었다! 유쾌한 면모 공개",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123022574351334",
+          "title": "AI가 대신한 일, 책임은 누가 지고 세금은 어디서 걷나",
+          "url": "https://www.mt.co.kr/politics/2026/12/31/2026122215180221381",
           "thumb": ""
         },
         {
-          "title": "\"1위 도로공사·2위 GS와 우리 차이는 범실\" 마나베 IBK 감독이 꺼낸 새해 과제 \"무조건 '범실' 줄이기\" [화성 현장]",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123019234017465",
+          "title": "2035년, 출근이 사라졌다",
+          "url": "https://www.mt.co.kr/tech/2026/12/31/2026122311143548827",
           "thumb": ""
         },
         {
-          "title": "트럼프 \"푸틴과 포로 교환 논의, 종전 바라는 느낌 강해\"",
-          "url": "https://www.mt.co.kr/world/2026/12/31/2026123100355991614",
+          "title": "\"나는 AI를 쓰지 않습니다\"…장애·나이·비용에 소외된 사람들",
+          "url": "https://www.mt.co.kr/society/2026/12/31/2026121514061684551",
           "thumb": ""
         },
         {
-          "title": "'충격' 술집서 女 2명 상대 '약물 혼입·성폭행 혐의'... 英 유명 40대 스타, 결국 검찰 넘겨졌다",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123017393399512",
+          "title": "삼전닉스 '장기 계약' 전략… 내년 D램값 천장 닫는다",
+          "url": "https://www.mt.co.kr/industry/2026/12/31/2026123019274831155",
           "thumb": ""
         },
         {
-          "title": "음바페 제대로 사랑에 빠졌다... '넷플릭스 스타' 스페인 미녀 배우와 몰디브 여행, 상어 사이서 골 세리머니에 하트까지",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123013581963560",
+          "title": "현대차·기아 '주춤'… 새해 승부수 '신차'",
+          "url": "https://www.mt.co.kr/industry/2026/12/31/2026123019262769462",
           "thumb": ""
         },
         {
-          "title": "'갑질 의혹' 벗은 박나래, 전 매니저에 반격하나…\"무고·손배 청구 가능\"",
-          "url": "https://www.mt.co.kr/society/2026/12/30/2026123022430070245",
+          "title": "유효상 \"이미 있는 사업도 괜찮다\"…AI시대 창업은",
+          "url": "https://www.mt.co.kr/tech/2026/12/31/2026122713413358193",
           "thumb": ""
         }
       ]
