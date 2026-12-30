@@ -1,181 +1,181 @@
 {
-  "updated_at": "2026-12-30 18:23 KST",
+  "updated_at": "2026-12-30 19:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "러시아 우크라이나 공습 광부 고립",
+      "keyword": "이정현 후보자 책임감 느껴",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EA%B3%B5%EC%8A%B5%20%EA%B4%91%EB%B6%80%20%EA%B3%A0%EB%A6%BD"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%ED%9B%84%EB%B3%B4%EC%9E%90%20%EC%B1%85%EC%9E%84%EA%B0%90%20%EB%8A%90%EA%BB%B4"
     },
     {
       "rank": 2,
-      "keyword": "민생 일몰법안 처리 촉구",
+      "keyword": "최민희, 당원권 정지 가처분 신청",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%AF%BC%EC%83%9D%20%EC%9D%BC%EB%AA%B0%EB%B2%95%EC%95%88%20%EC%B2%98%EB%A6%AC%20%EC%B4%89%EA%B5%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%2C%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EC%8B%A0%EC%B2%AD"
     },
     {
       "rank": 3,
-      "keyword": "발달장애인 복지관 방문한 부부",
+      "keyword": "티빙 연계정보 유출 과태료",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B0%9C%EB%8B%AC%EC%9E%A5%EC%95%A0%EC%9D%B8%20%EB%B3%B5%EC%A7%80%EA%B4%80%20%EB%B0%A9%EB%AC%B8%ED%95%9C%20%EB%B6%80%EB%B6%80"
+      "url": "https://search.naver.com/search.naver?query=%ED%8B%B0%EB%B9%99%20%EC%97%B0%EA%B3%84%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EA%B3%BC%ED%83%9C%EB%A3%8C"
     },
     {
       "rank": 4,
-      "keyword": "코스피 올해 5177 마감",
+      "keyword": "고딩형사 윤경호와 김혜윤의 코믹 액션!",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%ED%95%B4%205177%20%EB%A7%88%EA%B0%90"
+      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC%20%EC%9C%A4%EA%B2%BD%ED%98%B8%EC%99%80%20%EA%B9%80%ED%98%9C%EC%9C%A4%EC%9D%98%20%EC%BD%94%EB%AF%B9%20%EC%95%A1%EC%85%98%21"
     },
     {
       "rank": 5,
-      "keyword": "제5차 국가철도망 구축계획 확정",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C5%EC%B0%A8%20%EA%B5%AD%EA%B0%80%EC%B2%A0%EB%8F%84%EB%A7%9D%20%EA%B5%AC%EC%B6%95%EA%B3%84%ED%9A%8D%20%ED%99%95%EC%A0%95"
-    },
-    {
-      "rank": 6,
-      "keyword": "후보",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%9B%84%EB%B3%B4"
-    },
-    {
-      "rank": 7,
-      "keyword": "최민희, 2년 가처분 신청",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%2C%202%EB%85%84%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EC%8B%A0%EC%B2%AD"
-    },
-    {
-      "rank": 8,
-      "keyword": "19살 고딩형사 윤경호 도전",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=19%EC%82%B4%20%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC%20%EC%9C%A4%EA%B2%BD%ED%98%B8%20%EB%8F%84%EC%A0%84"
-    },
-    {
-      "rank": 9,
-      "keyword": "하계5단지 재정비사업 착공식",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%98%EA%B3%845%EB%8B%A8%EC%A7%80%20%EC%9E%AC%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%B0%A9%EA%B3%B5%EC%8B%9D"
-    },
-    {
-      "rank": 10,
-      "keyword": "보스턴다이내믹스",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
-    },
-    {
-      "rank": 11,
-      "keyword": "고딩형사 윤경호, 코믹 액션 기대해!",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC%20%EC%9C%A4%EA%B2%BD%ED%98%B8%2C%20%EC%BD%94%EB%AF%B9%20%EC%95%A1%EC%85%98%20%EA%B8%B0%EB%8C%80%ED%95%B4%21"
-    },
-    {
-      "rank": 12,
-      "keyword": "배경훈 부총리 과학기술관계장관회의",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EA%B2%BD%ED%9B%88%20%EB%B6%80%EC%B4%9D%EB%A6%AC%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EA%B4%80%EA%B3%84%EC%9E%A5%EA%B4%80%ED%9A%8C%EC%9D%98"
-    },
-    {
-      "rank": 13,
-      "keyword": "코스피 올해 하락 마감",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%ED%95%B4%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90"
-    },
-    {
-      "rank": 14,
-      "keyword": "임금 체불 파주, 라이선스 박탈",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EA%B8%88%20%EC%B2%B4%EB%B6%88%20%ED%8C%8C%EC%A3%BC%2C%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4%20%EB%B0%95%ED%83%88"
-    },
-    {
-      "rank": 15,
-      "keyword": "포스코 차기 회장 33명 확정",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8F%AC%EC%8A%A4%EC%BD%94%20%EC%B0%A8%EA%B8%B0%20%ED%9A%8C%EC%9E%A5%2033%EB%AA%85%20%ED%99%95%EC%A0%95"
-    },
-    {
-      "rank": 16,
       "keyword": "마약제로 합수본 출범",
-      "source": "네이트(실검)",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%95%BD%EC%A0%9C%EB%A1%9C%20%ED%95%A9%EC%88%98%EB%B3%B8%20%EC%B6%9C%EB%B2%94"
     },
     {
-      "rank": 17,
-      "keyword": "삼성SDI, 美 합작법인 지분 인수",
+      "rank": 6,
+      "keyword": "이태석",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%83%9C%EC%84%9D"
+    },
+    {
+      "rank": 7,
+      "keyword": "정점식 일몰법 비판",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%A0%90%EC%8B%9D%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EB%B9%84%ED%8C%90"
+    },
+    {
+      "rank": 8,
+      "keyword": "임금 체불로 파주 K리그 자격 박탈",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EA%B8%88%20%EC%B2%B4%EB%B6%88%EB%A1%9C%20%ED%8C%8C%EC%A3%BC%20K%EB%A6%AC%EA%B7%B8%20%EC%9E%90%EA%B2%A9%20%EB%B0%95%ED%83%88"
+    },
+    {
+      "rank": 9,
+      "keyword": "차기 회장 33명 확정",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%B0%A8%EA%B8%B0%20%ED%9A%8C%EC%9E%A5%2033%EB%AA%85%20%ED%99%95%EC%A0%95"
+    },
+    {
+      "rank": 10,
+      "keyword": "삼전닉스",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+    },
+    {
+      "rank": 11,
+      "keyword": "이정현 후보자 국민 눈높이에 맞춰 판단",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1SDI%2C%20%E7%BE%8E%20%ED%95%A9%EC%9E%91%EB%B2%95%EC%9D%B8%20%EC%A7%80%EB%B6%84%20%EC%9D%B8%EC%88%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%ED%9B%84%EB%B3%B4%EC%9E%90%20%EA%B5%AD%EB%AF%BC%20%EB%88%88%EB%86%92%EC%9D%B4%EC%97%90%20%EB%A7%9E%EC%B6%B0%20%ED%8C%90%EB%8B%A8"
+    },
+    {
+      "rank": 12,
+      "keyword": "방미통위 YTN 변경취소",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84%20YTN%20%EB%B3%80%EA%B2%BD%EC%B7%A8%EC%86%8C"
+    },
+    {
+      "rank": 13,
+      "keyword": "고딩형사 윤경호 전국 노안과 만나는 흥행 공약",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC%20%EC%9C%A4%EA%B2%BD%ED%98%B8%20%EC%A0%84%EA%B5%AD%20%EB%85%B8%EC%95%88%EA%B3%BC%20%EB%A7%8C%EB%82%98%EB%8A%94%20%ED%9D%A5%ED%96%89%20%EA%B3%B5%EC%95%BD"
+    },
+    {
+      "rank": 14,
+      "keyword": "MBC 연예대상 축제",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=MBC%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%B6%95%EC%A0%9C"
+    },
+    {
+      "rank": 15,
+      "keyword": "제주항공 격납고 정비 강화",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5%20%EA%B2%A9%EB%82%A9%EA%B3%A0%20%EC%A0%95%EB%B9%84%20%EA%B0%95%ED%99%94"
+    },
+    {
+      "rank": 16,
+      "keyword": "엔하이픈 성훈 통일부장관상",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%94%ED%95%98%EC%9D%B4%ED%94%88%20%EC%84%B1%ED%9B%88%20%ED%86%B5%EC%9D%BC%EB%B6%80%EC%9E%A5%EA%B4%80%EC%83%81"
+    },
+    {
+      "rank": 17,
+      "keyword": "코스피 5177로 올해 마감",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205177%EB%A1%9C%20%EC%98%AC%ED%95%B4%20%EB%A7%88%EA%B0%90"
     },
     {
       "rank": 18,
-      "keyword": "김정관 장관 AX 회의 주재",
+      "keyword": "차기 회장 후보 33명",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EA%B4%80%20%EC%9E%A5%EA%B4%80%20AX%20%ED%9A%8C%EC%9D%98%20%EC%A3%BC%EC%9E%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%B0%A8%EA%B8%B0%20%ED%9A%8C%EC%9E%A5%20%ED%9B%84%EB%B3%B4%2033%EB%AA%85"
     },
     {
       "rank": 19,
-      "keyword": "한성숙 총리 해병대 방문",
+      "keyword": "김의겸, 탄핵소추 단체 사임",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%84%B1%EC%88%99%20%EC%B4%9D%EB%A6%AC%20%ED%95%B4%EB%B3%91%EB%8C%80%20%EB%B0%A9%EB%AC%B8"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9D%98%EA%B2%B8%2C%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%20%EB%8B%A8%EC%B2%B4%20%EC%82%AC%EC%9E%84"
     },
     {
       "rank": 20,
+      "keyword": "옥상서 컴퓨터 부쉈다",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%98%A5%EC%83%81%EC%84%9C%20%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%B6%80%EC%89%88%EB%8B%A4"
+    },
+    {
+      "rank": 21,
+      "keyword": "김태희",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%83%9C%ED%9D%AC"
+    },
+    {
+      "rank": 22,
+      "keyword": "보스턴 다이내믹스",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%8A%A4%ED%84%B4%20%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+    },
+    {
+      "rank": 23,
+      "keyword": "김경화",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B2%BD%ED%99%94"
+    },
+    {
+      "rank": 24,
+      "keyword": "아이유",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0"
+    },
+    {
+      "rank": 25,
       "keyword": "이정현 검사",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%82%AC"
     },
     {
-      "rank": 21,
+      "rank": 26,
       "keyword": "미스터트롯",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF"
     },
     {
-      "rank": 22,
+      "rank": 27,
+      "keyword": "후보",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%ED%9B%84%EB%B3%B4"
+    },
+    {
+      "rank": 28,
       "keyword": "ces",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=ces"
     },
     {
-      "rank": 23,
-      "keyword": "정은경",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EA%B2%BD"
-    },
-    {
-      "rank": 24,
-      "keyword": "손태승",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%90%ED%83%9C%EC%8A%B9"
-    },
-    {
-      "rank": 25,
-      "keyword": "김의겸",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9D%98%EA%B2%B8"
-    },
-    {
-      "rank": 26,
-      "keyword": "배우",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%9A%B0"
-    },
-    {
-      "rank": 27,
-      "keyword": "서경석",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B2%BD%EC%84%9D"
-    },
-    {
-      "rank": 28,
+      "rank": 29,
       "keyword": "이 대통령, 차기 검찰총장에 이정현 직무대행 지명",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EC%B0%A8%EA%B8%B0%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%EC%97%90%20%EC%9D%B4%EC%A0%95%ED%98%84%20%EC%A7%81%EB%AC%B4%EB%8C%80%ED%96%89%20%EC%A7%80%EB%AA%85"
-    },
-    {
-      "rank": 29,
-      "keyword": "[속보] 방미통위, 유진 YTN 최다액출자자 변경승인처분 취소",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84%2C%20%EC%9C%A0%EC%A7%84%20YTN%20%EC%B5%9C%EB%8B%A4%EC%95%A1%EC%B6%9C%EC%9E%90%EC%9E%90%20%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%EC%B2%98%EB%B6%84%20%EC%B7%A8%EC%86%8C"
     },
     {
       "rank": 30,
