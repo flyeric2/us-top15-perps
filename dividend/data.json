@@ -275,8 +275,8 @@
     0.0907
    ],
    "name": "TSLL",
-   "price": 9.53,
-   "priceNote": "12/30 종가",
+   "price": 9.64,
+   "priceNote": "12/31 종가",
    "taxLabel": "세액 15%",
    "taxRate": 0.15,
    "unit": "$",
@@ -341,7 +341,7 @@
    }
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "year": 2026,
  "years": [
   2023,
