@@ -235,7 +235,7 @@ loadTemp();setInterval(loadTemp,10*60*1000);
 
 
 
-/* --- rolling: first page 8s, temperature-only 3s, humidity-only 3s, pm-only 3s --- */
+/* --- rolling: first page 30s, temperature page 2s only (2026-12-31) --- */
 var curPage=0,rollTimer=null;
 function showPage(p){
   curPage=p;
@@ -244,7 +244,7 @@ function showPage(p){
   $("humpage").style.display=(p===2)?"block":"none";
   $("pmpage").style.display=(p===3)?"block":"none";
   if(rollTimer)clearTimeout(rollTimer);
-  /* auto-roll disabled 2026-12-31: stay on first page */
+  rollTimer=setTimeout(function(){showPage(p===0?1:0);},(p===0)?30*1000:2*1000);
 }
 showPage(0);
 var touchX=null;
