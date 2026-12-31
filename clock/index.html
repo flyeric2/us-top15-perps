@@ -89,9 +89,6 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 <div id="lighthouse" aria-hidden="true"><div id="lhbeam"><svg width="560" height="560" viewBox="0 0 560 560"><defs><linearGradient id="lhgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe9a8" stop-opacity="0.50"/><stop offset="0.55" stop-color="#ffe9a8" stop-opacity="0.16"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient></defs><polygon points="280,280 560,240 560,320" fill="url(#lhgrad)"/></svg></div><svg width="54" height="118" viewBox="0 0 54 118"><ellipse cx="27" cy="112" rx="25" ry="7" fill="#060b14"/><polygon points="19,112 23,44 31,44 35,112" fill="#0a1424" stroke="rgba(200,220,255,0.35)" stroke-width="1"/><polygon points="21.6,88 32.4,88 33.2,100 20.8,100" fill="rgba(220,230,245,0.28)"/><polygon points="22.6,64 31.4,64 32,76 22,76" fill="rgba(220,230,245,0.28)"/><rect x="19" y="40" width="16" height="4" fill="#0a1424" stroke="rgba(200,220,255,0.35)"/><rect x="21" y="27" width="12" height="13" fill="#ffe9a8"/><rect x="21" y="27" width="12" height="13" fill="none" stroke="#0a1424" stroke-width="2"/><polygon points="18,27 36,27 27,16" fill="#0a1424" stroke="rgba(200,220,255,0.35)"/></svg><div id="lhglow"></div></div>
 <div id="wrap">
 <div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
-<div id="bottom">
-<div class="col colf"><div class="fxlabel">1달러</div><div class="fxval" id="usd1" style="color:#7CFC9B"></div></div>
-<div class="col colf"><div class="fxlabel">100엔</div><div class="fxval" id="jpy1" style="color:#ffb340"></div></div>
 </div>
 </div>
 <div id="temppage"><div id="bigtemp"></div><div id="wxdesc"></div></div>
@@ -143,7 +140,7 @@ function loadFx(){
     $("jpy1").innerHTML=fmt(j.jpy)+"원";
   },function(){});
 }
-loadFx();setInterval(loadFx,10*60*1000);
+/* FX removed from first page 2026-12-31 */
 
 /* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
 
@@ -227,7 +224,7 @@ function loadTemp(){
       }else{
         $("pm25sub").innerHTML="";
       }
-      fxHl("usd1",j.usd_chg);fxHl("jpy1",j.jpy_chg);
+      
     }
   },function(){});
 }
