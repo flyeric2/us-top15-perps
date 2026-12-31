@@ -1,5 +1,5 @@
 {
-  "updated_at": "12월 31일 22:17",
+  "updated_at": "12월 31일 23:17",
   "outlets": [
     {
       "id": "001",
@@ -8,39 +8,39 @@
       "press_url": "https://media.naver.com/press/001",
       "items": [
         {
-          "title": "서귀포시 중산간 등 제주 4곳 강풍경보",
-          "url": "https://www.yna.co.kr/view/AKR20261231165800527",
+          "title": "美 신규 실업수당 청구 18만8천건…저채용·저해고 지속",
+          "url": "https://www.yna.co.kr/view/AKR20261231168200072",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/10/15/PAP20261015250101009_P2.jpg"
+        },
+        {
+          "title": "전남 남해안에 내일 풍랑주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261231168000527",
           "thumb": ""
         },
         {
-          "title": "전남 서해 먼바다에 1일 0시 풍랑경보",
-          "url": "https://www.yna.co.kr/view/AKR20261231165700527",
+          "title": "울산서부·울산동부에 내일 강풍주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261231167900527",
           "thumb": ""
         },
         {
-          "title": "남자 배구 현대캐피탈, 우리카드 완파…2위로 점프하며 새해맞이(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20261231163352007",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231163352007_02_i_P2.jpg"
-        },
-        {
-          "title": "남자 배구 현대캐피탈, 우리카드 완파…2위로 점프하며 새해맞이(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261231163351007",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231163351007_02_i_P2.jpg"
-        },
-        {
-          "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
-          "url": "https://www.yna.co.kr/view/AKR20261231162700530",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808710006100_P2.jpg"
-        },
-        {
-          "title": "[프로배구 중간순위] 31일",
-          "url": "https://www.yna.co.kr/view/AKR20261203196274007",
+          "title": "부산서부 등 3곳 내일 강풍주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261231167800527",
           "thumb": ""
         },
         {
-          "title": "[인사] 산업통상부",
-          "url": "https://www.yna.co.kr/view/AKR20261231164900003",
+          "title": "남해 먼바다에 내일 풍랑경보",
+          "url": "https://www.yna.co.kr/view/AKR20261231167700527",
           "thumb": ""
+        },
+        {
+          "title": "거제 앞바다 등 5곳 풍랑주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261231167600527",
+          "thumb": ""
+        },
+        {
+          "title": "푸틴, 새해 휴전 중 신년사서 \"함께라면 우리는 승리할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231166600108",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/12/29/PEP20261229048801009_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,16 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "“이스라엘군, 경계 태세 격상···트럼프가 이란 공격 재개하면 동참 가능성”",
+          "url": "https://www.khan.co.kr/article/202612312310001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "[속보]‘보안관리 부실 은폐·허위보고 의혹’ 선관위 직원 구속영장 기각",
+          "url": "https://www.khan.co.kr/article/202612312248001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
           "url": "https://www.khan.co.kr/article/202612312200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -73,16 +83,6 @@
         {
           "title": "[알림]더 편안해진 본문 활자, 더 깊어진 질문과 사유…독자와 더 가까워진 경향신문",
           "url": "https://www.khan.co.kr/article/202612312104005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "석유 최고가격, 휘발유만 해제…중동사태 9개월 만",
-          "url": "https://www.khan.co.kr/article/202612312101005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "[포토뉴스]2027, 더 너른 세상으로",
-          "url": "https://www.khan.co.kr/article/202612312100005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "나눔이 곧 ‘투자’… 사회가 단단해야 기업도 뿌리내린다",
-          "url": "https://www.chosun.com/special/special_section/2026/12/31/GTTQIEAPPRCKTH3JKPJE4OB6LA/",
-          "thumb": "https://www.chosun.com/resizer/v2/I6Y7TITRCBFTHHTT6ISTN254GA.jpg?auth=698018880902873321ec7fea2d11b22bb842ecddb421bc711e7e7f289293da11&smart=true&width=4276&height=2405"
+          "title": "‘보안관리 부실 은폐’ 혐의 선관위 직원 2명 구속영장 기각",
+          "url": "https://www.chosun.com/national/court_law/2026/12/31/YUI2BIHRXFBAPBT7US4RHCYIM4/",
+          "thumb": "https://www.chosun.com/resizer/v2/5COGB3GKTFPG3LQY2PYJAI3EXM.jpg?auth=853367d5360216382daa8f5915176af8e999fbdae698d0a91c03e02d094887b4&smart=true&width=2697&height=1798"
         },
         {
-          "title": "장성규·문상민 밀착 경호? 소녀시대 수영의 특급 미모 [O! STAR 숏폼]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MM4TCZDDGQZDMY3FME4TMZLFGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GZRDAMBXGBRGGM3FGVQTEMZXGU.jpg?auth=09ff453eaa55278530347720e7f0194052a16dcf56c4a79d787b785f6c335434&smart=true&width=530&height=942"
+          "title": "소지섭, 숨은 미담 공개됐다…‘김부장’ 딸 서수민 위해 데이식스 사인 CD 선물 [순간포착]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MJSGIMLGMJRDKOLDGFSWIMDEHA/",
+          "thumb": "https://www.chosun.com/resizer/v2/GJQTEOLDMEZWCMZRMQ2TCZRZMI.png?auth=819456f1eb111ce9103f977c9e85f5d89e2a0b2439b1b40c79de547206704397&smart=true&width=650&height=369"
         },
         {
-          "title": "임지연, 허남준♥과 베스트 커플상 받고 애정 폭발…\"영광의 80% 이상은 남준 씨에게\" [순간포착]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MQ2GCNZZMFTGKY3CHE4WGYJQGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GZSDSN3FGAZTIMRUG5STEYLBMM.png?auth=9f4d4a247fbfbd8c3976e6ca8b5635a11e837c36696f37a429027b012ea7c14e&smart=true&width=650&height=369"
+          "title": "캄보디아 구금 경주시 공무원 등 2명, 18일 만에 석방",
+          "url": "https://www.chosun.com/national/national_general/2026/12/31/6DQFWNW57JDZVOB76NL5DOAXGE/",
+          "thumb": "https://www.chosun.com/resizer/v2/W6ANY66EKZP4ZLGQ4LJ5KLGOAQ.jpg?auth=042daee7e432e895dfee60580093f6d25ea01ee28b14ec9b73ea250532a57640&smart=true&width=1498&height=990"
         },
         {
-          "title": "57세 이성재, 소녀시대 수영과 연인 연기 파격 발표 \"아버지 여기서 이러지 마세요\"[순간포착]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MZSTINBYHFSDINJWGRRWKYZUME/",
-          "thumb": "https://www.chosun.com/resizer/v2/MY4DCMZQMM2DEZJVHBSGGYTCHA.jpg?auth=0144c5180bc51085f7f5fdcfd33fa3f451d41e613f83f3dd549a00e2fcc8c95a&smart=true&width=650&height=601"
+          "title": "'냉동미남' 김래원 뭐하고 사나 봤더니..시상식 깜짝 등장 '복귀' 예고 [순간포착]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GQYWGYZUGM4DQNBQGI3TIY3DGI/",
+          "thumb": "https://www.chosun.com/resizer/v2/G5STSOLGME2TIMRVHA2WIMBSGA.png?auth=48370c1bf7b7794756f298fafacaa9902d6a034c7682c9e23aba8e4e323daf04&smart=true&width=650&height=493"
         },
         {
-          "title": "[사진]'꽃사슴' 황연주 굿바이",
-          "url": "https://www.chosun.com/sports/sports_photo/2026/12/31/ME4GIY3DGEZTGNZWHAYDKMJWGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/HAZTKZRSMI2TOOLFME3GINJYMY.jpg?auth=019ff8616ef873e5fe532b9f9e92fa5c0d06bc5e17ba2145aefca28bfe978f39&smart=true&width=650&height=492"
+          "title": "한파·칼바람에 ‘해맞이 행사’ 줄줄이 취소",
+          "url": "https://www.chosun.com/national/national_general/2026/12/31/NQF224QFKVBDNBWLIC6ODX7UQU/",
+          "thumb": "https://www.chosun.com/resizer/v2/CRPKB7RUL5F2TOGGOPBCVNZR2M.jpg?auth=f6919528b64a0a9f4619610246cd670f148fa7b52185d916d503528d279a37f5&smart=true&width=699&height=393"
         },
         {
-          "title": "[사진]황연주, 은퇴식 눈물",
-          "url": "https://www.chosun.com/sports/sports_photo/2026/12/31/GBRTIZRQHAYDMZJQMIYDQNJTGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GMYWMZRZGVTGCY3GHBSWCOJYGM.jpg?auth=b1de24912c0c140c90ef218e45d02115520ca7fee6781333557cae610609eafd&smart=true&width=650&height=477"
+          "title": "김민혁, 2026년 마지막 날 KT와 4년 최대 20억원 계약",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/31/HK7MLDS22REOHBZEM6YSDSJN3A/",
+          "thumb": "https://www.chosun.com/resizer/v2/GFRDOMDDHFTDMZJTG5TDINLEMQ.jpg?auth=7300b5d8b0c2bb4aef14095999bdaaa763f1fdfb715858601e9f17081a3f2883&smart=true&width=3076&height=2053"
         },
         {
-          "title": "[사진]황연주 굿바이",
-          "url": "https://www.chosun.com/sports/sports_photo/2026/12/31/G42DOOLEHA4GKYZQGEZDOYRXGI/",
-          "thumb": "https://www.chosun.com/resizer/v2/MZSDQMZQMNRDEY3GGE3GINRUMQ.jpg?auth=b76b4421bbebf8aae71f0b6349dbe2970b9a642378281c9ef407790b0eb9657a&smart=true&width=650&height=469"
+          "title": "손나은, 10월 모친상 아픔 딛고 우수상…하늘의 母 떠올리며 끝내 눈물 “이 선물 안겨드려서\" [순간포착]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/G4ZWGOLBGE3TCMRSG44TMZJWG4/",
+          "thumb": "https://www.chosun.com/resizer/v2/GRRDIYJVG5STENRZGM3GMYJSMY.png?auth=caa1499d24b64270b54c4e9def53845f56673f534510886b9e4e3127a0479092&smart=true&width=650&height=369"
         }
       ]
     },
@@ -266,6 +266,16 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
+          "url": "https://www.etnews.com/20261231000196",
+          "thumb": ""
+        },
+        {
+          "title": "“내 딸 머리 쓰다듬어서”…70대 노인 바닥에 내동댕이친 40대 싱가포르 아빠",
+          "url": "https://www.etnews.com/20261231000161",
+          "thumb": ""
+        },
+        {
           "title": "'2800만뷰' 알바생 '이순채' 첫 광고는…본사 이삭토스트 감사 편지",
           "url": "https://www.etnews.com/20261231000164",
           "thumb": ""
@@ -289,16 +299,6 @@
           "title": "휘발유 최고가격제 새해 1월 1일 '해제'…경유·등유는 '동결'",
           "url": "https://www.etnews.com/20261231000126",
           "thumb": ""
-        },
-        {
-          "title": "“대학 졸업장 없어도 모신다”…삼성이 연봉 1억2800만원 내건 '이 직업'",
-          "url": "https://www.etnews.com/20261231000108",
-          "thumb": ""
-        },
-        {
-          "title": "“5000원짜리 햄버거 팔아 건물만 24채”…서장훈도 인정한 17세 고딩엄빠 정체는",
-          "url": "https://www.etnews.com/20261231000103",
-          "thumb": ""
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "[포토] '현대건설 선수들과 코트위 마지막 기념촬영' 황연주",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123122151936492",
+          "title": "'보안관리 부실 은폐' 선관위 직원 2명 구속 면했다",
+          "url": "https://www.mt.co.kr/society/2026/12/31/2026123121461877302",
           "thumb": ""
         },
         {
-          "title": "JW 메리어트 호텔 서울, 졸업·입학 '2+1' 뷔페 프로모션 선봬",
-          "url": "https://www.mt.co.kr/living/2026/12/31/2026123122140133847",
+          "title": "'첫 안양 농구영신 진짜 뜨겁네!' 입석까지 동난 5527명 '완전 매진' 실화냐 [안양 현장]",
+          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123120063829931",
           "thumb": ""
         },
         {
-          "title": "[포토] '꽃사슴 패밀리에요!' 황연주",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123122123682020",
+          "title": "\"이제야 은퇴가 실감 나네요\" 21년 코트 누빈 '영원한 꽃사슴' 황연주, 팬들 박수 속 '아름다운 퇴장' [수원 현장]",
+          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123121315543595",
           "thumb": ""
         },
         {
-          "title": "[포토] '후배들과도 이순간을 기념하며' 황연주",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123122101473476",
+          "title": "한 총리, 일몰법안 3건 처리 무산에 \"유감…재입법 절차 즉각 진행\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/31/2026123122403744393",
           "thumb": ""
         },
         {
-          "title": "'시속 136㎞' 만취 질주…전 야구선수 이용규, 징역형 집유 확정",
-          "url": "https://www.mt.co.kr/society/2026/12/31/2026123122044973136",
+          "title": "\"도망가고 싶을 정도로 힘들었는데...\" 선두로 한해 마무리, 김영래 감독의 진심 \"선수들과 믿음 쌓였다\" [수원 현장]",
+          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123119543729304",
           "thumb": ""
         },
         {
-          "title": "젠틀몬스터, 더현대 서울서 지능형 아이웨어 팝업 열어",
-          "url": "https://www.mt.co.kr/living/2026/12/31/2026123122080568519",
+          "title": "[속보]'보안관리 부실 은폐' 선관위 직원 2명 모두 구속영장 기각",
+          "url": "https://www.mt.co.kr/society/2026/12/31/2026123121452267915",
           "thumb": ""
         },
         {
-          "title": "[포토] '코트여 안녕' 황연주",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123122075130850",
+          "title": "[포토] '승리가 머지않았다!' 문정원",
+          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123122343283702",
           "thumb": ""
         }
       ]
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "포스코이앤씨 '더샵 천안라크원', 보육시설에 빵·쌀 기부",
-          "url": "https://www.fnnews.com/news/202612311006377515",
+          "title": "'7년 자숙' 브아걸 가인 \"母 호프집서 주 6일 일하며 버텼다\"",
+          "url": "https://www.fnnews.com/news/202612311102129608",
           "thumb": ""
         },
         {
-          "title": "반도체·경영도 외면… SKY 수시 5787명 이탈",
-          "url": "https://www.fnnews.com/news/202612311011401168",
+          "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체크]",
+          "url": "https://www.fnnews.com/news/202612311105507920",
           "thumb": ""
         },
         {
-          "title": "전통시장만 가능했던 전자게시대, 골목상권에도 문 열린다…인천시 옥외광고 규제 완화",
-          "url": "https://www.fnnews.com/news/202612311006385041",
+          "title": "매일 듣던 인천 지하철 소리 새해부터 교체…시민이 고른 진입음·환승음 적용",
+          "url": "https://www.fnnews.com/news/202612311107236180",
           "thumb": ""
         },
         {
-          "title": "\"李대통령 잘한다\"는 20대 13.4%뿐…\"曺탄핵 규탄 대학생 지지\" 68% [리얼미터]",
-          "url": "https://www.fnnews.com/news/202612310937537876",
+          "title": "제58대 강태일 신임 부산본부세관장 취임...\"2027년 재도약 원년\"",
+          "url": "https://www.fnnews.com/news/202612311110461825",
           "thumb": ""
         },
         {
-          "title": "청년 첫경력 보장하고 첫째 아이 1천만원 지원...새해 달라지는 부산",
-          "url": "https://www.fnnews.com/news/202612310953530691",
+          "title": "롯데 자이언츠, '5만 명 수용' 바다 품은 초대형 돔구장 시대 연다… 부산 북항 최종 낙점",
+          "url": "https://www.fnnews.com/news/202612311118126209",
           "thumb": ""
         },
         {
-          "title": "노후 준비 1순위는 국민연금…노후 생활비는 기초연금 의존",
-          "url": "https://www.fnnews.com/news/202612311012436198",
+          "title": "\"방한 관광객 역대 최다\"…관광공사, 청주공항서 연말 기념행사",
+          "url": "https://www.fnnews.com/news/202612311115136325",
           "thumb": ""
         },
         {
-          "title": "KB국민은행, 주담대 갈아타기 재개…3억 한도 유지",
-          "url": "https://www.fnnews.com/news/202612311012490402",
+          "title": "사격 완전 자동화한 K9A2, 전투용 적합 판정 \"글로벌 자주포 초격차 잇는다\"",
+          "url": "https://www.fnnews.com/news/202612311121599162",
           "thumb": ""
         }
       ]
