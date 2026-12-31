@@ -761,41 +761,41 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2026-12-31 08:00 KST 확인 · Top 30 · 미국 12/30 마감 / KRX 12/30 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
+  /* ── 대상 종목 (2027-01-01 08:00 KST 확인 · Top 30 · 미국 12/31 마감 / KRX 12/30 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
      미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 30종목. (마스터카드·존슨앤드존슨·엑슨모빌 제외 유지)
      셰브런(CVX)은 바이낸스·바이비트 주식선물이 없어 제외하고 차순위로 채움. PG·GE는 바이낸스 미상장이라 바이비트 선물 사용. */
   var ASSETS = [
-    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.940, high52: 360.83 },
-    { rank: 2,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.432, high52: 559.15 },
-    { rank: 3,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.422, high52: 408.61 },
-    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 3.280, high52: 243.37 },
-    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.939, high52: 287.20 },
-    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.050, high52: 225.64 },
-    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 2.050, high52: 161.87 },
-    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.883, high52: 495.00 },
-    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.802, high52: 779.82 },
-    { rank: 10, sym: "TSMUSDT",     name: "TSMC",            tick: "TSM",          c: "#c8102e", cap: 1.770, high52: 487.47 },
-    { rank: 11, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.531, high52: 489.09 },
-    { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.256, high52: 596.92 },
-    { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.192, high52: 1475.25 },
-    { rank: 14, sym: "BTCUSDT",     name: "비트코인",        tick: "BTC",          c: "#f7931a", cap: 1.025, high52: 97932.10 },
-    { rank: 15, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.97634, high52: 135.16 },
-    { rank: 16, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.85876, ddRef: -50.9, highLabel: "₩374,500" },
-    { rank: 17, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.82608, high52: 447.54 },
-    { rank: 18, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.81851, high52: 366.50 },
-    { rank: 19, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.78944, high52: 1255.00 },
-    { rank: 20, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.78292, high52: 658.52 },
-    { rank: 21, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.59356, ddRef: -60.6, highLabel: "₩2,987,000" },
-    { rank: 22, sym: "CSCOUSDT",    name: "시스코",          tick: "CSCO",         c: "#1ba0d7", cap: 0.54161, high52: 133.97 },
-    { rank: 23, sym: "ABBVUSDT",    name: "애브비",          tick: "ABBV",         c: "#3b82c4", cap: 0.51612, high52: 302.98 },
-    { rank: 24, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.51303, high52: 212.94 },
-    { rank: 25, sym: "COSTUSDT",    name: "코스트코",        tick: "COST",         c: "#e31837", cap: 0.46766, high52: 1123.67 },
-    { rank: 26, sym: "PANWUSDT",    name: "팔로알토 네트웍스", tick: "PANW",       c: "#fa582d", cap: 0.42931, high52: 506.91 },
-    { rank: 27, sym: "KOUSDT",      name: "코카콜라",        tick: "KO",           c: "#f40009", cap: 0.40485, high52: 100.56 },
-    { rank: 28, sym: "PGUSDT",      name: "프록터앤갬블",    tick: "PG",           c: "#003da5", cap: 0.40294, src: "bybit", high52: 178.24 },
-    { rank: 29, sym: "GEUSDT",      name: "GE 에어로스페이스", tick: "GE",         c: "#0870d8", cap: 0.36315, src: "bybit", high52: 388.84 },
-    { rank: 30, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.35607, high52: 250.25 },
-    { rank: 31, sym: "MRKUSDT",     name: "머크",            tick: "MRK",          c: "#00857c", cap: 0.33823, high52: 156.92 },
+    { rank: 1,  sym: "AAPLUSDT",    name: "애플",            tick: "AAPL",         c: "#a7b1c2", cap: 4.902, high52: 360.83 },
+    { rank: 2,  sym: "GOOGLUSDT",   name: "알파벳",          tick: "GOOGL",        c: "#4285f4", cap: 3.413, high52: 408.61 },
+    { rank: 3,  sym: "MSFTUSDT",    name: "마이크로소프트",  tick: "MSFT",         c: "#4aa3ff", cap: 3.396, high52: 559.15 },
+    { rank: 4,  sym: "NVDAUSDT",    name: "엔비디아",        tick: "NVDA",         c: "#76b900", cap: 3.236, high52: 243.37 },
+    { rank: 5,  sym: "AMZNUSDT",    name: "아마존",          tick: "AMZN",         c: "#ff9900", cap: 2.919, high52: 287.20 },
+    { rank: 6,  sym: "SPCXUSDT",    name: "스페이스X",       tick: "SPCX",         c: "#8b93ff", cap: 2.068, high52: 225.64 },
+    { rank: 7,  sym: "ANTUSDT",     name: "앤트로픽",        tick: "ANT",          c: "#d97757", cap: 1.934, high52: 161.87 },
+    { rank: 8,  sym: "AVGOUSDT",    name: "브로드컴",        tick: "AVGO",         c: "#cc092f", cap: 1.850, high52: 495.00 },
+    { rank: 9,  sym: "METAUSDT",    name: "메타",            tick: "META",         c: "#0866ff", cap: 1.797, high52: 779.82 },
+    { rank: 10, sym: "TSMUSDT",     name: "TSMC",            tick: "TSM",          c: "#c8102e", cap: 1.758, high52: 487.47 },
+    { rank: 11, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.541, high52: 489.09 },
+    { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.247, high52: 596.92 },
+    { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.181, high52: 1475.25 },
+    { rank: 14, sym: "BTCUSDT",     name: "비트코인",        tick: "BTC",          c: "#f7931a", cap: 0.99933, high52: 97932.10 },
+    { rank: 15, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.97563, high52: 135.16 },
+    { rank: 16, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.86232, ddRef: -50.9, highLabel: "₩374,500" },
+    { rank: 17, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.81073, high52: 366.50 },
+    { rank: 18, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.80955, high52: 447.54 },
+    { rank: 19, sym: "AMDUSDT",     name: "AMD",             tick: "AMD",          c: "#ef4444", cap: 0.77187, high52: 658.52 },
+    { rank: 20, sym: "MUUSDT",      name: "마이크론",        tick: "MU",           c: "#22a7c9", cap: 0.76887, high52: 1255.00 },
+    { rank: 21, sym: "SKHYNIXUSDT", name: "SK하이닉스",      tick: "000660 · KRX", c: "#ff3e00", cap: 0.59602, ddRef: -60.6, highLabel: "₩2,987,000" },
+    { rank: 22, sym: "CSCOUSDT",    name: "시스코",          tick: "CSCO",         c: "#1ba0d7", cap: 0.52951, high52: 133.97 },
+    { rank: 23, sym: "ABBVUSDT",    name: "애브비",          tick: "ABBV",         c: "#3b82c4", cap: 0.51398, high52: 302.98 },
+    { rank: 24, sym: "PLTRUSDT",    name: "팔란티어",        tick: "PLTR",         c: "#9aa3ad", cap: 0.50729, high52: 212.94 },
+    { rank: 25, sym: "COSTUSDT",    name: "코스트코",        tick: "COST",         c: "#e31837", cap: 0.46656, high52: 1123.67 },
+    { rank: 26, sym: "PANWUSDT",    name: "팔로알토 네트웍스", tick: "PANW",       c: "#fa582d", cap: 0.42213, high52: 506.91 },
+    { rank: 27, sym: "KOUSDT",      name: "코카콜라",        tick: "KO",           c: "#f40009", cap: 0.40110, high52: 100.56 },
+    { rank: 28, sym: "PGUSDT",      name: "프록터앤갬블",    tick: "PG",           c: "#003da5", cap: 0.40011, src: "bybit", high52: 178.24 },
+    { rank: 29, sym: "GEUSDT",      name: "GE 에어로스페이스", tick: "GE",         c: "#0870d8", cap: 0.35233, src: "bybit", high52: 388.84 },
+    { rank: 30, sym: "ORCLUSDT",    name: "오라클",          tick: "ORCL",         c: "#c74634", cap: 0.34860, high52: 250.25 },
+    { rank: 31, sym: "MRKUSDT",     name: "머크",            tick: "MRK",          c: "#00857c", cap: 0.33870, high52: 156.92 },
     { rank: 32, sym: "TQQQUSDT",    name: "TQQQ",            tick: "TQQQ · 3x",    c: "#7c3aed", cap: 0.03455, high52: 85.40 },
     { rank: 33, sym: "SOXLUSDT",    name: "SOXL",            tick: "SOXL · 3x",    c: "#0ea5e9", cap: 0.01547, high52: 302.23 },
     { rank: 34, sym: "TSLLUSDT",    name: "TSLL",            tick: "TSLL · 2x",    c: "#e82127", cap: 0.00301, high52: 12.27 }
@@ -1402,7 +1402,7 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
             '<img src="assets/logos/' + a.sym.replace(/USDT$/, "") + '.png?v=20261227" alt="" loading="lazy" onerror="this.remove()"></span>' +
           '<span class="nm"><b>' + a.name + "</b><i>" + a.tick + "</i></span>" +
         "</div>" +
-        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2026-12-30 08:00 KST 확인 · 미국 12/29 마감 기준">' + fCap(a.cap) + "</div>" +
+        '<div class="mcap" data-f="cap" title="시가총액 ' + fCapLong(a.cap) + ' · 2027-01-01 08:00 KST 확인 · 미국 12/31 마감 기준">' + fCap(a.cap) + "</div>" +
         '<div class="price skeleton" data-f="price">—</div>' +
         '<div class="chg"><span class="pill flat" data-f="chg">—</span></div>' +
         '<div class="tgt" data-f="tgtwrap">' +
