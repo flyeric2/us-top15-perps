@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 01일 02:18",
+  "updated_at": "01월 01일 03:18",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "美 새 우주전략 \"中·러의 적대활동 무력격퇴\"…돈로주의 확장판",
+          "url": "https://www.yna.co.kr/view/AKR20270101003800071",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/15/PAF20261215182201009_P2.jpg"
+        },
+        {
+          "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라",
+          "url": "https://www.yna.co.kr/view/AKR20270101004300098",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101004300098_01_i_P2.jpg"
+        },
+        {
+          "title": "양양 현남면 야산서 산불…진화 중",
+          "url": "https://www.yna.co.kr/view/AKR20270101004200062",
+          "thumb": ""
+        },
+        {
+          "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
+          "url": "https://www.yna.co.kr/view/AKR20270101004100527",
+          "thumb": ""
+        },
+        {
+          "title": "세종북부에 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270101004000527",
+          "thumb": ""
+        },
         {
           "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
           "url": "https://www.yna.co.kr/view/AKR20270101003400005",
@@ -16,31 +41,6 @@
           "title": "한강 작품 번역한 데버라 스미스 대영제국훈장…\"한영교류 기여\"",
           "url": "https://www.yna.co.kr/view/AKR20270101003500085",
           "thumb": "https://img.yna.co.kr/photo/yna/YH/2016/06/19/PYH2016061902930001300_P2.jpg"
-        },
-        {
-          "title": "9살 로마족 소녀 피살에 헝가리 충격…\"이웃 남성 총에 숨져\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261231165451109",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/31/PAP20261231099701009_P2.jpg"
-        },
-        {
-          "title": "경북 울릉도·독도에 대설주의보…봉화산지에 한파경보 유지",
-          "url": "https://www.yna.co.kr/view/AKR20270101003300527",
-          "thumb": ""
-        },
-        {
-          "title": "트럼프 예상밖 관세에 구릿값 급등…광산주도 강세",
-          "url": "https://www.yna.co.kr/view/AKR20270101002900072",
-          "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/31/PRU20261231148001009_P2.jpg"
-        },
-        {
-          "title": "새해 첫아기는 젬젬이·조이·삐삐…\"밝은 세상에서 살길\"",
-          "url": "https://www.yna.co.kr/view/AKR20270101002500004",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010100270001300_P2.jpg"
-        },
-        {
-          "title": "전북 군산시(옥도면 제외)·김제에 대설주의보",
-          "url": "https://www.yna.co.kr/view/AKR20270101002700527",
-          "thumb": ""
         }
       ]
     },
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "'73승 2패' 안세영 독주 끝낼 기회 왔다? 中 벌써부터 기대 가득...20년 만의 '15점제' 전환에 \"높은 산 낮아질 수도\"",
-          "url": "https://www.chosun.com/sports/sports_general/2027/01/01/MM3DEYZWGY3TCNZYGY2TQYRVMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/G4ZDGM3BMNRWEMLCGFSWIYLDGI.jpg?auth=5abf98b4303a4d520fd44e8ea70b5570189d30b3ea851e68de12a70952a1a3bb&smart=true&width=650&height=432"
+          "title": "'전 세계에서 안세영이 유일하다' BWF 선정 '불멸의 명장면' 10개 중 혼자 2개 독식...상대는 모두 日 야마구치",
+          "url": "https://www.chosun.com/sports/sports_general/2027/01/01/GQ2DCY3DHA4GGZJRGY3GINZVMI/",
+          "thumb": "https://www.chosun.com/resizer/v2/GNRDMYZSMQZTEOBZMIYWEZBUMU.jpg?auth=8c3dbd2a101995d7331a5668d63db4d704158ba83bf5748e1883363262ca6897&smart=true&width=530&height=691"
         },
         {
-          "title": "[현장인터뷰] 정관장 유도훈 감독 \"토마스 '조기 퇴근' 미안하다. 항상 고마운 선수\"",
-          "url": "https://www.chosun.com/sports/basketball/2027/01/01/GU2TEZDCMFQTCMRVGI4DSYZUGE/",
-          "thumb": "https://www.chosun.com/resizer/v2/G4YDKZRVHE4WCOLDMQYDIMTBHA.jpg?auth=b5c1b83f5bc6e9e8813dc4d17a52b96459eb866cc3eb1aba0edb4a54e933f7a5&smart=true&width=700&height=466"
+          "title": "‘G7’으로만 알았던 베트남 커피… CU가 8000만잔어치 사러 간 이유",
+          "url": "https://www.chosun.com/international/2027/01/01/2NZS3EI5JFBQDFGUZCL4FWY32E/",
+          "thumb": "https://www.chosun.com/resizer/v2/B2AUR62TVBB6POV3LYSXCQQXUM.jpg?auth=ddcc6440eb4bc5b27cc159e60872b8defd5b7e707e00600e3386b2b970b5dea9&smart=true&width=1200&height=675"
         },
         {
-          "title": "『水ショー』のキム・ジュンヨン、『ミスター・トロット4』で声だけの勝負",
-          "url": "https://www.chosun.com/jp/culture-life-jp/2027/01/01/IIWS3CZIL5DGZL2NIYQM3V6OKY/",
-          "thumb": "https://www.chosun.com/resizer/v2/DKILY7LB4FCUVJ5MJRCPGCGHIE.jpg?auth=3df4ea0692e143d0bea080e88dae08c0af52c02738eb5601f0c52060ed6379ad&smart=true&width=2340&height=1080"
+          "title": "[165화] “역적의 씨앗 남길 수 없다”… 피로 뒤덮인 후궁",
+          "url": "https://www.chosun.com/culture-life/book/2027/01/01/DVP7NXEEFNFK5FG64KVRQLKJZE/",
+          "thumb": "https://www.chosun.com/resizer/v2/XR7WMN7BNBHNRN7ZRIQT7K54BQ.png?auth=8c5ea17cd74128b26c5547bb1d8f8691e4bd8870591bb75fb682a0d7afff597c&smart=true&width=1920&height=1080"
         },
         {
-          "title": "‘물쇼’의 김중연, ‘미스터트롯4′에서 목소리만으로 승부수",
-          "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/TIDCASHL7BHW7BB2H3LV6KUEQ4/",
-          "thumb": "https://www.chosun.com/resizer/v2/DKILY7LB4FCUVJ5MJRCPGCGHIE.jpg?auth=3df4ea0692e143d0bea080e88dae08c0af52c02738eb5601f0c52060ed6379ad&smart=true&width=2340&height=1080"
+          "title": "“노벨상 받기엔 너무 뛰어났다”… 세계 1위 화학자의 역설",
+          "url": "https://www.chosun.com/economy/science/2027/01/01/CRNEJBJBMBHMHA3KQIHBDVUHEU/",
+          "thumb": "https://www.chosun.com/resizer/v2/BHHVQMKCNZA7JB63S33MC56CHM.jpg?auth=4e2299d1ff19463aadd670b6bbc56dda0bee046d358135a2822ccade74a6b278&smart=true&width=2000&height=1000"
         },
         {
-          "title": "\"밥 시간도 놓쳤을 정도\"…’마황’과 함께한 日 수비 스승도 대표팀 정조준, 한일전에서 재회할까",
-          "url": "https://www.chosun.com/sports/baseball/2027/01/01/GYYGINJSGI3TSYZSGIYDCMJUME/",
-          "thumb": "https://www.chosun.com/resizer/v2/MNQWCY3EGE4TIOBXMYYTIOJWMU.jpg?auth=c079724a9bc87fcf604ef34deb9665e600be19bb578975a119c05f33a5fa50f7&smart=true&width=650&height=434"
+          "title": "일본은 부활하고, 중국은 대만을 침공하지 않는다… 갈림길에 선 한국",
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2027/01/01/7N4TRHSURZBWROIDH5QVQSG3ZU/",
+          "thumb": "https://www.chosun.com/resizer/v2/D7UMOP7X7VDSTJYFRRWO7DPXGU.png?auth=6001ec92262cba4c3147270e40a9d1cc320b4a206eef036f1b5ff839921d7286&smart=true&width=1600&height=900"
         },
         {
-          "title": "「食事の時間も逃すほど」佐々木も代表照準、韓日戦で再会か",
-          "url": "https://www.chosun.com/jp/sports-jp/2027/01/01/BZPZZR6KTRD63FUHYROST6LVBE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MNQWCY3EGE4TIOBXMYYTIOJWMU.jpg?auth=c079724a9bc87fcf604ef34deb9665e600be19bb578975a119c05f33a5fa50f7&smart=true&width=650&height=434"
+          "title": "“옆 백화점이 더 쌉니다”… 이런 AI 비서를 네이버가 만들 수 있을까",
+          "url": "https://www.chosun.com/economy/tech_it/2027/01/01/EBJ7PUJRE5GZFMA24BM6ICA5RY/",
+          "thumb": "https://www.chosun.com/resizer/v2/2LESJYE3DZBVHDC3RROMBDE3QY.jpg?auth=953ee5d367668ae11864de0be5cb5eb6d26919468d244c8c87556b4c8c54dda4&smart=true&width=1200&height=675"
         },
         {
-          "title": "'사상 첫 1000억 돌파' 역대급 FA 광풍…해 넘긴 미계약자 6명, 빨라진 캠프에 시간도 없다",
-          "url": "https://www.chosun.com/sports/baseball/2027/01/01/HFRTSOBWGY3TQOJXMI3TCOJUMY/",
-          "thumb": "https://www.chosun.com/resizer/v2/ME3DIZDFGE2GKYTDGY3TAOBVMM.jpg?auth=7a35458243077ae9dfd39bdc0ca8727994c38c25f28337f6d72fe5ca104e8486&smart=true&width=699&height=928"
+          "title": "[현장리포트] 유도훈 정관장 감독은 왜 쿼드러플 더블 앞둔 토마스를 조기 퇴근시켰을까?",
+          "url": "https://www.chosun.com/sports/basketball/2027/01/01/MZRGINZUMY2WMZBWMM3TGMBQMY/",
+          "thumb": "https://www.chosun.com/resizer/v2/G42DAOJSG5RWIOJWMYZDSN3DGM.jpg?auth=ffb63288e9ad37144b23cb77ba69ed28366a97037cdff6c4125edf0c750dbc31&smart=true&width=700&height=968"
         }
       ]
     },
