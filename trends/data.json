@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31 23:23 KST",
+  "updated_at": "2027-01-01 00:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "서강대교 조성현 7년형",
+      "keyword": "서강대교 조성현 징역 7년",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EC%A1%B0%EC%84%B1%ED%98%84%207%EB%85%84%ED%98%95"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EC%A1%B0%EC%84%B1%ED%98%84%20%EC%A7%95%EC%97%AD%207%EB%85%84"
     },
     {
       "rank": 2,
-      "keyword": "시진핑 신년사",
+      "keyword": "휘발유 최고가격제 해제",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%8B%9C%EC%A7%84%ED%95%91%20%EC%8B%A0%EB%85%84%EC%82%AC"
+      "url": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C"
     },
     {
       "rank": 3,
@@ -23,165 +23,165 @@
     },
     {
       "rank": 4,
-      "keyword": "캄보디아 구금 경주시 공무원 석방",
+      "keyword": "캄보디아 한국인 2명 석방",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%84%9D%EB%B0%A9"
+      "url": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%ED%95%9C%EA%B5%AD%EC%9D%B8%202%EB%AA%85%20%EC%84%9D%EB%B0%A9"
     },
     {
       "rank": 5,
-      "keyword": "이혜영 이상민 40억 대납",
+      "keyword": "일몰법 임시국무회의",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%2040%EC%96%B5%20%EB%8C%80%EB%82%A9"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%9E%84%EC%8B%9C%EA%B5%AD%EB%AC%B4%ED%9A%8C%EC%9D%98"
     },
     {
       "rank": 6,
-      "keyword": "김우석 서수민 신인상 수상",
+      "keyword": "2026 SBS 연기대상 베스트 팀워크 수상",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9A%B0%EC%84%9D%20%EC%84%9C%EC%88%98%EB%AF%BC%20%EC%8B%A0%EC%9D%B8%EC%83%81%20%EC%88%98%EC%83%81"
+      "url": "https://search.naver.com/search.naver?query=2026%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%ED%8C%80%EC%9B%8C%ED%81%AC%20%EC%88%98%EC%83%81"
     },
     {
       "rank": 7,
-      "keyword": "여야, 일몰법 처리 합의",
+      "keyword": "이혜영 40억 빚 대납영상",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%2C%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%2040%EC%96%B5%20%EB%B9%9A%20%EB%8C%80%EB%82%A9%EC%98%81%EC%83%81"
     },
     {
       "rank": 8,
-      "keyword": "여의도서 2차 총궐기",
+      "keyword": "박성현",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%9D%98%EB%8F%84%EC%84%9C%202%EC%B0%A8%20%EC%B4%9D%EA%B6%90%EA%B8%B0"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%84%B1%ED%98%84"
     },
     {
       "rank": 9,
-      "keyword": "경무관",
+      "keyword": "선관위 직원 구속영장 기각",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%AC%B4%EA%B4%80"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%EC%A7%81%EC%9B%90%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5%20%EA%B8%B0%EA%B0%81"
     },
     {
       "rank": 10,
-      "keyword": "인천시 대설 비상근무",
+      "keyword": "연준",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%EC%8B%9C%20%EB%8C%80%EC%84%A4%20%EB%B9%84%EC%83%81%EA%B7%BC%EB%AC%B4"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%A4%80"
     },
     {
       "rank": 11,
-      "keyword": "이혜영 이상민 40억 대납 영상",
+      "keyword": "2026 SBS 연기대상 수상 소식",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%2040%EC%96%B5%20%EB%8C%80%EB%82%A9%20%EC%98%81%EC%83%81"
+      "url": "https://search.naver.com/search.naver?query=2026%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81%20%EC%86%8C%EC%8B%9D"
     },
     {
       "rank": 12,
-      "keyword": "닥터X 팀, 베스트 팀워크상 수상",
+      "keyword": "휘발유 최고가격 해제",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8B%A5%ED%84%B0X%20%ED%8C%80%2C%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%ED%8C%80%EC%9B%8C%ED%81%AC%EC%83%81%20%EC%88%98%EC%83%81"
+      "url": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%20%ED%95%B4%EC%A0%9C"
     },
     {
       "rank": 13,
-      "keyword": "서강대교 조성현 징역 7년 구형",
+      "keyword": "미스터 트롯4",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EC%A1%B0%EC%84%B1%ED%98%84%20%EC%A7%95%EC%97%AD%207%EB%85%84%20%EA%B5%AC%ED%98%95"
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4"
     },
     {
       "rank": 14,
-      "keyword": "여야, 일몰법 5건 합의",
+      "keyword": "1월 8일 2차 총궐기",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%2C%20%EC%9D%BC%EB%AA%B0%EB%B2%95%205%EA%B1%B4%20%ED%95%A9%EC%9D%98"
+      "url": "https://search.naver.com/search.naver?query=1%EC%9B%94%208%EC%9D%BC%202%EC%B0%A8%20%EC%B4%9D%EA%B6%90%EA%B8%B0"
     },
     {
       "rank": 15,
-      "keyword": "캄보디아 공무원 18일 만 석방",
+      "keyword": "여야 일몰법 처리 합의",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%2018%EC%9D%BC%20%EB%A7%8C%20%EC%84%9D%EB%B0%A9"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98"
     },
     {
       "rank": 16,
-      "keyword": "서인영, 10년 만에 가인 소환",
+      "keyword": "울산, 포포비치 감독 선임",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%2C%2010%EB%85%84%20%EB%A7%8C%EC%97%90%20%EA%B0%80%EC%9D%B8%20%EC%86%8C%ED%99%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%B8%EC%82%B0%2C%20%ED%8F%AC%ED%8F%AC%EB%B9%84%EC%B9%98%20%EA%B0%90%EB%8F%85%20%EC%84%A0%EC%9E%84"
     },
     {
       "rank": 17,
-      "keyword": "이승우 17억, 세징야 20억!",
+      "keyword": "경찰, 유튜버 내사",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%8A%B9%EC%9A%B0%2017%EC%96%B5%2C%20%EC%84%B8%EC%A7%95%EC%95%BC%2020%EC%96%B5%21"
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%B0%B0%2C%20%EC%9C%A0%ED%8A%9C%EB%B2%84%20%EB%82%B4%EC%82%AC"
     },
     {
       "rank": 18,
-      "keyword": "현대캐피탈 우리카드 완파 2위 도약",
+      "keyword": "장동혁 대표 1인 시위",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EC%BA%90%ED%94%BC%ED%83%88%20%EC%9A%B0%EB%A6%AC%EC%B9%B4%EB%93%9C%20%EC%99%84%ED%8C%8C%202%EC%9C%84%20%EB%8F%84%EC%95%BD"
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8C%80%ED%91%9C%201%EC%9D%B8%20%EC%8B%9C%EC%9C%84"
     },
     {
       "rank": 19,
-      "keyword": "울산, 외국인 감독 선임!",
+      "keyword": "서강대교 회군 징역 7년 구형",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%B8%EC%82%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B0%90%EB%8F%85%20%EC%84%A0%EC%9E%84%21"
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%ED%9A%8C%EA%B5%B0%20%EC%A7%95%EC%97%AD%207%EB%85%84%20%EA%B5%AC%ED%98%95"
     },
     {
       "rank": 20,
-      "keyword": "소지섭 감사 서수민 신인상",
+      "keyword": "이형일 양극화 정조준",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%86%8C%EC%A7%80%EC%84%AD%20%EA%B0%90%EC%82%AC%20%EC%84%9C%EC%88%98%EB%AF%BC%20%EC%8B%A0%EC%9D%B8%EC%83%81"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%95%EC%9D%BC%20%EC%96%91%EA%B7%B9%ED%99%94%20%EC%A0%95%EC%A1%B0%EC%A4%80"
     },
     {
       "rank": 21,
+      "keyword": "베스티",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%B2%A0%EC%8A%A4%ED%8B%B0"
+    },
+    {
+      "rank": 22,
+      "keyword": "ddp",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=ddp"
+    },
+    {
+      "rank": 23,
       "keyword": "청년문화예술패스",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%8C%A8%EC%8A%A4"
     },
     {
-      "rank": 22,
-      "keyword": "紅白歌合戦",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6"
-    },
-    {
-      "rank": 23,
+      "rank": 24,
       "keyword": "육군사관학교",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "keyword": "진세연",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%A7%84%EC%84%B8%EC%97%B0"
     },
     {
-      "rank": 25,
+      "rank": 26,
+      "keyword": "경무관",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%AC%B4%EA%B4%80"
+    },
+    {
+      "rank": 27,
       "keyword": "김해시",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%95%B4%EC%8B%9C"
     },
     {
-      "rank": 26,
-      "keyword": "남지현",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%82%A8%EC%A7%80%ED%98%84"
-    },
-    {
-      "rank": 27,
+      "rank": 28,
       "keyword": "변우석",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%B3%80%EC%9A%B0%EC%84%9D"
     },
     {
-      "rank": 28,
-      "keyword": "황연주",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%97%B0%EC%A3%BC"
-    },
-    {
       "rank": 29,
-      "keyword": "수원발 ktx",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
+      "keyword": "[현장영상] 2027년 정미년 새해 맞이…보신각 '제야의 종' 타종행사",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%5B%ED%98%84%EC%9E%A5%EC%98%81%EC%83%81%5D%202027%EB%85%84%20%EC%A0%95%EB%AF%B8%EB%85%84%20%EC%83%88%ED%95%B4%20%EB%A7%9E%EC%9D%B4%E2%80%A6%EB%B3%B4%EC%8B%A0%EA%B0%81%20%27%EC%A0%9C%EC%95%BC%EC%9D%98%20%EC%A2%85%27%20%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC"
     },
     {
       "rank": 30,
-      "keyword": "잠시 뒤 '제야의 종' 타종…한파에도 시민들 북적",
+      "keyword": "일몰법 5건 가까스로 국회 통과…여야, 극적 합의",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A0%EC%8B%9C%20%EB%92%A4%20%27%EC%A0%9C%EC%95%BC%EC%9D%98%20%EC%A2%85%27%20%ED%83%80%EC%A2%85%E2%80%A6%ED%95%9C%ED%8C%8C%EC%97%90%EB%8F%84%20%EC%8B%9C%EB%AF%BC%EB%93%A4%20%EB%B6%81%EC%A0%81"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%AA%B0%EB%B2%95%205%EA%B1%B4%20%EA%B0%80%EA%B9%8C%EC%8A%A4%EB%A1%9C%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%97%AC%EC%95%BC%2C%20%EA%B7%B9%EC%A0%81%20%ED%95%A9%EC%9D%98"
     }
   ]
 }
