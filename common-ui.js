@@ -117,3 +117,52 @@ function init(){document.documentElement.dataset.designSystem="v1";
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+/* 업데이트 주기 상단 표시 (2027-01-01 대표님 지시: 모든 문서 상단에 주기 표시) */
+(function(){
+ if(window.__updateCycleBar)return;window.__updateCycleBar=1;
+ var seg=location.pathname.replace(/\/index\.html$/,'/').split('/').filter(Boolean).pop()||'';
+ if(seg==='us-top15-perps'||seg===''||/us-top15-perps\/?(index\.html)?$/.test(location.pathname))seg='__main';
+ var CONF={
+  '__main':{t:'업데이트 주기: 시총 매일 아침 8시 전 · 그래프 1시간마다',f:'klines.json',k:'updated'},
+  'heatmap':{t:'업데이트 주기: 실시간 시세 (수초 단위 갱신)',fixed:1},
+  'heatmap-kr':{t:'업데이트 주기: 실시간 시세 (수초 단위 갱신)',fixed:1},
+  'dividend':{t:'업데이트 주기: 매일 아침 8시 전',f:'data.json',k:'updated'},
+  'semicon-tracker':{t:'업데이트 주기: 평일 아침 (장 시작 전)',f:'data.json',k:'meta.updatedAt'},
+  'kodex498400':{t:'업데이트 중지 상태 · 마지막 업데이트 2026-12-23'},
+  'robotaxi':{t:'업데이트 주기: 매일 아침 8시 전',f:'data.json',k:'updated_at'},
+  'exports':{t:'업데이트 주기: 매월 2일·22일 · 현재 2026년 12월 1~20일 잠정치 기준'},
+  'gangnam-apt':{t:'업데이트 주기: 주 1회 (월요일) · 마지막 업데이트 2026-12-28'},
+  'pangyo-office':{t:'업데이트 주기: 수시 · 기준일 2026-12-21'},
+  'southern-rail-map':{t:'업데이트 주기: 수시 · 2026-12-30 국가철도망 고시 기준',fixed:1,top:74},
+  'rail-monitor':{t:'업데이트 주기: 매일 아침 8시 전',f:'data.json',k:'updated'},
+  'english-places':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
+  'vocab':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
+  'japanese':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
+  'trends':{t:'업데이트 주기: 2시간마다',f:'data.json',k:'updated_at'}
+ };
+ var c=CONF[seg];if(!c)return;
+ function fmt(v){
+  if(typeof v==='number'){var d=new Date(v);return d.toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});}
+  return String(v).replace('T',' ').slice(0,16);
+ }
+ function init(){
+  if(document.getElementById('updateCycleBar'))return;
+  var bar=document.createElement('div');bar.id='updateCycleBar';
+  bar.textContent='🔄 '+c.t;
+  var base='background:linear-gradient(90deg,#5b4bc4,#7a5fd0);color:#fff;font-weight:700;font-size:13.5px;text-align:center;padding:8px 14px;letter-spacing:-.01em;';
+  if(c.fixed){
+   bar.style.cssText=base+'position:fixed;top:'+(c.top||8)+'px;left:50%;transform:translateX(-50%);z-index:9000;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.35);pointer-events:none;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis;';
+   document.body.appendChild(bar);
+  }else{
+   bar.style.cssText=base+'position:relative;z-index:50;';
+   document.body.insertBefore(bar,document.body.firstChild);
+  }
+  if(c.f){
+   fetch(c.f+'?v='+Date.now()).then(function(r){return r.json();}).then(function(d){
+    var v=d;c.k.split('.').forEach(function(x){v=v&&v[x];});if(v!=null)bar.textContent='🔄 '+c.t+' · 마지막 업데이트 '+fmt(v);
+   }).catch(function(){});
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
