@@ -761,7 +761,7 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
 (function () {
   "use strict";
 
-  /* ── 대상 종목 (2027-01-01 08:00 KST 확인 · Top 30 · 미국 12/31 마감 / KRX 12/30 마감 시총 큰 순서, CompaniesMarketCap 기준) ───
+  /* ── 대상 종목 (2027-01-02 06:30 KST 확인 · Top 30 · 미국 12/31 마감 / KRX 12/30 마감 / 비트코인 1/2 06:25 KST 현재가 기준 시총 큰 순서, CompaniesMarketCap 기준) ───
      미국 시총 상위 기업 + TSMC·삼성전자·SK하이닉스 = 30종목. (마스터카드·존슨앤드존슨·엑슨모빌 제외 유지)
      셰브런(CVX)은 바이낸스·바이비트 주식선물이 없어 제외하고 차순위로 채움. PG·GE는 바이낸스 미상장이라 바이비트 선물 사용. */
   var ASSETS = [
@@ -778,8 +778,8 @@ html[data-theme="white"] .tgt-u.down{color:#c92a33}
     { rank: 11, sym: "TSLAUSDT",    name: "테슬라",          tick: "TSLA",         c: "#e82127", cap: 1.541, high52: 489.09 },
     { rank: 12, sym: "BRKBUSDT",    name: "버크셔 해서웨이", tick: "BRK.B",        c: "#9b8cff", cap: 1.247, high52: 596.92 },
     { rank: 13, sym: "LLYUSDT",     name: "일라이 릴리",     tick: "LLY",          c: "#d94a3d", cap: 1.181, high52: 1475.25 },
-    { rank: 14, sym: "BTCUSDT",     name: "비트코인",        tick: "BTC",          c: "#f7931a", cap: 0.99933, high52: 97932.10 },
-    { rank: 15, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.97563, high52: 135.16 },
+    { rank: 14, sym: "WMTUSDT",     name: "월마트",          tick: "WMT",          c: "#0071dc", cap: 0.97563, high52: 135.16 },
+    { rank: 15, sym: "BTCUSDT",     name: "비트코인",        tick: "BTC",          c: "#f7931a", cap: 0.96142, high52: 97932.10 },
     { rank: 16, sym: "SAMSUNGUSDT", name: "삼성전자",        tick: "005930 · KRX", c: "#1428a0", cap: 0.86232, ddRef: -50.9, highLabel: "₩374,500" },
     { rank: 17, sym: "JPMUSDT",     name: "JP모건 체이스",   tick: "JPM",          c: "#2563eb", cap: 0.81073, high52: 366.50 },
     { rank: 18, sym: "VUSDT",       name: "비자",            tick: "V",            c: "#1a1f71", cap: 0.80955, high52: 447.54 },
