@@ -259,12 +259,12 @@
     #briefTip .bt-loading { font-size: 14px; color: #aebfd4; padding: 4px 0 4px; }
 
     .heat-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 16px;font-size:12px;font-weight:800}
-    .legend-bar{flex:1;min-width:140px;height:12px;border-radius:999px;background:linear-gradient(90deg,#ff1744,#ff5722,#ff9100,#ffc400,#00c853,#00bfa5,#2979ff,#651fff)}
+    .legend-bar{flex:1;min-width:140px;height:12px;border-radius:999px;background:linear-gradient(90deg,#a94a4a,#b05a44,#b07a45,#a68a4a,#5f8a62,#4f857e,#4f6f9a,#655a8a)}
     .legend-tiers{display:flex;align-items:center;gap:4px;color:var(--muted);font-weight:700}
     .legend-tiers i{width:12px;height:12px;border-radius:8px;display:inline-block;margin-left:8px}
     .legend-tiers i:first-child{margin-left:0}
     .heat-tile{position:absolute;display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:8px 12px;border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:filter .15s ease,transform .15s ease;cursor:pointer}
-    .heat-tile:hover{filter:brightness(1.18);z-index:60;outline:2px solid #fff;outline-offset:-2px}
+    .heat-tile:hover{filter:brightness(1.08);z-index:60;outline:2px solid #fff;outline-offset:-2px}
     .heat-top{display:flex;align-items:center;justify-content:space-between;gap:4px}
     .heat-rank{font-family:'JetBrains Mono',monospace;font-weight:800;background:rgba(0,0,0,.34);border-radius:999px;padding:4px 8px;line-height:1.35}
     .heat-tile,.heat-tile .heat-kw,.heat-tile .heat-src,.heat-tile .heat-rank{color:#fff!important}
@@ -361,7 +361,7 @@ html[data-theme="dark"] #briefTip .bt-summary{color:#d6dae2}
       <span class="legend-label hot">🔥 1위 · 가장 뜨거움</span>
       <span class="legend-bar"></span>
       <span class="legend-label cold">30위 · 상대적으로 낮음</span>
-      <span class="legend-tiers"><i style="background:#ff1744"></i>1~3위 <i style="background:#ff9100"></i>4~10위 <i style="background:#00bfa5"></i>11~20위 <i style="background:#3d5afe"></i>21~30위</span>
+      <span class="legend-tiers"><i style="background:#a94a4a"></i>1~3위 <i style="background:#b07a45"></i>4~10위 <i style="background:#4f857e"></i>11~20위 <i style="background:#4f6f9a"></i>21~30위</span>
     </div>
     <div class="cloud-card" id="cloudCard">
       <div class="fs-overlay-title" id="fsTitle">실시간 인기 검색어 히트맵 TOP 30</div>
@@ -439,7 +439,7 @@ html[data-theme="dark"] #briefTip .bt-summary{color:#d6dae2}
 
     function hexRgb(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
     function heatColor(rank,total){
-      const stops=[[0,"#ff1744"],[0.12,"#ff3d00"],[0.28,"#ff9100"],[0.42,"#ffc400"],[0.58,"#00c853"],[0.72,"#00bfa5"],[0.86,"#2979ff"],[1,"#651fff"]];
+      const stops=[[0,"#a94a4a"],[0.12,"#b05a44"],[0.28,"#b07a45"],[0.42,"#a68a4a"],[0.58,"#5f8a62"],[0.72,"#4f857e"],[0.86,"#4f6f9a"],[1,"#655a8a"]];
       const t=total<=1?0:(rank-1)/(total-1);
       for(let i=1;i<stops.length;i++){
         if(t<=stops[i][0]){
