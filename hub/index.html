@@ -1301,7 +1301,7 @@ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});
     pageEl.textContent=(idx+1)+'/'+filtered.length;
     pName.textContent=o.name;
     pName.href=o.press_url||'https://newsstand.naver.com/';
-    pTime.textContent=(data&&data.updated_at)?(data.updated_at+' 기준'):'';
+    pTime.textContent=(data&&data.updated_at)?('1시간마다 갱신 · 마지막 업데이트 '+data.updated_at):'1시간마다 갱신';
     var items=o.items||[];
     var first=items[0];
     if(first){

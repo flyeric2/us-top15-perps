@@ -3,6 +3,8 @@
 import html
 import json
 import os
+import subprocess
+import sys
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -100,6 +102,15 @@ def main():
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     print(f"UPDATED {ok_count}/{len(OUTLETS)} outlets -> {out_path}")
+    if "--push" in sys.argv and ok_count:
+        repo = os.path.dirname(here)
+        def run(*a): subprocess.run(a, cwd=repo, check=False)
+        run("git", "pull", "--rebase", "--autostash")
+        run("git", "add", "hub/newsstand.json")
+        r = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=repo)
+        if r.returncode != 0:
+            run("git", "commit", "-m", "hub: 뉴스스탠드 헤드라인 갱신")
+            run("git", "push")
 
 
 if __name__ == "__main__":
