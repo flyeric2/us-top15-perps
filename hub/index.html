@@ -1006,6 +1006,22 @@ html[data-theme="white"] .grid{background:linear-gradient(#ffffff,#ffffff) paddi
 /* 아이폰 아이콘 더 크게 (2027-01-01) */
 @media(max-width:599px){.grid.compact a.card .icon,.grid a.card .icon{width:56px;height:56px;border-radius:16px}.grid.compact a.card .icon svg,.grid a.card .icon svg{width:32px;height:32px}.grid a.card .icon .glyph{font-size:26px}.grid.compact a.card .t,.grid a.card .t{font-size:14px}}
 
+/* 바로가기 아이콘 더 크게 (2027-01-01) */
+.grid.compact a.card .icon,.grid a.card .icon{width:46px;height:46px;border-radius:14px}
+.grid.compact a.card .icon svg,.grid a.card .icon svg{width:27px;height:27px}
+.grid a.card .icon .glyph{font-size:24px}
+.grid{padding-top:4px;padding-bottom:4px}
+.aclock svg{width:clamp(100px,8vw,120px)}
+.eng-card .dline{font-size:27px}
+@media(max-width:1100px){.aclock svg{width:100px}}
+@media(max-width:599px){.grid{padding:10px}.grid.compact a.card .icon,.grid a.card .icon{width:64px;height:64px;border-radius:18px}.grid.compact a.card .icon svg,.grid a.card .icon svg{width:36px;height:36px}.grid a.card .icon .glyph{font-size:30px}.eng-card .dline{font-size:15.5px}.aclock svg{width:52px}}
+
+/* 바로가기 두 줄 제목 잘림 방지 (2027-01-01) */
+.grid a.card{justify-content:flex-start;padding-top:2px}
+.grid.compact a.card .icon,.grid a.card .icon{margin-bottom:2px}
+.grid a.card .t.long{font-size:13px}
+@media(max-width:599px){.grid a.card{justify-content:center;padding-top:4px}.grid a.card .t.long{font-size:13px}}
+
 </style>
 <div id="hub-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><div class="gate-card" id="gateCard">
 <div class="gate-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg></div>
