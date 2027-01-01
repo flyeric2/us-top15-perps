@@ -6,21 +6,21 @@
    "total": 589
   },
   "texas": {
-   "cybercab": 2128,
+   "cybercab": 2316,
    "modely": 734,
-   "total": 2862
+   "total": 3050
   },
   "total": {
-   "cybercab": 2343,
+   "cybercab": 2531,
    "modely": 1108,
-   "total": 3451
+   "total": 3639
   }
  },
- "latest_label": "2026-12-23 기준 (텍사스 12-23 · 플로리다 12-10 기준)",
+ "latest_label": "2027-01-01 확인 기준 (텍사스 1-01 오전 확인 · 플로리다 12-10 기준)",
  "notes": [
   "2025-06~2026-02는 커뮤니티 트래커의 운행 관측 추정(약 10→135→200대, 전부 모델Y)입니다.",
   "2026-08-31 이후는 텍사스 DMV 자율주행 등록 명단을 VIN으로 차종 해독한 트래커 집계입니다. 등록 대수는 운행 허가 대수이며 실제 승객 운송 대수와 다를 수 있습니다.",
-  "최신 합계는 TxDMV 공식 명단(2026-12-23, Tesla Robotaxi, LLC 인가 AV8313426653583, 2,862행; 차종은 VIN 패턴 해독)·Robotaxi Log·FSD Database 대조 기준입니다. 테슬라 공식 발표가 아니며, 등록 대수는 운행 허가 대수라 실제 운행 대수와 다를 수 있습니다. 플로리다는 2026-12-10 기준이라 텍사스보다 오래된 수치입니다.",
+  "최신 합계는 TxDMV 공식 명단(2027-01-01 오전 확인, Tesla Robotaxi, LLC 인가 AV8313426653583; 차종은 VIN 패턴 검색 행수 사이버캡 2,316·모델Y 734) 기준입니다. 확인 중 공식 명단 총행수 표기가 3,007~3,063행 사이에서 변동해 패턴 합계 3,050대를 채택했고, Robotaxi Log·FSD Database는 2026-12-31 기준 텍사스 2,862대로 아직 반영 전입니다. 테슬라 공식 발표가 아니며, 등록 대수는 운행 허가 대수라 실제 운행 대수와 다를 수 있습니다. 플로리다는 2026-12-10 기준이라 텍사스보다 오래된 수치입니다.",
   "그래프·표는 연속 비교를 위해 텍사스 기준입니다. 모델Y는 2026-11-17 이후 734대에서 정체됐고, 이후 증가분은 거의 전부 사이버캡입니다.",
   "이 페이지는 매일 오전 자동 점검으로 갱신됩니다. 새 등록 수치가 확인될 때만 data.json이 바뀌고, 페이지의 ↻ 버튼은 최신 스냅샷을 다시 불러옵니다.",
   "그래프(Registration History)는 @TeslaZoa 이미지 기준 텍사스+플로리다 합산 추이이며, 2026-11-03부터 플로리다가 포함됩니다. 그 이전 구간은 텍사스만입니다."
@@ -127,19 +127,25 @@
    "cybercab": 2128,
    "date": "2026-12-23",
    "modely": 734
+  },
+  {
+   "basis": "텍사스 등록 · 1/1 확인",
+   "cybercab": 2316,
+   "date": "2027-01-01",
+   "modely": 734
   }
  ],
  "sources": [
   {
-   "label": "TxDMV 공식 명단 — Tesla Robotaxi, LLC 2,862행 (2026-12-23 확인, 차종은 VIN 해독)",
+   "label": "TxDMV 공식 명단 — Tesla Robotaxi, LLC VIN 패턴 사이버캡 2,316·모델Y 734 (2027-01-01 확인, 총행수 표기 3,007~3,063 변동)",
    "url": "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
   },
   {
-   "label": "Robotaxi Log — 텍사스 2,862 · 플로리다 589 · 합계 3,451 (2026-12-23 +416)",
+   "label": "Robotaxi Log — 텍사스 2,862 · 플로리다 589 · 합계 3,451 (2026-12-31 기준, 텍사스 신규 등록 미반영)",
    "url": "https://robotaxilog.com/registry"
   },
   {
-   "label": "FSD Database — 텍사스 2,862 (사이버캡 2,128 · 모델Y 734)",
+   "label": "FSD Database — 텍사스 2,862 (사이버캡 2,128 · 모델Y 734, 2026-12-31 동기화)",
    "url": "https://fsddb.com/robotaxi"
   },
   {
@@ -163,8 +169,8 @@
    "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html"
   }
  ],
- "updated_at": "2026-12-24T09:59:19+09:00",
- "texas_as_of": "2026-12-23",
+ "updated_at": "2027-01-01T10:00:46+09:00",
+ "texas_as_of": "2027-01-01",
  "florida_as_of": "2026-12-10",
  "florida_from": "2026-11-03",
  "series_combined": [
@@ -227,23 +233,28 @@
    "date": "2026-12-23",
    "cybercab": 2343,
    "modely": 1108
+  },
+  {
+   "date": "2027-01-01",
+   "cybercab": 2531,
+   "modely": 1108
   }
  ],
  "key_changes": [
   {
    "label": "Since Nov 3",
    "from": 1435,
-   "to": 3451
+   "to": 3639
   },
   {
-   "label": "Dec 23 gain",
-   "from": 3035,
-   "to": 3451
+   "label": "Jan 1 gain",
+   "from": 3451,
+   "to": 3639
   },
   {
    "label": "Last update",
-   "from": 3035,
-   "to": 3451
+   "from": 3451,
+   "to": 3639
   }
  ],
  "deliveries": {
