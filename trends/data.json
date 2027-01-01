@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02 04:49 KST",
+  "updated_at": "2027-01-02 06:49 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "새해 가자지구 15명 사망",
+      "keyword": "트럼프 미국 공장 우대관세",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EA%B0%80%EC%9E%90%EC%A7%80%EA%B5%AC%2015%EB%AA%85%20%EC%82%AC%EB%A7%9D"
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AF%B8%EA%B5%AD%20%EA%B3%B5%EC%9E%A5%20%EC%9A%B0%EB%8C%80%EA%B4%80%EC%84%B8"
     },
     {
       "rank": 2,
-      "keyword": "장나라, 굿파트너 대상 수상에 감격",
+      "keyword": "새해 첫날 사건들",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%2C%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81%EC%97%90%20%EA%B0%90%EA%B2%A9"
+      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EC%82%AC%EA%B1%B4%EB%93%A4"
     },
     {
       "rank": 3,
@@ -23,165 +23,165 @@
     },
     {
       "rank": 4,
-      "keyword": "트럼프 캐나다 자동차 관세",
+      "keyword": "장나라, 굿파트너 수상 감사하다",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BA%90%EB%82%98%EB%8B%A4%20%EC%9E%90%EB%8F%99%EC%B0%A8%20%EA%B4%80%EC%84%B8"
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%2C%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EC%88%98%EC%83%81%20%EA%B0%90%EC%82%AC%ED%95%98%EB%8B%A4"
     },
     {
       "rank": 5,
+      "keyword": "임영웅 실제로 보니 젊다",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%98%81%EC%9B%85%20%EC%8B%A4%EC%A0%9C%EB%A1%9C%20%EB%B3%B4%EB%8B%88%20%EC%A0%8A%EB%8B%A4"
+    },
+    {
+      "rank": 6,
+      "keyword": "중앙일보",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
+    },
+    {
+      "rank": 7,
       "keyword": "영국 담배 판매 금지",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%98%81%EA%B5%AD%20%EB%8B%B4%EB%B0%B0%20%ED%8C%90%EB%A7%A4%20%EA%B8%88%EC%A7%80"
     },
     {
-      "rank": 6,
-      "keyword": "임영웅 반전 노래",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%98%81%EC%9B%85%20%EB%B0%98%EC%A0%84%20%EB%85%B8%EB%9E%98"
-    },
-    {
-      "rank": 7,
-      "keyword": "엄지성",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1"
-    },
-    {
       "rank": 8,
-      "keyword": "채종협 사우나 극과 극",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%B1%84%EC%A2%85%ED%98%91%20%EC%82%AC%EC%9A%B0%EB%82%98%20%EA%B7%B9%EA%B3%BC%20%EA%B7%B9"
-    },
-    {
-      "rank": 9,
-      "keyword": "종합병원",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
-    },
-    {
-      "rank": 10,
       "keyword": "이엘 인왕산 집 공개",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%97%98%20%EC%9D%B8%EC%99%95%EC%82%B0%20%EC%A7%91%20%EA%B3%B5%EA%B0%9C"
     },
     {
-      "rank": 11,
-      "keyword": "새해 첫날 가자 15명 사망",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EA%B0%80%EC%9E%90%2015%EB%AA%85%20%EC%82%AC%EB%A7%9D"
-    },
-    {
-      "rank": 12,
-      "keyword": "장나라, 굿파트너 최우수상 수상",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%2C%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81%20%EC%88%98%EC%83%81"
-    },
-    {
-      "rank": 13,
-      "keyword": "서울역 KTX 선로 진입 사고",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EC%97%AD%20KTX%20%EC%84%A0%EB%A1%9C%20%EC%A7%84%EC%9E%85%20%EC%82%AC%EA%B3%A0"
-    },
-    {
-      "rank": 14,
-      "keyword": "서범준 즐기고, 채종협 넋 나가고 극과 극 반응",
-      "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%B2%94%EC%A4%80%20%EC%A6%90%EA%B8%B0%EA%B3%A0%2C%20%EC%B1%84%EC%A2%85%ED%98%91%20%EB%84%8B%20%EB%82%98%EA%B0%80%EA%B3%A0%20%EA%B7%B9%EA%B3%BC%20%EA%B7%B9%20%EB%B0%98%EC%9D%91"
-    },
-    {
-      "rank": 15,
+      "rank": 9,
       "keyword": "너의 그라운드",
-      "source": "네이트(실검)",
+      "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EB%84%88%EC%9D%98%20%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C"
     },
     {
-      "rank": 16,
-      "keyword": "한준호 서울대 철학? 학력 논란",
+      "rank": 10,
+      "keyword": "서범준 즐기고, 채종협 넋 나감",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%B2%94%EC%A4%80%20%EC%A6%90%EA%B8%B0%EA%B3%A0%2C%20%EC%B1%84%EC%A2%85%ED%98%91%20%EB%84%8B%20%EB%82%98%EA%B0%90"
+    },
+    {
+      "rank": 11,
+      "keyword": "장나라, 굿파트너 최우수상 울컥 감사",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%B2%A0%ED%95%99%3F%20%ED%95%99%EB%A0%A5%20%EB%85%BC%EB%9E%80"
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%2C%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81%20%EC%9A%B8%EC%BB%A5%20%EA%B0%90%EC%82%AC"
+    },
+    {
+      "rank": 12,
+      "keyword": "새해 첫날 다양한 사건 발생",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EB%8B%A4%EC%96%91%ED%95%9C%20%EC%82%AC%EA%B1%B4%20%EB%B0%9C%EC%83%9D"
+    },
+    {
+      "rank": 13,
+      "keyword": "임영웅, 쭈그려 앉아도 완벽 라이브",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%98%81%EC%9B%85%2C%20%EC%AD%88%EA%B7%B8%EB%A0%A4%20%EC%95%89%EC%95%84%EB%8F%84%20%EC%99%84%EB%B2%BD%20%EB%9D%BC%EC%9D%B4%EB%B8%8C"
+    },
+    {
+      "rank": 14,
+      "keyword": "서범준, 김탁구 주연 위기",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%B2%94%EC%A4%80%2C%20%EA%B9%80%ED%83%81%EA%B5%AC%20%EC%A3%BC%EC%97%B0%20%EC%9C%84%EA%B8%B0"
+    },
+    {
+      "rank": 15,
+      "keyword": "전혜빈 이혼 충격",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%ED%98%9C%EB%B9%88%20%EC%9D%B4%ED%98%BC%20%EC%B6%A9%EA%B2%A9"
+    },
+    {
+      "rank": 16,
+      "keyword": "2027년 1월 2일 운세",
+      "source": "네이트(실검)",
+      "url": "https://search.naver.com/search.naver?query=2027%EB%85%84%201%EC%9B%94%202%EC%9D%BC%20%EC%9A%B4%EC%84%B8"
     },
     {
       "rank": 17,
-      "keyword": "세무냥이 알고도 도움",
+      "keyword": "철학과 행안부 사과",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%84%B8%EB%AC%B4%EB%83%A5%EC%9D%B4%20%EC%95%8C%EA%B3%A0%EB%8F%84%20%EB%8F%84%EC%9B%80"
+      "url": "https://search.naver.com/search.naver?query=%EC%B2%A0%ED%95%99%EA%B3%BC%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%82%AC%EA%B3%BC"
     },
     {
       "rank": 18,
-      "keyword": "이서진 한지민 사고 무릎 꿇다",
+      "keyword": "오세훈 한동훈 강훈식",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%84%9C%EC%A7%84%20%ED%95%9C%EC%A7%80%EB%AF%BC%20%EC%82%AC%EA%B3%A0%20%EB%AC%B4%EB%A6%8E%20%EA%BF%87%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%84%B8%ED%9B%88%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EA%B0%95%ED%9B%88%EC%8B%9D"
     },
     {
       "rank": 19,
+      "keyword": "버닝썬",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%B2%84%EB%8B%9D%EC%8D%AC"
+    },
+    {
+      "rank": 20,
+      "keyword": "리즈 유나이티드 대 에버턴",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20%EB%8C%80%20%EC%97%90%EB%B2%84%ED%84%B4"
+    },
+    {
+      "rank": 21,
       "keyword": "서울역",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EC%97%AD"
     },
     {
-      "rank": 20,
+      "rank": 22,
+      "keyword": "엄지성",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1"
+    },
+    {
+      "rank": 23,
+      "keyword": "종합병원",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
+    },
+    {
+      "rank": 24,
       "keyword": "al-nassr vs al-hilal",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=al-nassr%20vs%20al-hilal"
     },
     {
-      "rank": 21,
+      "rank": 25,
       "keyword": "롯데하이마트",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
     },
     {
-      "rank": 22,
+      "rank": 26,
       "keyword": "알나스르 대 알힐랄",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%ED%9E%90%EB%9E%84"
     },
     {
-      "rank": 23,
+      "rank": 27,
       "keyword": "배준호",
       "source": "구글트렌드",
       "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%A4%80%ED%98%B8"
     },
     {
-      "rank": 24,
-      "keyword": "브리스틀 시티 대 웨스트 햄",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
-    },
-    {
-      "rank": 25,
-      "keyword": "네옴 sc 대 알아흘리 사우디",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
-    },
-    {
-      "rank": 26,
-      "keyword": "스완지 시티 대 찰턴",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
-    },
-    {
-      "rank": 27,
+      "rank": 28,
       "keyword": "\"직무정지 효력 멈춰달라\"…조희대 가처분 인용 가능성은",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%22%EC%A7%81%EB%AC%B4%EC%A0%95%EC%A7%80%20%ED%9A%A8%EB%A0%A5%20%EB%A9%88%EC%B6%B0%EB%8B%AC%EB%9D%BC%22%E2%80%A6%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EC%9D%B8%EC%9A%A9%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%80"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "keyword": "반도체 힘입어 수출 '역대 최대'…세계 4위 전망",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9E%98%EC%9E%85%EC%96%B4%20%EC%88%98%EC%B6%9C%20%27%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%27%E2%80%A6%EC%84%B8%EA%B3%84%204%EC%9C%84%20%EC%A0%84%EB%A7%9D"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "keyword": "한파 속 떠오른 정미년 첫 해…시민들 새해 소망은",
       "source": "실시간 주요뉴스",
       "url": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8C%8C%20%EC%86%8D%20%EB%96%A0%EC%98%A4%EB%A5%B8%20%EC%A0%95%EB%AF%B8%EB%85%84%20%EC%B2%AB%20%ED%95%B4%E2%80%A6%EC%8B%9C%EB%AF%BC%EB%93%A4%20%EC%83%88%ED%95%B4%20%EC%86%8C%EB%A7%9D%EC%9D%80"
-    },
-    {
-      "rank": 30,
-      "keyword": "여야, 신년부터 격돌…\"탄핵·민생\" \"정권 붕괴\"",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%2C%20%EC%8B%A0%EB%85%84%EB%B6%80%ED%84%B0%20%EA%B2%A9%EB%8F%8C%E2%80%A6%22%ED%83%84%ED%95%B5%C2%B7%EB%AF%BC%EC%83%9D%22%20%22%EC%A0%95%EA%B6%8C%20%EB%B6%95%EA%B4%B4%22"
     }
   ]
 }
