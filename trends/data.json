@@ -1,187 +1,187 @@
 {
-  "updated_at": "2027-01-01 10:23 KST",
+  "updated_at": "2027-01-01 11:23 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이재명 대통령 현충원 참배",
+      "keyword": "새해 첫날 현충원 참배하는 이 대통령",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0%ED%95%98%EB%8A%94%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9"
     },
     {
       "rank": 2,
-      "keyword": "이란 미국 재공격 경고",
+      "keyword": "김정은 군수공장 현지지도",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%80%20%EB%AF%B8%EA%B5%AD%20%EC%9E%AC%EA%B3%B5%EA%B2%A9%20%EA%B2%BD%EA%B3%A0"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EA%B5%B0%EC%88%98%EA%B3%B5%EC%9E%A5%20%ED%98%84%EC%A7%80%EC%A7%80%EB%8F%84"
     },
     {
       "rank": 3,
+      "keyword": "12월 기름값 최저",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=12%EC%9B%94%20%EA%B8%B0%EB%A6%84%EA%B0%92%20%EC%B5%9C%EC%A0%80"
+    },
+    {
+      "rank": 4,
       "keyword": "트럼프 캐나다 자동차 관세",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BA%90%EB%82%98%EB%8B%A4%20%EC%9E%90%EB%8F%99%EC%B0%A8%20%EA%B4%80%EC%84%B8"
     },
     {
-      "rank": 4,
-      "keyword": "김민석 민주당 대표",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%AF%BC%EC%A3%BC%EB%8B%B9%20%EB%8C%80%ED%91%9C"
-    },
-    {
       "rank": 5,
-      "keyword": "작년 수출 최대 1조1931억달러",
+      "keyword": "한국 야구, 2026년 5위 마감",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%20%EC%B5%9C%EB%8C%80%201%EC%A1%B01931%EC%96%B5%EB%8B%AC%EB%9F%AC"
+      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%20%EC%95%BC%EA%B5%AC%2C%202026%EB%85%84%205%EC%9C%84%20%EB%A7%88%EA%B0%90"
     },
     {
       "rank": 6,
-      "keyword": "권오갑 총재 5대 과제",
+      "keyword": "지난해 수출 1조1931억달러",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%EC%98%A4%EA%B0%91%20%EC%B4%9D%EC%9E%AC%205%EB%8C%80%20%EA%B3%BC%EC%A0%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%82%9C%ED%95%B4%20%EC%88%98%EC%B6%9C%201%EC%A1%B01931%EC%96%B5%EB%8B%AC%EB%9F%AC"
     },
     {
       "rank": 7,
-      "keyword": "lg ai 연구원",
+      "keyword": "비 피 묻은 돈 강행",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=lg%20ai%20%EC%97%B0%EA%B5%AC%EC%9B%90"
+      "url": "https://search.naver.com/search.naver?query=%EB%B9%84%20%ED%94%BC%20%EB%AC%BB%EC%9D%80%20%EB%8F%88%20%EA%B0%95%ED%96%89"
     },
     {
       "rank": 8,
-      "keyword": "용암",
+      "keyword": "인천국제공항",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%95%94"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
     },
     {
       "rank": 9,
-      "keyword": "캄보디아 구금 공무원",
+      "keyword": "김준수",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88%20%EA%B3%B5%EB%AC%B4%EC%9B%90"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A4%80%EC%88%98"
     },
     {
       "rank": 10,
-      "keyword": "휴머노이드",
+      "keyword": "휘발유 최고가격 해제",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C"
+      "url": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%20%ED%95%B4%EC%A0%9C"
     },
     {
       "rank": 11,
-      "keyword": "이 대통령, 현충원 참배",
+      "keyword": "새해 첫날 현충원 방문",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0"
+      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EB%B0%A9%EB%AC%B8"
     },
     {
       "rank": 12,
-      "keyword": "권오갑 총재 K리그 5대 과제",
+      "keyword": "수출 역대 최대 1조1931억 달러",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%EC%98%A4%EA%B0%91%20%EC%B4%9D%EC%9E%AC%20K%EB%A6%AC%EA%B7%B8%205%EB%8C%80%20%EA%B3%BC%EC%A0%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%88%98%EC%B6%9C%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%201%EC%A1%B01931%EC%96%B5%20%EB%8B%AC%EB%9F%AC"
     },
     {
       "rank": 13,
-      "keyword": "역대 최대 수출",
+      "keyword": "꽃사슴 황연주 신기록 수상",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%B6%9C"
+      "url": "https://search.naver.com/search.naver?query=%EA%BD%83%EC%82%AC%EC%8A%B4%20%ED%99%A9%EC%97%B0%EC%A3%BC%20%EC%8B%A0%EA%B8%B0%EB%A1%9D%20%EC%88%98%EC%83%81"
     },
     {
       "rank": 14,
-      "keyword": "부산 해운대 해맞이 인파",
+      "keyword": "피 묻은 돈 미얀마 공연",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%20%ED%95%B4%EB%A7%9E%EC%9D%B4%20%EC%9D%B8%ED%8C%8C"
+      "url": "https://search.naver.com/search.naver?query=%ED%94%BC%20%EB%AC%BB%EC%9D%80%20%EB%8F%88%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0"
     },
     {
       "rank": 15,
-      "keyword": "한국 야구, 2026년 세계랭킹 5위",
+      "keyword": "회장 AI 성장 전략",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%20%EC%95%BC%EA%B5%AC%2C%202026%EB%85%84%20%EC%84%B8%EA%B3%84%EB%9E%AD%ED%82%B9%205%EC%9C%84"
+      "url": "https://search.naver.com/search.naver?query=%ED%9A%8C%EC%9E%A5%20AI%20%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5"
     },
     {
       "rank": 16,
-      "keyword": "머스크 1위, 이재용 95위",
+      "keyword": "AI 시대",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%A8%B8%EC%8A%A4%ED%81%AC%201%EC%9C%84%2C%20%EC%9D%B4%EC%9E%AC%EC%9A%A9%2095%EC%9C%84"
+      "url": "https://search.naver.com/search.naver?query=AI%20%EC%8B%9C%EB%8C%80"
     },
     {
       "rank": 17,
-      "keyword": "회장 AI 성장 지속",
+      "keyword": "12월 수출",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%9A%8C%EC%9E%A5%20AI%20%EC%84%B1%EC%9E%A5%20%EC%A7%80%EC%86%8D"
+      "url": "https://search.naver.com/search.naver?query=12%EC%9B%94%20%EC%88%98%EC%B6%9C"
     },
     {
       "rank": 18,
-      "keyword": "김정은, 신년 공연 관람",
+      "keyword": "권오갑 총재",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%2C%20%EC%8B%A0%EB%85%84%20%EA%B3%B5%EC%97%B0%20%EA%B4%80%EB%9E%8C"
+      "url": "https://search.naver.com/search.naver?query=%EA%B6%8C%EC%98%A4%EA%B0%91%20%EC%B4%9D%EC%9E%AC"
     },
     {
       "rank": 19,
-      "keyword": "조은정",
+      "keyword": "황은 16위 95위",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%9D%80%EC%A0%95"
+      "url": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%9D%80%2016%EC%9C%84%2095%EC%9C%84"
     },
     {
       "rank": 20,
-      "keyword": "철도",
+      "keyword": "여자 월드컵",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%B2%A0%EB%8F%84"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
     },
     {
       "rank": 21,
-      "keyword": "한화 이글스",
+      "keyword": "대구신문",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%99%94%20%EC%9D%B4%EA%B8%80%EC%8A%A4"
+      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
     },
     {
       "rank": 22,
-      "keyword": "전북 현대 모터스 fc",
+      "keyword": "용인반도체클러스터",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%20%ED%98%84%EB%8C%80%20%EB%AA%A8%ED%84%B0%EC%8A%A4%20fc"
+      "url": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0"
     },
     {
       "rank": 23,
-      "keyword": "맥도날드",
+      "keyword": "신춘문예",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88"
     },
     {
       "rank": 24,
-      "keyword": "버스",
+      "keyword": "뉴올리언스 대 la 레이커스",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%B2%84%EC%8A%A4"
+      "url": "https://search.naver.com/search.naver?query=%EB%89%B4%EC%98%AC%EB%A6%AC%EC%96%B8%EC%8A%A4%20%EB%8C%80%20la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4"
     },
     {
       "rank": 25,
-      "keyword": "딘딘",
+      "keyword": "어벤져 스 둠스 데이",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%94%98%EB%94%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%20%EC%8A%A4%20%EB%91%A0%EC%8A%A4%20%EB%8D%B0%EC%9D%B4"
     },
     {
       "rank": 26,
-      "keyword": "화재",
+      "keyword": "올림픽선수기자촌아파트",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%ED%99%94%EC%9E%AC"
+      "url": "https://search.naver.com/search.naver?query=%EC%98%AC%EB%A6%BC%ED%94%BD%EC%84%A0%EC%88%98%EA%B8%B0%EC%9E%90%EC%B4%8C%EC%95%84%ED%8C%8C%ED%8A%B8"
     },
     {
       "rank": 27,
-      "keyword": "[속보] 작년 수출 1조 1,931억달러로 69%↑…사상 최대",
-      "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%201%EC%A1%B0%201%2C931%EC%96%B5%EB%8B%AC%EB%9F%AC%EB%A1%9C%2069%25%E2%86%91%E2%80%A6%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80"
+      "keyword": "lg ai 연구원",
+      "source": "구글트렌드",
+      "url": "https://search.naver.com/search.naver?query=lg%20ai%20%EC%97%B0%EA%B5%AC%EC%9B%90"
     },
     {
       "rank": 28,
-      "keyword": "[온마이크] \"2027년 출발\"…붉게 떠오른 정미년 첫 해",
+      "keyword": "새해 첫날 강력 한파…강원 산간 최저 -23.9도",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%5B%EC%98%A8%EB%A7%88%EC%9D%B4%ED%81%AC%5D%20%222027%EB%85%84%20%EC%B6%9C%EB%B0%9C%22%E2%80%A6%EB%B6%89%EA%B2%8C%20%EB%96%A0%EC%98%A4%EB%A5%B8%20%EC%A0%95%EB%AF%B8%EB%85%84%20%EC%B2%AB%20%ED%95%B4"
+      "url": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EA%B0%95%EB%A0%A5%20%ED%95%9C%ED%8C%8C%E2%80%A6%EA%B0%95%EC%9B%90%20%EC%82%B0%EA%B0%84%20%EC%B5%9C%EC%A0%80%20-23.9%EB%8F%84"
     },
     {
       "rank": 29,
-      "keyword": "이 대통령 \"K-성장 대전환…민생 역전의 시간\"",
+      "keyword": "이 대통령, 현충원 참배…\"함께 성장하는 대한민국\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%22K-%EC%84%B1%EC%9E%A5%20%EB%8C%80%EC%A0%84%ED%99%98%E2%80%A6%EB%AF%BC%EC%83%9D%20%EC%97%AD%EC%A0%84%EC%9D%98%20%EC%8B%9C%EA%B0%84%22"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0%E2%80%A6%22%ED%95%A8%EA%BB%98%20%EC%84%B1%EC%9E%A5%ED%95%98%EB%8A%94%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%22"
     },
     {
       "rank": 30,
-      "keyword": "총선 향해 달리는 2027년…사활 건 주도권 경쟁",
+      "keyword": "[속보] 작년 수출 1조 1,931억달러로 69%↑…사상 최대",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%B4%9D%EC%84%A0%20%ED%96%A5%ED%95%B4%20%EB%8B%AC%EB%A6%AC%EB%8A%94%202027%EB%85%84%E2%80%A6%EC%82%AC%ED%99%9C%20%EA%B1%B4%20%EC%A3%BC%EB%8F%84%EA%B6%8C%20%EA%B2%BD%EC%9F%81"
+      "url": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%201%EC%A1%B0%201%2C931%EC%96%B5%EB%8B%AC%EB%9F%AC%EB%A1%9C%2069%25%E2%86%91%E2%80%A6%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80"
     }
   ]
 }
