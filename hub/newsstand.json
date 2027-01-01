@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 01일 19:17",
+  "updated_at": "01월 01일 20:17",
   "outlets": [
     {
       "id": "001",
@@ -8,39 +8,39 @@
       "press_url": "https://media.naver.com/press/001",
       "items": [
         {
-          "title": "충남 태안에 대설주의보…보령 도서에 대설주의보 유지",
-          "url": "https://www.yna.co.kr/view/AKR20270101062400527",
-          "thumb": ""
+          "title": "조선산업·해수부 밑그림 그린 신동식 회장 별세",
+          "url": "https://www.yna.co.kr/view/AKR20270101009100505",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101009100505_01_i_P2.jpg"
         },
         {
-          "title": "영국, 새해부터 '흡연 없는 세대' 법 시행…평생 담배 못산다",
-          "url": "https://www.yna.co.kr/view/AKR20270101061800085",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/04/23/PEP20260423192801009_P2.jpg"
+          "title": "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비",
+          "url": "https://www.yna.co.kr/view/AKR20270101058900004",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123108440001300_P2.jpg"
         },
         {
-          "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
-          "url": "https://www.yna.co.kr/view/AKR20270101062200002",
-          "thumb": ""
+          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+          "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112205630001300_P2.jpg"
         },
         {
-          "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270101059551009",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/10/19/PAP20261019262601009_P2.jpg"
+          "title": "제주 기름 유출사고 방제구역 성산까지 확대…현장 대응 강화",
+          "url": "https://www.yna.co.kr/view/AKR20270101065200056",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013380005600_P2.jpg"
         },
         {
-          "title": "유럽서 새해맞이 폭죽 쏘다 최소 4명 사망",
-          "url": "https://www.yna.co.kr/view/AKR20270101061600082",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2027/01/01/PEP20270101102901009_P2.jpg"
+          "title": "강릉평지 등 강원 12곳 강풍주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270101064800527",
+          "thumb": "https://img.yna.co.kr/photo/cms/2020/09/21/49/PCM20200921000049990_P2.jpg"
         },
         {
-          "title": "北 올해도 김정은 참석 대대적 신년공연…주애, 관람석 중앙에(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270101031551504",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103800004200_P2.jpg"
+          "title": "충남 보령시(도서제외)·서천에 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270101064900527",
+          "thumb": "https://img.yna.co.kr/photo/cms/2020/09/21/57/PCM20200921000057990_P2.jpg"
         },
         {
-          "title": "군산 상가서 불…고립자 2명 자력 탈출·1명 구조",
-          "url": "https://www.yna.co.kr/view/AKR20270101061300055",
-          "thumb": "https://img.yna.co.kr/photo/cms/2025/10/20/88/PCM20251020000088990_P2.jpg"
+          "title": "SOOP 창단 첫 연승·친정팀 GS 상대 첫 승…유가람 \"기쁨 두 배\"",
+          "url": "https://www.yna.co.kr/view/AKR20270101063800007",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101063800007_01_i_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,16 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "미 쿠바 공습 명분 된 ‘이란 드론 지원설’···이란 “거짓말”",
+          "url": "https://www.khan.co.kr/article/202701012002001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+          "url": "https://www.khan.co.kr/article/202701011952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "공소청, ‘검찰 캐비닛’ 논란 디넷 폐쇄···신규 증거 등록 중단",
           "url": "https://www.khan.co.kr/article/202701011816001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -73,16 +83,6 @@
         {
           "title": "쿠바 실권자 라울 카스트로 “모든 장애물 극복할 수 있어”",
           "url": "https://www.khan.co.kr/article/202701011748011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "“점심 200인분 쏠게요” 김장훈, 기름 닦으러 제주도로 날아갔다",
-          "url": "https://www.khan.co.kr/article/202701011748001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "헝가리 남성, 부모와 함께 티비 보던 9세 로마족 소녀 살해···‘인종차별 범죄’ 논란",
-          "url": "https://www.khan.co.kr/article/202701011656001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
+          "title": "김종국, ‘사진 0장’ 극비 결혼 ♥아내 근황..“편하게 자기 삶 살아\" 뿌듯[핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GQ4WIZRYMIZTEOBVGA2TANRSME/",
+          "thumb": "https://www.chosun.com/resizer/v2/GNSTSZJRHAZTOM3GGZQWCYRQGM.jpg?auth=e08b8a7fdc0aa0928d2cf039829c350603df71240d6862e8b10d0bcfafd2f4c2&smart=true&width=530&height=805"
+        },
+        {
+          "title": "\"연예인과 둘도 없는 친구 되기\" 제이쓴, 버킷리스트 위해 ♥홍현희 이용했나",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/G43TCNRRMM3TQNLEME3DANLCMU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GA4TMOJYGBRTKMTFMYZTCNDCHE.png?auth=b9e1659406a902f63e0e6208de44cf2c200196068c21024e3d1e8587b49d21c9&smart=true&width=650&height=360"
+        },
+        {
+          "title": "[단독] '옵션 미충족' 최주환, 키움에 자진 방출 요청…7G가 만들어낸 '서운함'",
+          "url": "https://www.chosun.com/sports/baseball/2027/01/01/HBTDCZBRGEZGKNBYHBRTQMBQMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/XI4T6KZMMRHNXGNRVBPGXWRDGU.jpg?auth=98ad72ca12302eb189fb3c218433452b2a155d157068b630be68f375abe31234&smart=true&width=650&height=366"
+        },
+        {
+          "title": "'6경기 6골' 김민수 몸값, 미친 듯이 치솟고 있다…스코틀랜드 기자 \"레인저스 역대 최고 이적료 가능\"",
+          "url": "https://www.chosun.com/sports/world-football/2027/01/01/GEYTKYRSMYYDCNLFMQ2TOMRWMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GQ4WINJSGQYGMZRXGQYWKNJSGY.jpg?auth=bb8a3cd717717601fc2976822b3d8533e4e532a3b34e37d315d5940075c235b9&smart=true&width=594&height=446"
+        },
+        {
+          "title": "'반말 논란' 끌올? 서인영, 가인 만났다..“나르샤 기다려, 삼자대면” 예고",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MZTDOZLDGA4TCZJTG44DKZTBGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/MZRTKYJVMNSDOYRZMJRTQMJXMI.png?auth=ff3502668ce310c56ca265f2163973fd567d33cab4ca5f5df83a9a2fa6b7775a&smart=true&width=530&height=925"
+        },
+        {
+          "title": "V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승",
+          "url": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/",
+          "thumb": "https://www.chosun.com/resizer/v2/GI4WCZRZGA2DCYJXMUYWINZRHA.jpg?auth=ba7b4883bc200be14a3f7dfbeb0fa1a21b7c379fffc46366833a2e7fe4ac7565&smart=true&width=4577&height=4901"
+        },
+        {
           "title": "‘탄핵 철회 vs 헌재 승복’... AI에게 물어본 김민석",
           "url": "https://www.chosun.com/politics/assembly/2027/01/01/3H6SMSB4K5GCNACUYEOAIOHHTQ/",
           "thumb": "https://www.chosun.com/resizer/v2/7KG7N6RSAFMRDDC5J5FWPRDD24.jpg?auth=aaa2f870e1c57b4831f972f9e91b67f8f5c7d58611951e7fdb20b6083717fdad&smart=true&width=3606&height=2414"
-        },
-        {
-          "title": "'네이마르 동료 비극적 사망' 산투스 골키퍼 디오게네스, 보트 사고로 숨졌다…11개월 아들과 어머니도 참변",
-          "url": "https://www.chosun.com/sports/world-football/2027/01/01/HBRDSNLEGQ2TKMRQGYYDCZRZME/",
-          "thumb": "https://www.chosun.com/resizer/v2/HA4DEMJQGVQTEYLBGY2DQZRYG4.png?auth=f2884bcb9480c5dcf3fbe22a511bd4d820e29c2aa26ec5f8bd0e1a61825fe8a6&smart=true&width=530&height=613"
-        },
-        {
-          "title": "'송민규♥' 곽민선, 이렇게 예쁜 임산부라니..'출산 D-100' 만삭 사진 공개",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/HAZWMMDEGQ3TQNLFGNRTIZBUGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/MIZTGODBHFRDMZBSHE2DENLFGQ.png?auth=46798de7db732379de93744840c8d9aab5205a578b2d7a0e95e17bc60333853a&smart=true&width=650&height=466"
-        },
-        {
-          "title": "고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다!",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MVRTONDEGE3DGNRQGJRDKZDDGE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MU3TSZJUGFSDCN3DMY4WIYTCMM.png?auth=6a9808ccf106153ea06834c65e286ca888a115bd593915bb6a7550633abae0d1&smart=true&width=650&height=426"
-        },
-        {
-          "title": "에스파 윈터, 생일 맞아 환자·軍가족에 2억 기부",
-          "url": "https://www.chosun.com/national/welfare-medical/2027/01/01/H2SIT7Q7HBB7HE3VD5RWLKSOVU/",
-          "thumb": "https://www.chosun.com/resizer/v2/MMZTSODFMRRGIYTBGY3DQYJQMM.jpg?auth=d23d4e4ea4f60c86bff07cfbd175224e172c5c7069752ca05522b8f6e07c0f13&smart=true&width=1444&height=1116"
-        },
-        {
-          "title": "'안세영 라이벌, 15점제 첫 우승!' 미야자키 토모카, 일본배드민턴 선수권 2년 만에 정상",
-          "url": "https://www.chosun.com/sports/sports_general/2027/01/01/MJQWMNRUMVQWEMLDGQYWMOJYGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/HE3GKMRSGJQTEMJWMY3TKNLFMM.png?auth=05d32453cade8c0b06d05d3d3562ee11041c051d943c1660fa28e08f7d4002ff&smart=true&width=530&height=656"
-        },
-        {
-          "title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/HE4GKMJRGI3TQNRWMQ3DAMDGMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/MIZWGMJXMQYDIYRZHA4WENZWGU.png?auth=0c3662e2525dd6df8131bb179e033968deda9c249423f1e2eed6798dcd9afbb2&smart=true&width=650&height=533"
         }
       ]
     },
@@ -223,38 +223,38 @@
       "press_url": "https://media.naver.com/press/437",
       "items": [
         {
-          "title": "[영상] 민주화 40년, 국가부도 30년…그리고 2027 지금 우리는",
-          "url": "https://news.jtbc.co.kr/article/NB12335883",
+          "title": "[단독] \"기억 없다\" \"사무총장이\"…노태악 진술 뒤집을 '정황들'",
+          "url": "https://news.jtbc.co.kr/article/NB12335892",
           "thumb": ""
         },
         {
-          "title": "지붕 날아가고 '차선 실종'…새해 벽두부터 발 묶였다",
-          "url": "https://news.jtbc.co.kr/article/NB12335903",
+          "title": "'AI 계정' 수십 개, 여친·가족이…'세무냥이' 부정 알고도 도왔나",
+          "url": "https://news.jtbc.co.kr/article/NB12335904",
           "thumb": ""
         },
         {
-          "title": "[맞수토론] \"석·청 갈등 잦아들까\" 묻자 갸우뚱…해 넘긴 '민주당 집안싸움'",
-          "url": "https://news.jtbc.co.kr/article/NB12335859",
+          "title": "\"더는 안 참겠다\"던 김민석에…\"당 화합\" 당부한 문 전 대통령",
+          "url": "https://news.jtbc.co.kr/article/NB12335896",
           "thumb": ""
         },
         {
-          "title": "[맞수토론] 버티는 장동혁? 아니면 새 흐름?…국민의힘 얼굴, 과연 누가",
-          "url": "https://news.jtbc.co.kr/article/NB12335858",
+          "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
+          "url": "https://news.jtbc.co.kr/article/NB12335891",
           "thumb": ""
         },
         {
-          "title": "[맞수토론] '대통령 지지율' 올해 회복하나…여전히 빈칸인 '어떻게'",
-          "url": "https://news.jtbc.co.kr/article/NB12335860",
+          "title": "다시 꺼낸 \"모두의 대통령\"…신년사 키워드는 '양극화 해소'",
+          "url": "https://news.jtbc.co.kr/article/NB12335878",
           "thumb": ""
         },
         {
-          "title": "라울 카스트로, 미 공습 이후 첫 메시지…\"모든 장애물 극복할 것\"",
-          "url": "https://news.jtbc.co.kr/article/NB12335908",
+          "title": "트럼프 \"지상군\" 한마디에…장갑차에 대공포 '초긴장'",
+          "url": "https://news.jtbc.co.kr/article/NB12335881",
           "thumb": ""
         },
         {
-          "title": "'쌍방울 대북송금' 이화영의 새해 소망…\"조작 실체 밝혀지길\"",
-          "url": "https://news.jtbc.co.kr/article/NB12335854",
+          "title": "\"차 관세 10%로\"…트럼프식 '당근' 현대차 언급은 없었다",
+          "url": "https://news.jtbc.co.kr/article/NB12335889",
           "thumb": ""
         }
       ]
@@ -309,6 +309,16 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "산불·아파트 화재·다중 추돌…강원 새해 첫날 사건·사고 잇따라",
+          "url": "https://www.mt.co.kr/society/2027/01/01/2027010119592179963",
+          "thumb": ""
+        },
+        {
+          "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/01/2027010117580159595",
+          "thumb": ""
+        },
+        {
           "title": "\"결국 내가 판단 잘못했다\" 실바 37점에도 최하위에 덜미, GS칼텍스 사령탑 '무엇을' 자책했나 [장충 현장]",
           "url": "https://www.mt.co.kr/sports/2027/01/01/2027010115193612025",
           "thumb": ""
@@ -332,16 +342,6 @@
           "title": "[오피셜] 안산 감독 지냈던 이관우, 용인FC 수석코치로 합류... '스승' 최윤겸 감독과 재회, 양상민 코치도 선임",
           "url": "https://www.mt.co.kr/sports/2027/01/01/2027010117530269112",
           "thumb": ""
-        },
-        {
-          "title": "이럴수가! 16년 만에 나란히 멈춘 농구 철인들, 일단 드로잔은 '결별 엔딩', 이정현은?",
-          "url": "https://www.mt.co.kr/sports/2027/01/01/2026122907311264147",
-          "thumb": ""
-        },
-        {
-          "title": "\"안세영이라는 높은 산, 조금 낮아질 수도 있다\"... 中 언론 15점제에 희망회로, 천위페이·왕즈이 반격 기대",
-          "url": "https://www.mt.co.kr/sports/2027/01/01/2027010115440287486",
-          "thumb": ""
         }
       ]
     },
@@ -351,21 +351,6 @@
       "cat": "경제",
       "press_url": "https://media.naver.com/press/014",
       "items": [
-        {
-          "title": "건설업 일당 28만4528원…상승률 3년째 1%대 '정체'",
-          "url": "https://www.fnnews.com/news/202612311015303543",
-          "thumb": ""
-        },
-        {
-          "title": "PTSD 투병 중인 日 전직 아나운서…연말 심경 고백에 엇갈린 반응",
-          "url": "https://www.fnnews.com/news/202612312141027700",
-          "thumb": ""
-        },
-        {
-          "title": "강원 산지 낮에도 영하 10도 안팎…대관령 아침 영하 16도",
-          "url": "https://www.fnnews.com/news/202701010810530650",
-          "thumb": ""
-        },
         {
           "title": "\"스쿨존 또 뚫렸다\" 민식이법 시행에도 참변... 7세 아들 잃은 아버지 간곡한 당부",
           "url": "https://www.fnnews.com/news/202701010806137075",
@@ -385,6 +370,21 @@
           "title": "김민석, 현충원 거쳐 봉하·평산으로…새해 첫날 문재인 예방",
           "url": "https://www.fnnews.com/news/202701010848029926",
           "thumb": ""
+        },
+        {
+          "title": "\"약혼자 수면제 먹여 100차례나\"...제천 30대 女약사, 신상 공개된다",
+          "url": "https://www.fnnews.com/news/202701010841518577",
+          "thumb": ""
+        },
+        {
+          "title": "새해 첫날 피켓 드는 장동혁…오세훈은 서울시당 신년인사회",
+          "url": "https://www.fnnews.com/news/202701010855174368",
+          "thumb": ""
+        },
+        {
+          "title": "삼성전자, 트레이더스 20개점에 ‘삼성스토어 모바일’ 개점… 삼세페·블랙원데이 연계",
+          "url": "https://www.fnnews.com/news/202612310931584368",
+          "thumb": ""
         }
       ]
     },
@@ -395,13 +395,13 @@
       "press_url": "https://media.naver.com/press/079",
       "items": [
         {
-          "title": "\"날씨라도 도와줬으면\"…새해 첫날도 제주 기름과 사투",
-          "url": "https://www.nocutnews.co.kr/news/6630126",
+          "title": "文, 김민석에 \"단결 우선\"…탄핵반발 대학생 소통 당부",
+          "url": "https://www.nocutnews.co.kr/news/6630149",
           "thumb": ""
         },
         {
-          "title": "새해 첫날 폭설·강풍 피해 잇따라…소방 출동 24건",
-          "url": "https://www.nocutnews.co.kr/news/6630148",
+          "title": "\"날씨라도 도와줬으면\"…새해 첫날도 제주 기름과 사투",
+          "url": "https://www.nocutnews.co.kr/news/6630126",
           "thumb": ""
         },
         {
@@ -420,13 +420,13 @@
           "thumb": ""
         },
         {
-          "title": "오세훈, '신년인사회' 생략한 장동혁에 직언",
-          "url": "https://www.nocutnews.co.kr/news/6630100",
+          "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
+          "url": "https://www.nocutnews.co.kr/news/6630146",
           "thumb": ""
         },
         {
-          "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
-          "url": "https://www.nocutnews.co.kr/news/6630146",
+          "title": "새해 첫날 폭설·강풍 피해 잇따라…소방 출동 24건",
+          "url": "https://www.nocutnews.co.kr/news/6630148",
           "thumb": ""
         }
       ]
