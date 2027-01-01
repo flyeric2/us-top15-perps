@@ -132,15 +132,7 @@ function getJSON(url,ok,fail){
   try{x.send();}catch(e){if(fail)fail();}
 }
 
-/* --- FX: existing heatmap/fx.json (jpy = KRW per 100 JPY) --- */
-function fmt(v){return v.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
-function loadFx(){
-  getJSON("../heatmap/fx.json?t="+new Date().getTime(),function(j){
-    $("usd1").innerHTML=fmt(j.usd)+"원";
-    $("jpy1").innerHTML=fmt(j.jpy)+"원";
-  },function(){});
-}
-/* FX removed from first page 2026-12-31 */
+/* FX display and fx.json dependency removed 2027-01-01 (dollar-only policy) */
 
 /* --- temperature: same-domain clock/temp.json collected by Mac mini --- */
 
