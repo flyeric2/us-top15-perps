@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20270101-temp-hum-bigger-white -->
+<!-- clock-version: 20270101-clock-bigger-temp-hum-smaller -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 html{height:100%}
@@ -25,7 +25,7 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 #clock,#bigtemp,#bighum,#bigpm,#wxdesc,#humlabel,#pmlabel,#pm25sub,.fxlabel,.fxval{text-shadow:0 2px 16px rgba(0,0,0,0.85),0 0 4px rgba(0,0,0,0.7)}
 #hh,#mm{display:inline-block;width:1.12em;text-align:center}
 #colon{display:inline-block;width:0.26em;text-align:center;position:relative;left:-0.03em}
-#clock{min-height:252px;font-size:252px;font-weight:900;line-height:1.0;letter-spacing:0px;white-space:nowrap;color:#f5b800;-webkit-text-stroke:2px #f5b800}
+#clock{min-height:360px;font-size:360px;font-weight:900;line-height:1.0;letter-spacing:0px;white-space:nowrap;color:#f5b800;-webkit-text-stroke:2px #f5b800}
 #bottom{width:100%;border-top:3px solid rgba(255,255,255,0.28);margin-top:10px;padding-top:20px;overflow:hidden}
 .col{float:left;text-align:center}
 .colf{width:50%}
@@ -35,9 +35,9 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 #tempval img{width:72px;height:72px;vertical-align:-10px}
 #clockbottom{width:100%;border-top:3px solid rgba(255,255,255,0.28);margin-top:10px;padding-top:12px;overflow:hidden}
 #clockbottom .bcol{float:left;width:50%;text-align:center}
-#clockbottom .blabel{font-size:60px;font-weight:bold;color:#fff;line-height:1.2;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
-#clocktemp{font-size:292px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
-#clockhum{font-size:292px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clockbottom .blabel{font-size:44px;font-weight:bold;color:#fff;line-height:1.2;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clocktemp{font-size:180px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clockhum{font-size:180px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
 #fullbtn{position:fixed;right:92px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #fullbtn:active{background:rgba(255,255,255,0.30)}
 #fullbtn svg{display:block;margin:15px auto}
@@ -69,14 +69,14 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 @media (min-width:801px){html,body{overflow:hidden}}
 @media (max-width:800px){
 #wrap{width:744px}
-#clock{font-size:305px;-webkit-text-stroke:1.5px #f5b800}
+#clock{font-size:295px;-webkit-text-stroke:1.5px #f5b800}
 .col{float:none;width:100%;margin-bottom:26px}
 .fxval{font-size:130px}
 #tempval{font-size:130px}
 #tempval img{width:104px;height:104px;vertical-align:-12px}
-#clockbottom .blabel{font-size:50px;color:#fff}
-#clocktemp{font-size:184px;color:#fff}
-#clockhum{font-size:184px;color:#fff}
+#clockbottom .blabel{font-size:40px;color:#fff}
+#clocktemp{font-size:140px;color:#fff}
+#clockhum{font-size:140px;color:#fff}
 #temppage{width:744px;padding-top:110px}
 #wxdesc{font-size:64px}
 #bigtemp{font-size:340px}
