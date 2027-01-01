@@ -805,6 +805,16 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 .gate-shake{animation:gateShake .32s ease}
 @keyframes gateShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 @media(prefers-reduced-motion:reduce){.gate-shake{animation:none}#gateForm button:active{transform:none}}
+/* 시계=온도 크기, 증시 수치 확대 (2027-01-01) */
+.tzclock{gap:6px;margin-top:8px}
+#wclock.tzbig,.tzline .tzbig{font-size:clamp(36px,4.2vw,48px) !important;line-height:1.05}
+.fxwidget .fxgrid{margin-top:6px}
+.fxwidget .fxgrid>div{padding:5px 0}
+.fxwidget .fxgrid span{font-size:20px}
+.fxwidget .fxgrid b{font-size:36px;line-height:1.05}
+.fxwidget .fxgrid b small{font-size:19px}
+@media(max-width:1100px){#wclock.tzbig,.tzline .tzbig{font-size:40px !important}.fxwidget .fxgrid b{font-size:30px}.fxwidget .fxgrid span{font-size:17px}}
+@media(max-width:599px){.tzclock{gap:3px;margin-top:5px}#wclock.tzbig,.tzline .tzbig{font-size:30px !important}.fxwidget .fxgrid b{font-size:24px !important}.fxwidget .fxgrid span{font-size:14px !important}.fxwidget .fxgrid b small{font-size:14px}}
 </style>
 <div id="hub-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><div class="gate-card" id="gateCard">
 <div class="gate-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg></div>
