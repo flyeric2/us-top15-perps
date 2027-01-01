@@ -1,7 +1,6 @@
 {
-  "updated": "2027-01-01 12:00",
-  "slot": "오후 12시",
-  "voice": "ko-kr-assistant-5",
-  "seconds": 54,
-  "ts": 1798772458
+  "updated": "2027-01-01 14:02",
+  "slot": "오후 2시",
+  "voice": "avocado_v2:vdc_13210_ko_kr",
+  "ts": 1798779740
 }
