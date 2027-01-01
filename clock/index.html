@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="탁상시계">
 
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<!-- clock-version: 20270101-clock-bigger-temp-hum-smaller -->
+<!-- clock-version: 20270101-clock-page-fixed-temp-hum-smaller -->
 <style>
 html,body{margin:0;padding:0;background:#000;color:#fff;font-family:Helvetica,Arial,"Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
 html{height:100%}
@@ -35,9 +35,9 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 #tempval img{width:72px;height:72px;vertical-align:-10px}
 #clockbottom{width:100%;border-top:3px solid rgba(255,255,255,0.28);margin-top:10px;padding-top:12px;overflow:hidden}
 #clockbottom .bcol{float:left;width:50%;text-align:center}
-#clockbottom .blabel{font-size:44px;font-weight:bold;color:#fff;line-height:1.2;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
-#clocktemp{font-size:180px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
-#clockhum{font-size:180px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clockbottom .blabel{font-size:38px;font-weight:bold;color:#fff;line-height:1.2;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clocktemp{font-size:150px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clockhum{font-size:150px;font-weight:bold;line-height:1.15;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
 #fullbtn{position:fixed;right:92px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #fullbtn:active{background:rgba(255,255,255,0.30)}
 #fullbtn svg{display:block;margin:15px auto}
@@ -74,9 +74,9 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 .fxval{font-size:130px}
 #tempval{font-size:130px}
 #tempval img{width:104px;height:104px;vertical-align:-12px}
-#clockbottom .blabel{font-size:40px;color:#fff}
-#clocktemp{font-size:140px;color:#fff}
-#clockhum{font-size:140px;color:#fff}
+#clockbottom .blabel{font-size:34px;color:#fff}
+#clocktemp{font-size:118px;color:#fff}
+#clockhum{font-size:118px;color:#fff}
 #temppage{width:744px;padding-top:110px}
 #wxdesc{font-size:64px}
 #bigtemp{font-size:340px}
@@ -233,29 +233,16 @@ loadTemp();setInterval(loadTemp,10*60*1000);
 
 
 
-/* --- rolling: first page 30s, temperature page 2s only (2026-12-31) --- */
-var curPage=0,rollTimer=null;
+/* --- clock page fixed: no auto-roll, no page transitions (2027-01-01) --- */
+var curPage=0;
 function showPage(p){
-  curPage=p;
-  $("wrap").style.display=(p===0)?"block":"none";
-  $("temppage").style.display=(p===1)?"block":"none";
-  $("humpage").style.display=(p===2)?"block":"none";
-  $("pmpage").style.display=(p===3)?"block":"none";
-  if(rollTimer)clearTimeout(rollTimer);
-  rollTimer=setTimeout(function(){showPage(p===0?1:0);},(p===0)?30*1000:2*1000);
+  curPage=0;
+  $("wrap").style.display="block";
+  $("temppage").style.display="none";
+  $("humpage").style.display="none";
+  $("pmpage").style.display="none";
 }
 showPage(0);
-var touchX=null;
-document.addEventListener("touchstart",function(ev){
-  if(ev.touches&&ev.touches.length===1)touchX=ev.touches[0].clientX;
-},false);
-document.addEventListener("touchend",function(ev){
-  if(touchX===null||!ev.changedTouches||!ev.changedTouches.length)return;
-  var dx=ev.changedTouches[0].clientX-touchX;
-  touchX=null;
-  if(dx<=-50)showPage((curPage+1)%4);
-  else if(dx>=50)showPage((curPage+3)%4);
-},false);
 
 /* --- fullscreen button: old iPad Safari has no Fullscreen API for pages,
        so fall back to home-screen guidance --- */
