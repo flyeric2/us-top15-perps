@@ -33,6 +33,11 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 .fxval{min-height:110px;font-size:96px;font-weight:bold;line-height:1.12;text-align:center;white-space:nowrap}
 #tempval{color:#6fd3ff;font-size:96px;line-height:1.12}
 #tempval img{width:72px;height:72px;vertical-align:-10px}
+#clockbottom{width:100%;border-top:3px solid rgba(255,255,255,0.28);margin-top:14px;padding-top:16px;overflow:hidden}
+#clockbottom .bcol{float:left;width:50%;text-align:center}
+#clockbottom .blabel{font-size:40px;font-weight:bold;color:#ccc;line-height:1.2;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clocktemp{font-size:88px;font-weight:bold;line-height:1.15;color:#6fd3ff;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
+#clockhum{font-size:88px;font-weight:bold;line-height:1.15;color:#7CFC9B;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,0.85)}
 #fullbtn{position:fixed;right:92px;bottom:16px;width:64px;height:64px;padding:0;margin:0;border:2px solid #444;border-radius:32px;background:rgba(255,255,255,0.10);color:#ddd;z-index:50;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,0.25)}
 #fullbtn:active{background:rgba(255,255,255,0.30)}
 #fullbtn svg{display:block;margin:15px auto}
@@ -89,7 +94,7 @@ body:before{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:r
 <div id="lighthouse" aria-hidden="true"><div id="lhbeam"><svg width="560" height="560" viewBox="0 0 560 560"><defs><linearGradient id="lhgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe9a8" stop-opacity="0.50"/><stop offset="0.55" stop-color="#ffe9a8" stop-opacity="0.16"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient></defs><polygon points="280,280 560,240 560,320" fill="url(#lhgrad)"/></svg></div><svg width="54" height="118" viewBox="0 0 54 118"><ellipse cx="27" cy="112" rx="25" ry="7" fill="#060b14"/><polygon points="19,112 23,44 31,44 35,112" fill="#0a1424" stroke="rgba(200,220,255,0.35)" stroke-width="1"/><polygon points="21.6,88 32.4,88 33.2,100 20.8,100" fill="rgba(220,230,245,0.28)"/><polygon points="22.6,64 31.4,64 32,76 22,76" fill="rgba(220,230,245,0.28)"/><rect x="19" y="40" width="16" height="4" fill="#0a1424" stroke="rgba(200,220,255,0.35)"/><rect x="21" y="27" width="12" height="13" fill="#ffe9a8"/><rect x="21" y="27" width="12" height="13" fill="none" stroke="#0a1424" stroke-width="2"/><polygon points="18,27 36,27 27,16" fill="#0a1424" stroke="rgba(200,220,255,0.35)"/></svg><div id="lhglow"></div></div>
 <div id="wrap">
 <div id="clock"><span id="hh"></span><span id="colon">:</span><span id="mm"></span></div>
-</div>
+<div id="clockbottom"><div class="bcol"><div class="blabel">온도</div><div id="clocktemp">--°</div></div><div class="bcol"><div class="blabel">습도</div><div id="clockhum">--%</div></div></div>
 </div>
 <div id="temppage"><div id="bigtemp"></div><div id="wxdesc"></div></div>
 <div id="humpage"><div id="bighum"></div><div id="humlabel"><svg width="58" height="58" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.7l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>습도</div></div>
@@ -198,8 +203,9 @@ function loadTemp(){
   getJSON("temp.json?t="+new Date().getTime(),function(j){
     if(j&&typeof j.temp==="number"){
       $("bigtemp").innerHTML=j.temp+"\u00B0";
+      $("clocktemp").innerHTML=j.temp+"\u00B0";
       $("wxdesc").innerHTML=wxText(j.code,j.is_day);
-      if(typeof j.hum==="number")$("bighum").innerHTML=j.hum+"<span class=\"pct\">%</span>";
+      if(typeof j.hum==="number"){$("bighum").innerHTML=j.hum+"<span class=\"pct\">%</span>";$("clockhum").innerHTML=j.hum+"%";}
       if(typeof j.pm10==="number"){
         var g=pm10Grade(j.pm10);
         $("bigpm").innerHTML=j.pm10+"<span class=\"pmunit\">\u03BCg/m\u00B3</span>";
