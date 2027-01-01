@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hub market widget data: S&P500, Nasdaq Composite, SOX, USD/KRW, JPY100/KRW.
+"""Hub market widget data: S&P500, Nasdaq Composite, SOX.
 Runs on the same 4-hour cycle as the weather briefing (08/12/16/20 KST)."""
 import json, subprocess, sys, urllib.request, datetime, os
 REPO = os.path.expanduser("~/us-top15-perps")
@@ -25,11 +25,6 @@ def main():
     for key, sym, _ in SYMS:
         try: out["items"][key] = chart(sym)
         except Exception as e: print(key, "fail", e, file=sys.stderr)
-    try:
-        fx = json.load(open(os.path.join(REPO,"heatmap/fx.json")))
-        out["items"]["usd"] = {"value": fx["usd"], "pct": None, "series": []}
-        out["items"]["jpy"] = {"value": fx["jpy"], "pct": None, "series": []}
-    except Exception as e: print("fx fail", e, file=sys.stderr)
     if len(out["items"]) < 3:
         print("too few items, abort"); return 1
     now = datetime.datetime.now()

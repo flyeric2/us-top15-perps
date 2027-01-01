@@ -703,6 +703,31 @@ html[data-theme="white"] .ns-cat{color:#888}
   .fxwidget .fxgrid .btc small{font-size:11px !important}
 }
 .eng-card,.grid{position:relative;z-index:0}
+
+/* 시계 서울/뉴욕 구분 + 증시 잘림 수정 (2027-01-01) */
+#wday.tzlines{white-space:normal;overflow:visible;text-overflow:clip;display:flex;flex-direction:column;gap:4px;font-size:15px !important;line-height:1.35}
+.tzrow{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tzlabel{flex:none;font-size:11px;font-weight:800;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.24);color:#fff}
+.fxwidget .fxgrid{grid-template-columns:1fr;gap:0;margin-top:6px;font-size:14px}
+.fxwidget .fxgrid>div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;white-space:nowrap;padding:3px 0;border-top:1px solid rgba(255,255,255,.22)}
+.fxwidget .fxgrid>div:first-child{border-top:0;padding-top:0}
+.fxwidget .fxgrid span{font-size:13px}
+.fxwidget .fxgrid b{font-size:15px;font-variant-numeric:tabular-nums}
+.fxwidget .fxgrid b small{font-size:12px;font-weight:700}
+.fxwidget .fxgrid .btc{grid-column:auto;margin-top:0;padding-top:3px;font-size:14px}
+.fxwidget .fxgrid .btc b{font-size:15px}
+@media(max-width:599px){
+  #wday.tzlines{font-size:13px !important;gap:3px}
+  .tzlabel{font-size:10px;padding:1px 6px}
+  .fxwidget .fxgrid{grid-template-columns:1fr 1fr;gap:8px 16px;font-size:14px !important;margin-top:8px !important}
+  .fxwidget .fxgrid>div{flex-direction:column;align-items:flex-start;gap:1px;padding:0;border-top:0}
+  .fxwidget .fxgrid span{font-size:12.5px !important}
+  .fxwidget .fxgrid b{font-size:16px !important}
+  .fxwidget .fxgrid>div:nth-child(3){grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.3);padding-top:6px}
+}
+@media(max-height:620px){
+  .fxwidget .fxgrid>div{padding:2px 0}
+}
 </style><link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#5e5ce6">
 <meta name="mobile-web-app-capable" content="yes">
@@ -770,9 +795,9 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 
 <div class="window">
 <div class="content"><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div class="widgets">
-<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub" id="wday"></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
+<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="wbig" id="wclock">--:--:--</div><div class="wsub tzlines" id="wday"><div class="tzrow"><span class="tzlabel">서울</span><span id="wdaySeoul"></span></div><div class="tzrow"><span class="tzlabel">뉴욕</span><span id="wdayNy"></span></div></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wbig" id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></div><div class="wsub" id="wcond">불러오는 중</div><div class="wplay-row"><button class="wplay-btn" id="wxPlayBtn" type="button" aria-pressed="false" aria-label="날씨 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="wxPlayMeta"></span></div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
-<div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="증시 상세 보기"><div class="wlabel"><span>증시</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>S&P 500</span><b>--</b></div><div><span>나스닥</span><b>--</b></div><div><span>반도체</span><b>--</b></div><div><span>달러</span><b>--</b></div><div class="btc"><span>엔화 100엔</span><b>--</b></div></div><div class="wplay-row"><button class="wplay-btn" id="mktPlayBtn" type="button" aria-pressed="false" aria-label="증시 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="mktPlayMeta"></span></div><div class="wpop fxpop" id="fxpop" role="tooltip">증시 상세 불러오는 중</div></div>
+<div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="증시 상세 보기"><div class="wlabel"><span>증시</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>S&P 500</span><b>--</b></div><div><span>나스닥</span><b>--</b></div><div><span>반도체</span><b>--</b></div></div><div class="wplay-row"><button class="wplay-btn" id="mktPlayBtn" type="button" aria-pressed="false" aria-label="증시 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="mktPlayMeta"></span></div><div class="wpop fxpop" id="fxpop" role="tooltip">증시 상세 불러오는 중</div></div>
 </div><div class="quote issue-card eng-card" id="quote" title="듣기 버튼을 누르면 영어 음성으로 읽어줍니다"><div class="issue-thumb issue-thumb-fallback eng-thumb">EN</div><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label" id="qlabeltext">오늘의 영어표현</span></div><div class="qtext issue-title" id="qtext" lang="en"></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div><div class="issue-ctrl"><button class="issue-btn" id="qprev" type="button" aria-label="이전 영어표현">‹</button><button class="qplay" id="qplay" type="button" aria-pressed="false" aria-label="영어표현 영어 음성으로 듣기">▶ 듣기</button><button class="issue-btn" id="qnext" type="button" aria-label="다음 영어표현">›</button></div></div><div class="grid" id="grid">
 <a class="card" style="--i:0" href="https://newsstand.naver.com/" data-popup="newsstand" rel="noopener"><div class="icon g-naver"><span class="glyph">N</span></div><div class="t">뉴스스탠드</div><div class="s">네이버 뉴스 · 팝업</div></a>
 <a class="card" style="--i:1" href="https://www.youtube.com/" target="_self"><div class="icon g-youtube"><svg viewBox="0 0 24 24"><path class="fill" d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9z"/></svg></div><div class="t">유튜브</div><div class="s">동영상</div></a>
@@ -799,7 +824,7 @@ html[data-theme="white"] .gate-remember{color:#3a3a3c}
 <a class="card" style="--i:22" href="https://muse.ai/s/myujeu-tonghwa-xlf6xfxtiv1pxlv/qim4_7TMDYRLPyGfoMdOlcL5mXfzf_9F5BhL4whp10I" target="_self" rel="noopener"><div class="icon g-teal"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div class="t">뮤즈 통화</div><div class="s">음성 대화</div></a>
 </div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var w="";
-function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후",hh=h%12||12,mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("wclock").textContent=ap+" "+hh+":"+mm+":"+ss;document.getElementById("wdate").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일";var ny=new Intl.DateTimeFormat("ko-KR",{timeZone:"America/New_York",month:"numeric",day:"numeric",weekday:"short",hour:"numeric",minute:"2-digit",hour12:true}).format(n);document.getElementById("wday").textContent=w+"요일 · 뉴욕 "+ny;}tick();setInterval(tick,1000);
+function tick(){var n=new Date(),h=n.getHours(),ap=h<12?"오전":"오후",hh=h%12||12,mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("wclock").textContent=ap+" "+hh+":"+mm+":"+ss;document.getElementById("wdate").textContent="";document.getElementById("wdaySeoul").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+w+"요일";var np={};new Intl.DateTimeFormat("ko-KR",{timeZone:"America/New_York",month:"numeric",day:"numeric",weekday:"long",hour:"numeric",minute:"2-digit",hour12:true}).formatToParts(n).forEach(function(x){np[x.type]=x.value;});document.getElementById("wdayNy").textContent=np.month+"월 "+np.day+"일 "+np.weekday+" "+np.dayPeriod+" "+np.hour+":"+np.minute;}tick();setInterval(tick,1000);
 (function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};var icons={0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌧️",56:"🌧️",57:"🌧️",61:"🌦️",63:"🌧️",65:"🌧️",66:"🌧️",67:"🌧️",71:"🌨️",73:"❄️",75:"❄️",77:"🌨️",80:"🌦️",81:"🌧️",82:"⛈️",85:"🌨️",86:"❄️",95:"⛈️",96:"⛈️",99:"⛈️"};function wxClass(c){if(c===0)return"wx-sun";if(c===1||c===2)return"wx-partly";if(c===3)return"wx-cloud";if(c===45||c===48)return"wx-fog";if(c>=51&&c<=57)return"wx-drizzle";if(c===82||c>=95)return"wx-storm";if((c>=71&&c<=77)||c===85||c===86)return"wx-snow";if((c>=61&&c<=67)||c===80||c===81)return"wx-rain";return"wx-partly";}
 fetch("https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=6&timezone=Asia%2FSeoul&models=ecmwf_ifs025").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML='<span class="wicon '+wxClass(c.weather_code)+'" role="img" aria-label="'+(codes[c.weather_code]||"날씨")+'" title="'+(codes[c.weather_code]||"날씨")+'">'+(icons[c.weather_code]||"🌡️")+'</span>'+c.temperature_2m.toFixed(1)+'<span class="unit">°C</span>';document.getElementById("wcond").textContent=(codes[c.weather_code]||"")+" · 최고 "+Math.round(dy.temperature_2m_max[0])+"° 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";
 
@@ -863,7 +888,7 @@ document.addEventListener("click",function(e){if(!w.contains(e.target))set(false
   });
 })();
 (function(){
-var ITEMS=[["spx","S&P 500"],["nasdaq","나스닥 종합"],["sox","필라델피아 반도체"],["usd","달러"],["jpy","엔화 100엔"]];
+var ITEMS=[["spx","S&P 500"],["nasdaq","나스닥 종합"],["sox","필라델피아 반도체"]];
 var loaded=false,loading=false,mkt=null;
 var box=document.getElementById("fxwidget"),pop=document.getElementById("fxpop");
 function fmt(v,dec){if(v==null||!isFinite(v))return"--";return Number(v).toLocaleString("ko-KR",{minimumFractionDigits:dec==null?2:dec,maximumFractionDigits:dec==null?2:dec});}
@@ -927,7 +952,6 @@ loadMarket();setInterval(loadMarket,600000);
    +" 에스앤피 오백은 "+num(i.spx&&i.spx.value)+dir(i.spx&&i.spx.pct)
    +" 나스닥은 "+num(i.nasdaq&&i.nasdaq.value)+dir(i.nasdaq&&i.nasdaq.pct)
    +" 필라델피아 반도체 지수는 "+num(i.sox&&i.sox.value)+dir(i.sox&&i.sox.pct).replace("고","습니다.")
-   +" 달러 환율은 "+num(i.usd&&i.usd.value)+"원, 엔화 백 엔은 "+num(i.jpy&&i.jpy.value)+"원입니다."
    +(mkt.updated?" "+mkt.updated+" 기준입니다.":"");
  }
  btn.addEventListener("click",function(e){
