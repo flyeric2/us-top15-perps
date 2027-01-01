@@ -1094,19 +1094,30 @@ if(/[?&]clock=open/.test(location.search))setOpen(true);
 <script id="hub-fit-js">(function(){
 var grid=document.getElementById('grid');if(!grid)return;
 function fit(){
- var n=grid.children.length,W=grid.clientWidth,H=grid.clientHeight;
- if(!n||W<50||H<50)return;
- var gap=parseFloat(getComputedStyle(grid).columnGap)||8,best=null;
+ var W=grid.clientWidth,H=grid.clientHeight;
+ if(window.innerWidth<=640){grid.style.gridTemplateColumns="";grid.style.gridTemplateRows="";grid.classList.remove('compact','large');return;}
+ if(W<50||H<50)return;
+ var groups=[],cur=0,labels=0;
+ for(var i=0;i<grid.children.length;i++){
+  if(grid.children[i].classList.contains('glabel')){if(cur||labels===0)groups.push(cur);cur=0;labels++;}
+  else cur++;
+ }
+ groups.push(cur);
+ var gap=parseFloat(getComputedStyle(grid).columnGap)||8,labelH=18,best=null;
  for(var cols=3;cols<=10;cols++){
-  var rows=Math.ceil(n/cols);
-  var cw=(W-gap*(cols-1))/cols,ch=(H-gap*(rows-1))/rows;
+  var cardRows=0,empty=0;
+  for(var g=0;g<groups.length;g++){var r=Math.ceil(groups[g]/cols);cardRows+=r;empty+=r*cols-groups[g];}
+  var rows=cardRows+labels;
+  var cw=(W-gap*(cols-1))/cols,ch=(H-gap*(rows-1)-labelH*labels)/cardRows;
   if(cw<60||ch<60)continue;
-  var score=Math.abs(Math.log(cw/ch))+(cols*rows-n)*0.03;
-  if(!best||score<best.score)best={cols:cols,rows:rows,cw:cw,ch:ch,score:score};
+  var score=Math.abs(Math.log(cw/ch))+empty*0.03;
+  if(!best||score<best.score)best={cols:cols,cardRows:cardRows,cw:cw,ch:ch,score:score};
  }
  if(!best)return;
  grid.style.gridTemplateColumns='repeat('+best.cols+',minmax(0,1fr))';
- grid.style.gridTemplateRows='repeat('+best.rows+',minmax(0,1fr))';
+ var tmpl=[];
+ for(var g2=0;g2<groups.length;g2++){tmpl.push(labelH+'px');for(var r2=0;r2<Math.ceil(groups[g2]/best.cols);r2++)tmpl.push('minmax(0,1fr)');}
+ grid.style.gridTemplateRows=tmpl.join(' ');
  var cell=Math.min(best.cw,best.ch);
  grid.classList.toggle('compact',cell<120);
  grid.classList.toggle('large',cell>185);
