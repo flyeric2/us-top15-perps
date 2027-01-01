@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 02일 06:17",
+  "updated_at": "01월 02일 07:17",
   "outlets": [
     {
       "id": "001",
@@ -8,39 +8,39 @@
       "press_url": "https://media.naver.com/press/001",
       "items": [
         {
-          "title": "대전·세종·충남 흐리고 눈 또는 비…낮에도 영하권",
-          "url": "https://www.yna.co.kr/view/AKR20270102006500063",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703410001300_P2.jpg"
+          "title": "[로컬의 재발견] 누구나 '때'는 있다…부산 목욕투어로 '싹'",
+          "url": "https://www.yna.co.kr/view/AKR20261231105500051",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231105500051_09_i_P2.jpg"
         },
         {
-          "title": "서귀포시중산간·제주시중산간에 대설주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20270102006000527",
+          "title": "전북 김제·장수 대설주의보 해제…정읍 등 6곳은 유지",
+          "url": "https://www.yna.co.kr/view/AKR20270102009400527",
           "thumb": ""
         },
         {
-          "title": "전북 고창에 대설주의보",
-          "url": "https://www.yna.co.kr/view/AKR20270102005900527",
+          "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락해 숨져",
+          "url": "https://www.yna.co.kr/view/AKR20270102009200060",
+          "thumb": "https://img.yna.co.kr/photo/cms/2021/07/19/50/PCM20210719000050990_P2.jpg"
+        },
+        {
+          "title": "[특파원 시선] 잘나갈 때 일본이 꼬아둔 동아줄",
+          "url": "https://www.yna.co.kr/view/AKR20261227052200073",
+          "thumb": "https://img.yna.co.kr/photo/cms/2026/10/15/35/PCM20261015000035990_P2.jpg"
+        },
+        {
+          "title": "[북한날씨] 평안도 맑고 함경·황해도 구름…\"추위 주의 경보\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102009300504",
           "thumb": ""
         },
         {
-          "title": "울산 앞바다에 풍랑주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20270102005800527",
-          "thumb": ""
+          "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+          "url": "https://www.yna.co.kr/view/AKR20261231151700003",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2025/10/16/PYH2025101613630001300_P2.jpg"
         },
         {
-          "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
-          "url": "https://www.yna.co.kr/view/AKR20261230162100003",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230162100003_02_i_P2.jpg"
-        },
-        {
-          "title": "비정규직 비중 상승 원인 달랐다…고령화·청년 정규직 감소",
-          "url": "https://www.yna.co.kr/view/AKR20270101054200530",
-          "thumb": "https://img.yna.co.kr/photo/cms/2026/09/14/47/PCM20260914000047990_P2.jpg"
-        },
-        {
-          "title": "\"새해엔 담배 끊어볼까?\"…금연계획률 5년 만에 반등",
-          "url": "https://www.yna.co.kr/view/AKR20261231164100530",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231164100530_01_i_P2.jpg"
+          "title": "'이 없으면 잇몸으로'…충북서 의료 공백 메우기 안간힘",
+          "url": "https://www.yna.co.kr/view/AKR20261231071900064",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231071900064_01_i_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,11 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "택배 상자는 왜 99% 갈색일까…생산과 재활용에 유리",
+          "url": "https://www.khan.co.kr/article/202701020700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "내란 단죄한다던 종합 특검…‘7전7패’ 초라한 성적표 [법정 417호, 내란의 기록]",
           "url": "https://www.khan.co.kr/article/202701020600101/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -78,11 +83,6 @@
         {
           "title": "[주말&] 새해 첫 요리 리스트, ‘양송이 치즈구이’",
           "url": "https://www.khan.co.kr/article/202701020600011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "불확실성의 시대, 인간을 지탱하는 건 결국 생생한 ‘몸의 서사’ [이진송의 아니 근데]",
-          "url": "https://www.khan.co.kr/article/202701020600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "“군부 정권의 피 묻은 돈 받았다” 비 공연이 들춘 ‘미얀마 잔혹사’",
-          "url": "https://www.chosun.com/international/international_general/2027/01/02/WADEPPHZSJBXXHKGXSVBHT2DH4/",
-          "thumb": "https://www.chosun.com/resizer/v2/P2HTEDM4DNDP3JCC4PUODKSSKQ.jpg?auth=b7d51013341f84d3db0736736b03a8a097619d92983aee13eb03abc05b62cfa9&smart=true&width=540&height=304"
+          "title": "이화영의 ‘가석방 생떼’… ‘대북송금 조작’ 옥중편지",
+          "url": "https://www.chosun.com/national/court_law/2027/01/02/ZNSKM2YBLNC2NIYHSVQAKHYVPA/",
+          "thumb": "https://www.chosun.com/resizer/v2/MYZTEYTBGNRDCZBVMZTDGNBWHE.jpg?auth=b52f73d326f25eea63b7a576543931f63493d870399773bf164271dbde84ccb6&smart=true&width=4432&height=2960"
         },
         {
-          "title": "[현장의 시각] K바이오, 다시 신뢰를 쌓을 시간",
-          "url": "https://www.chosun.com/economy/economy_general/2027/01/02/MMYDONDDMM2GMMZWMQ2GIYJQMY/",
-          "thumb": "https://www.chosun.com/resizer/v2/ZWPGX2F72DV4QPN6G7CD4FPRYY.jpg?auth=10914dd3d82d68ef740f01b064cbfa5d88ba0150710957234e0925914b45d14f&smart=true&width=149&height=191"
+          "title": "“1등 때문 일부러 사고냈냐”..이서진, ‘리틀 한지민’ 정연 의심에 억울 (‘그사친’)",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GEZTOZJWG5TDQMBUGM3TMMTGME/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQ2WKY3GGIZDIZRSHA2WKYZXGE.png?auth=12263a36c51a71d67bf86b57abdb558a0536b91fb436af95d11028ddcd40de40&smart=true&width=650&height=363"
         },
         {
-          "title": "로봇 400대로 24시간 설거지 반복 학습…가사 로봇 데이터 전쟁",
-          "url": "https://www.chosun.com/economy/tech_it/2027/01/02/32KS7ALA5RE4NCER74QH5VTSBE/",
-          "thumb": "https://www.chosun.com/resizer/v2/PUDU3ATKYZB45JNCI4DT3VMGLA.jpg?auth=52b2d47c3dff82e223b23a0dbdac885d8ac0a16ca673df940ecc03cac2d0a25c&smart=true&width=1886&height=1049"
+          "title": "스시·한우 다음은 복어?",
+          "url": "https://www.chosun.com/national/weekend/2027/01/02/6Z3GHV37YBGZVPXTIWYNHSAAIU/",
+          "thumb": "https://www.chosun.com/resizer/v2/QGBRZMLOH5BR5ESEYLDE4GKE5E.jpg?auth=e3a707cb5f400a8f367d339dbb0baff5cd279d09b570ffcaeab6bd6cc7e06b4a&smart=true&width=973&height=547"
         },
         {
-          "title": "中 로비안트 ‘로봇 두뇌’ 1.2조 유치… 韓 5년 예산 7배",
-          "url": "https://www.chosun.com/economy/tech_it/2027/01/02/J4TDF7RSRJCCTFGLZRELMEBHRI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GUZGEZRZMUZDIYJWGIZGEODFGA.jpg?auth=7688a6725a37437c9807f48a0a5f73e69efe244f9e5c20016febbdeaf4452ed3&smart=true&width=860&height=573"
+          "title": "트럼프, 새해 첫날부터 안보회의… 이란 공격 임박했나",
+          "url": "https://www.chosun.com/international/us/2027/01/02/LL3UEES37JDUNORQZ4ME5LE55Q/",
+          "thumb": "https://www.chosun.com/resizer/v2/QPRNSUKBFVODLE2FS4ANJ3LIWA.jpg?auth=0dc8fa8db179da4965a6ec0d85ea8a612ada848a7e15039bfed910c4f18a2ce2&smart=true&width=3182&height=2121"
         },
         {
-          "title": "급여 막힌 노바티스 ‘플루빅토’, 1400억 韓 방사성의약품 투자 시험대",
-          "url": "https://www.chosun.com/economy/science/2027/01/02/MFSTOOJTHFQTMNRSHA2DAODGGE/",
-          "thumb": "https://www.chosun.com/resizer/v2/23IISES36OZXNRJSJT25MJY6I4.jpg?auth=342146c5e4867b453e196f03ecf8778c92af0e6ec86444cf3529b3128636a77e&smart=true&width=900&height=700"
+          "title": "장나라도 울고 시청자도 울었다..故최불암→김현이, 유독 이별 많았던 2026년 [종합]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MMYDCMRXGVSTCYJYMRQWKNDFMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GIYWKYJUG5RDINZXGVTDMZBZGQ.jpg?auth=556d9248cdf347f1c3a59e816029265c78e9a4183dfef01b4338a25360d53c2a&smart=true&width=650&height=568"
         },
         {
-          "title": "[산업X파일] 유통업계, 뒤늦은 한파에 ‘안도의 한숨’ 쉬지만...겨울 성수기 만회는 어려울 듯",
-          "url": "https://www.chosun.com/economy/market_trend/2027/01/02/WMGH3SQO3FEJRJQQWAGQOTQASU/",
-          "thumb": "https://www.chosun.com/resizer/v2/62MASZVEIFDWJIFWZFA7WFDQYM.JPG?auth=9d46ed7e8d30397244ffea67db8e5bede857fda05d79a1dc7fe9f70533967484&smart=true&width=2875&height=1828"
+          "title": "남극에서 맞은 ‘빨간 날’",
+          "url": "https://www.chosun.com/national/weekend/2027/01/02/4KHQ7GQMWNDNPKNZRTOELDHJ7A/",
+          "thumb": "https://www.chosun.com/resizer/v2/PGJKW5VW3ZAYXEOJAJCRYFDJLQ.jpg?auth=c7ddbb7ee24af3e218cc14cb25c066599bd13853400902a3981e97abdc2dbf8f&smart=true&width=1000&height=563"
         },
         {
-          "title": "[오늘의 와인] 새해 첫 36초, 포도 12알에 행운을 담아… 로저 구라트 브뤼 밀레짐",
-          "url": "https://www.chosun.com/economy/market_trend/2027/01/02/MVRGKMBZME3WCYLGMJRDEN3DGU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GY3WEOBUMVRTCZDCGVRTKZTEGA.jpg?auth=f7bfe9e70e336e40d7ebd570d1d2ca1aa5c233ad93e5ed2140f14f2803277f7c&smart=true&width=640&height=1998"
+          "title": "대부업도 막힌 저신용자… 年 금리 수천% 불법 사금융으로",
+          "url": "https://www.chosun.com/economy/stock-finance/2027/01/02/G5RTMNTGMFSDAM3DMQYDIMLEGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GJQTQMRZHE4TIOJSMVQTKZTCGU.jpg?auth=9b6057f8d2e254994ce2efc78e3fa8d48ca55c0755b7e29cf6717f7960d70894&smart=true&width=1665&height=944"
         }
       ]
     },
@@ -179,6 +179,21 @@
       "cat": "방송",
       "press_url": "https://media.naver.com/press/055",
       "items": [
+        {
+          "title": "북 \"미사일 요격 성공\"…대형함 선체도 공개",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919873&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20270102/202255656_1280.jpg"
+        },
+        {
+          "title": "김민석은 '통합 행보'…장동혁은 '피켓 시위'",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919871&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20270102/202255655_1280.jpg"
+        },
+        {
+          "title": "\"양극화 총력 대응…다른 목소리 귀 기울일 것\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919870&plink=RSSLINK&cooper=RSSREADER",
+          "thumb": "https://img.sbs.co.kr/newimg/news/20270102/202255654_1280.jpg"
+        },
         {
           "title": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726&plink=RSSLINK&cooper=RSSREADER",
@@ -198,21 +213,6 @@
           "title": "새해 맞은 양당…김민석은 통합 행보·장동혁은 피켓 시위",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919712&plink=RSSLINK&cooper=RSSREADER",
           "thumb": "https://img.sbs.co.kr/newimg/news/20270101/202255611_1280.jpg"
-        },
-        {
-          "title": "신년사서 \"양극화 총력 대응…다른 목소리 귀 기울일 것\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919711&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20270101/202255593_1280.jpg"
-        },
-        {
-          "title": "국회 탄핵소추단 \"조희대 측 '격려금 무관' 주장은 궤변\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919675&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20270101/202255552_1280.jpg"
-        },
-        {
-          "title": "민주당 \"수출 호황에도 격차 여전…정부와 양극화 대책 구체화\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919674&plink=RSSLINK&cooper=RSSREADER",
-          "thumb": "https://img.sbs.co.kr/newimg/news/20270101/202255551_1280.jpg"
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "반쯤 닫힌 '취업문', 그 틈 비집으려면...AI가 바꿔 놓은 '채용 기준'",
-          "url": "https://www.mt.co.kr/tech/2027/01/02/2026123110145959072",
+          "title": "나만 보던 농구팀 앱, 아이들 골 장면 넣었더니…SKT 홍보맨의 AI 개발기",
+          "url": "https://www.mt.co.kr/tech/2027/01/02/2026122716442538220",
           "thumb": ""
         },
         {
-          "title": "\"밤에도 햇빛 든다면\" 우주거울 띄워 현실로 만든다[월드콘]",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2026123008165063694",
+          "title": "'어벤져스: 둠스데이', 1위 독주에 누적 514만 돌파...'신병 더 무비' 3위 다크호스 [박스오피스]",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207117274830",
           "thumb": ""
         },
         {
-          "title": "'왜 유튜브만 하냐고?' 이대호·윤석민 스타들의 방송활동 반갑다! 2027년 딱 한 가지 더해진다면",
-          "url": "https://www.mt.co.kr/sports/2027/01/02/2026123116111731962",
+          "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+          "url": "https://www.mt.co.kr/world/2027/01/02/2027010206581519352",
           "thumb": ""
         },
         {
-          "title": "정년보장 교수의 시대가 끝나가고 있다 [PADO]",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010117242337213",
+          "title": "\"눈썹문신 받았다가 부작용 생기면 어쩌지?\"…올해 보험 의무화되는 곳들",
+          "url": "https://www.mt.co.kr/finance/2027/01/02/2026123116150045957",
           "thumb": ""
         },
         {
-          "title": "인간 대신 일하라고 만들었는데…106년 전 탄생한 '로봇'[뉴스속오늘]",
-          "url": "https://www.mt.co.kr/society/2027/01/02/2027010115311531220",
+          "title": "AI에 대본 맡겼다가 인생이 달라졌다…연기 지망생에서 AI 연구원으로",
+          "url": "https://www.mt.co.kr/tech/2027/01/02/2026122716234453713",
           "thumb": ""
         },
         {
-          "title": "AI가 일자리를 모두 차지하면 사람은 무엇을 할까 [PADO]",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010117385047660",
+          "title": "새해 시작은 헬스장 등록부터? 요즘 2030이 대신 달려간 곳",
+          "url": "https://www.mt.co.kr/future/2027/01/02/2026123115372283678",
           "thumb": ""
         },
         {
-          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-          "url": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
+          "title": "\"이게 제일 싸요\" AI 믿고 결제까지 턱턱?...검수는 '필수', 허점도 있었다",
+          "url": "https://www.mt.co.kr/tech/2027/01/02/2026123110383330886",
           "thumb": ""
         }
       ]
@@ -395,23 +395,18 @@
       "press_url": "https://media.naver.com/press/079",
       "items": [
         {
-          "title": "文, 김민석에 \"단결 우선\"…탄핵반발 대학생 소통 당부",
-          "url": "https://www.nocutnews.co.kr/news/6630149",
+          "title": "꿈꾸던 의사가 되었나요…은둔청년은 어떻게 밖으로 나왔나",
+          "url": "https://www.nocutnews.co.kr/news/6629871",
+          "thumb": ""
+        },
+        {
+          "title": "\"선택적 분노\"…탄핵 역풍 키운 與 설화",
+          "url": "https://www.nocutnews.co.kr/news/6630156",
           "thumb": ""
         },
         {
           "title": "\"날씨라도 도와줬으면\"…새해 첫날도 제주 기름과 사투",
           "url": "https://www.nocutnews.co.kr/news/6630126",
-          "thumb": ""
-        },
-        {
-          "title": "강신철, 국방장관 사상 첫 전투기 '직접 지휘비행'",
-          "url": "https://www.nocutnews.co.kr/news/6630074",
-          "thumb": ""
-        },
-        {
-          "title": "\"이정현, 하고 싶어도 공소취소 못해…여건 안돼\"",
-          "url": "https://www.nocutnews.co.kr/news/6630098",
           "thumb": ""
         },
         {
@@ -427,6 +422,11 @@
         {
           "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…1명 병원 이송",
           "url": "https://www.nocutnews.co.kr/news/6630164",
+          "thumb": ""
+        },
+        {
+          "title": "강신철, 국방장관 사상 첫 전투기 '직접 지휘비행'",
+          "url": "https://www.nocutnews.co.kr/news/6630074",
           "thumb": ""
         }
       ]
