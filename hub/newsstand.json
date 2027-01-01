@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 02일 00:17",
+  "updated_at": "01월 02일 01:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,26 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 난관 극복할 수 있어\"(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20270101059552009",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/10/19/PAP20261019262601009_P2.jpg"
+        },
+        {
+          "title": "영국, 새해부터 '흡연 없는 세대' 법 시행…평생 담배 못산다(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20270101061851085",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/04/23/PEP20260423192801009_P2.jpg"
+        },
+        {
+          "title": "'여소야대' 美 새의회 모레 출범…민주 결전 태세, 공화 딜레마",
+          "url": "https://www.yna.co.kr/view/AKR20270102000800071",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102000800071_01_i_P2.jpg"
+        },
+        {
+          "title": "인천 옹진 대설주의보 해제",
+          "url": "https://www.yna.co.kr/view/AKR20270102000700527",
+          "thumb": ""
+        },
         {
           "title": "트럼프 \"압도적 초강대국 美지위 확고히…美기세 이제 막 시작\"",
           "url": "https://www.yna.co.kr/view/AKR20270101071000071",
@@ -20,26 +40,6 @@
         {
           "title": "논산·공주·계룡에 대설주의보",
           "url": "https://www.yna.co.kr/view/AKR20270102000200527",
-          "thumb": ""
-        },
-        {
-          "title": "[알림] 연합뉴스 콘텐츠 저작권 고지",
-          "url": "https://www.yna.co.kr/view/AKR20270102000100011",
-          "thumb": ""
-        },
-        {
-          "title": "유럽서 새해맞이 폭죽 쏘다 최소 4명 사망(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270101061651082",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2027/01/01/PEP20270101102901009_P2.jpg"
-        },
-        {
-          "title": "KTX 진입중인 서울역 선로에 들어간 20대 남성 중상(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270101070151004",
-          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510760001300_P2.jpg"
-        },
-        {
-          "title": "전북 순창에 대설주의보…김제는 해제",
-          "url": "https://www.yna.co.kr/view/AKR20270101070400527",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "“정말 대단한 미인” 韓 10억 에이스 아내 미모, 일본까지 소문났다…아내+딸 깜짝 공개→“다들 딸이 나 닮으면 안 된다고”",
-          "url": "https://www.chosun.com/sports/baseball/2027/01/02/HBQTAM3FGIZDAYRWMM2DQYRRMU/",
-          "thumb": "https://www.chosun.com/resizer/v2/MQYTQYTCHFSTENDBMNRDKMBSGY.jpg?auth=62caceadd8ea30d1ffa3a301ff5beb0fbdcd30f62340eaa43ef8bf09ad5cb7e3&smart=true&width=530&height=611"
+          "title": "'♥사야 쌍둥이 임신' 심형탁, 쌍둥이 성별 발표에 '찐텐' \"만세!\"",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GFSDCYJYGM3GKZJSMI2WGY3DGA/",
+          "thumb": "https://www.chosun.com/resizer/v2/G5RWIYLBMEYDSNBXGZSTKYRTMI.png?auth=503dab81c301209e53cf52e948d915388d486d1dd63d04525f4c5de61431142a&smart=true&width=650&height=358"
         },
         {
-          "title": "[사설] 국민 70% “北 무력 도발 가능성” 근거 없는 불안 아니다",
-          "url": "https://www.chosun.com/opinion/editorial/2027/01/02/3THAGAEN4BGLVKOWLP4GULADKE/",
-          "thumb": "https://www.chosun.com/resizer/v2/ZDE6TPU7KZHVJBCJUSLP7GJWHE.jpg?auth=2a5da9610ad1a4a142fc7808767ab5eade03b34aad8b1f37e46f8e0c247ccb41&smart=true&width=3134&height=1763"
+          "title": "'비키니 차림'으로 테니스 치는 미녀, 대체 누구야...뜨거운 남심 사로잡았다",
+          "url": "https://www.chosun.com/sports/sports_general/2027/01/02/MNSDSOBVGUYDGODEMQ2TIZRXGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GE4DIZJRMI3TOOBXGRTGGYLCHE.png?auth=8dbf630b6853088f071fd1b6b6d958ea32856a549a43a74f078fae5b45a88a80&smart=true&width=530&height=591"
         },
         {
-          "title": "[팔면봉] 국민 절반 이상 반대하는데, 與 “탄핵으로 민주주의 바로 세우겠다”. 외",
-          "url": "https://www.chosun.com/opinion/palmyeonbong/2027/01/02/WNBXXGW4SRHHJCQTEIFE5VJFCU/",
-          "thumb": ""
+          "title": "변우석, ‘연기대상 불참’하고 팬미팅 참석하더니..새해맞이 비하인드 대방출",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MNRTONDGG5SWINLCMUZDSOBUGA/",
+          "thumb": "https://www.chosun.com/resizer/v2/GNQTKYRVMMYDKNDEGBSGEYZUGM.png?auth=824f23484aeddf45b69e0bfc53ae8edc3841c871fe78699979eb9b3109f6ef14&smart=true&width=440&height=590"
         },
         {
-          "title": "[사설] “탄핵 싸움에 모든 걸 걸자” 與 대표부터 ‘모든 것’ 걸기를",
-          "url": "https://www.chosun.com/opinion/editorial/2027/01/02/7ZQRS3ERSBAMNJYXTVU65L2GKE/",
-          "thumb": "https://www.chosun.com/resizer/v2/SDQKTSK4ZJHSNFENNWHHBL32KM.jpg?auth=8f788340dd4f3f351850e1debea8c84251273f7d0729316506cabe05acf5ea5a&smart=true&width=3553&height=1998"
+          "title": "“북핵 위협 느껴” 75%  “한국도 핵 가져야” 74%",
+          "url": "https://www.chosun.com/politics/opinion-poll/2027/01/02/UG6PDY7JG5B5XCTTJT5WXA6VSE/",
+          "thumb": "https://www.chosun.com/resizer/v2/G5RDIZJTGJRTMZBUHE4GIY3EGY.jpg?auth=dde7ccafc7dbad73a60eaaf8d8ee30b4b49ad1f449e290754d8bf325b349ae24&smart=true&width=1512&height=1000"
         },
         {
-          "title": "우승하고 MVP 후보가 팀을 떠났다? 'FC서울 우승 주역' 정승원은 왜 돌연 계약해지를 결정했을까?",
-          "url": "https://www.chosun.com/sports/football/2027/01/02/G43GCNZRHBSGKM3DMEZTGNJRHA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GY3TSN3GGEYTMN3CMZSWGM3EHA.jpg?auth=dfdd5ee18081480a682635b8df6aae922ada7f23e30fafcdbcfb5a31346eecf9&smart=true&width=650&height=432"
+          "title": "지난해 수출 1조1931억달러 신기록",
+          "url": "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
+          "thumb": "https://www.chosun.com/resizer/v2/YUNZ7CI3VNEPRAOOKQUSRSWQMU.jpg?auth=cb376061032f8802f904525f2dbac329176f7a8ae84282a4e361b478d103f0c5&smart=true&width=3176&height=1786"
         },
         {
-          "title": "“가장 좋아하는 밤은 그와 함께…” 엉덩이 운동에 푹 빠진 미녀 약혼녀, 사이영상 출신 에이스와 달콤한 사생활 공개",
-          "url": "https://www.chosun.com/sports/world-baseball/2027/01/02/GMYDIMZZG5QTSYZZGA4TEY3CMM/",
-          "thumb": "https://www.chosun.com/resizer/v2/MM3WEZRQGRRGIYTGMJSTINTFGQ.jpg?auth=d98e1f4ef82984342e8db83e69d6162cf45786f2e406538ea2c4a983db42123e&smart=true&width=624&height=501"
+          "title": "“지역·진영 아닌 민주주의 지키려 모였어요”",
+          "url": "https://www.chosun.com/national/national_general/2027/01/02/KMTNG65Z7NAOVCDW2N2ZUV6B2U/",
+          "thumb": "https://www.chosun.com/resizer/v2/JDGJQ2L3FFA6JNRPCYXBA6FONI.JPG?auth=740146cf8347bce92fee077601c28b0de43babbce6a4e06cc51547f6f879dc45&smart=true&width=3307&height=1860"
         },
         {
-          "title": "이엘, 인왕산 자락 3층 집 최초공개→코쿤, '도플갱어' 삶에 깜짝",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GNSTQMJZGFTGGZJTMRQTIZTFGU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GY4DQMJYMUYWIMRUHA3TEYTEME.png?auth=72b8862276db2ffc49ba1e94436cca447738991a22691767bf5200d221254c14&smart=true&width=650&height=355"
+          "title": "보이지 않는 ‘세금’ 직장인 사회보험료 월급의 10% 첫 돌파",
+          "url": "https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/",
+          "thumb": "https://www.chosun.com/resizer/v2/IURM5NEIKRCUHNVAX6H42BQQLM.png?auth=9e6c5141fdd2bb5251e31e46ca04133ee7c2bb6584d08ba35a15584c336f93e2&smart=true&width=780&height=683"
         }
       ]
     },
@@ -309,6 +309,16 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "트럼프 \"美 유일의 초강대국으로…이제 막 시작했을 뿐\"",
+          "url": "https://www.mt.co.kr/world/2027/01/02/2027010200401237528",
+          "thumb": ""
+        },
+        {
+          "title": "교황 새해 첫 미사 메시지…\"권력 숭배로는 구원 못 얻어\"",
+          "url": "https://www.mt.co.kr/world/2027/01/02/2027010200185337478",
+          "thumb": ""
+        },
+        {
           "title": "이현중의 뭉클한 새해 인사 \"관심과 응원 덕분에 먼 타지에서도 외롭지 않았다\"... NBA 도전은 계속된다",
           "url": "https://www.mt.co.kr/sports/2027/01/02/2027010123205890281",
           "thumb": ""
@@ -332,16 +342,6 @@
           "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입",
           "url": "https://www.mt.co.kr/estate/2027/01/01/2027010122232813577",
           "thumb": ""
-        },
-        {
-          "title": "테슬라 또 가격 인상…4999만원짜리 모델Y는 그대로, 왜?",
-          "url": "https://www.mt.co.kr/industry/2027/01/01/2027010121532590233",
-          "thumb": ""
-        },
-        {
-          "title": "전국 곳곳 대설주의보…서울·경기 한파특보 지속",
-          "url": "https://www.mt.co.kr/society/2027/01/01/2027010122181694255",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "서울대 구글메일 개인정보 유출…도서관 해킹 한 달여 만",
-          "url": "https://www.fnnews.com/news/202701011131324334",
+          "title": "트럼프 \"이란 추가 공습 임박 안해\"…군사행동 여지는 남겨",
+          "url": "https://www.fnnews.com/news/202701011304194816",
           "thumb": ""
         },
         {
-          "title": "강원 청소년 집회 파악 의혹 논란…도교육청·경찰 \"안전 차원\"[초유의 대법원장 탄핵]",
-          "url": "https://www.fnnews.com/news/202701011214250016",
+          "title": "새해 첫날 제주에 강풍·풍랑특보…육상 4곳·해상 3곳",
+          "url": "https://www.fnnews.com/news/202701011309587834",
           "thumb": ""
         },
         {
-          "title": "개금종합사회복지관, '그린토피아' 3개년 성과발표회",
-          "url": "https://www.fnnews.com/news/202701011230428983",
+          "title": "日다카이치 \"올해는 적극재정 원년\" 3000조 투자 본격화",
+          "url": "https://www.fnnews.com/news/202701011235164674",
           "thumb": ""
         },
         {
-          "title": "새해 첫날 여주서 SUV가 1톤 화물차 들이받아…조수석 60대 중상",
-          "url": "https://www.fnnews.com/news/202701011236136226",
+          "title": "나신평, 비에스한양 'BBB+' 신규 평가…\"PF 보증 자기자본 두 배\" [fn마켓워치]",
+          "url": "https://www.fnnews.com/news/202701011329243460",
           "thumb": ""
         },
         {
-          "title": "李대통령, 새해 첫 일정 현충원 참배…\"함께 성장하는 대한민국\"",
-          "url": "https://www.fnnews.com/news/202701011239005602",
+          "title": "\"차에서 한 거, 이것도 쎄요?\"…웃으며 폭로 저울질한 박나래 전 매니저 녹취 파문",
+          "url": "https://www.fnnews.com/news/202701010943073636",
           "thumb": ""
         },
         {
-          "title": "[신년사] 정재헌 SKT CEO \"통신 전 영역 혁신…AI 사업화 본격 확대\"",
-          "url": "https://www.fnnews.com/news/202701010933283998",
+          "title": "중학생 4만원·고등학생 8만원? 일본에선 세뱃돈 얼마나 줄까[재팬인사이드]",
+          "url": "https://www.fnnews.com/news/202701011338482605",
           "thumb": ""
         },
         {
-          "title": "민주당 부산시당, 오는 4일 '2027년 신년 단배식'",
-          "url": "https://www.fnnews.com/news/202701011254378601",
+          "title": "진천상산교회 '진천 상산초'에 교복 교환권 증정",
+          "url": "https://www.fnnews.com/news/202701011359076604",
           "thumb": ""
         }
       ]
@@ -415,11 +415,6 @@
           "thumb": ""
         },
         {
-          "title": "서울역 진입하던 KTX, 사상사고로 정차…\"선로 무단진입\"",
-          "url": "https://www.nocutnews.co.kr/news/6630161",
-          "thumb": ""
-        },
-        {
           "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
           "url": "https://www.nocutnews.co.kr/news/6630146",
           "thumb": ""
@@ -427,6 +422,11 @@
         {
           "title": "한준호 장관, 서울대 철학과?…행안부 \"전임자 프로필\"",
           "url": "https://www.nocutnews.co.kr/news/6630138",
+          "thumb": ""
+        },
+        {
+          "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…1명 병원 이송",
+          "url": "https://www.nocutnews.co.kr/news/6630164",
           "thumb": ""
         }
       ]
