@@ -128,6 +128,32 @@ html[data-theme="dark"] svg text{fill:#c9ced8}
 html[data-theme="dark"] svg text[fill="#fff"]{fill:#ffffff}
 html[data-theme="dark"] svg text[fill="#5e5ce6"]{fill:#a5b4fc}
 html[data-theme="dark"] svg line{stroke:#2a2f3a}
+
+/* Mobile fix 2027-01-01: prevent right-edge clipping on phones */
+html,body{overflow-x:hidden}
+.grid>*{min-width:0}
+.card{min-width:0}
+.tbl-wrap{-webkit-overflow-scrolling:touch}
+@media(max-width:599px){
+ .grid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .total-box{flex-wrap:wrap;padding:16px;gap:8px}
+ .total-box .cap{font-size:16px}
+ .total-box .big{font-size:44px}
+ .split{margin-left:0;font-size:14px}
+ .state{font-size:15px}
+ .state th,.state td{padding:10px 6px}
+ .key{grid-template-columns:1fr;padding:14px 16px}
+ .key .rows{font-size:14px}
+ .key .lab{min-width:96px}
+ .legend{font-size:13px;gap:14px;justify-content:flex-start}
+ .tbl{min-width:0;font-size:12px}
+ .tbl th,.tbl td{padding:7px 4px}
+ .tbl th:nth-child(3),.tbl td:nth-child(3),.tbl th:nth-child(5),.tbl td:nth-child(5){display:none}
+ .hist{font-size:12px;min-width:560px}
+ .hist th,.hist td{padding:7px 6px}
+ .widget .big{font-size:30px}
+ h1{font-size:30px}
+}
 </style><link rel="stylesheet" href="../common-ui.css?v=202612242010"><script defer src="../common-ui.js?v=202701011340" data-mode="normal" data-hub="../hub/"></script></head><body>
 <div class="page">
 <div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><button id="reload" type="button">↻ 최신 스냅샷</button></div>
@@ -237,7 +263,7 @@ function render(d){
   var qoqV=prev?(q.deliveries/prev.deliveries-1)*100:null;
   var yoyV=yoyQ?(q.deliveries/yoyQ.deliveries-1)*100:null;
   function cell(v){return v===null?"—":'<span class="'+(v>=0?"up":"down")+'">'+pct(v)+'</span>';}
-  return "<tr><td>"+q.quarter+"</td><td><b>"+fmt(q.deliveries)+"</b></td><td>"+fmt(q.deliveries/3)+"</td><td>"+fmt(q.production)+"</td><td>"+fmt(q.model3y)+"</td><td>"+fmt(q.other)+"</td><td>"+cell(qoqV)+"</td><td>"+cell(yoyV)+"</td></tr>";
+  return "<tr><td>"+q.quarter+"</td><td><b>"+fmt(q.deliveries)+"</b></td><td>"+fmt(q.production)+"</td><td>"+fmt(q.model3y)+"</td><td>"+fmt(q.other)+"</td><td>"+cell(qoqV)+"</td><td>"+cell(yoyV)+"</td></tr>";
  }).join("");
  var histHead=series.map(function(r){return "<th>"+shortDate(r.date)+"</th>"}).join("");
  function histRow(label,cls,key){
