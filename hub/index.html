@@ -853,6 +853,139 @@ html[data-theme="white"] .eng-card .qarrow{background:var(--parchment);border-co
 html[data-theme="white"] .eng-card .dwho{background:var(--parchment);border-color:var(--line)}
 @media(max-width:599px){.eng-card .qrow{grid-template-columns:36px minmax(0,max-content) 36px;column-gap:6px}.eng-card .qrow .qtext{margin-left:14px}.eng-card .dline{font-size:18px}.eng-card .dwho{min-width:20px;font-size:11px;margin-right:6px}}
 @media(min-width:600px) and (max-height:700px){.eng-card .dline{font-size:21px}}
+/* 영어표현 대화 좌우 배치 (2027-01-01) */
+.eng-card .qrow{width:100%;grid-template-columns:44px minmax(0,1fr) 44px}
+.eng-card .qrow .qtext{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:stretch}
+.eng-card .dcol{display:block;padding:9px 14px 10px;border-radius:16px;border:1px solid rgba(167,139,250,.22);background:rgba(167,139,250,.09)}
+.eng-card .dcol.b{border-color:rgba(253,164,175,.22);background:rgba(253,164,175,.08)}
+.eng-card .dcol .kline{display:block;margin:5px 0 0 48px;font-size:14px;font-weight:600;line-height:1.35;opacity:.72}
+.eng-card .issue-sum{display:none}
+html[data-theme="white"] .eng-card .dcol{background:rgba(0,0,0,.035)}
+html[data-theme="white"] .eng-card .dcol.b{background:rgba(0,0,0,.035)}
+@media(max-width:599px){.eng-card .qrow{grid-template-columns:36px minmax(0,1fr) 36px;column-gap:6px}.eng-card .qrow .qtext{margin-left:10px;column-gap:10px}.eng-card .dcol{padding:8px 10px;border-radius:12px}.eng-card .dline{font-size:17px}.eng-card .dcol .kline{font-size:12px;margin-left:42px}}
+@media(min-width:600px) and (max-height:700px){.eng-card .dline{font-size:20px}.eng-card .dcol{padding:7px 12px 8px}}
+
+/* 아날로그 시계 확대, 디지털 삭제, 날짜·요일만 (2027-01-01) */
+.aclock svg{width:clamp(104px,8.5vw,120px)}
+.aclock .adigital,#wclock.adigital{display:none !important}
+.aclock .tzdate{font-size:14px;margin-top:6px}
+@media(max-width:1100px){.aclock svg{width:110px}}
+@media(max-width:599px){.aclock svg{width:76px}.aclock .tzdate{font-size:11px;margin-top:4px}}
+@media(max-height:620px){.aclock svg{width:96px}}
+
+/* 허브 전체 글자 확대 (2027-01-01) */
+.wlabel,.widget .src{font-size:14px}
+.tzlabel{font-size:13px;padding:3px 10px}
+.wxsmall{font-size:15px}
+.wplay-btn{font-size:15.5px;padding:8px 16px}
+.wplay-meta{font-size:12.5px}
+.issue-label{font-size:14px}
+.eng-card .dline{font-size:25px}
+.eng-card .dcol .kline{font-size:15.5px}
+.glabel{font-size:14px}
+.grid.compact a.card .t,.grid a.card .t,.card .t,.t{font-size:15px;line-height:1.15}
+.grid.compact a.card .icon,.grid a.card .icon{width:26px;height:26px;margin-bottom:3px}
+.grid.compact a.card .icon svg,.grid a.card .icon svg{width:16px;height:16px}
+.card .s,.s{font-size:13.5px}
+.theme-seg button{font-size:13.5px;padding:6px 12px}
+.radio button{font-size:15px}
+.radio .rname{font-size:13.5px}
+footer{font-size:13px}
+.content{gap:8px}
+.glabel{padding-top:0;margin-top:0}
+.eng-card .dcol{padding-top:7px;padding-bottom:8px}
+.grid.compact a.card .icon,.grid a.card .icon{width:22px;height:22px}
+@media(max-width:599px){.wlabel,.widget .src{font-size:13px}.glabel{font-size:13px}.grid.compact a.card .t,.grid a.card .t,.card .t,.t{font-size:13.5px}.grid.compact a.card .icon,.grid a.card .icon{width:30px;height:30px;margin-bottom:4px}.card .s,.s{font-size:12.5px}.eng-card .dline{font-size:18px}.eng-card .dcol .kline{font-size:13px}.wxsmall{font-size:13px}.wplay-btn{font-size:13px}}
+@media(min-width:600px) and (max-height:700px){.eng-card .dline{font-size:22px}.card .t,.t{font-size:15px}.glabel{font-size:13px}}
+
+/* 영어표현 A·B 따로 듣기 (2027-01-01) */
+.eng-card .dcol{cursor:pointer;transition:border-color .15s,background .15s}
+.eng-card .dcol:hover{border-color:rgba(196,181,253,.55)}
+.eng-card .dcol.b:hover{border-color:rgba(253,164,175,.55)}
+.eng-card.playing .qtext[data-part="0"] .dcol.a,.eng-card.playing .qtext[data-part=""] .dcol.a{border-color:rgba(196,181,253,.85);background:rgba(167,139,250,.20)}
+.eng-card.playing .qtext[data-part="1"] .dcol.b,.eng-card.playing .qtext[data-part=""] .dcol.b{border-color:rgba(253,164,175,.85);background:rgba(253,164,175,.18)}
+
+/* 영어표현 카테고리 크게 왼쪽 (2027-01-01) */
+.eng-card .qrow{grid-template-columns:auto 44px minmax(0,1fr) 44px;column-gap:14px}
+.eng-card .qcat{font-size:clamp(28px,2.6vw,38px);font-weight:850;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;background:linear-gradient(90deg,#38bdf8,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:599px){.eng-card{min-width:0;overflow:hidden}.eng-card .qmain{min-width:0}.eng-card .qrow{grid-template-columns:auto 36px minmax(0,1fr) 36px;column-gap:6px;min-width:0}.eng-card .qcat{font-size:17px}.eng-card .qrow .qtext{margin-left:0;column-gap:8px;min-width:0}.eng-card .dcol{min-width:0;padding:7px 8px;overflow-wrap:break-word}.eng-card .dline{font-size:16.5px}.eng-card .dcol .kline{margin-left:0}}
+
+/* 영어표현 영역 확대 (2027-01-01) */
+.eng-card{padding:16px 20px}
+.eng-card .issue-label{font-size:15px}
+.eng-card .qcat{font-size:clamp(34px,3vw,44px)}
+.eng-card .dcol{padding:14px 18px 16px;border-radius:18px}
+.eng-card .dline{font-size:30px;line-height:1.3}
+.eng-card .dcol .kline{font-size:17px;margin-top:7px}
+.content{gap:6px}
+.aclock svg{width:clamp(100px,8vw,112px)}
+.grid.compact a.card .icon,.grid a.card .icon{width:20px;height:20px}
+@media(max-width:599px){.eng-card{padding:12px}.eng-card .qcat{font-size:19px}.eng-card .dcol{padding:10px}.eng-card .dline{font-size:18px}.eng-card .dcol .kline{font-size:14px}.aclock svg{width:76px}.grid.compact a.card .icon,.grid a.card .icon{width:30px;height:30px}}
+@media(min-width:600px) and (max-height:700px){.eng-card .dline{font-size:24px}.eng-card .dcol{padding:10px 14px 12px}}
+
+/* 한 화면 유지 조정 (2027-01-01) */
+.content{gap:4px}
+.eng-card{padding:12px 20px}
+.grid.compact a.card .icon,.grid a.card .icon{width:18px;height:18px}
+@media(max-width:599px){.eng-card{padding:12px}.aclock svg{width:64px}.tzlabel{font-size:11px;padding:2px 7px}.wxmain{flex-wrap:wrap}#wtemp{font-size:26px}.wxcond{font-size:16px}.grid.compact a.card .icon,.grid a.card .icon{width:30px;height:30px}}
+
+/* 영어 호버 밑줄 제거, 아날로그 더 크게 (2027-01-01) */
+.eng-card .qtext:hover,.eng-card .dline:hover,.eng-card .dcol:hover{text-decoration:none}
+.aclock svg{width:clamp(118px,9.5vw,138px)}
+.widget{padding-top:10px;padding-bottom:10px}
+.analog-clocks{margin-top:2px}
+.aclock .acity{margin-bottom:2px}
+.aclock .tzdate{margin-top:2px}
+.grid a.card .s{display:none}
+@media(max-width:1100px){.aclock svg{width:124px}}
+@media(max-width:599px){.aclock svg{width:72px}.widgets{min-width:0}.widget{min-width:0;overflow:hidden}.wxsmall{white-space:normal}.content{max-width:100vw;overflow-x:clip}}
+@media(max-height:620px){.aclock svg{width:104px}}
+
+/* 아날로그 최대 확대 (2027-01-01) */
+.content{position:relative}
+.theme-seg{position:absolute;top:2px;right:16px;z-index:600;margin-bottom:0}
+.aclock svg{width:clamp(132px,11vw,162px)}
+@media(max-width:1100px){.aclock svg{width:140px}}
+@media(max-width:599px){.aclock svg{width:78px}.window{max-width:100vw;overflow-x:clip}.content{box-sizing:border-box;width:100%}.grid{min-width:0}.grid a.card{min-width:0}.eng-card .dline{overflow-wrap:anywhere}}
+@media(max-height:620px){.aclock svg{width:112px}}
+
+/* LA 아날로그 시계 추가 (2027-01-01) */
+.analog-clocks{gap:4px}
+.aclock svg{width:clamp(108px,9vw,136px)}
+@media(max-width:1100px){.aclock svg{width:112px}}
+@media(max-width:599px){.aclock svg{width:52px}.aclock .tzdate{font-size:10px}}
+@media(max-height:620px){.aclock svg{width:100px}}
+
+/* 카드 박스 제거, 아이폰 아이콘 확대 (2027-01-01) */
+.grid a.card{background:transparent !important;border:0 !important;box-shadow:none !important}
+.grid.compact a.card .icon,.grid a.card .icon{width:28px;height:28px;margin-bottom:4px}
+.grid.compact a.card .icon svg,.grid a.card .icon svg{width:17px;height:17px}
+@media(max-width:599px){
+.widgets{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.fxwidget{grid-column:1/-1}
+.widget{min-width:0;overflow:hidden}
+.analog-clocks{min-width:0}.aclock{min-width:0}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.grid.compact a.card .icon,.grid a.card .icon{width:46px;height:46px;border-radius:14px;margin-bottom:5px}
+.grid.compact a.card .icon svg,.grid a.card .icon svg{width:26px;height:26px}
+.grid a.card .icon .glyph{font-size:22px}
+.grid.compact a.card .t,.grid a.card .t{font-size:13.5px}
+.eng-card .qarrow{width:32px;height:32px}
+.eng-card .qcat{font-size:16px}
+.eng-card .dline{font-size:15.5px}
+.eng-card .dcol{padding:6px}
+}
+
+/* 영어표현 위아래 간격 유지 (2027-01-01) */
+.eng-card{margin-top:10px;margin-bottom:10px}
+.grid.compact a.card .icon,.grid a.card .icon{width:26px;height:26px}
+@media(max-width:599px){.eng-card{margin-top:8px;margin-bottom:8px}.grid.compact a.card .icon,.grid a.card .icon{width:46px;height:46px}}
+
+/* 바로가기 영역 큰 박스 (2027-01-01) */
+.grid{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);border-radius:20px;padding:10px 14px}
+html[data-theme="white"] .grid{border-color:rgba(0,0,0,.10);background:rgba(0,0,0,.025)}
+@media(max-width:599px){.grid{padding:10px;border-radius:16px}}
+
 </style>
 <div id="hub-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><div class="gate-card" id="gateCard">
 <div class="gate-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg></div>
@@ -867,10 +1000,10 @@ html[data-theme="white"] .eng-card .dwho{background:var(--parchment);border-colo
 
 <div class="window">
 <div class="content"><div class="radio" id="radioBox"><button id="radioBtn" type="button" aria-label="랜덤 라디오 재생">📻 랜덤 라디오</button><span class="rname" id="radioName"></span><button class="rstop" id="radioStop" type="button" aria-label="라디오 중단">■</button></div><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="true">Dark</button><button type="button" data-theme-value="white" aria-pressed="false">White</button></div><div class="widgets">
-<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="analog-clocks"><div class="aclock"><div class="acity"><span class="tzlabel">서울</span></div><svg viewBox="0 0 200 200" role="img" aria-label="서울 아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="rgba(255,255,255,.55)" stroke-width="3"/><g class="aticks"></g><line id="ahSeoul" x1="100" y1="100" x2="100" y2="54" stroke="#f4f4f6" stroke-width="8" stroke-linecap="round"/><line id="amSeoul" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><line id="asSeoul" x1="100" y1="114" x2="100" y2="28" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#fb7185"/><circle cx="100" cy="100" r="3" fill="#fff"/></svg><div class="adigital" id="wclock">--:--</div><span class="tzdate" id="wdaySeoul"></span></div><div class="aclock"><div class="acity"><span class="tzlabel">뉴욕</span></div><svg viewBox="0 0 200 200" role="img" aria-label="뉴욕 아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="rgba(255,255,255,.55)" stroke-width="3"/><g class="aticks"></g><line id="ahNy" x1="100" y1="100" x2="100" y2="54" stroke="#f4f4f6" stroke-width="8" stroke-linecap="round"/><line id="amNy" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><line id="asNy" x1="100" y1="114" x2="100" y2="28" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#fb7185"/><circle cx="100" cy="100" r="3" fill="#fff"/></svg><div class="adigital" id="wclockNy">--:--</div><span class="tzdate" id="wdayNy"></span></div></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
+<div class="widget clockwidget" id="clockwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="큰 시계 보기"><div class="wlabel"><span>시계</span><span class="src" id="wdate"></span></div><div class="analog-clocks"><div class="aclock"><div class="acity"><span class="tzlabel">서울</span></div><svg viewBox="0 0 200 200" role="img" aria-label="서울 아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="rgba(255,255,255,.55)" stroke-width="3"/><g class="aticks"></g><line id="ahSeoul" x1="100" y1="100" x2="100" y2="54" stroke="#f4f4f6" stroke-width="8" stroke-linecap="round"/><line id="amSeoul" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><line id="asSeoul" x1="100" y1="114" x2="100" y2="28" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#fb7185"/><circle cx="100" cy="100" r="3" fill="#fff"/></svg><div class="adigital" id="wclock">--:--</div><span class="tzdate" id="wdaySeoul"></span></div><div class="aclock"><div class="acity"><span class="tzlabel">뉴욕</span></div><svg viewBox="0 0 200 200" role="img" aria-label="뉴욕 아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="rgba(255,255,255,.55)" stroke-width="3"/><g class="aticks"></g><line id="ahNy" x1="100" y1="100" x2="100" y2="54" stroke="#f4f4f6" stroke-width="8" stroke-linecap="round"/><line id="amNy" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><line id="asNy" x1="100" y1="114" x2="100" y2="28" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#fb7185"/><circle cx="100" cy="100" r="3" fill="#fff"/></svg><div class="adigital" id="wclockNy">--:--</div><span class="tzdate" id="wdayNy"></span></div><div class="aclock"><div class="acity"><span class="tzlabel">LA</span></div><svg viewBox="0 0 200 200" role="img" aria-label="LA analog clock"><circle cx="100" cy="100" r="94" fill="#141821" stroke="rgba(255,255,255,.55)" stroke-width="3"/><g class="aticks"></g><line id="ahLa" x1="100" y1="100" x2="100" y2="54" stroke="#f4f4f6" stroke-width="8" stroke-linecap="round"/><line id="amLa" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><line id="asLa" x1="100" y1="114" x2="100" y2="28" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#fb7185"/><circle cx="100" cy="100" r="3" fill="#fff"/></svg><div class="adigital" id="wclockLa">--:--</div><span class="tzdate" id="wdayLa"></span></div></div><div class="wpop clockpop" id="clockpop" role="tooltip"><div class="cdate" id="cdate"></div><svg width="216" height="216" viewBox="0 0 200 200" role="img" aria-label="아날로그 시계"><circle cx="100" cy="100" r="94" fill="#141821" stroke="#343b4a" stroke-width="2"/><g id="cticks"></g><line id="chour" x1="100" y1="100" x2="100" y2="52" stroke="#f4f4f6" stroke-width="6" stroke-linecap="round"/><line id="cmin" x1="100" y1="100" x2="100" y2="34" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line id="csec" x1="100" y1="112" x2="100" y2="28" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#fb7185"/><circle cx="100" cy="100" r="2.5" fill="#fff"/></svg><div class="calhead"><b id="caltitle"></b><span>● 공휴일</span></div><div class="calgrid" id="calgrid"></div></div></div>
 <div class="widget weather" id="weather" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="용인 날씨 상세 보기"><div class="wlabel"><span>날씨 · 용인</span><span class="src">ECMWF</span></div><div class="wxmain"><span id="wtemp"><span class="wicon wx-partly" role="img" aria-label="날씨">🌤️</span>--<span class="unit">°C</span></span><span class="wxcond" id="wcondBig"></span></div><div class="wxsmall"><span id="wcond">불러오는 중</span><span id="wairSmall"></span></div><div class="wplay-row"><button class="wplay-btn" id="wxPlayBtn" type="button" aria-pressed="false" aria-label="날씨 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="wxPlayMeta"></span></div><div class="wpop" id="wpop" role="tooltip">상세 날씨 불러오는 중</div></div>
 <div class="widget fxwidget" id="fxwidget" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-label="증시 상세 보기"><div class="wlabel"><span>증시</span><span class="src" id="fxupd"></span></div><div class="fxgrid" id="fxgrid"><div><span>S&P 500</span><b>--</b></div><div><span>나스닥</span><b>--</b></div><div><span>반도체</span><b>--</b></div></div><div class="wplay-row"><button class="wplay-btn" id="mktPlayBtn" type="button" aria-pressed="false" aria-label="증시 브리핑 음성 재생">▶ 브리핑 듣기</button><span class="wplay-meta" id="mktPlayMeta"></span></div><div class="wpop fxpop" id="fxpop" role="tooltip">증시 상세 불러오는 중</div></div>
-</div><div class="quote issue-card eng-card" id="quote" title="문장을 클릭하면 영어 음성으로 읽어줍니다"><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label" id="qlabeltext">오늘의 영어표현</span></div><div class="qrow"><button class="qarrow" id="qprev" type="button" aria-label="이전 영어표현">‹</button><div class="qtext issue-title" id="qtext" lang="en" role="button" tabindex="0" aria-label="영어표현 듣기"></div><button class="qarrow" id="qnext" type="button" aria-label="다음 영어표현">›</button></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div></div><div class="grid" id="grid">
+</div><div class="quote issue-card eng-card" id="quote" title="문장을 클릭하면 영어 음성으로 읽어줍니다"><div class="qmain issue-main" id="qmain"><div class="qlabel"><span class="issue-label" id="qlabeltext">오늘의 영어표현</span></div><div class="qrow"><div class="qcat" id="qcat"></div><button class="qarrow" id="qprev" type="button" aria-label="이전 영어표현">‹</button><div class="qtext issue-title" id="qtext" lang="en" role="button" tabindex="0" aria-label="영어표현 듣기"></div><button class="qarrow" id="qnext" type="button" aria-label="다음 영어표현">›</button></div><div class="issue-sum"><span class="qen" id="qen"></span> <span class="qauthor" id="qauthor"></span></div></div></div><div class="grid" id="grid">
 <div class="glabel">증시 · 투자</div>
 <a class="card wide" style="--i:0" href="../" target="_self"><div class="icon g-blue"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><div><div class="t">미국 종목 실시간 차트</div><div class="s">메인 대시보드</div></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
 <a class="card" style="--i:1" href="https://companiesmarketcap.com/" target="_self"><div class="icon g-purple"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.6 5.6 3.6 9S14.4 18.5 12 21c-2.4-2.5-3.6-5.6-3.6-9S9.6 5.5 12 3z"/></svg></div><div class="t long">CompaniesMarketCap</div><div class="s">글로벌 시가총액 순위</div></a>
@@ -903,7 +1036,7 @@ html[data-theme="white"] .eng-card .dwho{background:var(--parchment);border-colo
 <a class="card" style="--i:25" href="../clock/" target="_self"><div class="icon g-blue"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div class="t">탁상시계</div><div class="s">시간·온도·환율</div></a>
 </div></div></div><footer>자주 여는 페이지 · 접속 기록(IP·대략적 위치·기기)이 저장됩니다</footer>
 <script>var w="";
-function tick(){var n=new Date(),h=n.getHours(),hh=String(h).padStart(2,"0"),mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("wclock").textContent=hh+":"+mm;document.getElementById("wdate").textContent="";document.getElementById("wdaySeoul").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+w+"요일";var np={};new Intl.DateTimeFormat("ko-KR",{timeZone:"America/New_York",month:"numeric",day:"numeric",weekday:"long",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(n).forEach(function(x){np[x.type]=x.value;});document.getElementById("wclockNy").textContent=String(parseInt(np.hour,10)%24).padStart(2,"0")+":"+np.minute;document.getElementById("wdayNy").textContent=np.month+"월 "+np.day+"일 "+np.weekday;var sec=n.getSeconds()+n.getMilliseconds()/1000,nh=parseInt(np.hour,10)%24,nm=parseInt(np.minute,10);function arot(id,deg){var e=document.getElementById(id);if(e)e.setAttribute("transform","rotate("+deg+" 100 100)");}arot("ahSeoul",((h%12)+n.getMinutes()/60)*30);arot("amSeoul",(n.getMinutes()+sec/60)*6);arot("asSeoul",sec*6);arot("ahNy",((nh%12)+nm/60)*30);arot("amNy",(nm+sec/60)*6);arot("asNy",sec*6);}tick();setInterval(tick,250);
+function tick(){var n=new Date(),h=n.getHours(),hh=String(h).padStart(2,"0"),mm=String(n.getMinutes()).padStart(2,"0"),ss=String(n.getSeconds()).padStart(2,"0");w=["일","월","화","수","목","금","토"][n.getDay()];document.getElementById("wclock").textContent=hh+":"+mm;document.getElementById("wdate").textContent="";document.getElementById("wdaySeoul").textContent=(n.getMonth()+1)+"월 "+n.getDate()+"일 "+w+"요일";var np={};new Intl.DateTimeFormat("ko-KR",{timeZone:"America/New_York",month:"numeric",day:"numeric",weekday:"long",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(n).forEach(function(x){np[x.type]=x.value;});document.getElementById("wclockNy").textContent=String(parseInt(np.hour,10)%24).padStart(2,"0")+":"+np.minute;document.getElementById("wdayNy").textContent=np.month+"월 "+np.day+"일 "+np.weekday;var lp={};new Intl.DateTimeFormat("ko-KR",{timeZone:"America/Los_Angeles",month:"numeric",day:"numeric",weekday:"long",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(n).forEach(function(x){lp[x.type]=x.value;});document.getElementById("wclockLa").textContent=String(parseInt(lp.hour,10)%24).padStart(2,"0")+":"+lp.minute;document.getElementById("wdayLa").textContent=lp.month+"\uc6d4 "+lp.day+"\uc77c "+lp.weekday;var sec=n.getSeconds()+n.getMilliseconds()/1000,nh=parseInt(np.hour,10)%24,nm=parseInt(np.minute,10);function arot(id,deg){var e=document.getElementById(id);if(e)e.setAttribute("transform","rotate("+deg+" 100 100)");}arot("ahSeoul",((h%12)+n.getMinutes()/60)*30);arot("amSeoul",(n.getMinutes()+sec/60)*6);arot("asSeoul",sec*6);arot("ahNy",((nh%12)+nm/60)*30);arot("amNy",(nm+sec/60)*6);arot("asNy",sec*6);var lh=parseInt(lp.hour,10)%24,lm=parseInt(lp.minute,10);arot("ahLa",((lh%12)+lm/60)*30);arot("amLa",(lm+sec/60)*6);arot("asLa",sec*6);}tick();setInterval(tick,250);
 (function(){var codes={0:"맑음",1:"대체로 맑음",2:"부분적으로 흐림",3:"흐림",45:"안개",48:"안개",51:"약한 이슬비",53:"이슬비",55:"강한 이슬비",56:"어는 이슬비",57:"어는 이슬비",61:"약한 비",63:"비",65:"강한 비",66:"어는 비",67:"어는 비",71:"약한 눈",73:"눈",75:"강한 눈",77:"싸락눈",80:"소나기",81:"소나기",82:"강한 소나기",85:"눈 소나기",86:"눈 소나기",95:"뇌우",96:"우박 동반 뇌우",99:"우박 동반 뇌우"};var icons={0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌧️",56:"🌧️",57:"🌧️",61:"🌦️",63:"🌧️",65:"🌧️",66:"🌧️",67:"🌧️",71:"🌨️",73:"❄️",75:"❄️",77:"🌨️",80:"🌦️",81:"🌧️",82:"⛈️",85:"🌨️",86:"❄️",95:"⛈️",96:"⛈️",99:"⛈️"};function wxClass(c){if(c===0)return"wx-sun";if(c===1||c===2)return"wx-partly";if(c===3)return"wx-cloud";if(c===45||c===48)return"wx-fog";if(c>=51&&c<=57)return"wx-drizzle";if(c===82||c>=95)return"wx-storm";if((c>=71&&c<=77)||c===85||c===86)return"wx-snow";if((c>=61&&c<=67)||c===80||c===81)return"wx-rain";return"wx-partly";}
 fetch("https://api.open-meteo.com/v1/forecast?latitude=37.313&longitude=127.080&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=6&timezone=Asia%2FSeoul&models=ecmwf_ifs025").then(function(r){return r.json();}).then(function(j){var c=j.current,dy=j.daily;document.getElementById("wtemp").innerHTML='<span class="wicon '+wxClass(c.weather_code)+'" role="img" aria-label="'+(codes[c.weather_code]||"날씨")+'" title="'+(codes[c.weather_code]||"날씨")+'">'+(icons[c.weather_code]||"🌡️")+'</span>'+c.temperature_2m.toFixed(1)+'<span class="unit">°C</span>';document.getElementById("wcondBig").textContent=codes[c.weather_code]||"";document.getElementById("wcond").textContent="최고 "+Math.round(dy.temperature_2m_max[0])+"° · 최저 "+Math.round(dy.temperature_2m_min[0])+"° · 습도 "+c.relative_humidity_2m+"%";
 
@@ -1095,12 +1228,12 @@ document.getElementById("grid").addEventListener("pointermove",function(e){var c
 function setState(on){speaking=on;box.classList.toggle("playing",on);}
 function stop(){if(audio){audio.onended=null;audio.onerror=null;audio.pause();audio.removeAttribute("src");audio.load();audio=null;}if("speechSynthesis" in window)speechSynthesis.cancel();setState(false);}
 function voiceFor(prefix){var vs=speechSynthesis.getVoices();for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.toLowerCase().indexOf(prefix)===0)return vs[i];}return null;}
-function speakFallback(){if(!("speechSynthesis" in window)){setState(false);return;}speechSynthesis.cancel();setState(true);[item[0],item[2]].forEach(function(t,i){var en=new SpeechSynthesisUtterance(t);en.lang="en-US";en.voice=voiceFor("en");en.pitch=i?1.15:0.9;if(i===1){en.onend=function(){setState(false);};en.onerror=function(){setState(false);};}speechSynthesis.speak(en);});}
+var curPart=null;function speakFallback(part){if(!("speechSynthesis" in window)){setState(false);curPart=null;return;}speechSynthesis.cancel();setState(true);var list=part===0?[[item[0],0]]:part===1?[[item[2],1]]:[[item[0],0],[item[2],1]];list.forEach(function(pair,li){var en=new SpeechSynthesisUtterance(pair[0]);en.lang="en-US";en.voice=voiceFor("en");en.pitch=pair[1]?1.15:0.9;if(li===list.length-1){en.onend=function(){setState(false);curPart=null;};en.onerror=function(){setState(false);curPart=null;};}speechSynthesis.speak(en);});}
 function pad(n){return (n<10?"0":"")+n;}
-function playAudio(){var n3=("00"+qidx).slice(-3),files=["audio/da"+n3+".mp3","audio/db"+n3+".mp3"],step=0;function next(){if(step>=files.length){audio=null;setState(false);return;}audio=new Audio(files[step++]);audio.preload="auto";audio.onended=next;audio.onerror=function(){audio=null;speakFallback();};var pr=audio.play();if(pr&&pr.catch)pr.catch(function(){if(speaking){audio=null;speakFallback();}});}next();}
-function speak(e){if(e&&!e.isTrusted)return;if(speaking){stop();return;}setState(true);playAudio();}
-function render(){item=DIALOGUES[qidx];document.getElementById("qtext").innerHTML="<span class=\"dline a\"><span class=\"dwho\">A</span>"+item[0]+"</span><span class=\"dline b\"><span class=\"dwho\">B</span>"+item[2]+"</span>";document.getElementById("qen").innerHTML="<span class=\"kline\">A. "+item[1]+"</span><span class=\"kline\">B. "+item[3]+"</span>";document.getElementById("qauthor").textContent=item[4];var isToday=qidx===todayIdx;document.getElementById("qlabeltext").textContent=isToday?"오늘의 영어표현":"영어표현";}function move(d){stop();qidx=(qidx+d+DIALOGUES.length)%DIALOGUES.length;render();}render();document.getElementById("qprev").addEventListener("click",function(e){e.stopPropagation();move(-1);});document.getElementById("qnext").addEventListener("click",function(e){e.stopPropagation();move(1);});
-var qmain=document.getElementById("qmain");if(qmain){qmain.style.cursor="pointer";qmain.addEventListener("click",function(e){if(e.target.closest(".qarrow"))return;e.stopPropagation();speak(e);});}box.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"){e.preventDefault();move(-1);}else if(e.key==="ArrowRight"){e.preventDefault();move(1);}});window.addEventListener("beforeunload",stop);window.addEventListener("pagehide",stop);document.addEventListener("visibilitychange",function(){if(document.hidden)stop();});})();</script>
+function playAudio(part){var n3=("00"+qidx).slice(-3),all=["audio/da"+n3+".mp3","audio/db"+n3+".mp3"],files=part===0?[all[0]]:part===1?[all[1]]:all,step=0;function next(){if(step>=files.length){audio=null;setState(false);curPart=null;return;}audio=new Audio(files[step++]);audio.preload="auto";audio.onended=next;audio.onerror=function(){audio=null;speakFallback(part);};var pr=audio.play();if(pr&&pr.catch)pr.catch(function(){if(speaking){audio=null;speakFallback(part);}});}next();}
+function speak(e,part){if(e&&!e.isTrusted)return;if(part===undefined)part=null;if(speaking&&curPart===part){stop();curPart=null;return;}if(speaking)stop();curPart=part;document.getElementById("qtext").setAttribute("data-part",part===null?"":String(part));setState(true);playAudio(part);}
+function render(){item=DIALOGUES[qidx];document.getElementById("qtext").innerHTML="<span class=\"dcol a\" title=\"A \ubb38\uc7a5 \ub4e3\uae30\"><span class=\"dline a\"><span class=\"dwho\">A</span>"+item[0]+"</span><span class=\"kline\">"+item[1]+"</span></span><span class=\"dcol b\" title=\"B \ubb38\uc7a5 \ub4e3\uae30\"><span class=\"dline b\"><span class=\"dwho\">B</span>"+item[2]+"</span><span class=\"kline\">"+item[3]+"</span></span>";document.getElementById("qen").innerHTML="";document.getElementById("qauthor").textContent="";var isToday=qidx===todayIdx;document.getElementById("qcat").textContent=item[4];document.getElementById("qlabeltext").textContent=isToday?"\uc624\ub298\uc758 \uc601\uc5b4\ud45c\ud604":"\uc601\uc5b4\ud45c\ud604";}function move(d){stop();qidx=(qidx+d+DIALOGUES.length)%DIALOGUES.length;render();}render();document.getElementById("qprev").addEventListener("click",function(e){e.stopPropagation();move(-1);});document.getElementById("qnext").addEventListener("click",function(e){e.stopPropagation();move(1);});
+var qmain=document.getElementById("qmain");if(qmain){qmain.style.cursor="pointer";qmain.addEventListener("click",function(e){if(e.target.closest(".qarrow"))return;e.stopPropagation();var col=e.target.closest(".dcol");speak(e,col?(col.classList.contains("b")?1:0):null);});}box.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"){e.preventDefault();move(-1);}else if(e.key==="ArrowRight"){e.preventDefault();move(1);}});window.addEventListener("beforeunload",stop);window.addEventListener("pagehide",stop);document.addEventListener("visibilitychange",function(){if(document.hidden)stop();});})();</script>
 <script>
 (function(){try{var data=JSON.stringify({path:location.pathname,ref:document.referrer||"",lang:navigator.language||"",screen:screen.width+"x"+screen.height,tz:(Intl.DateTimeFormat().resolvedOptions().timeZone||""),platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||""});var url="https://macmini.taild5b271.ts.net:8443/log";if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([data],{type:"text/plain"}));}else{fetch(url,{method:"POST",body:data,headers:{"Content-Type":"text/plain"},keepalive:true,mode:"cors"}).catch(function(){});}}catch(e){}})();
 </script>
