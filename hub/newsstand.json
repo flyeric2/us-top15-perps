@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 02일 01:17",
+  "updated_at": "01월 02일 02:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,21 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "충성파 환경청장에 유엔대사 대행 겸임시킨 트럼프…민주 \"망신\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102001800071",
+          "thumb": "https://img.yna.co.kr/photo/ap/2026/06/30/PAP20260630114601009_P2.jpg"
+        },
+        {
+          "title": "충남 태안·홍성서부에 대설경보",
+          "url": "https://www.yna.co.kr/view/AKR20270102001300527",
+          "thumb": ""
+        },
+        {
+          "title": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오",
+          "url": "https://www.yna.co.kr/view/AKR20270102001100072",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102001100072_01_i_P2.jpg"
+        },
         {
           "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 난관 극복할 수 있어\"(종합2보)",
           "url": "https://www.yna.co.kr/view/AKR20270101059552009",
@@ -25,21 +40,6 @@
         {
           "title": "인천 옹진 대설주의보 해제",
           "url": "https://www.yna.co.kr/view/AKR20270102000700527",
-          "thumb": ""
-        },
-        {
-          "title": "트럼프 \"압도적 초강대국 美지위 확고히…美기세 이제 막 시작\"",
-          "url": "https://www.yna.co.kr/view/AKR20270101071000071",
-          "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/30/PRU20261230082901009_P2.jpg"
-        },
-        {
-          "title": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
-          "url": "https://www.yna.co.kr/view/AKR20270101070800108",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2027/01/01/PAF20270101061801009_P2.jpg"
-        },
-        {
-          "title": "논산·공주·계룡에 대설주의보",
-          "url": "https://www.yna.co.kr/view/AKR20270102000200527",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "'♥사야 쌍둥이 임신' 심형탁, 쌍둥이 성별 발표에 '찐텐' \"만세!\"",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GFSDCYJYGM3GKZJSMI2WGY3DGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5RWIYLBMEYDSNBXGZSTKYRTMI.png?auth=503dab81c301209e53cf52e948d915388d486d1dd63d04525f4c5de61431142a&smart=true&width=650&height=358"
+          "title": "트럼프 “압도적 초강대국으로서 마땅히 누려야 할 지위 확고히 할 것”",
+          "url": "https://www.chosun.com/international/international_general/2027/01/02/MY2TSN3FGIZDANJRGAZGGZRWGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/MM3WCYZSGVRTCZJXGM3GCMJQHE.jpg?auth=4ac224a3ebba01ff4957e01ad7f0b993e3adffe2fb9a3b03856a445df7e538eb&smart=true&width=4786&height=3631"
         },
         {
-          "title": "'비키니 차림'으로 테니스 치는 미녀, 대체 누구야...뜨거운 남심 사로잡았다",
-          "url": "https://www.chosun.com/sports/sports_general/2027/01/02/MNSDSOBVGUYDGODEMQ2TIZRXGQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/GE4DIZJRMI3TOOBXGRTGGYLCHE.png?auth=8dbf630b6853088f071fd1b6b6d958ea32856a549a43a74f078fae5b45a88a80&smart=true&width=530&height=591"
+          "title": "팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'...계약서까지 꺼낸 고정운 전 김포 감독의 울분 \"해명 약속 못지키니 차라리 고소하라더라\"",
+          "url": "https://www.chosun.com/sports/football/2027/01/02/GZTDKNJTMY4WIM3EGI4GEN3GGI/",
+          "thumb": "https://www.chosun.com/resizer/v2/HAZGEMLDMI3TQYZWHE4TAMRQGQ.jpg?auth=e342ef961c9743e994e9f8b166f949e0dfaf3cc81712d8a2b160be717dafbc44&smart=true&width=647&height=364"
         },
         {
-          "title": "변우석, ‘연기대상 불참’하고 팬미팅 참석하더니..새해맞이 비하인드 대방출",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MNRTONDGG5SWINLCMUZDSOBUGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GNQTKYRVMMYDKNDEGBSGEYZUGM.png?auth=824f23484aeddf45b69e0bfc53ae8edc3841c871fe78699979eb9b3109f6ef14&smart=true&width=440&height=590"
+          "title": "'60억 용산집' 사미자, 5억 원 손실까지 준비..\"내겐 그저 짐 덩어리\"",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MI4DQZJYGZTGEZBYMMYDGOJUGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/G26ZLKYH65E2PGDFYD7MQ4GLDU.JPG?auth=baf6b39c848854ec651592ad8e1b4a5b537f21cd2208028ae077424e24e6eb32&smart=true&width=859&height=483"
         },
         {
-          "title": "“북핵 위협 느껴” 75%  “한국도 핵 가져야” 74%",
-          "url": "https://www.chosun.com/politics/opinion-poll/2027/01/02/UG6PDY7JG5B5XCTTJT5WXA6VSE/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5RDIZJTGJRTMZBUHE4GIY3EGY.jpg?auth=dde7ccafc7dbad73a60eaaf8d8ee30b4b49ad1f449e290754d8bf325b349ae24&smart=true&width=1512&height=1000"
+          "title": "ソ・ボムジュンは満喫、チェ・ジョンヒョプは放心…サウナフルコースで両極端の反応",
+          "url": "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/57OMXIIEWVENXB6MPWVCFH2L7M/",
+          "thumb": "https://www.chosun.com/resizer/v2/GYYTSZJZGUYTAMZUGFRGMMLGHE.png?auth=1ef87e9b6c0641ac3ffcc23510f9077003a318e110976218a1004184fa4fcb03&smart=true&width=650&height=355"
         },
         {
-          "title": "지난해 수출 1조1931억달러 신기록",
-          "url": "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
-          "thumb": "https://www.chosun.com/resizer/v2/YUNZ7CI3VNEPRAOOKQUSRSWQMU.jpg?auth=cb376061032f8802f904525f2dbac329176f7a8ae84282a4e361b478d103f0c5&smart=true&width=3176&height=1786"
+          "title": "서범준 즐기고, '횹사마' 채종협 넋 나가고.. 사우나 풀코스 극과 극 반응",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GUZTAYZSMNRGCOLEGQ4GKOBYGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/GYYTSZJZGUYTAMZUGFRGMMLGHE.png?auth=1ef87e9b6c0641ac3ffcc23510f9077003a318e110976218a1004184fa4fcb03&smart=true&width=650&height=355"
         },
         {
-          "title": "“지역·진영 아닌 민주주의 지키려 모였어요”",
-          "url": "https://www.chosun.com/national/national_general/2027/01/02/KMTNG65Z7NAOVCDW2N2ZUV6B2U/",
-          "thumb": "https://www.chosun.com/resizer/v2/JDGJQ2L3FFA6JNRPCYXBA6FONI.JPG?auth=740146cf8347bce92fee077601c28b0de43babbce6a4e06cc51547f6f879dc45&smart=true&width=3307&height=1860"
+          "title": "'나홀로 상대 더그아웃 돌진' 전설의 난투극 주인공, 전격 은퇴 선언…\"영원히 감사합니다\"",
+          "url": "https://www.chosun.com/sports/world-baseball/2027/01/02/MRQTQZDEGA2TCZJQMJTDSY3CGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/GAYGKNZXGYYTIMBTMUZGGYRRG4.jpg?auth=0e3ad3905d38668e9ebf754f09ba4ffa475b64b0055da72641a6f099a42b4f1e&smart=true&width=700&height=466"
         },
         {
-          "title": "보이지 않는 ‘세금’ 직장인 사회보험료 월급의 10% 첫 돌파",
-          "url": "https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/",
-          "thumb": "https://www.chosun.com/resizer/v2/IURM5NEIKRCUHNVAX6H42BQQLM.png?auth=9e6c5141fdd2bb5251e31e46ca04133ee7c2bb6584d08ba35a15584c336f93e2&smart=true&width=780&height=683"
+          "title": "“군부 정권의 피 묻은 돈 받았다” 비 공연이 들춘 ‘미얀마 잔혹사’",
+          "url": "https://www.chosun.com/international/international_general/2027/01/02/WADEPPHZSJBXXHKGXSVBHT2DH4/",
+          "thumb": "https://www.chosun.com/resizer/v2/P2HTEDM4DNDP3JCC4PUODKSSKQ.jpg?auth=b7d51013341f84d3db0736736b03a8a097619d92983aee13eb03abc05b62cfa9&smart=true&width=540&height=304"
         }
       ]
     },
@@ -309,6 +309,16 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "'몸값이 너무 비싸' 이정후, '또' SF 트레이드 1순위 선정... \"1507억 계약서 벗어나고 싶을 것\"",
+          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010200542916984",
+          "thumb": ""
+        },
+        {
+          "title": "日 정상 오른 미야자키, '귀여운 양'으로 깜짝 변신... 특별한 새해 인사 \"항상 웃으며 최선 다하겠다\"",
+          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010201083030255",
+          "thumb": ""
+        },
+        {
           "title": "트럼프 \"美 유일의 초강대국으로…이제 막 시작했을 뿐\"",
           "url": "https://www.mt.co.kr/world/2027/01/02/2027010200401237528",
           "thumb": ""
@@ -332,16 +342,6 @@
           "title": "현대차 관세 15%→10% 낮아지나…트럼프 \"美공장 늘리면 인하 혜택\"",
           "url": "https://www.mt.co.kr/world/2027/01/01/2027010123492533328",
           "thumb": ""
-        },
-        {
-          "title": "이별 요구한 여친 살해하고 이틀간 한집에…30대 남성 체포",
-          "url": "https://www.mt.co.kr/society/2027/01/01/2027010122501266650",
-          "thumb": ""
-        },
-        {
-          "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입",
-          "url": "https://www.mt.co.kr/estate/2027/01/01/2027010122232813577",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "트럼프 \"이란 추가 공습 임박 안해\"…군사행동 여지는 남겨",
-          "url": "https://www.fnnews.com/news/202701011304194816",
+          "title": "\"혈관 잘못 찌르면…\" 응급실 뒤집어 놓은 전 지방의장 아들, 법정구속",
+          "url": "https://www.fnnews.com/news/202701011138326023",
           "thumb": ""
         },
         {
-          "title": "새해 첫날 제주에 강풍·풍랑특보…육상 4곳·해상 3곳",
-          "url": "https://www.fnnews.com/news/202701011309587834",
+          "title": "새해 첫날 제주 한림항 어선 2척 불…강풍에 불붙은 선박 표류(종합)",
+          "url": "https://www.fnnews.com/news/202701011444568976",
           "thumb": ""
         },
         {
-          "title": "日다카이치 \"올해는 적극재정 원년\" 3000조 투자 본격화",
-          "url": "https://www.fnnews.com/news/202701011235164674",
+          "title": "30년 전 만든 창업동아리 찾은 컴투스 송병준…후배 창업가 격려",
+          "url": "https://www.fnnews.com/news/202701011507166280",
           "thumb": ""
         },
         {
-          "title": "나신평, 비에스한양 'BBB+' 신규 평가…\"PF 보증 자기자본 두 배\" [fn마켓워치]",
-          "url": "https://www.fnnews.com/news/202701011329243460",
+          "title": "\"암으로 갈 뻔했다\" 털어놓은 유세윤…뜻밖의 건강이상 고백",
+          "url": "https://www.fnnews.com/news/202701011414517855",
           "thumb": ""
         },
         {
-          "title": "\"차에서 한 거, 이것도 쎄요?\"…웃으며 폭로 저울질한 박나래 전 매니저 녹취 파문",
-          "url": "https://www.fnnews.com/news/202701010943073636",
+          "title": "\"내딸 밥 먹는데 쓰레기를 치워?\"…19세 맥도날드 알바생에 음료 끼얹은 남성",
+          "url": "https://www.fnnews.com/news/202701011530151559",
           "thumb": ""
         },
         {
-          "title": "중학생 4만원·고등학생 8만원? 일본에선 세뱃돈 얼마나 줄까[재팬인사이드]",
-          "url": "https://www.fnnews.com/news/202701011338482605",
+          "title": "중국車 빗장 건 트럼프…中 \"단호한 대응\" 보복 예고",
+          "url": "https://www.fnnews.com/news/202701011516299991",
           "thumb": ""
         },
         {
-          "title": "진천상산교회 '진천 상산초'에 교복 교환권 증정",
-          "url": "https://www.fnnews.com/news/202701011359076604",
+          "title": "日반도체 설계인재 6600명 키운다..소니·히타치 등 11개사 맞손",
+          "url": "https://www.fnnews.com/news/202701011523310242",
           "thumb": ""
         }
       ]
