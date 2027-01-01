@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 01일 22:17",
+  "updated_at": "01월 01일 23:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,21 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
+          "url": "https://www.yna.co.kr/view/AKR20270101070100004",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510760001300_P2.jpg"
+        },
+        {
+          "title": "충남 당진·홍성동부에 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270101070000527",
+          "thumb": ""
+        },
+        {
+          "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
+          "url": "https://www.yna.co.kr/view/AKR20270101069900004",
+          "thumb": "https://img.yna.co.kr/photo/cms/2023/08/24/52/PCM20230824000052990_P2.jpg"
+        },
         {
           "title": "충남 부여·청양에 대설주의보",
           "url": "https://www.yna.co.kr/view/AKR20270101069700527",
@@ -26,21 +41,6 @@
           "title": "교황, 새해 첫날 미사서 \"권력 숭배로는 구원 못 얻어\"",
           "url": "https://www.yna.co.kr/view/AKR20270101069200108",
           "thumb": "https://img.yna.co.kr/photo/ap/2027/01/01/PAP20270101165401009_P2.jpg"
-        },
-        {
-          "title": "충남 서산에 대설주의보",
-          "url": "https://www.yna.co.kr/view/AKR20270101069300527",
-          "thumb": ""
-        },
-        {
-          "title": "호그와트는 옛말?…반세기 만에 영국 기숙학생 수 반토막",
-          "url": "https://www.yna.co.kr/view/AKR20270101068500085",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101068500085_01_i_P2.jpg"
-        },
-        {
-          "title": "이냐치오 카시스 스위스 대통령 취임…임기 1년",
-          "url": "https://www.yna.co.kr/view/AKR20270101068700082",
-          "thumb": "https://img.yna.co.kr/photo/reuters/2026/12/09/PRU20261209255401009_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,16 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "새해 첫날부터 전기가 ‘뚝’···대구·경북 정전 잇따라, 주민 큰 불편",
+          "url": "https://www.khan.co.kr/article/202701012222001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "레오 14세 교황, 새해 첫날 미사서 “권력 숭배와 기술 맹신 경계해야”",
+          "url": "https://www.khan.co.kr/article/202701012216001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "미 쿠바 공습 명분 된 ‘이란 드론 지원설’···이란 “거짓말”",
           "url": "https://www.khan.co.kr/article/202701012002001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -73,16 +83,6 @@
         {
           "title": "[사설]‘양극화 완화’ 다짐한 이 대통령 신년사, 정교한 정책으로 성과 내야",
           "url": "https://www.khan.co.kr/article/202701011810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
-          "url": "https://www.khan.co.kr/article/202701011757001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "쿠바 실권자 라울 카스트로 “모든 장애물 극복할 수 있어”",
-          "url": "https://www.khan.co.kr/article/202701011748011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "‘탄핵 철회 vs 헌재 승복’... AI에게 물어본 김민석",
-          "url": "https://www.chosun.com/politics/assembly/2027/01/01/3H6SMSB4K5GCNACUYEOAIOHHTQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/7KG7N6RSAFMRDDC5J5FWPRDD24.jpg?auth=aaa2f870e1c57b4831f972f9e91b67f8f5c7d58611951e7fdb20b6083717fdad&smart=true&width=3606&height=2414"
+          "title": "[속보] 서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
+          "url": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
+          "thumb": ""
         },
         {
-          "title": "\"하하→장원영, 커넥션 있어\" 딘딘, 2027 1월 1일부터 연예계 폭로",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GQ4TOMZXGQ4WMYZZGM4DGOJWMI/",
-          "thumb": "https://www.chosun.com/resizer/v2/GI4WKYRTGEYTAZTFGUYWKMBQGY.png?auth=fcebc5aacd3c00c4a8cbda40d37f657365791bd0feb6008acce586e8377502d5&smart=true&width=650&height=355"
+          "title": "신년부터 吳·韓 겨냥한 장동혁 “반드시 재징계, 뭘 통합하나”",
+          "url": "https://www.chosun.com/politics/assembly/2027/01/01/W3ON2KPTX5CDFBQB5EYY4N6F2A/",
+          "thumb": "https://www.chosun.com/resizer/v2/7HLUSAIR4RELDGRGQE7FO434RE.jpg?auth=1140235cf1109de8d3021e8ba28dfd90b886cf5a445030611ff43fb8eac0f19e&smart=true&width=1280&height=720"
         },
         {
-          "title": "'9세 연하♥' 은지원, 재혼한지 1년 됐는데..\"아직 신혼여행 못가\" 깜짝 고백(살림남2)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MY2DQZTGGBRDENDBGNSWIMDFMY/",
-          "thumb": "https://www.chosun.com/resizer/v2/HEYDQYJYMJTGKMJXMMZDQNDDGU.jpg?auth=9b8ae671af4e0215cfb6d4b6674545f3bb442d8779dc078e1530f3f485006876&smart=true&width=650&height=365"
+          "title": "고아라, 깜짝 '열애' 발표?..♥男과 손 꼭잡고 데이트 '럽스타' 공개 '파장'[핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MM2WEMZYHEZDANBQHA3TEM3BGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/HAYDCOLCGE4DAZJZMVSWIZLGHA.png?auth=d3c5db92e96d5aedde0c3fc0b8c9d806bc67016370c97adb61bdd6b185540fd1&smart=true&width=650&height=464"
         },
         {
-          "title": "주헌·정연, 사진 대결서 옷 맞춰입고 ‘연인’ 분위기..“오해하지 마세요” (‘그냥사람친구’)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GE3TAZJRGVSWGMLBMI4GMMJVGQ/",
-          "thumb": "https://www.chosun.com/resizer/v2/GQ2GMNBUGRSDGZDCG4ZTIYJTGQ.png?auth=f05019ef14dd9390c16f29d0a40ce71e74197ed6f2a3320cf0ea7f8e0fa84955&smart=true&width=650&height=363"
+          "title": "화사, 새해부터 뽐낸 수영복 자태..민낯에도 미모 여전 “27년도 바다 들 이길”",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GUZDKNZXMNRDIOJVGI4GKYRSMQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/ME3DMZRRHA3WGMJYME4TGYZSHE.png?auth=d1a5d19fb03bffb503b20c0d69da65ad9f1f66310812132b564c0240777b9fa8&smart=true&width=443&height=571"
         },
         {
-          "title": "'순간이동설'까지?..'이수만걸그룹' A2O LITE, 연말 시상식 무대 싹쓸이",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MMYTAMLCHEYTOY3DGMZDEOJTG4/",
-          "thumb": "https://www.chosun.com/resizer/v2/HAZGENDDHE2WENRWMFTGMN3EMI.png?auth=1baf0ed43082e690ceb583005a1566c6159494f1bf1a654a01869b46120bd04c&smart=true&width=650&height=356"
+          "title": "\"돈 들인 얼굴, 콧망울 다르잖아\" 이경실, 코 성형 전 사진 공개",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MQ4GGM3EMJTDGN3FGA2DKZBYGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/MM3TENZUMU3DANRVGNSTEYLEGU.png?auth=94f01bb3da74e49802634b8b8d3ad02316354673b90c80033d95b655500cc02f&smart=true&width=650&height=353"
         },
         {
-          "title": "\"미안하다\" 성시경, 동방신기 유노윤호 오해했다 공개 사과",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GNRDCYTGGA3TOMRTMY4TMMTBHE/",
-          "thumb": "https://www.chosun.com/resizer/v2/ME3DMODGGVTDKODEGJRDIMRXMI.png?auth=91e22a6bf2ef780028894ca75707e3b9ebe25c1db8e91fff101d06a220a64c95&smart=true&width=650&height=355"
+          "title": "'60억 용산집' 사미자, 5억 원 손실까지 마음 준비..\"내겐 그저 짐 덩어리\"",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MI4DQZJYGZTGEZBYMMYDGOJUGM/",
+          "thumb": "https://www.chosun.com/resizer/v2/G26ZLKYH65E2PGDFYD7MQ4GLDU.JPG?auth=baf6b39c848854ec651592ad8e1b4a5b537f21cd2208028ae077424e24e6eb32&smart=true&width=859&height=483"
         },
         {
-          "title": "'임신 중 촬영' 이하늬, 강철 엄마 맞네..딸 업고 설산까지 “둘째 업고 다시”",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/HBRTMZDDMQ4TMZTCGBRDKZDGGA/",
-          "thumb": "https://www.chosun.com/resizer/v2/GQ4GCNBYMIZDOMBQME2DSMZWGM.jpg?auth=3856344bb7b9639f2a283289319164dffd568d87f4489db8f5d5c8dbc6c400e5&smart=true&width=600&height=500"
+          "title": "에프엑스 빅토리아, 몰라보게 달라진 근황..파격 숏컷+올드한 스타일 '충격'[핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJSDOOBRMIYGEMZSGFSTQMZWMI/",
+          "thumb": "https://www.chosun.com/resizer/v2/GQZGMMTCMI3WKYRQMFSDAZTFGE.png?auth=e867931a84cc9256526152fddb5c920b97c98335b90237dcc3551b57d863a75c&smart=true&width=650&height=464"
         }
       ]
     },
@@ -266,6 +266,11 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "“아이들 줄 세워 뺨 때리더라”…분노한 히딩크, 유소년 코치 멱살 잡은 사연",
+          "url": "https://www.etnews.com/20270101000104",
+          "thumb": ""
+        },
+        {
           "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
           "url": "https://www.etnews.com/20270101000106",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
           "url": "https://www.etnews.com/20270101000088",
           "thumb": ""
-        },
-        {
-          "title": "정용진, 트럼프 신년행사 참석…머스크·루비오 등 美 정·재계 인사와 교류",
-          "url": "https://www.etnews.com/20270101000083",
-          "thumb": ""
         }
       ]
     },
@@ -309,7 +309,22 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "\"담배 없는 세대 시작\"…영국, 2009년 이후 출생자에 담배 판매 금지",
+          "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입",
+          "url": "https://www.mt.co.kr/estate/2027/01/01/2027010122232813577",
+          "thumb": ""
+        },
+        {
+          "title": "테슬라 또 가격 인상…4999만원짜리 모델Y는 그대로, 왜?",
+          "url": "https://www.mt.co.kr/industry/2027/01/01/2027010121532590233",
+          "thumb": ""
+        },
+        {
+          "title": "전국 곳곳 대설주의보…서울·경기 한파특보 지속",
+          "url": "https://www.mt.co.kr/society/2027/01/01/2027010122181694255",
+          "thumb": ""
+        },
+        {
+          "title": "하루 늦게 태어났을 뿐인데 평생 담배 못 산다…어느 나라길래",
           "url": "https://www.mt.co.kr/world/2027/01/01/2027010121581335037",
           "thumb": ""
         },
@@ -327,21 +342,6 @@
           "title": "[내일 날씨]새해 첫 주말 외출 땐 '중무장'…전국 한파 속 곳곳에 눈",
           "url": "https://www.mt.co.kr/society/2027/01/01/2027010120222479003",
           "thumb": ""
-        },
-        {
-          "title": "'김단비 18점 8R 10AS' 트리플더블급 활약, 강이슬도 더블더블... 우리은행, 선두 KB 잡고 0.5경기 차 맹추격",
-          "url": "https://www.mt.co.kr/sports/2027/01/01/2027010118040942370",
-          "thumb": ""
-        },
-        {
-          "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
-          "url": "https://www.mt.co.kr/policy/2027/01/01/2027010120262756883",
-          "thumb": ""
-        },
-        {
-          "title": "새해 첫날 휴식 반납한 김장훈…기름 덮친 제주 가며 \"점심 200인분 쏜다\"",
-          "url": "https://www.mt.co.kr/society/2027/01/01/2027010119364312573",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "강풍 뚫고 대만·김포서 온 새해 첫 손님… 감귤로 반긴 제주",
-          "url": "https://www.fnnews.com/news/202701011012137397",
+          "title": "울릉군 인근 시간당 5㎝ 이상 눈…울릉도·독도 대설경보",
+          "url": "https://www.fnnews.com/news/202701011127434936",
           "thumb": ""
         },
         {
-          "title": "강유정 문체부 장관 \"K-컬처 성장 이면의 문화 격차 좁히겠다\"",
-          "url": "https://www.fnnews.com/news/202701011008259988",
+          "title": "11년 끈 제2공항 갈등… '성산 의견 50%' vs '도민 1인 1표' [2027 제주를 움직일 10대 현안]",
+          "url": "https://www.fnnews.com/news/202701011105031286",
           "thumb": ""
         },
         {
-          "title": "동거하던 여자친구 흉기로 살해한 30대 남성 체포…결별 요구에 범행",
-          "url": "https://www.fnnews.com/news/202701011020165266",
+          "title": "[신년사] 한준호 행안장관 \"국민 생명·안전 최우선…새 형사사법체계 정착\"",
+          "url": "https://www.fnnews.com/news/202701011127299961",
           "thumb": ""
         },
         {
-          "title": "\"뱃살이라뇨?\" 제니, 새해 첫 게시물로 무결점 라인 공개… 논란 단숨에 종결",
-          "url": "https://www.fnnews.com/news/202701010951298415",
+          "title": "\"떡 절반 줄이고 '이것' 듬뿍 넣으세요\"…새해 떡국 혈당·나트륨 폭탄 피하는 법 [건강잇슈]",
+          "url": "https://www.fnnews.com/news/202701011012062499",
           "thumb": ""
         },
         {
-          "title": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
-          "url": "https://www.fnnews.com/news/202701011023591460",
+          "title": "김상욱 울산시장 신년사 \"새로운 광역시 30년은 시민과 함께\"",
+          "url": "https://www.fnnews.com/news/202701011111392263",
           "thumb": ""
         },
         {
-          "title": "PRS로 산 주식, 언제 채권으로 잡히나…회계기준원, 만기 정산 사례 공개 [fn마켓워치]",
-          "url": "https://www.fnnews.com/news/202701011007297236",
+          "title": "춘천 아파트 복도 전동휠체어서 불…4명 연기 마셔 병원 이송",
+          "url": "https://www.fnnews.com/news/202701011141445379",
           "thumb": ""
         },
         {
-          "title": "르노코리아, 새해 맞아 그랑콜레오스·필랑트 구매혜택 적용",
-          "url": "https://www.fnnews.com/news/202701011037343290",
+          "title": "신한여객, 영도구에 이웃돕기 사랑의 성금 1000만원 쾌척",
+          "url": "https://www.fnnews.com/news/202701011147572024",
           "thumb": ""
         }
       ]
@@ -397,6 +397,11 @@
         {
           "title": "文, 김민석에 \"단결 우선\"…탄핵반발 대학생 소통 당부",
           "url": "https://www.nocutnews.co.kr/news/6630149",
+          "thumb": ""
+        },
+        {
+          "title": "서울역 진입하던 KTX, 사상사고로 정차…\"선로 무단진입\"",
+          "url": "https://www.nocutnews.co.kr/news/6630161",
           "thumb": ""
         },
         {
@@ -415,18 +420,13 @@
           "thumb": ""
         },
         {
-          "title": "美쿠바공습 후 첫 메시지…라울 카스트로 \"장애물 극복\"",
-          "url": "https://www.nocutnews.co.kr/news/6630155",
+          "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
+          "url": "https://www.nocutnews.co.kr/news/6630146",
           "thumb": ""
         },
         {
           "title": "한준호 장관, 서울대 철학과?…행안부 \"전임자 프로필\"",
           "url": "https://www.nocutnews.co.kr/news/6630138",
-          "thumb": ""
-        },
-        {
-          "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
-          "url": "https://www.nocutnews.co.kr/news/6630146",
           "thumb": ""
         }
       ]
