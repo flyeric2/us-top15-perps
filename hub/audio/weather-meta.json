@@ -1,6 +1,7 @@
 {
-  "updated": "2027-01-01 19:55",
+  "updated": "2027-01-02 11:56",
   "slot": "오후",
   "voice": "avocado_v2:vdc_13210_ko_kr",
-  "ts": 1798800946
+  "provider": "Open-Meteo",
+  "ts": 1798858595
 }
