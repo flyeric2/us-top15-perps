@@ -23,6 +23,17 @@ h1{font-size:clamp(30px,4.2vw,52px);font-weight:500;letter-spacing:-.028em;margi
 .card h2{font-size:24px;font-weight:600;margin:0 0 4px}
 .card .desc{color:var(--sub);font-size:14px;line-height:1.6;margin-bottom:12px}
 .badge{display:inline-block;background:var(--lilac);color:var(--wine);border-radius:999px;padding:4px 8px;font-size:12px;font-weight:700;vertical-align:2px;margin-left:4px}
+.badge-corp{background:var(--violet);color:#fff}
+.badge-sole{background:var(--lagoon);color:#fff}
+.badge-personal{background:var(--wine);color:#fff}
+html[data-theme="dark"] .badge-corp{background:#6d28d9}
+.filterbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px}
+.filterbar .flabel{font-size:14px;font-weight:700;color:var(--sub)}
+.filter-seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border:1px solid var(--mist);border-radius:999px;background:var(--paper)}
+.filter-seg button{font:inherit;font-size:14px;font-weight:700;line-height:1;padding:10px 16px;border:0;border-radius:999px;background:transparent;color:var(--sub);cursor:pointer;min-height:44px}
+.filter-seg button[aria-pressed="true"]{background:var(--ink);color:var(--parchment)}
+.month .none{color:var(--sub);font-size:14px}
+@media(max-width:599px){.filter-seg button{font-size:13px;padding:10px 12px}}
 svg{width:100%;height:auto;display:block}
 .legend{display:flex;justify-content:flex-end;gap:24px;font-size:16px;margin:4px 0 8px;flex-wrap:wrap}
 .legend .line{display:inline-block;width:30px;border-top:3px solid;vertical-align:middle;margin-right:8px}
@@ -64,50 +75,78 @@ html,body{overflow-x:hidden}.card{min-width:0}.tbl-wrap{-webkit-overflow-scrolli
 <div class="page">
 <div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><button id="reload" type="button">↻ 최신 데이터</button></div>
 <h1>세금 납부 캘린더</h1>
-<div class="subtitle" id="subtitle">1년 12달 세금 신고·납부 일정을 한 화면에서 봅니다. 법정 기한 기준이며, 주말·공휴일이면 다음 평일로 미뤄집니다.</div>
+<div class="subtitle" id="subtitle">1년 12달 세금 신고·납부 일정을 법인사업자·개인사업자·개인으로 구분해 봅니다. 법정 기한 기준이며, 주말·공휴일이면 다음 평일로 미뤄집니다.</div>
 <div id="app"><div class="err" style="color:#8a8f98">불러오는 중…</div></div>
 </div>
 <script>
+var FILTER="all",DATA=null;
+var CAT_LABEL={corp:"법인사업자",sole:"개인사업자",personal:"개인"};
+function matchCat(i,f){return f==="all"||(i.cats||[]).indexOf(f)>=0;}
+function badges(i){
+ var c=i.cats||[];
+ if(c.length>=3)return '<span class="badge">공통</span>';
+ return c.map(function(k){return '<span class="badge badge-'+k+'">'+CAT_LABEL[k]+"</span>";}).join("");
+}
 function render(d){
+ DATA=d;
  var now=new Date(),cur=now.getMonth()+1,nxt=cur===12?1:cur+1;
  var upd=new Date(d.updated_at);
  document.getElementById("stamp").textContent="갱신 "+upd.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})+" · "+d.update_cycle;
- function monthData(m){return d.months[m-1];}
- function names(m){return monthData(m).items.map(function(i){return i.name;}).join(" · ");}
- var total=0;d.months.forEach(function(m){total+=m.items.length;});
+ function items(m){return d.months[m-1].items.filter(function(i){return matchCat(i,FILTER);});}
+ function names(m){var a=items(m);return a.length?a.map(function(i){return i.name;}).join(" · "):"해당 일정 없음";}
+ function countFor(f){
+  var n=0;
+  d.months.forEach(function(m){m.items.forEach(function(i){if(matchCat(i,f))n++;});});
+  d.monthly.forEach(function(i){if(matchCat(i,f))n++;});
+  return n;
+ }
+ var total=0;d.months.forEach(function(m){total+=m.items.filter(function(i){return matchCat(i,FILTER);}).length;});
+ var monthlyItems=d.monthly.filter(function(i){return matchCat(i,FILTER);});
+ var filterBtns=[["all","전체"],["corp","법인사업자"],["sole","개인사업자"],["personal","개인"]].map(function(x){
+  return '<button type="button" data-filter="'+x[0]+'" aria-pressed="'+(FILTER===x[0]?"true":"false")+'">'+x[1]+" "+countFor(x[0])+"건</button>";
+ }).join("");
  var cal=d.months.map(function(m){
   var cls=m.month===cur?" now":(m.month===nxt?" next":"");
   var tag=m.month===cur?'<span class="badge">이번 달</span>':(m.month===nxt?'<span class="badge">다음 달</span>':"");
-  var lis=m.items.map(function(i){return "<li><b>"+i.name+"</b>"+(i.biz?'<span class="badge">사업자 해당</span>':"")+'<br><span class="dl">'+i.deadline+"</span></li>";}).join("");
+  var a=m.items.filter(function(i){return matchCat(i,FILTER);});
+  var lis=a.length?a.map(function(i){return "<li><b>"+i.name+"</b>"+badges(i)+'<br><span class="dl">'+i.deadline+"</span></li>";}).join(""):'<li class="none">해당 일정 없음</li>';
   return '<div class="month'+cls+'"><h3>'+m.month+"월"+tag+"</h3><ul>"+lis+"</ul></div>";
  }).join("");
  var rows="";
  d.months.forEach(function(m){m.items.forEach(function(i){
-  rows+="<tr><td>"+m.month+"월</td><td class='l'><b>"+i.name+"</b>"+(i.biz?'<span class="badge">사업자 해당</span>':"")+"</td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
+  if(!matchCat(i,FILTER))return;
+  rows+="<tr><td>"+m.month+"월</td><td class='l'><b>"+i.name+"</b></td><td class='l'>"+badges(i)+"</td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
  });});
- var mRows=d.monthly.map(function(i){
-  return "<tr><td>매월</td><td class='l'><b>"+i.name+"</b></td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
+ if(!rows)rows='<tr><td class="l" colspan="6">해당 일정 없음</td></tr>';
+ var mRows=monthlyItems.map(function(i){
+  return "<tr><td>매월</td><td class='l'><b>"+i.name+"</b></td><td class='l'>"+badges(i)+"</td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
  }).join("");
+ if(!mRows)mRows='<tr><td class="l" colspan="6">해당 일정 없음 — 매월 고정 일정은 직원 있는 사업자 대상입니다</td></tr>';
  document.getElementById("app").innerHTML=
- '<div class="widgets">'
- +'<div class="widget w-violet"><div class="cap">이번 달 · '+cur+'월</div><div class="big">'+monthData(cur).items.length+'건</div><div class="sub">'+names(cur)+'</div></div>'
- +'<div class="widget w-lagoon"><div class="cap">다음 달 · '+nxt+'월</div><div class="big">'+monthData(nxt).items.length+'건</div><div class="sub">'+names(nxt)+'</div></div>'
- +'<div class="widget w-ink"><div class="cap">매월 고정</div><div class="big">10일</div><div class="sub">원천세 신고·납부<br>4대보험료 납부</div></div>'
- +'<div class="widget w-wine"><div class="cap">연간 일정</div><div class="big">'+total+'건</div><div class="sub">월별 일정 합계<br>매월 고정 2건 별도</div></div>'
+ '<div class="filterbar"><span class="flabel">구분</span><div class="filter-seg" role="group" aria-label="사업자 구분 필터">'+filterBtns+'</div></div>'
+ +'<div class="widgets">'
+ +'<div class="widget w-violet"><div class="cap">이번 달 · '+cur+'월</div><div class="big">'+items(cur).length+'건</div><div class="sub">'+names(cur)+'</div></div>'
+ +'<div class="widget w-lagoon"><div class="cap">다음 달 · '+nxt+'월</div><div class="big">'+items(nxt).length+'건</div><div class="sub">'+names(nxt)+'</div></div>'
+ +'<div class="widget w-ink"><div class="cap">매월 고정</div><div class="big">'+(monthlyItems.length?"10일":"없음")+'</div><div class="sub">'+(monthlyItems.length?monthlyItems.map(function(i){return i.name;}).join("<br>"):"해당 구분의 매월 고정 일정 없음")+'</div></div>'
+ +'<div class="widget w-wine"><div class="cap">연간 일정</div><div class="big">'+total+'건</div><div class="sub">월별 일정 합계<br>매월 고정 '+monthlyItems.length+'건 별도</div></div>'
  +'</div>'
  +'<div class="card"><h2>연간 달력<span class="badge">12개월</span></h2>'
- +'<div class="desc">이번 달은 <b>보라 테두리</b>, 다음 달은 <b>청록 테두리</b>로 표시합니다. 법인·임대 등 사업자에게 해당할 수 있는 항목에는 배지를 붙였습니다.</div>'
+ +'<div class="desc">이번 달은 <b>보라 테두리</b>, 다음 달은 <b>청록 테두리</b>로 표시합니다. 배지는 <span class="badge badge-corp">법인사업자</span> <span class="badge badge-sole">개인사업자</span> <span class="badge badge-personal">개인</span> <span class="badge">공통</span> 구분입니다. 위 필터를 누르면 해당 구분 일정만 남습니다.</div>'
  +'<div class="cal-grid">'+cal+'</div></div>'
  +'<div class="card"><h2>월별 상세 일정</h2>'
- +'<div class="desc">항목별 법정 기한과 대상입니다. 기한이 주말·공휴일이면 다음 평일이 기한이 됩니다.</div>'
- +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>월</th><th class="l">항목</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+rows+'</tbody></table></div></div>'
+ +'<div class="desc">항목별 구분과 법정 기한, 대상입니다. 기한이 주말·공휴일이면 다음 평일이 기한이 됩니다.</div>'
+ +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>월</th><th class="l">항목</th><th class="l">구분</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+rows+'</tbody></table></div></div>'
  +'<div class="card"><h2>매월 고정 일정<span class="badge">매월 10일</span></h2>'
- +'<div class="desc">직원이 있는 사업자는 매달 빠짐없이 챙겨야 하는 일정입니다.</div>'
- +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>주기</th><th class="l">항목</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+mRows+'</tbody></table></div></div>'
+ +'<div class="desc">직원이 있는 법인·개인사업자가 매달 챙겨야 하는 일정입니다.</div>'
+ +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>주기</th><th class="l">항목</th><th class="l">구분</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+mRows+'</tbody></table></div></div>'
  +'<div class="card"><h2>읽는 법 · 출처</h2><div class="notes">'
  +d.notes.map(function(n){return "• "+n;}).join("<br>")
  +'<br><br>'+d.sources.map(function(s){return '<a href="'+s.url+'" target="_blank" rel="noopener noreferrer">'+s.label+"</a>";}).join("<br>")
  +'</div></div>';
+ var bs=document.querySelectorAll(".filter-seg button[data-filter]");
+ for(var i=0;i<bs.length;i++)(function(b){
+  b.addEventListener("click",function(){FILTER=b.getAttribute("data-filter");render(DATA);});
+ })(bs[i]);
 }
 function load(){
  fetch("data.json?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(function(e){
