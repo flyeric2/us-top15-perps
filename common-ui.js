@@ -139,6 +139,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   'english-places':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
   'vocab':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
   'japanese':{t:'고정 콘텐츠 · 정기 업데이트 없음'},
+  'ram-prices':{t:'업데이트 주기: 주 1회 (월요일 아침)',f:'data.json',k:'updated_at'},
   'trends':{t:'업데이트 주기: 2시간마다',f:'data.json',k:'updated_at'}
  };
  var c=CONF[seg];if(!c)return;
