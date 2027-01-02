@@ -1035,6 +1035,12 @@ body{min-height:100dvh;overflow-x:clip;overflow-y:auto}
 .glabel{padding-top:6px}
 @media(max-width:640px){#grid a.card{min-height:114px}}
 </style>
+<style id="hub-briefing-bottom-20270102">
+/* 브리핑 듣기 줄 최하단 정렬 + 날씨 상세 두 줄 (2027-01-02) */
+.weather,.fxwidget{display:flex;flex-direction:column}
+.weather .wplay-row,.fxwidget .wplay-row{margin-top:auto;padding-top:12px}
+.wxsmall{display:flex;flex-direction:column;gap:2px;white-space:normal;line-height:1.35}
+</style>
 <div id="hub-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle"><div class="gate-card" id="gateCard">
 <div class="gate-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg></div>
 <div class="gate-title" id="gateTitle">허브</div>
@@ -1099,7 +1105,7 @@ document.getElementById("wpop").innerHTML="<h3>용인 날씨 <span>Open-Meteo EC
 +"<div class='wair' id='wair'><div><span class='lab'>미세먼지 PM10</span><b>--</b></div><div><span class='lab'>초미세먼지 PM2.5</span><b>--</b></div></div>"
 +chart
 +"<div class='whours'>"+hours+"</div><div class='wdays'>"+days+"</div>";
-fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(a){function grade(v,t){return v<=t[0]?["좋음","g-good"]:v<=t[1]?["보통","g-mid"]:v<=t[2]?["나쁨","g-bad"]:["매우나쁨","g-vbad"];}var g10=grade(a.current.pm10,[30,80,150]),g25=grade(a.current.pm2_5,[15,35,75]);document.getElementById("wairSmall").textContent=" · 미세 "+g10[0]+" · 초미세 "+g25[0];document.getElementById("wair").innerHTML="<div><span class='lab'>미세먼지 PM10</span><b>"+Math.round(a.current.pm10)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g10[1]+"'>"+g10[0]+"</span></div><div><span class='lab'>초미세먼지 PM2.5</span><b>"+Math.round(a.current.pm2_5)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g25[1]+"'>"+g25[0]+"</span></div>";}).catch(function(){});}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
+fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.313&longitude=127.080&current=pm10,pm2_5&timezone=Asia%2FSeoul").then(function(r){return r.json();}).then(function(a){function grade(v,t){return v<=t[0]?["좋음","g-good"]:v<=t[1]?["보통","g-mid"]:v<=t[2]?["나쁨","g-bad"]:["매우나쁨","g-vbad"];}var g10=grade(a.current.pm10,[30,80,150]),g25=grade(a.current.pm2_5,[15,35,75]);document.getElementById("wairSmall").textContent="미세 "+g10[0]+" · 초미세 "+g25[0];document.getElementById("wair").innerHTML="<div><span class='lab'>미세먼지 PM10</span><b>"+Math.round(a.current.pm10)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g10[1]+"'>"+g10[0]+"</span></div><div><span class='lab'>초미세먼지 PM2.5</span><b>"+Math.round(a.current.pm2_5)+"</b><span class='unit2'>㎍/㎥</span><span class='grade "+g25[1]+"'>"+g25[0]+"</span></div>";}).catch(function(){});}).catch(function(){document.getElementById("wcond").textContent="날씨 미확인";document.getElementById("wpop").textContent="상세 날씨 미확인";});})();
 
 (function(){var w=document.getElementById("weather");function set(o){w.classList.toggle("open",o);w.setAttribute("aria-expanded",o?"true":"false");}
 w.addEventListener("click",function(e){if(e.target.closest(".wpop"))return;set(!w.classList.contains("open"));});
