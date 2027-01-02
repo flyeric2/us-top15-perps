@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 02일 21:17",
+  "updated_at": "01월 02일 22:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "전북 부안위도면에 대설주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270102071700527",
+          "thumb": ""
+        },
+        {
+          "title": "이재용, 신년 사장단 만찬…AI·로봇 등 미래전략 논의한듯",
+          "url": "https://www.yna.co.kr/view/AKR20270102070500003",
+          "thumb": "https://img.yna.co.kr/photo/yna/YH/2027/01/02/PYH2027010203290001300_P2.jpg"
+        },
+        {
+          "title": "[美 이란공격 재개] 유럽, 양측에 \"대화로 문제 해결\" 촉구(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20270102067651082",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2027/01/02/PAF20270102083401009_P2.jpg"
+        },
+        {
+          "title": "[부고] 이헌재(동아일보 스포츠부장)씨 장인상",
+          "url": "https://www.yna.co.kr/view/AKR20270102070900007",
+          "thumb": ""
+        },
+        {
+          "title": "[美 이란공격 재개] 호르무즈 해협 긴장감 고조…에너지 위기 재점화 우려",
+          "url": "https://www.yna.co.kr/view/AKR20270102069600109",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/31/PAF20261231114901009_P2.jpg"
+        },
         {
           "title": "[美 이란공격 재개] 파키스탄·이란 외무장관 통화…중재 시도",
           "url": "https://www.yna.co.kr/view/AKR20270102070100082",
@@ -16,31 +41,6 @@
           "title": "충남 서천·보령도서에 대설주의보 해제",
           "url": "https://www.yna.co.kr/view/AKR20270102070400527",
           "thumb": ""
-        },
-        {
-          "title": "전북 군산어청도 대설주의보 해제…부안위도면 대설경보 유지",
-          "url": "https://www.yna.co.kr/view/AKR20270102070300527",
-          "thumb": ""
-        },
-        {
-          "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270102069800002",
-          "thumb": "https://img.yna.co.kr/photo/cms/2025/07/21/09/PCM20250721000009990_P2.jpg"
-        },
-        {
-          "title": "인천 백령도.대청도에 강풍주의보 해제…서해에 풍랑주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20270102070200527",
-          "thumb": ""
-        },
-        {
-          "title": "1257회 로또 1등 '3, 6, 15, 25, 35, 42'",
-          "url": "https://www.yna.co.kr/view/AKR20270102069500002",
-          "thumb": "https://img.yna.co.kr/photo/cms/2025/07/21/09/PCM20250721000009990_P2.jpg"
-        },
-        {
-          "title": "[美 이란공격 재개] 이란 최고지도자 모즈타바 '사망설' 속 생사불명(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20270102060751109",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102060751109_01_i_P2.jpg"
         }
       ]
     },
@@ -51,7 +51,12 @@
       "press_url": "https://media.naver.com/press/032",
       "items": [
         {
-          "title": "로또 1등 당첨번호 ‘3, 6, 15, 25, 35, 42’…보너스 ‘21’",
+          "title": "이란, 드론 날려 사우디·이라크 미 대사관 보복 공격…“바레인 미군 시설도 파괴”[미, 이란 공습 재개]",
+          "url": "https://www.khan.co.kr/article/202701022132001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
+        {
+          "title": "로또 1등 31억7114만여원…당첨번호 ‘3, 6, 15, 25, 35, 42’",
           "url": "https://www.khan.co.kr/article/202701022102001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         },
@@ -78,11 +83,6 @@
         {
           "title": "정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토” [미, 이란 공습 재개]",
           "url": "https://www.khan.co.kr/article/202701021649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "[미, 이란 공격 재개]이란 대통령 “침략자들에 파괴적 대응하겠다”…추가 보복 예고",
-          "url": "https://www.khan.co.kr/article/202701021614001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "‘박성광♥’ 이솔이, 연말 내내 먹었다면서..등에 딱 붙은 납작배 자랑",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GBRTCOBZMY3DMYRQMFSWCN3FGM/",
-          "thumb": "https://www.chosun.com/resizer/v2/G5SGKYJVGU2DQZTFGFQTKZJUGE.jpg?auth=8cd666d9ee348478845d5bb9008883cbcffc7a7cf3fd1a6bf387bca250177bb5&smart=true&width=612&height=522"
+          "title": "유네스코 등재된 전통 한지… 代 이어 지키는 김춘호 한지장",
+          "url": "https://www.chosun.com/national/weekend/2027/01/02/EKM4NCHUKVEBTHEGJ5ZTRXN3V4/",
+          "thumb": "https://www.chosun.com/resizer/v2/ODSSI5VY6BFEVCBZB53H7PRDR4.jpg?auth=a0c807b70e92702f74f4b4ef7620edef1e5b70d95f5c96eb021562ea35135c6f&smart=true&width=6960&height=4640"
         },
         {
-          "title": "장윤주, 영국살이 중 오열···자막 없이 애니 관람 \"영어 잘하고 싶어\" ('윤주르')",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GU4WKMLGMMYGINRSMUZTKNTGGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/GA2DGYLDMUZTIMJWMZSWCNLEMM.jpg?auth=f796701f8d535915904eb8e441e3bfef222b646d12c9a7870266bddbeac8781e&smart=true&width=650&height=300"
+          "title": "'바타♥' 지예은, 결혼식 전날 母 통화에 오열..\"서운해, 떨어져나간 느낌\"",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MRSTENJSME4WIOBVMVSGGNBXGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/GU3DGYLFMZSDSZBRG43GGMLEMQ.jpg?auth=af79ce0c5257a6b2f63724a74b4cea62a2af8e45c5891b96ee567284b39d3f57&smart=true&width=650&height=361"
         },
         {
-          "title": "이란 “모즈타바 살아있다”... 이스라엘 “공습으로 사망”",
-          "url": "https://www.chosun.com/international/international_general/2027/01/02/JGHYV4NH5JGEBNCKKD3G4OYU2E/",
-          "thumb": "https://www.chosun.com/resizer/v2/26KE3WSYIBCSJBALBE3MGH5GLI.jpg?auth=09a741194a0db195261bbe511221500c32191e115b186d6196fb5ebdde4feb22&smart=true&width=2695&height=1516"
+          "title": "美 공습에... 이란 “18개월 영아 포함 97명 사망, 389명 부상”",
+          "url": "https://www.chosun.com/international/international_general/2027/01/02/NKTEBHCD4JG5ZNTLYJBJP2BU3A/",
+          "thumb": "https://www.chosun.com/resizer/v2/33VZYMUHTJEIRLF2E7LA7EZBHM.gif?auth=f84fe51c0c3412dc3307d8fd9f666e30b4747d99968dcdfa469c10b52350a6f4&smart=true&width=568&height=320"
         },
         {
-          "title": "미르, 이 정도로 철없었나..장인어른에 “딸과 결혼했으니 책임 져라” 당당 요구(방가네)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GBTGKMDFHEYGCMBWMZRWEMJVHE/",
-          "thumb": "https://www.chosun.com/resizer/v2/MU2WCZRZMU2TIMJXGVRTIOLBMQ.jpg?auth=cd0e1730f60854f918e3d6072138cee889ef8c0b502b9bd9beae34d7a1951366&smart=true&width=600&height=338"
+          "title": "장원영, '화장기 제로' 민낯 욕조 셀카 공개..지드래곤도 '좋아요'",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GJSDEOBRG5RDEYLEHE2GGNDEHA/",
+          "thumb": "https://www.chosun.com/resizer/v2/MQ3DIZRXGNSWKNRZMIZTIZRSGE.jpg?auth=224b8dc069bf3fc7178aee922c3afc1c101d799296f1f62ff0530099c5469b8f&smart=true&width=650&height=475"
         },
         {
-          "title": "'이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카노전 벤치서 대기한다 [공식발표]",
-          "url": "https://www.chosun.com/sports/world-football/2027/01/02/MQZTQMBQGRRDGYLFGIZGMMJWGU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GIZTMYTGGFRDKOBWMZTDOZBUGQ.jpg?auth=ab4f39d7a4d4f41cf955c1a46833efc930c8c46b7bb8aa7557ee6b699bdda4ed&smart=true&width=594&height=416"
+          "title": "\"子, 멍 들어도 괜찮아\" 오상진, 딸 바보 인증에 김소영 놀라('띵그리TV')",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GZSGINZRMVSTGNLDGE2DSMZZGQ/",
+          "thumb": "https://www.chosun.com/resizer/v2/MMZTMOLEHA4TGNJQMQ3DMZJSGM.jpg?auth=6c5520e968a178d646904ba1725922d84a15066695c7aba4844a886dd30ac861&smart=true&width=650&height=601"
         },
         {
-          "title": "‘G7’으로만 알았던 베트남 커피… CU가 8000만잔어치 논의한 이유",
-          "url": "https://www.chosun.com/international/2027/01/01/2NZS3EI5JFBQDFGUZCL4FWY32E/",
-          "thumb": "https://www.chosun.com/resizer/v2/B2AUR62TVBB6POV3LYSXCQQXUM.jpg?auth=ddcc6440eb4bc5b27cc159e60872b8defd5b7e707e00600e3386b2b970b5dea9&smart=true&width=1200&height=675"
+          "title": "방탄소년단 RM, 해외 팬 영어 요구에 소신 발언…\"우리는 한국 사람\"",
+          "url": "https://www.chosun.com/entertainments/2027/01/02/OMHQBFXDVZDYHMWQZLZBBSZ4OA/",
+          "thumb": "https://www.chosun.com/resizer/v2/GEYTGMRRMRSTONRTMU2TMZJRHE.jpg?auth=a8d0954de6e54bc5973a9fc63de2d4d8876bf25daaca220ebc1497949002c84a&smart=true&width=720&height=1079"
         },
         {
-          "title": "정부, 24시간 점검체계 가동…“시장 급변하면 신속 조치”",
-          "url": "https://www.chosun.com/economy/economy_general/2027/01/02/GI3WENBXGY2TENJSGJSGENBWGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/GQZGGYJTHBRDOZLFHE4WGZRWMI.jpg?auth=b0be0e99316f23e72193e8b7f214b7d127d25d001f580a1e4e5b026ab283a347&smart=true&width=4596&height=2583"
+          "title": "BTSのRM、英語求める海外ファンに持論「私たちは韓国人」",
+          "url": "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/DAL7CX5PSFGAXPABMCSMZ2JRXU/",
+          "thumb": "https://www.chosun.com/resizer/v2/GEYTGMRRMRSTONRTMU2TMZJRHE.jpg?auth=a8d0954de6e54bc5973a9fc63de2d4d8876bf25daaca220ebc1497949002c84a&smart=true&width=720&height=1079"
         }
       ]
     },
@@ -266,6 +266,11 @@
       "press_url": "https://media.naver.com/press/030",
       "items": [
         {
+          "title": "중기중앙회장 선거 6파전…23년 만에 6명 후보 등록",
+          "url": "https://www.etnews.com/20270102000044",
+          "thumb": ""
+        },
+        {
           "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
           "url": "https://www.etnews.com/20270102000041",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "새해마다 멀쩡한 차 불태우는 게 전통?…佛, 올해도 821대 불탔다",
           "url": "https://www.etnews.com/20270102000036",
           "thumb": ""
-        },
-        {
-          "title": "'백룸' 만든 美 영화사 A24, 할리우드 랜드마크 극장 147억원에 인수",
-          "url": "https://www.etnews.com/20270102000035",
-          "thumb": ""
         }
       ]
     },
@@ -309,6 +309,31 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "현아, ♥용준형과 새해에도 럽스타그램…닮은꼴 부부 근황",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010221495320635",
+          "thumb": ""
+        },
+        {
+          "title": "미·이스라엘 공습에 이란서 최소 97명 사망…389명 부상",
+          "url": "https://www.mt.co.kr/politics/2027/01/02/2027010221234717851",
+          "thumb": ""
+        },
+        {
+          "title": "아이유 \"마지막 무대일 수도\"…컴백 미룬 사연",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010221315925618",
+          "thumb": ""
+        },
+        {
+          "title": "\"공유·혜교도 일찍 온다\"…차승원, 소신 발언",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010221135653455",
+          "thumb": ""
+        },
+        {
+          "title": "포르도 이어 나탄즈도…이란 최대 우라늄 농축시설 피격",
+          "url": "https://www.mt.co.kr/world/2027/01/02/2027010220582552025",
+          "thumb": ""
+        },
+        {
           "title": "스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'... \"후반 출격 노린다\"",
           "url": "https://www.mt.co.kr/sports/2027/01/02/2027010219380547711",
           "thumb": ""
@@ -316,31 +341,6 @@
         {
           "title": "새해 첫 로또 '31.7억' 대박 터졌다...1등 10명, 당첨 번호는?",
           "url": "https://www.mt.co.kr/society/2027/01/02/2027010220521667118",
-          "thumb": ""
-        },
-        {
-          "title": "[속보] 올해 첫 로또 1등 '3, 6, 15, 25, 35, 42'…2등 보너스번호 '21'",
-          "url": "https://www.mt.co.kr/society/2027/01/02/2027010220505145046",
-          "thumb": ""
-        },
-        {
-          "title": "유혜정, 전남편 서용빈과 이혼 20년 만에 재회…무슨 일?",
-          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010220442873661",
-          "thumb": ""
-        },
-        {
-          "title": "공명, ♥박보영과 열애 인정 당일 공식 석상…\"감사드린다\"",
-          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010220040470370",
-          "thumb": ""
-        },
-        {
-          "title": "'신호위반' 트럭, 7중 추돌사고 냈다...70대 운전자 '중상'",
-          "url": "https://www.mt.co.kr/society/2027/01/02/2027010220354021877",
-          "thumb": ""
-        },
-        {
-          "title": "이란 \"최고지도자 하메네이 생존\"...이스라엘선 '사망' 보도 나왔다",
-          "url": "https://www.mt.co.kr/politics/2027/01/02/2027010220141097712",
           "thumb": ""
         }
       ]
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "美·이스라엘, 이란 최고지도자·핵시설 겨냥…이란 반격",
-          "url": "https://www.fnnews.com/news/202701020924209774",
+          "title": "트럼프, 새해 첫날 이란 16개 도시 공습…'모즈타바 제거' 노렸다",
+          "url": "https://www.fnnews.com/news/202701021012091152",
           "thumb": ""
         },
         {
-          "title": "서울 한낮에도 영하 4도…전북 서해안 일부 10㎝ 이상 눈[FN날씨]",
-          "url": "https://www.fnnews.com/news/202701020919516684",
+          "title": "[속보] 이란도 반격 나서.. \"반격 작전명 '파스 알 모빈'(명백한 승리)\"",
+          "url": "https://www.fnnews.com/news/202701021021105387",
           "thumb": ""
         },
         {
-          "title": "새해엔 어떤 선배가 될까…30년 광고인의 뒤늦은 고백 [직장인의 주말 서재]",
-          "url": "https://www.fnnews.com/news/202701020449066706",
+          "title": "미·이스라엘, 이란 공습…최고지도자 하메네이도 표적",
+          "url": "https://www.fnnews.com/news/202701021023024293",
           "thumb": ""
         },
         {
-          "title": "곽노정 SK하이닉스 사장 \"성공 속에도 위기 생각, AI보다 변화 더 빨라야\"",
-          "url": "https://www.fnnews.com/news/202701020950131336",
+          "title": "이란, 이스라엘에 탄도미사일 약 30발 반격…\"적들 무릎 꿇게 할 것\"",
+          "url": "https://www.fnnews.com/news/202701021028525513",
           "thumb": ""
         },
         {
-          "title": "[속보] ″두바이서 폭발음 들려″...전쟁 확산 우려",
-          "url": "https://www.fnnews.com/news/202701021005092961",
+          "title": "하메네이냐 혁명수비대냐? 이란의 진짜 실권자 주목",
+          "url": "https://www.fnnews.com/news/202701021020314347",
           "thumb": ""
         },
         {
-          "title": "'나의 아저씨' OST 작곡가 박성일, 표절 피해 손배소 2심도 패소",
-          "url": "https://www.fnnews.com/news/202701020959378027",
+          "title": "[속보] 트럼프, 韓시간 오늘 밤 11시 이란 공습 관련 기자회견",
+          "url": "https://www.fnnews.com/news/202701021038338426",
           "thumb": ""
         },
         {
-          "title": "'현대家 며느리' 노현정, KBS '옥문아' 출연...20년 만에 친정 나들이",
-          "url": "https://www.fnnews.com/news/202701021002441504",
+          "title": "美·이스라엘 공격에 이란도 맞대응…이스라엘에 미사일, 두바이서 폭발음",
+          "url": "https://www.fnnews.com/news/202701021047423781",
           "thumb": ""
         }
       ]
@@ -395,6 +395,11 @@
       "press_url": "https://media.naver.com/press/079",
       "items": [
         {
+          "title": "미국·이스라엘, 이란 포르도·나탄즈 핵시설도 공습",
+          "url": "https://www.nocutnews.co.kr/news/6630234",
+          "thumb": ""
+        },
+        {
           "title": "정부, 중동發 충격 대비…휘발유 최고가격제 재도입 검토",
           "url": "https://www.nocutnews.co.kr/news/6630225",
           "thumb": ""
@@ -402,11 +407,6 @@
         {
           "title": "\"트럼프, 승리 선언 후 인기없는 이란전 철수하려 재공습\"",
           "url": "https://www.nocutnews.co.kr/news/6630231",
-          "thumb": ""
-        },
-        {
-          "title": "이란 \"유조선 들어오지마\"…美·이스라엘 공습에 공격 예고",
-          "url": "https://www.nocutnews.co.kr/news/6630224",
           "thumb": ""
         },
         {
