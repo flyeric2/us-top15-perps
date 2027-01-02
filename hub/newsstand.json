@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 03일 01:17",
+  "updated_at": "01월 03일 02:17",
   "outlets": [
     {
       "id": "001",
@@ -7,6 +7,31 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/001",
       "items": [
+        {
+          "title": "[美 이란 공격] 정보수장들 \"이란 핵야망 포기 안해…핵 재건 시도\"",
+          "url": "https://www.yna.co.kr/view/AKR20270103002200072",
+          "thumb": "https://img.yna.co.kr/photo/etc/gt/2027/01/03/PGT20270103001001009_P2.jpg"
+        },
+        {
+          "title": "[美 이란 공격] 백악관, 이란 최고지도자 생사 \"확인할 내용 없다\"",
+          "url": "https://www.yna.co.kr/view/AKR20270103002100071",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/03/AKR20270103002100071_01_i_P2.jpg"
+        },
+        {
+          "title": "[美 이란 공격] 이란 외무, 러 외무와 통화…\"이란 대응은 방어적 성격\"",
+          "url": "https://www.yna.co.kr/view/AKR20270103002000109",
+          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/12/31/PEP20261231098201009_P2.jpg"
+        },
+        {
+          "title": "[美 이란 공격] 유럽, 양측에 협상 촉구…EU 외무장관 소집(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20270102067652082",
+          "thumb": "https://img.yna.co.kr/photo/etc/af/2027/01/02/PAF20270102060801009_P2.jpg"
+        },
+        {
+          "title": "[美 이란 공격] 네타냐후 \"아이젠코트 대이란 공격 지지\"",
+          "url": "https://www.yna.co.kr/view/AKR20270103001500109",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/03/AKR20270103001500109_02_i_P2.jpg"
+        },
         {
           "title": "[美 이란 공격] '경제 마비' 공언한 이란, 호르무즈 인근 선박 공격",
           "url": "https://www.yna.co.kr/view/AKR20270103001151109",
@@ -16,31 +41,6 @@
           "title": "[美 이란 공격] 美합참의장 \"이란 내 1천여곳 타격…우라늄 처리시설도 표적\"",
           "url": "https://www.yna.co.kr/view/AKR20270103001400075",
           "thumb": "https://img.yna.co.kr/photo/ap/2027/01/03/PAP20270103005401009_P2.jpg"
-        },
-        {
-          "title": "[속보] 백악관 \"미군 사상자 없어…중동 美대사관서 인명피해 없어\"",
-          "url": "https://www.yna.co.kr/view/AKR20270103001300071",
-          "thumb": "https://img.yna.co.kr/photo/cms/2023/08/24/52/PCM20230824000052990_P2.jpg"
-        },
-        {
-          "title": "[속보] 백악관, 이란 최고지도자 생사 관련, \"지금 확인할 내용 없어\"",
-          "url": "https://www.yna.co.kr/view/AKR20270103001200071",
-          "thumb": "https://img.yna.co.kr/photo/cms/2023/08/24/52/PCM20230824000052990_P2.jpg"
-        },
-        {
-          "title": "[속보] 이란 혁명수비대 \"호르무즈 인근 걸프해역서 선박 8척 공격\"",
-          "url": "https://www.yna.co.kr/view/AKR20270103001100109",
-          "thumb": "https://img.yna.co.kr/photo/ap/2026/12/04/PAP20261204017101009_P2.jpg"
-        },
-        {
-          "title": "[美 이란 공격] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20270103000900071",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/03/AKR20270103000900071_01_i_P2.jpg"
-        },
-        {
-          "title": "[속보] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20270103000700071",
-          "thumb": "https://img.yna.co.kr/photo/ap/2027/01/03/PAP20270103004101009_P2.jpg"
         }
       ]
     },
@@ -51,7 +51,7 @@
       "press_url": "https://media.naver.com/press/032",
       "items": [
         {
-          "title": "[속보] 트럼프 “어떤 전쟁도 포기하지 않을 것”···이란 공격 재개 이유에 대해선 구체적 근거 제시 안해",
+          "title": "트럼프 “어떤 전쟁도 포기하지 않을 것”···정작 이란 공습 재개 근거는 불분명",
           "url": "https://www.khan.co.kr/article/202701030002001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         },
@@ -137,9 +137,29 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "백악관 “미군 사상자 없어… 작전은 필요한 만큼 계속할 것”",
-          "url": "https://www.chosun.com/international/us/2027/01/03/I4CC7DGIBRBTPFOF4U6RVI4AL4/",
-          "thumb": "https://www.chosun.com/resizer/v2/CO4JT3RTDNNYXCSF7CVDKLY4DI.jpg?auth=a0e08d21045f6c55701601aaf8596628fe1983fdc5d19aaa733efc0102678380&smart=true&width=6468&height=4307"
+          "title": "美합참의장 “표적 1000곳 이상 공격… 이란 반격 능력 무력화“",
+          "url": "https://www.chosun.com/international/us/2027/01/03/UL5EK4KSXFFHXA3QIWPXV5DA6Q/",
+          "thumb": "https://www.chosun.com/resizer/v2/H6V4YTHGUNDEVMI5NILF336CDE.gif?auth=dc91139c04628240d662e91d46784413955f2c79329143b0c076f4e85bfa3707&smart=true&width=568&height=320"
+        },
+        {
+          "title": "‘몸은 이란, 머리는 민주당에’...‘레임덕 트럼프’의 마지막 권력 과시",
+          "url": "https://www.chosun.com/international/international_general/2027/01/03/TJJIMDZ7ORG2LI2R5OKCMHDIKA/",
+          "thumb": "https://www.chosun.com/resizer/v2/6UDVV3MTWJF7BFJKT2GZBWBDL4.jpg?auth=8f7e027371a4f19fc9c4a8df982fac2043dc05ea2b2f681707df7c04f7dfb945&smart=true&width=1444&height=812"
+        },
+        {
+          "title": "트럼프 “이란 전쟁 능력 파괴할 때까지 공습…오래 걸리지 않을 것”",
+          "url": "https://www.chosun.com/international/international_general/2027/01/02/F5UFTQVVHNCQ5BNCDPC4RDIAQI/",
+          "thumb": "https://www.chosun.com/resizer/v2/625EOJLY7BKOJIEFRBT2AC3DQ4.jpg?auth=782fa74145c7db5917e09686f4460b3f017a0c751766727e7a8c7d3d096c4ec1&smart=true&width=6266&height=4179"
+        },
+        {
+          "title": "\"웸비, 왕위에 오를 준비가 됐는가?\" ESPN 선정, 올해 최고의 이슈. 조던, 올라주원, 쿤보를 소환한다",
+          "url": "https://www.chosun.com/sports/basketball/2027/01/03/GE4GGNBVGE4TQY3BGRSWEOJTGY/",
+          "thumb": "https://www.chosun.com/resizer/v2/MJSTQMRXG43WEZBXGNQTQNBRME.jpg?auth=e6795c9d8a657992ca30f91684d1f7fb662e55a55edde36fed1a9f1e232ad129&smart=true&width=700&height=466"
+        },
+        {
+          "title": "美합참의장 “이란 내 1000여개 표적 타격…우라늄 처리시설도 표적”",
+          "url": "https://www.chosun.com/international/international_general/2027/01/03/GUZWKNLBHE2GCYRZG44WINJRGU/",
+          "thumb": "https://www.chosun.com/resizer/v2/HAYTMY3EHA4GMMRVMRRWKODCGU.jpg?auth=2444c855f374fd78750616e107edfa68665ad099226131effdb83c0c85a81012&smart=true&width=4896&height=3264"
         },
         {
           "title": "美정보당국 “美 이익 겨냥한 이란의 살해 모의 50건 이상 추적”",
@@ -147,29 +167,9 @@
           "thumb": "https://www.chosun.com/resizer/v2/2AFMJRR6BFKYJLNY4J5JAQ3FD4.jpg?auth=83434fe9525b2b7267365f5c85e5950e87153955b152696b353c9c1b4e471104&smart=true&width=4896&height=3264"
         },
         {
-          "title": "美합참의장 “표적 1000곳 이상 공격… 이란 반격 능력 무력화“",
-          "url": "https://www.chosun.com/international/us/2027/01/03/UL5EK4KSXFFHXA3QIWPXV5DA6Q/",
-          "thumb": "https://www.chosun.com/resizer/v2/VZLMJRSE2BNE5MZCU7FQ2F3ID4.jpg?auth=4cf38d4d09bc68249dd7b20d187bb3e821f680653e862b143cc74f427464d642&smart=true&width=4896&height=3264"
-        },
-        {
-          "title": "이란 때려놓고 “보복 않으면 빨리 끝날 것”…출구 급한 트럼프",
-          "url": "https://www.chosun.com/international/international_general/2027/01/02/7G77Y472UJHH3DQDRT27QBRMYI/",
-          "thumb": "https://www.chosun.com/resizer/v2/MM3WCYZSGVRTCZJXGM3GCMJQHE.jpg?auth=4ac224a3ebba01ff4957e01ad7f0b993e3adffe2fb9a3b03856a445df7e538eb&smart=true&width=4786&height=3631"
-        },
-        {
-          "title": "남극에서 맞은 ‘빨간 날’",
-          "url": "https://www.chosun.com/national/weekend/2027/01/02/4KHQ7GQMWNDNPKNZRTOELDHJ7A/",
-          "thumb": "https://www.chosun.com/resizer/v2/PGJKW5VW3ZAYXEOJAJCRYFDJLQ.jpg?auth=c7ddbb7ee24af3e218cc14cb25c066599bd13853400902a3981e97abdc2dbf8f&smart=true&width=1000&height=563"
-        },
-        {
-          "title": "불만·미움·대립·독선… ‘띠배’에 실어 떠나보내자",
+          "title": "새해, 우리의 마음 속 띠뱃놀이",
           "url": "https://www.chosun.com/national/weekend/2027/01/02/IDH5O6YFLRCUBDSJT5DZZ42PBE/",
           "thumb": "https://www.chosun.com/resizer/v2/2KPB5TT2JFG4DA55D7DEP27BDY.jpg?auth=72430f2b66b3a66f2cdb85403adc666d3de5a5d689937aa19a894b1ea80f0f30&smart=true&width=2339&height=1134"
-        },
-        {
-          "title": "'5경기 연속 공격포인트 미쳤다!' 새해부터 8호골 작렬한 엄지성…영국 팬들 \"당장 재계약해야 한다!\"",
-          "url": "https://www.chosun.com/sports/world-football/2027/01/03/MI4GCZJZHA3DQZBWHA2GCNTEGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/GZRGMOBRHE4GEMRUMFSTEYTFMM.jpg?auth=0e486c580dc2ed079b373941fa4376de0ae494f97615f94f6da094e036798a9d&smart=true&width=594&height=430"
         }
       ]
     },
@@ -309,6 +309,16 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
+          "title": "허경환, 결혼 소식 동기들에게도 숨겨…유재석에게만 고백",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/03/2027010301464077561",
+          "thumb": ""
+        },
+        {
+          "title": "日 배드민턴 미녀 투톱이 다 쓸었다! 동반 우승→라커룸 셀카에 팬들 '심쿵'... 사진기자도 \"귀여워\" 탄성",
+          "url": "https://www.mt.co.kr/sports/2027/01/03/2027010301355947346",
+          "thumb": ""
+        },
+        {
           "title": "174cm '日 성인 모델→장신 라운드걸 변신' 레이, 초미니 니킥으로 '하차' 선언... 팬들 \"코어 좋아졌네\"",
           "url": "https://www.mt.co.kr/sports/2027/01/03/2027010223554473917",
           "thumb": ""
@@ -332,16 +342,6 @@
           "title": "\"슈팅 1개가 전부\" 이강인, 벤치 출발→30분 뛰었지만 '침묵'... '시메오네 결승골' 아틀레티코, 바예카노 2-1 제압",
           "url": "https://www.mt.co.kr/sports/2027/01/03/2027010223045722417",
           "thumb": ""
-        },
-        {
-          "title": "[속보]트럼프 \"이란 전쟁기계 파괴할 때까지 작전 계속할 것\"",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010223512563346",
-          "thumb": ""
-        },
-        {
-          "title": "[속보]트럼프 \"민주당 손잡으면 전쟁 일주일 안에 끝날 것\"",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010223440465796",
-          "thumb": ""
         }
       ]
     },
@@ -352,38 +352,38 @@
       "press_url": "https://media.naver.com/press/014",
       "items": [
         {
-          "title": "트럼프, 이란 최고지도자·혁명수비대 수장 회의장 공습 확인 [미, 이란戰 재개]",
-          "url": "https://www.fnnews.com/news/202701021315495729",
+          "title": "장동혁 \"李정부, 교복행진 학생들 불법 사찰\" 주장..대통령 향해 맹비난",
+          "url": "https://www.fnnews.com/news/202701021412201235",
           "thumb": ""
         },
         {
-          "title": "비트코인 4% 급락에 4만7000달러선 붕괴…국제유가 다시 뛰나[미, 이란戰 재개]",
-          "url": "https://www.fnnews.com/news/202701021301449504",
+          "title": "이란, 유엔 안보리 긴급회의 소집 요청…\"침략 중단해야\" [미, 이란戰 재개]",
+          "url": "https://www.fnnews.com/news/202701021411232170",
           "thumb": ""
         },
         {
-          "title": "소라철 물질 멈춘 제주 해녀들… 기름 닦으러 온 가수 김장훈은 배식대로",
-          "url": "https://www.fnnews.com/news/202701021322138625",
+          "title": "이란 前 핵협상 수석대표 사망설…이란 당국엔 확인 안돼  [미, 이란戰 재개]",
+          "url": "https://www.fnnews.com/news/202701021425048257",
           "thumb": ""
         },
         {
-          "title": "트럼프 \"이란 최고지도자 사망 확률 50~70%\" [미, 이란戰 재개]",
-          "url": "https://www.fnnews.com/news/202701021332203478",
+          "title": "이란 반격 속 UAE 두바이서 요격 파편에 3명 사상 [미, 이란戰 재개]",
+          "url": "https://www.fnnews.com/news/202701021444003773",
           "thumb": ""
         },
         {
-          "title": "백악관, 이란 공습 근거 기밀문건 공개…공격 임박 내용은 없어  [미, 이란戰 재개]",
-          "url": "https://www.fnnews.com/news/202701021338394283",
+          "title": "병원에 항의하러 갔더니 진료기록이 달라졌다 [원희영 변호사의 사건이 된 일상]",
+          "url": "https://www.fnnews.com/news/202701021319437798",
           "thumb": ""
         },
         {
-          "title": "재부산강원도청장년회 \"강원도·부산 관광매력 널리 알리겠다\"",
-          "url": "https://www.fnnews.com/news/202701021356089758",
+          "title": "이란 혁명수비대 \"페르시아만·오만해 유조선 접안 금지\" [미, 이란戰 재개]",
+          "url": "https://www.fnnews.com/news/202701021502477932",
           "thumb": ""
         },
         {
-          "title": "\"2년 더 살려면 4억6000만원 더 내세요\" 한숨...피 말리는 전세 만기  [부동산 아토즈]",
-          "url": "https://www.fnnews.com/news/202612311101196869",
+          "title": "주한이란대사관 \"침략국에 모든 책임\"…국제사회 규탄 동참 촉구 [미, 이란戰 재개]",
+          "url": "https://www.fnnews.com/news/202701021501170560",
           "thumb": ""
         }
       ]
