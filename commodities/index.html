@@ -1,73 +1,97 @@
 <!doctype html>
-<html lang="ko" data-theme="white"><head><script src="../password-gate.js?v=20261226"></script><meta charset="utf-8">
+<html lang="ko" data-theme="white"><head><script src="../password-gate.js?v=20261226"></script><script>(function(){var K="theme-commodities",D="white";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>원자재 가격 추적 대시보드</title>
+<title>원자재 가격 추적 · 금·은·구리·원유</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;color:#111;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","Apple SD Gothic Neo",Arial,sans-serif;
-background:radial-gradient(900px 500px at 8% -5%,rgba(255,159,10,.28),transparent 60%),radial-gradient(900px 520px at 95% 0%,rgba(50,173,230,.28),transparent 60%),radial-gradient(800px 500px at 50% 110%,rgba(48,209,88,.20),transparent 60%),#f2f4f9}
+:root{color-scheme:light;--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#fff;--mist:#e3e3e2;--sub:#716c64}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard",sans-serif}
 .page{max-width:1420px;margin:0 auto;padding:16px 24px 32px}
 .topbar{display:flex;align-items:center;gap:8px;margin-bottom:12px}
-.hub-back{text-decoration:none;color:#111;font-weight:600;font-size:14px;background:rgba(255,255,255,.75);border:1px solid rgba(0,0,0,.06);border-radius:12px;padding:4px 12px;backdrop-filter:blur(12px)}
-.stamp{color:#6b7078;font-size:13px;margin-left:auto;text-align:right}
-h1{font-size:clamp(30px,4.2vw,52px);font-weight:800;letter-spacing:-.02em;margin:0 0 4px;line-height:1.1}
-.subtitle{color:#5b6068;font-size:clamp(15px,1.8vw,21px);margin-bottom:20px;line-height:1.5}
-.widgets{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:20px}
-.widget{border-radius:16px;padding:20px;color:#fff;box-shadow:0 14px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.45);min-height:138px;display:flex;flex-direction:column;justify-content:space-between}
-.widget .cap{font-size:15px;font-weight:700;opacity:.95}
-.widget .big{font-size:clamp(28px,2.9vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums}
-.widget .sub{font-size:14px;opacity:.95;line-height:1.5;font-variant-numeric:tabular-nums}
-.card{background:rgba(255,255,255,.85);border:1px solid rgba(0,0,0,.05);border-radius:16px;padding:24px;margin-bottom:20px;box-shadow:0 10px 28px rgba(20,30,60,.07);backdrop-filter:blur(16px)}
-.card h2{font-size:26px;font-weight:800;margin:0 0 4px;letter-spacing:-.01em}
-.card .desc{color:#6b7078;font-size:14px;line-height:1.6;margin-bottom:12px}
-.grid{display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:start}
+.hub-back{text-decoration:none;color:var(--wine);font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:4px 12px}
+.topbar .sp{flex:1}.topbar button{font:inherit;font-size:12px;font-weight:600;background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:4px 12px;cursor:pointer;color:var(--wine)}
+.stamp{color:var(--sub);font-size:12px}
+h1{font-size:clamp(30px,4.2vw,52px);font-weight:500;letter-spacing:-.028em;margin:0 0 4px;line-height:1.1}
+.subtitle{color:var(--sub);font-size:clamp(15px,1.8vw,21px);margin-bottom:20px;line-height:1.5}
+.widgets{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+.widget{border-radius:16px;padding:20px;color:#fff;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.widget .cap{font-size:14px;font-weight:600;opacity:.94}
+.widget .big{font-size:clamp(34px,3.6vw,50px);font-weight:500;letter-spacing:-.028em;line-height:1.05;font-variant-numeric:tabular-nums}
+.widget .sub{font-size:14px;opacity:.94;line-height:1.5}
+.w-violet{background:var(--violet)}.w-lagoon{background:var(--lagoon)}.w-ink{background:var(--ink)}.w-wine{background:var(--wine)}
+.card{background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:24px;margin-bottom:20px}
+.card h2{font-size:24px;font-weight:600;margin:0 0 4px}
+.card .desc{color:var(--sub);font-size:14px;line-height:1.6;margin-bottom:12px}
+.badge{display:inline-block;background:var(--lilac);color:var(--wine);border-radius:999px;padding:4px 8px;font-size:12px;font-weight:700;vertical-align:2px;margin-left:4px}
 svg{width:100%;height:auto;display:block}
-.tbl-wrap{overflow-x:auto}
+.legend{display:flex;justify-content:flex-end;gap:24px;font-size:16px;margin:4px 0 8px;flex-wrap:wrap}
+.legend .line{display:inline-block;width:30px;border-top:3px solid;vertical-align:middle;margin-right:8px}
+.tbl-wrap{overflow-x:auto;margin-top:8px}
 table{border-collapse:collapse;width:100%}
-.tbl{font-size:15px;min-width:340px}
-.tbl th,.tbl td{padding:8px;text-align:right;border-bottom:1px solid #e6e9ee;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl{font-size:14.5px;min-width:760px}
+.tbl th,.tbl td{padding:8px;text-align:right;border-bottom:1px solid var(--mist);white-space:nowrap;font-variant-numeric:tabular-nums}
 .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+.tbl td.l,.tbl th.l{text-align:left;white-space:normal}
 .up{color:#d70015;font-weight:700}.down{color:#0066d6;font-weight:700}
-.notes{color:#5b6068;font-size:14px;line-height:1.75}
+.notes{margin-top:4px;color:var(--sub);font-size:14px;line-height:1.75}
+.notes a{color:var(--violet);text-decoration:none}
 .err{color:#df2b1d;font-weight:700;padding:32px 0;font-size:16px}
-@media(max-width:1199px){.widgets{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
-@media(max-width:599px){.page{padding:12px 12px 24px}.widgets{grid-template-columns:1fr 1fr;gap:8px}.widget{min-height:118px;padding:16px}.card{padding:16px}}
-</style></head>
+.theme-seg{display:inline-flex;flex:none;gap:4px;padding:4px;border:1px solid var(--mist);border-radius:999px;background:var(--paper)}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:4px 8px;border:0;border-radius:999px;background:transparent;color:var(--sub);cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--ink);color:var(--parchment)}
+html[data-theme="dark"]{color-scheme:dark;--parchment:#0b0d12;--ink:#f4f4f6;--wine:#7f1d2d;--violet:#a78bfa;--lilac:#3b2f5e;--lagoon:#0f766e;--paper:#171a21;--mist:#2a2f3a;--sub:#a7adb8}
+html[data-theme="dark"] .w-violet{background:#6d28d9}html[data-theme="dark"] .w-lagoon{background:#0f766e}
+html[data-theme="dark"] .w-ink{background:#166534}html[data-theme="dark"] .w-wine{background:#7f1d2d}
+html[data-theme="dark"] .hub-back,html[data-theme="dark"] .topbar button{color:#fda4af}
+html[data-theme="dark"] svg text{fill:#c9ced8}html[data-theme="dark"] svg line{stroke:#2a2f3a}
+html[data-theme="dark"] .up{color:#fb7185}html[data-theme="dark"] .down{color:#60a5fa}
+html,body{overflow-x:hidden}.card{min-width:0}.tbl-wrap{-webkit-overflow-scrolling:touch}
+@media(max-width:1199px){.widgets{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:599px){.page{padding:12px 12px 24px}.widgets{grid-template-columns:1fr 1fr;gap:8px}.widget{min-height:128px;padding:16px}.widget .big{font-size:28px}.card{padding:16px}h1{font-size:30px}.tbl{font-size:12.5px;min-width:640px}}
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242010"><script defer src="../common-ui.js?v=202701022345" data-mode="normal" data-hub="../hub/"></script></head>
 <body><div class="page">
-<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><div class="stamp" id="stamp">불러오는 중…</div></div>
+<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><button id="reload" type="button">↻ 최신 데이터</button></div>
 <h1>원자재 가격 추적</h1>
 <div class="subtitle">금·은·구리·원유·천연가스·알루미늄·니켈·리튬·우라늄 가격을 주간으로 추적합니다. 알루미늄·니켈·리튬·우라늄은 IMF 월평균 기준입니다.</div>
 <div class="widgets" id="widgets"></div>
 <div id="cards"></div>
-<div class="card"><h2>출처와 주의</h2><div class="notes" id="notes"></div></div>
+<div class="card"><h2>읽는 법 · 출처</h2><div class="notes" id="notes"></div></div>
 </div>
 <script>
 var COLORS={gold:"#b8860b",silver:"#8e8e93",copper:"#c4622d",wti:"#1c1c1e",brent:"#3a3a3c",natgas:"#0066d6",aluminum:"#5e5ce6",nickel:"#0a7d4f",uranium:"#7d2ae8",lithium:"#d70015"};
 function fmt(v,dec){return v==null?"미확인":v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec});}
 function pct(v){if(v==null)return "미확인";var s=(v>0?"+":"")+v.toFixed(2)+"%";return '<span class="'+(v>0?"up":v<0?"down":"")+'">'+s+"</span>";}
-function chart(series,color){
+function chart(series,color,dec,name){
   if(!series.length)return '<div class="err">데이터 미확인</div>';
-  var W=720,H=260,P=34,vals=series.map(function(p){return p[1];});
-  var min=Math.min.apply(null,vals),max=Math.max.apply(null,vals),pad=(max-min)*0.08||1;min-=pad;max+=pad;
-  var x=function(i){return P+(W-2*P)*i/(series.length-1||1);};
-  var y=function(v){return H-P-(H-2*P)*(v-min)/(max-min);};
-  var pts=series.map(function(p,i){return x(i).toFixed(1)+","+y(p[1]).toFixed(1);}).join(" ");
+  var W=1180,H=430,L=84,R=120,T=36,B=58;
+  var vals=series.map(function(p){return p[1];});
+  var maxV=Math.max.apply(null,vals),minV=Math.min.apply(null,vals);
+  var pad=(maxV-minV)*0.12||1,max=maxV+pad,min=Math.max(0,minV-pad);
+  var x=function(i){return L+i*(W-L-R)/Math.max(series.length-1,1)};
+  var y=function(v){return H-B-(v-min)/(max-min)*(H-T-B)};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+name+' price chart">';
+  for(var g=0;g<=4;g++){var v=min+(max-min)*g/4;
+    s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#e9edf3"/>';
+    s+='<text x="'+(L-9)+'" y="'+(y(v)+5)+'" text-anchor="end" font-size="13" fill="#777">'+fmt(v,dec)+'</text>';}
+  var pts=series.map(function(p,i){return x(i)+","+y(p[1])}).join(" ");
+  s+='<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>';
+  series.forEach(function(p,i){
+    s+='<circle cx="'+x(i)+'" cy="'+y(p[1])+'" r="'+(i===series.length-1?5.5:3.6)+'" fill="#fff" stroke="'+color+'" stroke-width="2.5"><title>'+p[0]+' '+name+' '+fmt(p[1],dec)+'</title></circle>';});
   var last=series[series.length-1];
-  return '<svg viewBox="0 0 '+W+" "+H+'" role="img">'
-    +'<line x1="'+P+'" y1="'+(H-P)+'" x2="'+(W-P)+'" y2="'+(H-P)+'" stroke="#d8dce2"/>'
-    +'<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="3" stroke-linejoin="round"/>'
-    +'<circle cx="'+x(series.length-1)+'" cy="'+y(last[1])+'" r="5" fill="'+color+'"/>'
-    +'<text x="'+P+'" y="20" font-size="15" fill="#6b7078">최고 '+fmt(Math.max.apply(null,vals),2)+"</text>"
-    +'<text x="'+P+'" y="'+(H-8)+'" font-size="15" fill="#6b7078">'+series[0][0]+"</text>"
-    +'<text x="'+(W-P)+'" y="'+(H-8)+'" font-size="15" fill="#6b7078" text-anchor="end">'+last[0]+"</text></svg>";
+  s+='<text x="'+(x(series.length-1)+12)+'" y="'+(y(last[1])+6)+'" font-size="17" font-weight="800" fill="'+color+'">'+fmt(last[1],dec)+'</text>';
+  var step=Math.ceil(series.length/9);
+  series.forEach(function(p,i){if(i%step&&i!==series.length-1)return;
+    s+='<text x="'+x(i)+'" y="'+(H-B+26)+'" text-anchor="middle" font-size="13" fill="#555">'+p[0].slice(2)+'</text>';});
+  return s+"</svg>";
 }
+function load(){
 fetch("data.json?t="+Date.now()).then(function(r){return r.json();}).then(function(d){
-  document.getElementById("stamp").textContent="업데이트 주기: "+d.cycle+" · 최근 업데이트: "+d.updated_at;
+  document.getElementById("stamp").textContent="갱신 "+d.updated_at+" · "+d.cycle;
   var w="",c="",n="";
-  d.items.forEach(function(it){
+  d.items.forEach(function(it,idx){
     var col=COLORS[it.key]||"#333";
     var chg4lab=it.freq==="주간"?"4주":"전월";
-    w+='<div class="widget" style="background:linear-gradient(135deg,'+col+","+col+'cc)"><div class="cap">'+it.name+" · "+it.unit+" ("+it.freq+')</div>'
+    w+='<div class="widget '+["w-violet","w-lagoon","w-ink","w-wine"][idx%4]+'"><div class="cap">'+it.name+" · "+it.unit+" ("+it.freq+')</div>'
       +'<div class="big">'+fmt(it.last,it.dec)+"</div>"
       +'<div class="sub">전'+(it.freq==="주간"?"주":"월")+" "+pct(it.chg1)+" · "+chg4lab+" "+pct(it.chg4)+"<br>연초 대비 "+pct(it.ytd)+" · "+(it.last_date||"")+"</div></div>";
     var rows=it.series.slice(-12).reverse().map(function(p,i,arr){
@@ -75,9 +99,11 @@ fetch("data.json?t="+Date.now()).then(function(r){return r.json();}).then(functi
       var ch=prev?((p[1]/prev[1]-1)*100):null;
       return "<tr><td>"+p[0]+"</td><td>"+fmt(p[1],it.dec)+"</td><td>"+pct(ch)+"</td></tr>";
     }).join("");
-    c+='<div class="card"><h2>'+it.name+' <span style="color:'+col+'">'+fmt(it.last,it.dec)+"</span> "+it.unit+"</h2>"
+    c+='<div class="card"><h2>'+it.name+' <span style="color:'+col+'">'+fmt(it.last,it.dec)+"</span> "+it.unit+'<span class="badge">'+it.freq+'</span></h2>'
       +'<div class="desc">'+it.freq+" 기준 · 최근 "+(it.last_date||"미확인")+" · 기간 최고 "+fmt(it.high,it.dec)+" / 최저 "+fmt(it.low,it.dec)+"</div>"
-      +'<div class="grid"><div>'+chart(it.series,col)+'</div><div class="tbl-wrap"><table class="tbl"><tr><th>날짜</th><th>가격</th><th>변화율</th></tr>'+rows+"</table></div></div></div>";
+      +'<div class="legend"><span style="color:'+col+'"><span class="line"></span>'+it.name+" ("+it.unit+")</span></div>"
+      +chart(it.series,col,it.dec,it.name)
+      +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>날짜</th><th>가격</th><th>변화율</th></tr></thead><tbody>'+rows+"</tbody></table></div></div>";
     n+="· "+it.name+": "+it.source+"<br>";
   });
   document.getElementById("widgets").innerHTML=w;
@@ -86,5 +112,8 @@ fetch("data.json?t="+Date.now()).then(function(r){return r.json();}).then(functi
     +"· 금·은·구리는 Binance 무기한선물 주봉 종가로 현물가와 소폭 차이가 있을 수 있습니다.<br>"
     +"· 리튬은 IMF 리튬 메탈(배터리급) 월평균으로, 배터리 업체가 사는 탄산리튬 가격과 다릅니다. 방향 참고용입니다.<br>"
     +"· 갱신: 맥미니에서 commodities/update_commodities.py 실행 후 커밋·푸시 (주간).";
-}).catch(function(e){document.getElementById("cards").innerHTML='<div class="err">데이터를 불러오지 못했습니다.</div>';});
+}).catch(function(e){document.getElementById("cards").innerHTML='<div class="err">데이터를 불러오지 못했습니다. 잠시 후 ↻ 버튼을 눌러 주세요.</div>';});
+}
+document.getElementById("reload").addEventListener("click",load);
+load();setInterval(load,3600000);
 </script></body></html>
