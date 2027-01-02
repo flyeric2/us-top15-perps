@@ -1,187 +1,187 @@
 {
-  "updated_at": "2027-01-02 10:49 KST",
+  "updated_at": "2027-01-02 12:49 KST",
   "note": "네이버 공식 실시간 급상승 검색어(실검)는 2021년 종료되어, 국내 실시간 검색 트렌드(시그널·네이트·구글트렌드)를 종합해 30개를 구성했습니다. 매시간 자동 갱신됩니다.",
   "count": 30,
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이란 미국 재공격 경고",
+      "keyword": "트럼프 이란 공습",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%80%20%EB%AF%B8%EA%B5%AD%20%EC%9E%AC%EA%B3%B5%EA%B2%A9%20%EA%B2%BD%EA%B3%A0"
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5"
     },
     {
       "rank": 2,
-      "keyword": "노현정 20년만 복귀",
+      "keyword": "박보영-공명 크리스마스 데이트?",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%2020%EB%85%84%EB%A7%8C%20%EB%B3%B5%EA%B7%80"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%B3%B4%EC%98%81-%EA%B3%B5%EB%AA%85%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%8D%B0%EC%9D%B4%ED%8A%B8%3F"
     },
     {
       "rank": 3,
-      "keyword": "엄지성 5경기 연속점!",
+      "keyword": "부산공동어시장 새해 첫 경매",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1%205%EA%B2%BD%EA%B8%B0%20%EC%97%B0%EC%86%8D%EC%A0%90%21"
+      "url": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%B0%EA%B3%B5%EB%8F%99%EC%96%B4%EC%8B%9C%EC%9E%A5%20%EC%83%88%ED%95%B4%20%EC%B2%AB%20%EA%B2%BD%EB%A7%A4"
     },
     {
       "rank": 4,
-      "keyword": "한국항공우주산업",
+      "keyword": "훈련 중 부상 2주 만에 사망",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85"
+      "url": "https://search.naver.com/search.naver?query=%ED%9B%88%EB%A0%A8%20%EC%A4%91%20%EB%B6%80%EC%83%81%202%EC%A3%BC%20%EB%A7%8C%EC%97%90%20%EC%82%AC%EB%A7%9D"
     },
     {
       "rank": 5,
+      "keyword": "20년만 방송 복귀 노현정",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=20%EB%85%84%EB%A7%8C%20%EB%B0%A9%EC%86%A1%20%EB%B3%B5%EA%B7%80%20%EB%85%B8%ED%98%84%EC%A0%95"
+    },
+    {
+      "rank": 6,
+      "keyword": "불",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EB%B6%88"
+    },
+    {
+      "rank": 7,
+      "keyword": "자산",
+      "source": "시그널(실검)",
+      "url": "https://search.naver.com/search.naver?query=%EC%9E%90%EC%82%B0"
+    },
+    {
+      "rank": 8,
       "keyword": "인천 음주운전 버스 추돌",
       "source": "시그널(실검)",
       "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%20%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84%20%EB%B2%84%EC%8A%A4%20%EC%B6%94%EB%8F%8C"
     },
     {
-      "rank": 6,
-      "keyword": "리센느 110만 원 초호화 코스",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20110%EB%A7%8C%20%EC%9B%90%20%EC%B4%88%ED%98%B8%ED%99%94%20%EC%BD%94%EC%8A%A4"
-    },
-    {
-      "rank": 7,
-      "keyword": "결혼합니다 MC몽 결혼",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B2%B0%ED%98%BC%ED%95%A9%EB%8B%88%EB%8B%A4%20MC%EB%AA%BD%20%EA%B2%B0%ED%98%BC"
-    },
-    {
-      "rank": 8,
-      "keyword": "동아일보",
-      "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8F%99%EC%95%84%EC%9D%BC%EB%B3%B4"
-    },
-    {
       "rank": 9,
-      "keyword": "대구 경북 정전",
+      "keyword": "이수정",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EA%B2%BD%EB%B6%81%20%EC%A0%95%EC%A0%84"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95"
     },
     {
       "rank": 10,
-      "keyword": "구해줘! 홈즈",
+      "keyword": "영국 담배 판매 금지",
       "source": "시그널(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EA%B5%AC%ED%95%B4%EC%A4%98%21%20%ED%99%88%EC%A6%88"
+      "url": "https://search.naver.com/search.naver?query=%EC%98%81%EA%B5%AD%20%EB%8B%B4%EB%B0%B0%20%ED%8C%90%EB%A7%A4%20%EA%B8%88%EC%A7%80"
     },
     {
       "rank": 11,
-      "keyword": "트럼프 이란 대규모 타격",
+      "keyword": "박보영-공명 열애설",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%ED%83%80%EA%B2%A9"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%B3%B4%EC%98%81-%EA%B3%B5%EB%AA%85%20%EC%97%B4%EC%95%A0%EC%84%A4"
     },
     {
       "rank": 12,
-      "keyword": "노현정 20년 만에 KBS 복귀",
+      "keyword": "박지수 부상, 박소희 대체",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%2020%EB%85%84%20%EB%A7%8C%EC%97%90%20KBS%20%EB%B3%B5%EA%B7%80"
+      "url": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%A7%80%EC%88%98%20%EB%B6%80%EC%83%81%2C%20%EB%B0%95%EC%86%8C%ED%9D%AC%20%EB%8C%80%EC%B2%B4"
     },
     {
       "rank": 13,
-      "keyword": "엄지성 5경기 연속 골!",
+      "keyword": "훈련 중 머리 다친 브라질 선수 사망",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1%205%EA%B2%BD%EA%B8%B0%20%EC%97%B0%EC%86%8D%20%EA%B3%A8%21"
+      "url": "https://search.naver.com/search.naver?query=%ED%9B%88%EB%A0%A8%20%EC%A4%91%20%EB%A8%B8%EB%A6%AC%20%EB%8B%A4%EC%B9%9C%20%EB%B8%8C%EB%9D%BC%EC%A7%88%20%EC%84%A0%EC%88%98%20%EC%82%AC%EB%A7%9D"
     },
     {
       "rank": 14,
-      "keyword": "코번트리 IOC 위원장, 경기력으로 경쟁해야",
+      "keyword": "차승원, 후배들에 일침",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC%20IOC%20%EC%9C%84%EC%9B%90%EC%9E%A5%2C%20%EA%B2%BD%EA%B8%B0%EB%A0%A5%EC%9C%BC%EB%A1%9C%20%EA%B2%BD%EC%9F%81%ED%95%B4%EC%95%BC"
+      "url": "https://search.naver.com/search.naver?query=%EC%B0%A8%EC%8A%B9%EC%9B%90%2C%20%ED%9B%84%EB%B0%B0%EB%93%A4%EC%97%90%20%EC%9D%BC%EC%B9%A8"
     },
     {
       "rank": 15,
-      "keyword": "SBS 연기대상 열기 가득",
+      "keyword": "혜리 50대 초반 결혼 가능성",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%97%B4%EA%B8%B0%20%EA%B0%80%EB%93%9D"
+      "url": "https://search.naver.com/search.naver?query=%ED%98%9C%EB%A6%AC%2050%EB%8C%80%20%EC%B4%88%EB%B0%98%20%EA%B2%B0%ED%98%BC%20%EA%B0%80%EB%8A%A5%EC%84%B1"
     },
     {
       "rank": 16,
-      "keyword": "임영웅 시청률 최고",
+      "keyword": "김연자 중3 정학 사건",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%98%81%EC%9B%85%20%EC%8B%9C%EC%B2%AD%EB%A5%A0%20%EC%B5%9C%EA%B3%A0"
+      "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%97%B0%EC%9E%90%20%EC%A4%913%20%EC%A0%95%ED%95%99%20%EC%82%AC%EA%B1%B4"
     },
     {
       "rank": 17,
-      "keyword": "우승팀 정승원 떠나",
+      "keyword": "제주 기름 제거 활동",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EC%8A%B9%ED%8C%80%20%EC%A0%95%EC%8A%B9%EC%9B%90%20%EB%96%A0%EB%82%98"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0%20%ED%99%9C%EB%8F%99"
     },
     {
       "rank": 18,
-      "keyword": "흡연 없는 세대 법 시행",
+      "keyword": "영국, 흡연 없는 세대 만든다",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%ED%9D%A1%EC%97%B0%20%EC%97%86%EB%8A%94%20%EC%84%B8%EB%8C%80%20%EB%B2%95%20%EC%8B%9C%ED%96%89"
+      "url": "https://search.naver.com/search.naver?query=%EC%98%81%EA%B5%AD%2C%20%ED%9D%A1%EC%97%B0%20%EC%97%86%EB%8A%94%20%EC%84%B8%EB%8C%80%20%EB%A7%8C%EB%93%A0%EB%8B%A4"
     },
     {
       "rank": 19,
-      "keyword": "이건희, 서울 유니폼 입다",
+      "keyword": "없는 법 시행",
       "source": "네이트(실검)",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B1%B4%ED%9D%AC%2C%20%EC%84%9C%EC%9A%B8%20%EC%9C%A0%EB%8B%88%ED%8F%BC%20%EC%9E%85%EB%8B%A4"
+      "url": "https://search.naver.com/search.naver?query=%EC%97%86%EB%8A%94%20%EB%B2%95%20%EC%8B%9C%ED%96%89"
     },
     {
       "rank": 20,
-      "keyword": "위대한",
+      "keyword": "아파트",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9C%84%EB%8C%80%ED%95%9C"
+      "url": "https://search.naver.com/search.naver?query=%EC%95%84%ED%8C%8C%ED%8A%B8"
     },
     {
       "rank": 21,
-      "keyword": "오천읍",
+      "keyword": "moab",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%B2%9C%EC%9D%8D"
+      "url": "https://search.naver.com/search.naver?query=moab"
     },
     {
       "rank": 22,
-      "keyword": "농협은행",
+      "keyword": "국채",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89"
+      "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%B1%84"
     },
     {
       "rank": 23,
-      "keyword": "비발디 파크",
+      "keyword": "강성연",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%B9%84%EB%B0%9C%EB%94%94%20%ED%8C%8C%ED%81%AC"
+      "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%84%B1%EC%97%B0"
     },
     {
       "rank": 24,
-      "keyword": "우주소녀",
+      "keyword": "광명시",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80"
+      "url": "https://search.naver.com/search.naver?query=%EA%B4%91%EB%AA%85%EC%8B%9C"
     },
     {
       "rank": 25,
-      "keyword": "드레스",
+      "keyword": "신지애",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%A0%88%EC%8A%A4"
+      "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%A7%80%EC%95%A0"
     },
     {
       "rank": 26,
-      "keyword": "전기 자동차",
+      "keyword": "부사관",
       "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+      "url": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%AC%EA%B4%80"
     },
     {
       "rank": 27,
-      "keyword": "사기",
-      "source": "구글트렌드",
-      "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EA%B8%B0"
+      "keyword": "트럼프 \"이란 공격 끝나려면 멀어\"…최고지도자 참수 시도",
+      "source": "실시간 주요뉴스",
+      "url": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%22%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9%20%EB%81%9D%EB%82%98%EB%A0%A4%EB%A9%B4%20%EB%A9%80%EC%96%B4%22%E2%80%A6%EC%B5%9C%EA%B3%A0%EC%A7%80%EB%8F%84%EC%9E%90%20%EC%B0%B8%EC%88%98%20%EC%8B%9C%EB%8F%84"
     },
     {
       "rank": 28,
-      "keyword": "美, 이란 공습 재개…트럼프 \"유례 찾기 힘든 규모\"",
+      "keyword": "이란 공습 재개에 산업부 \"원유 수급 긴급 점검\"",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%E7%BE%8E%2C%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5%20%EC%9E%AC%EA%B0%9C%E2%80%A6%ED%8A%B8%EB%9F%BC%ED%94%84%20%22%EC%9C%A0%EB%A1%80%20%EC%B0%BE%EA%B8%B0%20%ED%9E%98%EB%93%A0%20%EA%B7%9C%EB%AA%A8%22"
+      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5%20%EC%9E%AC%EA%B0%9C%EC%97%90%20%EC%82%B0%EC%97%85%EB%B6%80%20%22%EC%9B%90%EC%9C%A0%20%EC%88%98%EA%B8%89%20%EA%B8%B4%EA%B8%89%20%EC%A0%90%EA%B2%80%22"
     },
     {
       "rank": 29,
-      "keyword": "이란군 \"미·이스라엘 공격에 압도적·결정적 대응 개시\"",
+      "keyword": "정부, 오후 美 이란 재공습 관련 재외국민 보호 대책회의",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%80%EA%B5%B0%20%22%EB%AF%B8%C2%B7%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98%20%EA%B3%B5%EA%B2%A9%EC%97%90%20%EC%95%95%EB%8F%84%EC%A0%81%C2%B7%EA%B2%B0%EC%A0%95%EC%A0%81%20%EB%8C%80%EC%9D%91%20%EA%B0%9C%EC%8B%9C%22"
+      "url": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%B6%80%2C%20%EC%98%A4%ED%9B%84%20%E7%BE%8E%20%EC%9D%B4%EB%9E%80%20%EC%9E%AC%EA%B3%B5%EC%8A%B5%20%EA%B4%80%EB%A0%A8%20%EC%9E%AC%EC%99%B8%EA%B5%AD%EB%AF%BC%20%EB%B3%B4%ED%98%B8%20%EB%8C%80%EC%B1%85%ED%9A%8C%EC%9D%98"
     },
     {
       "rank": 30,
-      "keyword": "이틀째 강추위…전도·도로 통제 등 잇따라",
+      "keyword": "민주, 曺탄핵·민생 총력…지지율 회복은 과제",
       "source": "실시간 주요뉴스",
-      "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%8B%80%EC%A7%B8%20%EA%B0%95%EC%B6%94%EC%9C%84%E2%80%A6%EC%A0%84%EB%8F%84%C2%B7%EB%8F%84%EB%A1%9C%20%ED%86%B5%EC%A0%9C%20%EB%93%B1%20%EC%9E%87%EB%94%B0%EB%9D%BC"
+      "url": "https://search.naver.com/search.naver?query=%EB%AF%BC%EC%A3%BC%2C%20%E6%9B%BA%ED%83%84%ED%95%B5%C2%B7%EB%AF%BC%EC%83%9D%20%EC%B4%9D%EB%A0%A5%E2%80%A6%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%9A%8C%EB%B3%B5%EC%9D%80%20%EA%B3%BC%EC%A0%9C"
     }
   ]
 }
