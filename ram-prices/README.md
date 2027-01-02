@@ -20,9 +20,9 @@ python3 ram-prices/update_ram_prices.py --push   # 병합 + 커밋/푸시
 
 - DDRWatcher 브리프 URL 패턴 `https://ddrwatcher.com/briefs/week-YYYY-WW`를 파싱한다.
 - 브리프는 보통 주말~월요일에 갱신되므로 **월요일 아침 실행**이 적합하다.
-- 맥미니 launchd 예시: `com.eric.ram-prices.plist` — 매주 월요일 07:05에
-  `python3 ~/us-top15-perps/ram-prices/update_ram_prices.py --push` 실행.
-  (등록 여부는 대표님 승인 후 결정; 스크립트만으로 수동 실행도 가능)
+- 맥미니 launchd `com.eric.ram-prices` 등록 완료(2027-01-02): 매주 월요일 07:05에
+  `git pull --ff-only && python3 ram-prices/update_ram_prices.py --push` 실행.
+  로그: 맥미니 `/tmp/ram-prices.log`
 
 ## 수동 갱신 절차 (계약가·세그먼트)
 
