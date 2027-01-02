@@ -169,7 +169,7 @@
    "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html"
   }
  ],
- "updated_at": "2027-01-02T23:31:01.402388+09:00",
+ "updated_at": "2027-01-02T23:33:00.460853+09:00",
  "texas_as_of": "2027-01-01",
  "florida_as_of": "2026-12-10",
  "florida_from": "2026-11-03",
@@ -261,92 +261,109 @@
   "source_label": "Tesla 공식 보도자료 (2027-01-02 발표)",
   "source_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
   "next_release": "2027년 4월 초 Q1 2027 발표 예정",
-  "note": "2026년 연간 인도량 1,835,718대로 2023년 기록(1,808,581대)을 경신했습니다. 2026 Q4 에너지 저장장치 배포량은 20.7GWh입니다. 분기별 인도량은 Tesla 공식 분기 발표 수치이며, 새 분기 발표 시 이 표에 한 줄 추가하면 그래프·누적·위젯이 자동 계산됩니다.",
+  "note": "2026년 연간 인도량 1,835,718대로 2023년 기록(1,808,581대)을 경신했습니다. 분기별 인도량·에너지 배포량은 Tesla 공식 분기 발표 수치이며, 새 분기 발표 시 이 표에 한 줄 추가하면 그래프·누적·위젯이 자동 계산됩니다.",
   "quarters": [
    {
     "quarter": "2024 Q1",
     "deliveries": 386810,
     "production": 433371,
     "model3y": 369783,
-    "other": 17027
+    "other": 17027,
+    "energy_gwh": 4.1
    },
    {
     "quarter": "2024 Q2",
     "deliveries": 443956,
     "production": 410831,
     "model3y": 422405,
-    "other": 21551
+    "other": 21551,
+    "energy_gwh": 9.4
    },
    {
     "quarter": "2024 Q3",
     "deliveries": 462890,
     "production": 469796,
     "model3y": 439975,
-    "other": 22915
+    "other": 22915,
+    "energy_gwh": 6.9
    },
    {
     "quarter": "2024 Q4",
     "deliveries": 495570,
     "production": 459445,
     "model3y": 471930,
-    "other": 23640
+    "other": 23640,
+    "energy_gwh": 11.0
    },
    {
     "quarter": "2025 Q1",
     "deliveries": 336681,
     "production": 362615,
     "model3y": 323800,
-    "other": 12881
+    "other": 12881,
+    "energy_gwh": 10.4
    },
    {
     "quarter": "2025 Q2",
     "deliveries": 384122,
     "production": 410244,
     "model3y": 373728,
-    "other": 10394
+    "other": 10394,
+    "energy_gwh": 9.6
    },
    {
     "quarter": "2025 Q3",
     "deliveries": 497099,
     "production": 447450,
     "model3y": 481166,
-    "other": 15933
+    "other": 15933,
+    "energy_gwh": 12.5
    },
    {
     "quarter": "2025 Q4",
     "deliveries": 418227,
     "production": 434358,
     "model3y": 406585,
-    "other": 11642
+    "other": 11642,
+    "energy_gwh": 14.2
    },
    {
     "quarter": "2026 Q1",
     "deliveries": 358023,
     "production": 408386,
     "model3y": 341893,
-    "other": 16130
+    "other": 16130,
+    "energy_gwh": 8.8
    },
    {
     "quarter": "2026 Q2",
     "deliveries": 480126,
     "production": 451758,
     "model3y": 467762,
-    "other": 12364
+    "other": 12364,
+    "energy_gwh": 13.5
    },
    {
     "quarter": "2026 Q3",
     "deliveries": 486532,
     "production": 464391,
     "model3y": 478237,
-    "other": 8295
+    "other": 8295,
+    "energy_gwh": 13.7
    },
    {
     "quarter": "2026 Q4",
     "deliveries": 511037,
     "production": 506455,
     "model3y": 503307,
-    "other": 7730
+    "other": 7730,
+    "energy_gwh": 20.7
    }
   ]
+ },
+ "energy": {
+  "source_label": "Tesla 공식 분기 Production, Deliveries & Deployments 발표 (2024 Q1~2026 Q4)",
+  "source_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
+  "note": "에너지 저장장치 배포량은 Megapack과 Powerwall 합산이며, 고객 설치분과 장비 판매 인도분을 포함합니다. 2026년 연간 배포량은 56.7GWh로 2025년 46.7GWh 대비 +21.4%입니다."
  }
 }
