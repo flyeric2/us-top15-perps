@@ -1,5 +1,5 @@
 {
-  "updated_at": "01월 02일 18:17",
+  "updated_at": "01월 02일 19:17",
   "outlets": [
     {
       "id": "001",
@@ -8,39 +8,39 @@
       "press_url": "https://media.naver.com/press/001",
       "items": [
         {
-          "title": "[여자농구 인천전적] 신한은행 75-74 하나은행",
-          "url": "https://www.yna.co.kr/view/AKR20270102065300007",
+          "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+          "thumb": "https://img.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P2.jpg"
+        },
+        {
+          "title": "[美 이란공격 재개] \"트럼프, 참모·빈살만 만류에도 공습 강행\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102066800009",
+          "thumb": "https://img.yna.co.kr/photo/reuters/2027/01/01/PRU20270101106501009_P2.jpg"
+        },
+        {
+          "title": "[美 이란공격 재개] 中외교부 \"군사공격 규탄…중단 촉구\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102066500009",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102066500009_01_i_P2.jpg"
+        },
+        {
+          "title": "전북 순창 19.4㎝ 적설…눈길 미끄러짐 사고 등 잇따라(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20270102032151055",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102032151055_01_i_P2.jpg"
+        },
+        {
+          "title": "[美 이란공격 재개] 이란 혁명수비대 \"美, 화학무기·암살 거짓말로 전쟁 정당화\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102066100079",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102066100079_01_i_P2.jpg"
+        },
+        {
+          "title": "[프로배구 중간순위] 2일",
+          "url": "https://www.yna.co.kr/view/AKR20261203196276007",
           "thumb": ""
         },
         {
-          "title": "새해 첫 주말 강원서 화재·교통사고 잇따라…7명 부상",
-          "url": "https://www.yna.co.kr/view/AKR20270102065100062",
-          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102065100062_01_i_P2.jpg"
-        },
-        {
-          "title": "[속보] 안보실 \"국민·기업 보호하고 국익 극대화 위한 필요 조치 지속\"",
-          "url": "https://www.yna.co.kr/view/AKR20270102064500001",
-          "thumb": "https://img.yna.co.kr/photo/cms/2026/02/02/10/PCM20260202000210990_P2.jpg"
-        },
-        {
-          "title": "강릉평지 등 강원 16곳 강풍주의보 해제",
-          "url": "https://www.yna.co.kr/view/AKR20270102064800527",
-          "thumb": ""
-        },
-        {
-          "title": "[속보] 안보실, '美 이란 공습'에 긴급 NSC 실무조정회의 진행",
-          "url": "https://www.yna.co.kr/view/AKR20270102064300001",
-          "thumb": "https://img.yna.co.kr/photo/cms/2026/02/02/10/PCM20260202000210990_P2.jpg"
-        },
-        {
-          "title": "방글라데시 혼란 지속…軍, 시위대에 발포해 최소 6명 사망",
-          "url": "https://www.yna.co.kr/view/AKR20270102063400084",
-          "thumb": "https://img.yna.co.kr/photo/etc/af/2026/12/30/PAF20261230103801009_P2.jpg"
-        },
-        {
-          "title": "[美 이란공격 재개] 이스라엘 \"마슈하드서 모즈타바 겨냥 공습…결과 평가 중\"",
-          "url": "https://www.yna.co.kr/view/AKR20270102063800009",
-          "thumb": "https://img.yna.co.kr/photo/etc/epa/2026/11/16/PEP20261116190601009_P2.jpg"
+          "title": "제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동",
+          "url": "https://www.yna.co.kr/view/AKR20270102066000030",
+          "thumb": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102066000030_01_i_P2.jpg"
         }
       ]
     },
@@ -50,6 +50,11 @@
       "cat": "종합",
       "press_url": "https://media.naver.com/press/032",
       "items": [
+        {
+          "title": "안보실, 중동 상황 관련 긴급 NSC 실무조정회의 개최…기업·선박 안전 점검",
+          "url": "https://www.khan.co.kr/article/202701021855001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "thumb": ""
+        },
         {
           "title": "이란 혁명수비대 “페르시아만·오만해 유조선 접안 전면 금지”[미, 이란 공습 재개]",
           "url": "https://www.khan.co.kr/article/202701021744001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -78,11 +83,6 @@
         {
           "title": "임웅순 외교장관 “미·이란 충돌 장기화 배제 못해…유가·공급망 불안 우려”[미, 이란 공습 재개]",
           "url": "https://www.khan.co.kr/article/202701021522001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-          "thumb": ""
-        },
-        {
-          "title": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌기…파면 가능성만 커질 것”",
-          "url": "https://www.khan.co.kr/article/202701021519001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "thumb": ""
         }
       ]
@@ -137,39 +137,39 @@
       "press_url": "https://media.naver.com/press/023",
       "items": [
         {
-          "title": "이란 혁수대, “페르시아만·오만해 내 원유 터미널에 유조선 접안 전면 금지”",
+          "title": "이란 “유조선 들어오면 쏜다”... 美 공습에 바닷길 닫았다",
           "url": "https://www.chosun.com/international/international_general/2027/01/02/EWZMD3XQ7RDK5CWYQTK3TAYSBM/",
-          "thumb": "https://www.chosun.com/resizer/v2/X7FMWHRDAVNDJPO43UIDCV3R2I.jpg?auth=5870c75fe558f0b1e57be0b3fc4850ff7828a8001996b9694088e426ce0c21fd&smart=true&width=7764&height=5176"
+          "thumb": "https://www.chosun.com/resizer/v2/DMWPUOFLBFI45CJ5CW42RQZEDA.jpg?auth=7e63852fa7b02216574ebfe3a4a72231dfaaef833b8b1c404c48c87883b70dba&smart=true&width=5500&height=3667"
         },
         {
-          "title": "반 고흐 ‘별이 빛나는 밤’에 페인트 테러… 전시 중단",
-          "url": "https://www.chosun.com/culture-life/culture_general/2027/01/02/HVAIXMOO5VGG3JLX5ILPC3B6LA/",
-          "thumb": "https://www.chosun.com/resizer/v2/NQFUARDDRJHMDH3TSI6X4CQCNQ.jpg?auth=4b7c6052fc23e3d9259fdbc81a5141f7ab6a38ca4e87b742ca63ae32a8011ff4&smart=true&width=1015&height=571"
+          "title": "서울역 선로 뛰어든 20대 남성 ‘기차교통방해 혐의’ 검토",
+          "url": "https://www.chosun.com/national/transport-environment/2027/01/02/PSDQOUYQTBB7TEFBA5NFYO7YOE/",
+          "thumb": "https://www.chosun.com/resizer/v2/SOMLT5EDVRCG5ABZPXEZPYOSF4.png?auth=a47bfc9478fa00d1453374c94f695fad2e5b5597d300574c1c29d4d8686f81d6&smart=true&width=781&height=604"
         },
         {
-          "title": "양양군수 분통 터진 새해 영상에... 100만 네티즌 웃음 터졌다",
+          "title": "양양군수는 분통 터졌지만... 100만명 빵 터진 새해 영상",
           "url": "https://www.chosun.com/national/national_general/2027/01/02/26V35CCNOBBW3BUSPFBOWLND3U/",
           "thumb": "https://www.chosun.com/resizer/v2/VEDACTOSJBDKPDOENBFYKMTHBQ.gif?auth=f97205e392d8c665abf7379b5664a41efdc786455657b1c64a6c05114f623654&smart=true&width=576&height=320"
         },
         {
-          "title": "'임신설 일축' 한예슬, ♥류성재와 무슨 소원 빌었나..해돋이 보며 '달달' 신혼",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GA2WGZRUGY4DOZBYGQ4DIM3DGY/",
-          "thumb": "https://www.chosun.com/resizer/v2/GIZTOZDCMM4DGMJSHFRGINRUMI.jpg?auth=6a432d3fe516570aa5a5f61b5b527af7faf37bacb1b42c3027fdc4c67db6cffe&smart=true&width=530&height=890"
+          "title": "금수산태양궁전 찾은 김주애... 혼자 흰옷 입고 ‘센터’ 존재감",
+          "url": "https://www.chosun.com/politics/north_korea/2027/01/02/ETFH52EVNRHSXG3WFE7FUL23TI/",
+          "thumb": "https://www.chosun.com/resizer/v2/IBBWWJVURNERPC6LA42ZDOUXVY.JPG?auth=8eee2e38113669650e0b28842a4bfb3ba1a1c35238a0bd58c61ede5ea70a8c64&smart=true&width=535&height=401"
         },
         {
-          "title": "특수강간 혐의 고교생 퇴학 처분에... 법원은 ‘위법’ 판결",
-          "url": "https://www.chosun.com/national/incident/2027/01/02/XWALPZ2ERNFOZN2IHXIMBV3YKU/",
-          "thumb": "https://www.chosun.com/resizer/v2/GAYDSYZRHBSTIY3EGA2GMZBXMM.jpg?auth=77c86fc6a8890cf5703239df124e5132174ac4f439002cd9cc51d4ce9de647bc&smart=true&width=720&height=539"
+          "title": "전국 덮친 폭설·한파, 바닷길·하늘길 묶이고 사고 잇따라",
+          "url": "https://www.chosun.com/national/incident/2027/01/02/2JPRRV2WCRAHFFUELQFANY433E/",
+          "thumb": "https://www.chosun.com/resizer/v2/7DUW5FYDYFOZFHT52WPKHFS6PQ.jpg?auth=6dc3a3d65c66f0a26d93895bd5f884d47f27a9d10016bf52d10f62728c59ba77&smart=true&width=6000&height=3300"
         },
         {
-          "title": "새해 첫날 한랭질환자 53명…체감 영하 32도 설악산서 동상 환자 잇따라",
-          "url": "https://www.chosun.com/national/welfare-medical/2027/01/02/RI7IYXN44ZEA7AZ5LJ5JFKTTYA/",
-          "thumb": "https://www.chosun.com/resizer/v2/ME2WEYRYMNRDEZJZGJTGCNJWGE.jpg?auth=c54481f67ba8a4fcdd6b99a917b552dd242d9a849e91c2682972395be8c38a9e&smart=true&width=1411&height=1058"
+          "title": "‘나의 아저씨’ OST 작곡가, 표절 손해배상 소송 1·2심서 모두 패소",
+          "url": "https://www.chosun.com/national/court_law/2027/01/02/NJIARRXCBFCYVCL2XIBE46JZU4/",
+          "thumb": "https://www.chosun.com/resizer/v2/Z55ELGTXGRGX5ALRDLK6ZTDFCY.jpg?auth=5d05ab7e0fe6f213fc4f72cba1b1f6d8f6cbfd95fba088b79d0dcc48fed949e2&smart=true&width=2304&height=1296"
         },
         {
-          "title": "\"13년 더 남았다\" 초대형 계약 위엄! 아직도 20대라니…나이가 깡패, 오타니보다 비싼 타자 '자신감 폭발'",
-          "url": "https://www.chosun.com/sports/world-baseball/2027/01/02/HFTDQOLGMVSGMOBUHEYWKYJQME/",
-          "thumb": "https://www.chosun.com/resizer/v2/HEZTCZBSGQZTIYJRG4YTIZRSMU.jpg?auth=afdfd5eb4b9245fab5f6e906e0f9f82334ad65f86e373bcbb37d75ab46b26be7&smart=true&width=650&height=433"
+          "title": "수사 받던 중국인 폭행해놓고 “어차피 강제추방” 사건 덮은 경찰",
+          "url": "https://www.chosun.com/national/incident/2027/01/02/FUUUL7FL6ZCXBDSQ54SEFJNUBI/",
+          "thumb": "https://www.chosun.com/resizer/v2/IQE4XLZZHSNCX5SYE73HKLOOKY.jpg?auth=2a4d5e535aae6818e79f069330d6bfd249dfe053ab4b2050cd7460d1c2a8da9f&smart=true&width=1400&height=1050"
         }
       ]
     },
@@ -223,23 +223,23 @@
       "press_url": "https://media.naver.com/press/437",
       "items": [
         {
-          "title": "이스라엘 국방 \"대화의 시간 끝났고 행동의 시간 왔다\"",
-          "url": "https://news.jtbc.co.kr/article/NB12335957",
+          "title": "\"미국 불량배 행태\" 맹비난…날 세운 북한, 미사일 요격 과시",
+          "url": "https://news.jtbc.co.kr/article/NB12335962",
           "thumb": ""
         },
         {
-          "title": "임웅순 \"중동 충돌 장기화 가능성…유가·공급망 불안 우려”",
-          "url": "https://news.jtbc.co.kr/article/NB12335949",
+          "title": "'최고가격제 해제' 하루 만에 찬물…이란 공습에 기름값 불안",
+          "url": "https://news.jtbc.co.kr/article/NB12335968",
+          "thumb": ""
+        },
+        {
+          "title": "\"공습 없다\"더니 새해 벽두 결단…말 바꾼 트럼프, 속내는",
+          "url": "https://news.jtbc.co.kr/article/NB12335953",
           "thumb": ""
         },
         {
           "title": "김정은, 금수산태양궁전 참배…딸 김주애 2년째 정중앙에",
           "url": "https://news.jtbc.co.kr/article/NB12335931",
-          "thumb": ""
-        },
-        {
-          "title": "\"미국을 압도적 초강대국으로\" 패권 강화 의지 재천명",
-          "url": "https://news.jtbc.co.kr/article/NB12335932",
           "thumb": ""
         },
         {
@@ -276,6 +276,11 @@
           "thumb": ""
         },
         {
+          "title": "정부, 휘발유 최고가격제 재도입 검토…이란 공습에 수급 긴급점검",
+          "url": "https://www.etnews.com/20270102000037",
+          "thumb": ""
+        },
+        {
           "title": "[ET시선]반도체 공급망 재정비의 시간",
           "url": "https://www.etnews.com/20261230000332",
           "thumb": ""
@@ -294,11 +299,6 @@
           "title": "식음료 업계, 음료부터 디저트까지 '딸기 홀릭'",
           "url": "https://www.etnews.com/20270102000034",
           "thumb": ""
-        },
-        {
-          "title": "홈쇼핑업계, 2027 새해 마케팅 시동…경품·할인 앞세워 고객 공략",
-          "url": "https://www.etnews.com/20270102000033",
-          "thumb": ""
         }
       ]
     },
@@ -309,38 +309,38 @@
       "press_url": "https://media.naver.com/press/008",
       "items": [
         {
-          "title": "빅토리아 31점 폭발에도 역부족! '5명 두 자릿수 득점' 흥국생명, IBK에 시즌 첫 승→4위 도약 [화성 현장리뷰]",
-          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010214454845994",
+          "title": "'EOM 평점 9.27점' BBC도 홀렸다! 엄지성, 스완지서 '혼자 다른 리그'... 7경기서 6골 \"품격이 다르다\" 극찬",
+          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010218353023398",
           "thumb": ""
         },
         {
-          "title": "탄핵소추단, 曺측 직무정지 가처분 검토에 \"시간 끌기…파면 당길 것\"",
-          "url": "https://www.mt.co.kr/society/2027/01/02/2027010218045584150",
+          "title": "'이란 재공습'에 24시간 점검체계…최고가격제 재도입도 검토",
+          "url": "https://www.mt.co.kr/economy/2027/01/02/2027010219041747208",
           "thumb": ""
         },
         {
-          "title": "[내일 날씨] 새해 첫 일요일 강추위 계속…수도권 최대 7cm 눈",
-          "url": "https://www.mt.co.kr/society/2027/01/02/2027010217534767799",
+          "title": "\"시간이 오래 걸릴 수밖에 없다\" 빅토리아 31점에도 역전패, 日 명장이 진단한 '전체 1순위' 세터의 과제 [화성 현장]",
+          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010214501226425",
           "thumb": ""
         },
         {
-          "title": "사우디·이라크 美대사관 잇따라 피격…드론 공격 추정",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010217513772131",
+          "title": "정부 \"중동 상황 다시 엄중…금융시장 변동성 확대 가능성에 대비\"",
+          "url": "https://www.mt.co.kr/economy/2027/01/02/2027010218390965607",
           "thumb": ""
         },
         {
-          "title": "[오피셜] \"늘 부담스럽던 전주성, 이제는 내 편\" 왼쪽 풀백+윙어 박철우, 전북 입성... '포천 데뷔→K리그1 명가 입성'",
-          "url": "https://www.mt.co.kr/sports/2027/01/02/2027010217090250404",
+          "title": "'파혼설 해프닝' MC몽, 비연예인 연인과 결혼",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010218343989987",
           "thumb": ""
         },
         {
-          "title": "與 \"청해부대, 우리 상선 보호 역할…'우회 파병'은 오해\"",
-          "url": "https://www.mt.co.kr/stock/2027/01/02/2027010217285021247",
+          "title": "이재용 회장, 신년 삼성 사장단 만찬…AI·휴머노이드 과제 논의 예상",
+          "url": "https://www.mt.co.kr/industry/2027/01/02/2027010218361998860",
           "thumb": ""
         },
         {
-          "title": "美, 이란에 '모든 폭탄의 어머니' 투하…10년 만에 실전 투입",
-          "url": "https://www.mt.co.kr/world/2027/01/02/2027010217285237407",
+          "title": "차기 '중통령' 후보 확정…23년만의 '6파전' 막 올랐다",
+          "url": "https://www.mt.co.kr/living/2027/01/02/2027010218140217130",
           "thumb": ""
         }
       ]
@@ -351,26 +351,6 @@
       "cat": "경제",
       "press_url": "https://media.naver.com/press/014",
       "items": [
-        {
-          "title": "\"다이소 가면 1000원인데 너무 힘들게 살지 마라\"...마트 '비닐봉지 헌터' 영상 도마 위 [어떻게 생각하세요]",
-          "url": "https://www.fnnews.com/news/202701011458397176",
-          "thumb": ""
-        },
-        {
-          "title": "\"1억4000만원 쓰는 미친 사람들, 젖소처럼 짜낸다\"…구찌 모기업 CEO 녹취 유출 발칵",
-          "url": "https://www.fnnews.com/news/202701011441142114",
-          "thumb": ""
-        },
-        {
-          "title": "\"열심인데 우리 아이 성적이 안 올라요\"..10년차 학습컨설턴트 조언은?",
-          "url": "https://www.fnnews.com/news/202701020634132764",
-          "thumb": ""
-        },
-        {
-          "title": "쌓이는 대학 특허, 산업으로 이어져야…'강한 IP' 육성 필요",
-          "url": "https://www.fnnews.com/news/202701020645494674",
-          "thumb": ""
-        },
         {
           "title": "새해에도 대학가 탄핵 규탄 총회…을지대·대구보건대 첫발[초유의 대법원장 탄핵]",
           "url": "https://www.fnnews.com/news/202701020724331389",
@@ -385,6 +365,26 @@
           "title": "[속보] \"이란 테헤란·마슈하드서 폭발음\" -AFP",
           "url": "https://www.fnnews.com/news/202701020743284890",
           "thumb": ""
+        },
+        {
+          "title": "30대 직장인 \"월세도 빚도 없는데 저축은 월 40만원…어떻게 늘릴까요\"[재테크 Q&A]",
+          "url": "https://www.fnnews.com/news/202612301637385699",
+          "thumb": ""
+        },
+        {
+          "title": "\"빛만 봐도 극심한 고통\"…20대女, 발리 여행 중 기억 잃고 중환자실행 [헬스톡]",
+          "url": "https://www.fnnews.com/news/202701011205077480",
+          "thumb": ""
+        },
+        {
+          "title": "[속보] 美, 이스라엘과 이란공습 재개..테헤란·마슈하드서 폭발음",
+          "url": "https://www.fnnews.com/news/202701020755228511",
+          "thumb": ""
+        },
+        {
+          "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+          "url": "https://www.fnnews.com/news/202701020746182739",
+          "thumb": ""
         }
       ]
     },
@@ -395,8 +395,8 @@
       "press_url": "https://media.naver.com/press/079",
       "items": [
         {
-          "title": "트럼프 \"이란 최고지도자, 혁명수비대 수장 겨냥해 공습\"",
-          "url": "https://www.nocutnews.co.kr/news/6630197",
+          "title": "이란 \"유조선 들어오지 마\"…美·이스라엘 공습에 보복 카드 꺼냈다",
+          "url": "https://www.nocutnews.co.kr/news/6630224",
           "thumb": ""
         },
         {
@@ -420,13 +420,13 @@
           "thumb": ""
         },
         {
-          "title": "꿈꾸던 의사가 되었나요…은둔청년은 어떻게 밖으로 나왔나",
-          "url": "https://www.nocutnews.co.kr/news/6629871",
+          "title": "'체감 영하 32도 강추위' 설악산서 동상·낙상사고 잇따라",
+          "url": "https://www.nocutnews.co.kr/news/6630221",
           "thumb": ""
         },
         {
-          "title": "\"혈당 걱정 때문에 주스 끊었다고요?\" 조승우 한약사의 반론",
-          "url": "https://www.nocutnews.co.kr/news/6630033",
+          "title": "꿈꾸던 의사가 되었나요…은둔청년은 어떻게 밖으로 나왔나",
+          "url": "https://www.nocutnews.co.kr/news/6629871",
           "thumb": ""
         }
       ]
