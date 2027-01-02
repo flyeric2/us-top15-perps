@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko" data-theme="white"><head><script src="../password-gate.js?v=20261226"></script><script>(function(){var K="theme-tax-calendar",D="white";function apply(t){document.documentElement.setAttribute("data-theme",t);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-theme-value")===t?"true":"false");}var t=D;try{var s=localStorage.getItem(K);if(s==="dark"||s==="white")t=s;}catch(e){}apply(t);document.addEventListener("DOMContentLoaded",function(){apply(document.documentElement.getAttribute("data-theme")||D);var bs=document.querySelectorAll(".theme-seg button[data-theme-value]");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-theme-value");apply(v);try{localStorage.setItem(K,v);}catch(e){}});})(bs[i]);});})();</script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>세금 납부 캘린더 · 부가세·법인세·종소세·재산세</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:light;--parchment:#f2f0eb;--ink:#292827;--wine:#421d24;--violet:#714cb6;--lilac:#d4c7ff;--lagoon:#0c4243;--paper:#fff;--mist:#e3e3e2;--sub:#716c64}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Pretendard",sans-serif}
+.page{max-width:1420px;margin:0 auto;padding:16px 24px 32px}
+.topbar{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.hub-back{text-decoration:none;color:var(--wine);font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:4px 12px}
+.topbar .sp{flex:1}.topbar button{font:inherit;font-size:12px;font-weight:600;background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:4px 12px;cursor:pointer;color:var(--wine)}
+.stamp{color:var(--sub);font-size:12px}
+h1{font-size:clamp(30px,4.2vw,52px);font-weight:500;letter-spacing:-.028em;margin:0 0 4px;line-height:1.1}
+.subtitle{color:var(--sub);font-size:clamp(15px,1.8vw,21px);margin-bottom:20px;line-height:1.5}
+.widgets{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+.widget{border-radius:16px;padding:20px;color:#fff;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.widget .cap{font-size:14px;font-weight:600;opacity:.94}
+.widget .big{font-size:clamp(34px,3.6vw,50px);font-weight:500;letter-spacing:-.028em;line-height:1.05;font-variant-numeric:tabular-nums}
+.widget .sub{font-size:14px;opacity:.94;line-height:1.5}
+.w-violet{background:var(--violet)}.w-lagoon{background:var(--lagoon)}.w-ink{background:var(--ink)}.w-wine{background:var(--wine)}
+.card{background:var(--paper);border:1px solid var(--mist);border-radius:16px;padding:24px;margin-bottom:20px}
+.card h2{font-size:24px;font-weight:600;margin:0 0 4px}
+.card .desc{color:var(--sub);font-size:14px;line-height:1.6;margin-bottom:12px}
+.badge{display:inline-block;background:var(--lilac);color:var(--wine);border-radius:999px;padding:4px 8px;font-size:12px;font-weight:700;vertical-align:2px;margin-left:4px}
+svg{width:100%;height:auto;display:block}
+.legend{display:flex;justify-content:flex-end;gap:24px;font-size:16px;margin:4px 0 8px;flex-wrap:wrap}
+.legend .line{display:inline-block;width:30px;border-top:3px solid;vertical-align:middle;margin-right:8px}
+.tbl-wrap{overflow-x:auto;margin-top:8px}
+table{border-collapse:collapse;width:100%}
+.tbl{font-size:14.5px;min-width:760px}
+.tbl th,.tbl td{padding:8px;text-align:right;border-bottom:1px solid var(--mist);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+.tbl td.l,.tbl th.l{text-align:left;white-space:normal}
+.up{color:#d70015;font-weight:700}.down{color:#0066d6;font-weight:700}
+.notes{margin-top:4px;color:var(--sub);font-size:14px;line-height:1.75}
+.notes a{color:var(--violet);text-decoration:none}
+.err{color:#df2b1d;font-weight:700;padding:32px 0;font-size:16px}
+.theme-seg{display:inline-flex;flex:none;gap:4px;padding:4px;border:1px solid var(--mist);border-radius:999px;background:var(--paper)}
+.theme-seg button{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:4px 8px;border:0;border-radius:999px;background:transparent;color:var(--sub);cursor:pointer}
+.theme-seg button[aria-pressed="true"]{background:var(--ink);color:var(--parchment)}
+html[data-theme="dark"]{color-scheme:dark;--parchment:#0b0d12;--ink:#f4f4f6;--wine:#7f1d2d;--violet:#a78bfa;--lilac:#3b2f5e;--lagoon:#0f766e;--paper:#171a21;--mist:#2a2f3a;--sub:#a7adb8}
+html[data-theme="dark"] .w-violet{background:#6d28d9}html[data-theme="dark"] .w-lagoon{background:#0f766e}
+html[data-theme="dark"] .w-ink{background:#166534}html[data-theme="dark"] .w-wine{background:#7f1d2d}
+html[data-theme="dark"] .hub-back,html[data-theme="dark"] .topbar button{color:#fda4af}
+html[data-theme="dark"] svg text{fill:#c9ced8}html[data-theme="dark"] svg line{stroke:#2a2f3a}
+html[data-theme="dark"] .up{color:#fb7185}html[data-theme="dark"] .down{color:#60a5fa}
+html,body{overflow-x:hidden}.card{min-width:0}.tbl-wrap{-webkit-overflow-scrolling:touch}
+@media(max-width:1199px){.widgets{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:599px){.page{padding:12px 12px 24px}.widgets{grid-template-columns:1fr 1fr;gap:8px}.widget{min-height:128px;padding:16px}.widget .big{font-size:28px}.card{padding:16px}h1{font-size:30px}.tbl{font-size:12.5px;min-width:640px}}
+
+.cal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.month{border:1px solid var(--mist);border-radius:16px;padding:16px;background:var(--paper)}
+.month.now{border:2px solid var(--violet)}
+.month.next{border:2px solid var(--lagoon)}
+.month h3{font-size:20px;font-weight:600;margin:0 0 8px}
+.month ul{margin:0;padding:0;list-style:none}
+.month li{font-size:14px;line-height:1.55;padding:6px 0;border-bottom:1px solid var(--mist)}
+.month li:last-child{border-bottom:0}
+.month .dl{color:var(--sub);font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:1199px){.cal-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:599px){.cal-grid{grid-template-columns:1fr;gap:8px}}
+</style><link rel="stylesheet" href="../common-ui.css?v=202612242010"><script defer src="../common-ui.js?v=202701022345" data-mode="normal" data-hub="../hub/"></script></head><body>
+<div class="page">
+<div class="topbar"><a class="hub-back" href="../hub/">← 허브</a><span class="sp"></span><span class="stamp" id="stamp"></span><div class="theme-seg" role="group" aria-label="테마 선택"><button type="button" data-theme-value="dark" aria-pressed="false">Dark</button><button type="button" data-theme-value="white" aria-pressed="true">White</button></div><button id="reload" type="button">↻ 최신 데이터</button></div>
+<h1>세금 납부 캘린더</h1>
+<div class="subtitle" id="subtitle">1년 12달 세금 신고·납부 일정을 한 화면에서 봅니다. 법정 기한 기준이며, 주말·공휴일이면 다음 평일로 미뤄집니다.</div>
+<div id="app"><div class="err" style="color:#8a8f98">불러오는 중…</div></div>
+</div>
+<script>
+function render(d){
+ var now=new Date(),cur=now.getMonth()+1,nxt=cur===12?1:cur+1;
+ var upd=new Date(d.updated_at);
+ document.getElementById("stamp").textContent="갱신 "+upd.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})+" · "+d.update_cycle;
+ function monthData(m){return d.months[m-1];}
+ function names(m){return monthData(m).items.map(function(i){return i.name;}).join(" · ");}
+ var total=0;d.months.forEach(function(m){total+=m.items.length;});
+ var cal=d.months.map(function(m){
+  var cls=m.month===cur?" now":(m.month===nxt?" next":"");
+  var tag=m.month===cur?'<span class="badge">이번 달</span>':(m.month===nxt?'<span class="badge">다음 달</span>':"");
+  var lis=m.items.map(function(i){return "<li><b>"+i.name+"</b>"+(i.biz?'<span class="badge">사업자 해당</span>':"")+'<br><span class="dl">'+i.deadline+"</span></li>";}).join("");
+  return '<div class="month'+cls+'"><h3>'+m.month+"월"+tag+"</h3><ul>"+lis+"</ul></div>";
+ }).join("");
+ var rows="";
+ d.months.forEach(function(m){m.items.forEach(function(i){
+  rows+="<tr><td>"+m.month+"월</td><td class='l'><b>"+i.name+"</b>"+(i.biz?'<span class="badge">사업자 해당</span>':"")+"</td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
+ });});
+ var mRows=d.monthly.map(function(i){
+  return "<tr><td>매월</td><td class='l'><b>"+i.name+"</b></td><td>"+i.deadline+"</td><td class='l'>"+i.target+"</td><td class='l'>"+i.note+"</td></tr>";
+ }).join("");
+ document.getElementById("app").innerHTML=
+ '<div class="widgets">'
+ +'<div class="widget w-violet"><div class="cap">이번 달 · '+cur+'월</div><div class="big">'+monthData(cur).items.length+'건</div><div class="sub">'+names(cur)+'</div></div>'
+ +'<div class="widget w-lagoon"><div class="cap">다음 달 · '+nxt+'월</div><div class="big">'+monthData(nxt).items.length+'건</div><div class="sub">'+names(nxt)+'</div></div>'
+ +'<div class="widget w-ink"><div class="cap">매월 고정</div><div class="big">10일</div><div class="sub">원천세 신고·납부<br>4대보험료 납부</div></div>'
+ +'<div class="widget w-wine"><div class="cap">연간 일정</div><div class="big">'+total+'건</div><div class="sub">월별 일정 합계<br>매월 고정 2건 별도</div></div>'
+ +'</div>'
+ +'<div class="card"><h2>연간 달력<span class="badge">12개월</span></h2>'
+ +'<div class="desc">이번 달은 <b>보라 테두리</b>, 다음 달은 <b>청록 테두리</b>로 표시합니다. 법인·임대 등 사업자에게 해당할 수 있는 항목에는 배지를 붙였습니다.</div>'
+ +'<div class="cal-grid">'+cal+'</div></div>'
+ +'<div class="card"><h2>월별 상세 일정</h2>'
+ +'<div class="desc">항목별 법정 기한과 대상입니다. 기한이 주말·공휴일이면 다음 평일이 기한이 됩니다.</div>'
+ +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>월</th><th class="l">항목</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+rows+'</tbody></table></div></div>'
+ +'<div class="card"><h2>매월 고정 일정<span class="badge">매월 10일</span></h2>'
+ +'<div class="desc">직원이 있는 사업자는 매달 빠짐없이 챙겨야 하는 일정입니다.</div>'
+ +'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>주기</th><th class="l">항목</th><th>기한</th><th class="l">대상</th><th class="l">비고</th></tr></thead><tbody>'+mRows+'</tbody></table></div></div>'
+ +'<div class="card"><h2>읽는 법 · 출처</h2><div class="notes">'
+ +d.notes.map(function(n){return "• "+n;}).join("<br>")
+ +'<br><br>'+d.sources.map(function(s){return '<a href="'+s.url+'" target="_blank" rel="noopener noreferrer">'+s.label+"</a>";}).join("<br>")
+ +'</div></div>';
+}
+function load(){
+ fetch("data.json?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(function(e){
+  document.getElementById("app").innerHTML='<div class="err">데이터를 불러오지 못했습니다. 잠시 후 ↻ 버튼을 눌러 주세요.</div>';
+ });
+}
+document.getElementById("reload").addEventListener("click",load);
+load();setInterval(load,3600000);
+</script></body></html>
