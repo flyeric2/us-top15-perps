@@ -169,7 +169,7 @@
    "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html"
   }
  ],
- "updated_at": "2027-01-01T10:00:46+09:00",
+ "updated_at": "2027-01-02T23:31:01.402388+09:00",
  "texas_as_of": "2027-01-01",
  "florida_as_of": "2026-12-10",
  "florida_from": "2026-11-03",
@@ -258,10 +258,10 @@
   }
  ],
  "deliveries": {
-  "source_label": "Tesla Investor Relations 분기 Production, Deliveries and Deployments 발표 수치 (공식 발표 정리본 대조)",
-  "source_url": "https://fsd-news.com/en/deliveries",
-  "next_release": "2027년 1월 초 Q4 2026 발표 예정",
-  "note": "분기별 인도량은 Tesla 공식 분기 발표 수치입니다. 새 분기 발표 시 이 표에 한 줄 추가하면 그래프·누적·위젯이 자동 계산됩니다.",
+  "source_label": "Tesla 공식 보도자료 (2027-01-02 발표)",
+  "source_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
+  "next_release": "2027년 4월 초 Q1 2027 발표 예정",
+  "note": "2026년 연간 인도량 1,835,718대로 2023년 기록(1,808,581대)을 경신했습니다. 2026 Q4 에너지 저장장치 배포량은 20.7GWh입니다. 분기별 인도량은 Tesla 공식 분기 발표 수치이며, 새 분기 발표 시 이 표에 한 줄 추가하면 그래프·누적·위젯이 자동 계산됩니다.",
   "quarters": [
    {
     "quarter": "2024 Q1",
@@ -339,6 +339,13 @@
     "production": 464391,
     "model3y": 478237,
     "other": 8295
+   },
+   {
+    "quarter": "2026 Q4",
+    "deliveries": 511037,
+    "production": 506455,
+    "model3y": 503307,
+    "other": 7730
    }
   ]
  }
